@@ -7,6 +7,10 @@ const open = async (page: Page, time: string, onboard = true) => {
   await page.goto('./')
   if (onboard) { await page.getByLabel('Como te chamas?').fill('Teste'); await page.getByRole('button', { name: 'Continuar' }).click(); await page.getByRole('button', { name: 'Entrar no Level 31' }).click(); await expect(page.getByRole('navigation')).toBeVisible() }
 }
+/** Muda de ecrã e espera pelo novo: o endereço muda antes do ecrã, e um teste rápido ainda escrevia no anterior. */
+const visit = async (page: Page, route: string) => {
+  await page.locator('main').evaluate(m => m.setAttribute('data-old', '')); await page.goto(`./#/${route}`); await page.locator('main:not([data-old])').waitFor()
+}
 /** Responde a todas as perguntas de uma aula ou revisão. */
 const answer = async (page: Page, right = true) => {
   for (let i = 0; i < 12; i++) {
@@ -106,7 +110,7 @@ test('navegação, largura e zonas de toque em todos os ecrãs, nos dois temas',
 test('texto por guardar sobrevive a fechar a app, e a nota do fim da aula fica no Journal', async ({ page }) => {
   await open(page, '2027-01-05T12:00:00Z'); const T = 'Texto que demorou dez minutos a escrever.'
   for (const r of ['note/new', 'mission/T2:W01', 'challenge/1', 'reflect/2027-01', 'major/negotiator']) {
-    await page.goto(`./#/${r}`); await page.locator('textarea').first().fill(T); await page.reload(); await expect(page.locator('textarea').first(), r).toHaveValue(T)
+    await visit(page, r); await page.locator('textarea').first().fill(T); await page.reload(); await expect(page.locator('textarea').first(), r).toHaveValue(T)
   }
   await page.goto('./#/today'); await doLesson(page); await page.locator('.celebrate .btn').click()
   await page.locator('.finished textarea').fill('A minha nota'); await page.getByRole('button', { name: 'Guardar e voltar ao Today' }).click()
@@ -119,7 +123,8 @@ test('um duplo toque regista uma sessão, e uma sessão pode ser apagada', async
   await page.getByRole('button', { name: /Apagar a sessão/ }).click(); await page.getByRole('button', { name: 'Apagar sessão', exact: true }).click(); await expect(page.getByText('0 min registados.', { exact: false })).toBeVisible(); await expect(page.getByRole('button', { name: /Apagar a sessão/ })).toHaveCount(0)
 })
 test('a aula retoma na pergunta e na linha onde ficou', async ({ page }) => {
-  await open(page, '2027-01-17T12:00:00Z'); await page.goto('./#/lesson/l31-2027-01-17'); await expect(page.locator('.lesson-title')).toBeVisible(); await page.evaluate(() => scrollTo(0, 500)); await page.waitForTimeout(200); await page.reload()
+  await open(page, '2027-01-17T12:00:00Z'); await page.goto('./#/lesson/l31-2027-01-17'); // O rascunho nasce com os efeitos do ecrã; antes disso, a app ainda repõe a posição e desfazia este gesto.
+  await page.waitForFunction(() => localStorage.getItem('l31-draft-l31-2027-01-17')); await page.evaluate(() => scrollTo(0, 500)); await page.waitForTimeout(200); await page.reload()
   await expect.poll(() => page.evaluate(() => scrollY)).toBe(500)
   await page.getByRole('button', { name: /Responder a/ }).click()
   if (await page.locator('.options').count()) { await page.locator('.options button').first().click(); await page.locator('.feedback button').last().click() } else { await page.getByRole('button', { name: 'Comparar com a resposta' }).click(); await page.getByRole('button', { name: 'Sabia', exact: true }).click() }
