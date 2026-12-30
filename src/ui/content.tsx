@@ -20,7 +20,7 @@ export function ContentScreen({ arg }: { arg: string }) {
     {tab === 'colar' && <p class="note">{Object.values(c.lessons).filter(l => l.date >= SEASON_START).length} aulas guardadas, {Object.keys(p.completions).length} concluídas.</p>}</main>
 }
 function Importer({ free, shared }: { free: Day; shared: boolean }) {
-  const { p, c } = useApp(), [text, setText] = useState(''), [parsed, setParsed] = useState<Parsed | null>(null), [replace, setReplace] = useState(true)
+  const { p, c } = useApp(), draft = useDraft('importar', ''), text = draft.v, setText = draft.set, [parsed, setParsed] = useState<Parsed | null>(null), [replace, setReplace] = useState(true)
   const read = (t: string) => { setText(t.length > 200_000 ? '' : t); setParsed(parseContent(t, free)) }
   useEffect(() => { if (shared && 'caches' in window) void caches.open('l31-shared').then(async k => { const r = await k.match('./shared'); if (r) { await k.delete('./shared'); read(await r.text()) } }).catch(() => notify('Não consegui ler o que partilhaste. Cola o texto aqui.')) }, [])
   const paste = async () => { try { read(await navigator.clipboard.readText()) } catch { notify('Toca na caixa de texto e escolhe Colar.') } }
@@ -29,7 +29,8 @@ function Importer({ free, shared }: { free: Day; shared: boolean }) {
     if (await act(d => ({ ...d, content: applyImport(d.content, planImport(parsed!, d.content, d.progress), parsed!.assessments, replace) }), { snapshot: 'antes de importar' })) {
       notify(will ? `${plural(will, 'aula importada', 'aulas importadas')}` : 'Avaliação importada')
       const one = will === 1 ? items.find(i => i.action === 'new' || i.action === 'replace') : null
-      if (one) location.replace(`#/lesson/${one.lesson.id}`); else { setParsed(null); setText('') }
+      draft.clear()
+      if (one) location.replace(`#/lesson/${one.lesson.id}`); else setParsed(null)
     }
   }
   if (parsed) return <>
@@ -42,7 +43,7 @@ function Importer({ free, shared }: { free: Day; shared: boolean }) {
   return <><p class="lead">Cola a resposta do ChatGPT tal como veio. Aceita JSON, Markdown ou texto.</p>
     <label class="field"><span>Texto da aula</span><textarea rows={8} value={text} onInput={e => setText(e.currentTarget.value)} spellcheck={false} /></label>
     <div class="stack">{text.trim() ? <button class="btn" onClick={() => read(text)}>Verificar</button> : <button class="btn" onClick={paste}><Icon name="copy" size={20} />Colar</button>}
-      <label class="btn quiet"><Icon name="upload" size={20} />Escolher ficheiro<input type="file" class="sr" accept=".json,.md,.txt,application/json,text/markdown,text/plain" onChange={async e => { const f = e.currentTarget.files?.[0]; if (f) read(await f.text()) }} /></label></div>
+      <label class="btn quiet"><Icon name="upload" size={20} />Escolher ficheiro<input type="file" class="sr" accept=".json,.md,.txt,application/json,text/markdown,text/plain" onChange={async e => { const f = e.currentTarget.files?.[0]; if (f) read(await f.text()) }} /></label>{text.trim() && <button class="btn quiet" onClick={draft.clear}>Limpar</button>}</div>
     <p class="note">Com a app instalada no Android, também podes usar Partilhar no ChatGPT e escolher Level 31.</p></>
 }
 function PromptMaker({ free }: { free: Day }) {

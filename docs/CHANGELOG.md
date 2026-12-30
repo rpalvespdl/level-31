@@ -1,5 +1,9 @@
 # Alterações
 
+## 1.1.1, 2026-12-30
+
+- Uma nota reaberta a meio da edição pode voltar à versão guardada, e o texto colado para importar sobrevive a fechar a app.
+
 ## 1.1.0, 2026-12-30
 
 Correções de uma revisão independente à versão 1.0.0.

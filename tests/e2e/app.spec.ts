@@ -125,3 +125,12 @@ test('a aula retoma na pergunta e na linha onde ficou', async ({ page }) => {
   if (await page.locator('.options').count()) { await page.locator('.options button').first().click(); await page.locator('.feedback button').last().click() } else { await page.getByRole('button', { name: 'Comparar com a resposta' }).click(); await page.getByRole('button', { name: 'Sabia', exact: true }).click() }
   await expect(page.locator('.top h1')).toHaveText(/Pergunta 2/); await page.getByRole('button', { name: 'Voltar ao texto' }).click(); await page.getByRole('button', { name: 'Continuar as perguntas' }).click(); await expect(page.locator('.top h1')).toHaveText(/Pergunta 2/)
 })
+test('uma edição abandonada pode ser descartada e a seguinte parte do que está gravado', async ({ page }) => {
+  await open(page, '2027-01-05T12:00:00Z'); await page.goto('./#/note/new'); await page.getByLabel('Texto').fill('Versão um'); await page.getByRole('button', { name: 'Guardar nota' }).click()
+  await page.locator('.celebrate .btn').click(); await page.locator('.entry').click(); const text = page.getByLabel('Texto'), edit = page.getByRole('button', { name: 'Editar' })
+  await edit.click(); await text.fill('Abandonada'); await page.reload(); await expect(text).toHaveValue('Abandonada')
+  await page.getByRole('button', { name: 'Descartar alterações' }).click(); await expect(page.locator('.prose')).toHaveText('Versão um')
+  await edit.click(); await text.fill('Versão dois'); await page.getByRole('button', { name: 'Guardar nota' }).click(); await expect(page.locator('.prose')).toHaveText('Versão dois')
+  await edit.click(); await expect(text).toHaveValue('Versão dois'); await expect(page.getByRole('button', { name: 'Descartar alterações' })).toHaveCount(0)
+  await page.goto('./#/content'); await page.getByLabel('Texto da aula').fill('Colado'); await page.reload(); await expect(page.getByLabel('Texto da aula')).toHaveValue('Colado'); await page.getByRole('button', { name: 'Limpar' }).click(); await expect(page.getByLabel('Texto da aula')).toHaveValue('')
+})

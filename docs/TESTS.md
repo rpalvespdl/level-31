@@ -6,7 +6,7 @@
 |---|---|
 | Tipos (`tsc`) | sem erros |
 | Unitários (`npm test`) | 91 de 91 |
-| No browser (`npm run e2e`), a 360×800 e 390×844 | 28 de 28 (14 cenários em cada tamanho) |
+| No browser (`npm run e2e`), a 360×800 e 390×844 | 30 de 30 (15 cenários em cada tamanho) |
 
 ## O que está coberto
 
