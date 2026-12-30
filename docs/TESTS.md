@@ -5,8 +5,8 @@
 | Conjunto | Resultado |
 |---|---|
 | Tipos (`tsc`) | sem erros |
-| Unitários (`npm test`) | 75 de 75 |
-| No browser (`npm run e2e`), a 360×800 e 390×844 | 22 de 22 (11 cenários em cada tamanho) |
+| Unitários (`npm test`) | 91 de 91 |
+| No browser (`npm run e2e`), a 360×800 e 390×844 | 28 de 28 (14 cenários em cada tamanho) |
 
 ## O que está coberto
 
@@ -22,8 +22,12 @@
 | Primeiro e último dia do ano, ausências, aulas antigas | `progress.test.ts`, `app.spec.ts` |
 | Streaks, descanso e turnos | `progress.test.ts` |
 | Backup, restauro, ficheiros danificados e migrações | `data.test.ts`, `app.spec.ts` |
+| Fila de revisões ao longo de 365 dias | `progress.test.ts` |
+| Texto por guardar, duplo toque, retoma da aula | `app.spec.ts` |
 | Offline: abrir, estudar e gravar | `app.spec.ts` |
 | Navegação, largura e zonas de toque de 44 px em 26 ecrãs, dois temas | `app.spec.ts` |
+
+Verificado à parte, com scripts e não na suite: atualização da 1.0.0 com a página antiga ainda no servidor, e recuperação depois de uma versão partida.
 
 ## Por testar
 

@@ -1,5 +1,18 @@
 # Alterações
 
+## 1.1.0, 2026-12-30
+
+Correções de uma revisão independente à versão 1.0.0.
+
+- **Revisões:** a fila aguenta o ano. Vem primeiro a que espera há mais tempo; de cada aula entram as perguntas falhadas e uma das sabidas; intervalos de 2, 7, 21, 60 e 150 dias; até 8 revisões em trabalho e 16 em folga. As flashcards ficam na aula, em "Para fixar".
+- **Rascunhos:** o que escreves e ainda não guardaste sobrevive a fechar a app. A nota do fim da aula é guardada ao sair. A aula retoma na linha e na pergunta certas, e a avaliação mensal também.
+- **Backup:** restaurar mantém as aulas mais recentes e migra sempre. Cópias diárias e de operações têm limites separados. O Today lembra o backup ao fim de 14 dias, e o primeiro ecrã permite restaurar.
+- **Práticas:** um duplo toque já não regista duas sessões, e uma sessão pode ser apagada até concluir.
+- **Atualizações:** uma publicação a meio já não pode deixar a app em branco. Se a app não arrancar, aparece um ecrã com a forma de a recuperar. Há um botão para procurar atualizações.
+- **Dia a dia:** achievement seguinte certo no dia 1, consistência contada desde 1 de janeiro, aula que passa da meia-noite conta para o dia em que começou.
+- **Importação:** datas por extenso e dd/mm/aaaa, títulos em `##`, emojis e blocos de código.
+- **Conteúdo:** 28 aulas de fevereiro.
+
 ## 1.0.0, 2026-12-30
 
 - Primeira versão utilizável, com as fases 1 a 4 do roteiro.

@@ -14,7 +14,7 @@
 
 - XP: aula 10, prática semanal 30, avaliação mensal 50, desafio quadrimestral 200, projeto anual 500. Nível a cada 250 XP.
 - Cada feito dá XP uma única vez. O tempo a passar nunca dá XP. As revisões não dão XP: dão domínio.
-- **XP, conclusão e domínio são coisas diferentes.** Concluir é ter feito. Dominar exige uma demonstração escrita, 80% na avaliação mensal ou perguntas retidas durante mais de 16 dias.
+- **XP, conclusão e domínio são coisas diferentes.** Concluir é ter feito. Dominar exige uma demonstração escrita, 80% na avaliação mensal ou perguntas retidas durante três semanas ou mais.
 - Cultura geral nunca está bloqueada. Nas outras árvores, "Já tenho bases" abre qualquer nó.
 
 ### Progressão simulada (`npm run simulate`)

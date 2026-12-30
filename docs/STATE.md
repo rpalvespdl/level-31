@@ -2,9 +2,9 @@
 
 Atualizado a 2026-12-30.
 
-- **Versão 1.0.0**, fases 1 a 4 implementadas e testadas (ver `TESTS.md`).
-- **Conteúdo:** prólogo e aulas de 1 a 31 de janeiro. Fevereiro em diante por escrever.
-- **Publicação:** GitHub Pages a partir de `main`.
+- **Versão 1.1.0**, fases 1 a 4 implementadas e testadas (ver `TESTS.md`).
+- **Conteúdo:** prólogo e aulas de janeiro e fevereiro. Março em diante por escrever, um ficheiro por mês.
+- **Publicação:** https://rpalvespdl.github.io/level-31/, a partir de `main`.
 
 ## Problemas conhecidos
 

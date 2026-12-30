@@ -41,7 +41,13 @@ Um dia é `AAAA-MM-DD` em Atlantic/Azores, obtido com `Intl`. A aritmética é f
 
 ## Repetição espaçada
 
-Leitner com 7 caixas: 1, 3, 7, 16, 35, 75 e 150 dias. "Não sabia" volta à primeira, "parcialmente" mantém, "sabia" sobe uma, "consigo explicar" sobe duas. Um erro objetivo prevalece sobre a autoavaliação. Só entra na zona retida quem passou pela espera de 16 dias. Limite diário: 5 em dia de trabalho, 12 em folga, 3 em descanso.
+Leitner com 5 caixas: 2, 7, 21, 60 e 150 dias. "Não sabia" volta à primeira, "parcialmente" mantém, "sabia" sobe uma, "consigo explicar" sobe duas. Um erro objetivo prevalece sobre a autoavaliação. Só entra na zona retida quem passou pela espera de 21 dias. Limite diário: 8 em dia de trabalho, 16 em folga, 3 em descanso.
+
+O que entra tem de caber no que se revê. Por isso, de cada aula entram as perguntas falhadas ou sabidas em parte e só uma das sabidas, e vem primeiro a que espera há mais tempo. Dois testes simulam os 365 dias, um deles com 20% de falhas e 15% de dias sem app, e exigem atraso máximo de 7 e 14 dias. Mudar intervalos, limites ou o que entra obriga a passar esses testes.
+
+## Rascunhos e atualizações
+
+`useDraft` guarda em `localStorage` o texto por gravar, com um prefixo próprio na demonstração. Não faz parte do backup. O `index.html` leva a versão do build: se não coincidir com a do service worker, a instalação falha e a versão anterior continua. `#falha`, no próprio `index.html`, aparece quando o JavaScript não arranca.
 
 ## Identidade
 

@@ -21,7 +21,7 @@ JSON que qualquer agente pode gerar. O validador é `parseContent` em `src/core/
 | `objectives` | não | Lista de textos |
 | `concept`, `example`, `application`, `extra` | recomendado | Textos |
 | `questions` | recomendado | Ver abaixo. Sem perguntas, a app acrescenta uma de recordação livre |
-| `flashcards` | não | `{ "id", "front", "back" }`. Entram nas revisões. Também aceita o nome `reviews` |
+| `flashcards` | não | `{ "id", "front", "back" }`. Aparecem na aula concluída, em "Para fixar"; não entram nas revisões. Também aceita o nome `reviews` |
 | `sources` | não | `{ "title", "author", "year", "url" }`. Só obras que existem |
 | `skills` | não | Ids de `src/data/skills.ts`. Os desconhecidos são ignorados com aviso |
 
@@ -50,7 +50,7 @@ As perguntas juntam-se às das aulas concluídas nesse mês.
 
 ## Markdown e texto
 
-Cada `# Título` começa uma aula. Reconhece linhas `Data:`, `Categoria:`, `Tema:`, `Duração:`, `Dificuldade:` e secções Conceito, Explicação, Exemplo, Aplicação, Pergunta, Resposta, Extra, Fontes e Objetivos. Texto sem título Markdown usa a primeira linha como título e a data livre seguinte.
+Cada `# Título` começa uma aula; se a resposta começar em `##`, os níveis são ajustados. A data pode vir como AAAA-MM-DD, dd/mm/aaaa ou por extenso. Reconhece linhas `Data:`, `Categoria:`, `Tema:`, `Duração:`, `Dificuldade:` e secções Conceito, Explicação, Exemplo, Aplicação, Pergunta, Resposta, Extra, Fontes e Objetivos. Texto sem título Markdown usa a primeira linha como título e a data livre seguinte.
 
 ## Prompt reutilizável
 
