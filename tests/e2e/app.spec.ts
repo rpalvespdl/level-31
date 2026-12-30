@@ -13,11 +13,12 @@ const answer = async (page: Page, right = true) => {
     if (await page.locator('.finished').count()) return
     const q = await page.locator('.ask-q').innerText()
     if (await page.locator('.options').count()) {
-      await page.locator('.options button').first().click()
+      await page.locator('.options button').first().click(); await expect(page.locator('.feedback')).toBeVisible()
       if (await page.getByText('Certo.').count()) await page.getByRole('button', { name: 'Sabia', exact: true }).click()
       else await page.locator('.feedback .btn').click()
     } else { await page.getByRole('button', { name: 'Comparar com a resposta' }).click(); await page.getByRole('button', { name: right ? 'Sabia' : 'Não sabia', exact: true }).click() }
-    await expect.poll(async () => await page.locator('.finished').count() > 0 || await page.locator('.ask-q').innerText() !== q).toBe(true)
+    // Lido de uma só vez na página: em dois passos, o ecrã podia mudar a meio.
+    await page.waitForFunction(old => document.querySelector('.finished') || (document.querySelector<HTMLElement>('.ask-q')?.innerText ?? old) !== old, q)
   }
 }
 const doLesson = async (page: Page) => { await page.getByRole('button', { name: 'Começar a aula' }).click(); await page.getByRole('button', { name: /Responder a/ }).click(); await answer(page) }
