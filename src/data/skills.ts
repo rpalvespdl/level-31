@@ -12,14 +12,16 @@ export interface SkillNode {
 }
 export interface SkillTree { id: string; name: string; tagline: string; branches: string[]; open?: boolean; nodes: SkillNode[] }
 
+/** Segurança volta em agosto, mas uma missão chega para abrir as ferramentas. */
+const NEED: Record<string, number> = { 'tec.seguranca': 1 }
 type Row = [id: string, branch: number, row: number, name: string, desc: string, requires: string, mastery: string]
 const tree = (id: string, name: string, tagline: string, branches: string[], rows: Row[]): SkillTree => ({
   id, name, tagline, branches,
   nodes: rows.map(([nid, branch, row, n, desc, req, mastery]) => {
-    const full = `${id}.${nid}`
+    const full = `${id}.${nid}`, missions = MISSIONS.filter(m => m.skill === full).length
     return { id: full, tree: id, branch, row, name: n, desc, mastery, advanced: row >= 2,
       requires: req ? req.split(' ').map(r => `${id}.${r}`) : [],
-      need: Math.max(1, Math.min(3, MISSIONS.filter(m => m.skill === full).length)) }
+      need: NEED[full] ?? Math.max(1, Math.min(3, missions)) }
   }),
 })
 
@@ -62,14 +64,14 @@ export const TREES: SkillTree[] = [
     ['projeto', 1, 2, 'Projeto autónomo', 'Levar um equipamento do problema ao funcionamento.', 'diagnostico ferramentas', 'Conclui a quest The Engineer.'],
     ['eletricidade', 2, 0, 'Baixa tensão', 'Tensão, corrente e resistência em circuitos a pilhas ou USB.', '', 'Prevê e confirma por medição os valores de um circuito de baixa tensão.'],
     ['hardware', 2, 1, 'Hardware', 'Componentes de um computador, compatibilidade e desempenho.', 'eletricidade', 'Monta, melhora ou recupera um computador.'],
-    ['manutencao', 2, 2, 'Manutenção', 'Prevenir avarias com planos simples e sinais de alerta.', 'hardware', 'Cumpre um plano de manutenção durante três meses.'],
+    ['manutencao', 2, 2, 'Manutenção', 'Prevenir avarias com planos simples e sinais de alerta.', 'seguranca', 'Cumpre um plano de manutenção durante três meses.'],
   ]),
   tree('fr', 'French', 'Da primeira frase a 15 minutos de conversa', ['Som', 'Língua', 'Uso'], [
     ['pronuncia', 0, 0, 'Pronúncia', 'Vogais nasais, r, ligações e ritmo.', '', 'Um falante de francês compreende uma leitura tua sem pedir repetição.'],
     ['escuta', 0, 1, 'Compreensão oral', 'Seguir fala clara e apanhar o essencial.', 'pronuncia', 'Resume corretamente um áudio novo de cinco minutos.'],
     ['natural', 0, 2, 'Fala natural', 'Compreender francês à velocidade normal.', 'escuta', 'Resume dez minutos de conteúdo para nativos.'],
-    ['vocab', 1, 0, 'Vocabulário', 'As palavras mais frequentes e as do teu mundo.', '', 'Acerta 90% de 200 palavras ao fim de um mês.'],
-    ['gramatica', 1, 1, 'Gramática funcional', 'Presente, perguntas e negação para falar já.', 'vocab', 'Escreve 150 palavras com menos de cinco erros assinalados.'],
+    ['vocab', 1, 0, 'Vocabulário', 'As palavras mais frequentes e as do teu mundo.', '', 'Acerta 90% de 150 palavras ao fim de um mês.'],
+    ['gramatica', 1, 1, 'Gramática funcional', 'Presente, perguntas e negação para falar já.', '', 'Escreve 150 palavras com menos de cinco erros assinalados.'],
     ['tempos', 1, 2, 'Passado e futuro', 'Contar o que fizeste e o que vais fazer.', 'gramatica', 'Conta uma história de três minutos no passado.'],
     ['situacoes', 2, 0, 'Situações reais', 'Apresentar-te, pedir, perguntar e agradecer.', '', 'Resolve uma situação real inteiramente em francês.'],
     ['conversa', 2, 1, 'Conversação', 'Manter diálogo, pedir ajuda e contornar palavras.', 'situacoes', 'Conversa dez minutos sem mudar de língua.'],
@@ -86,11 +88,11 @@ export const TREES: SkillTree[] = [
     ['bd', 1, 2, 'Bases de dados', 'Modelação, SQL, índices e transações.', '', 'Justifica o modelo de dados do teu projeto e as suas restrições.'],
     ['backend', 1, 3, 'Back-end', 'Regras de negócio, validação e persistência.', 'apis bd', 'Entrega um serviço com testes e tratamento de erros.'],
     ['frontend', 1, 4, 'Front-end', 'Interfaces com estado, acessíveis e resistentes.', 'apis', 'Entrega uma interface utilizável num telemóvel por outra pessoa.'],
-    ['testes', 2, 0, 'Testes', 'Provar comportamento e apanhar regressões.', '', 'Um teste teu apanha um erro real.'],
+    ['testes', 2, 0, 'Testes', 'Provar comportamento e apanhar regressões.', '', 'Um teste teu falha com um erro que não planeaste, ou com três erros introduzidos por outra pessoa ou agente.'],
     ['cicd', 2, 1, 'Entrega contínua', 'Testar e publicar automaticamente.', 'testes git', 'Publica e reverte uma versão sem passos manuais.'],
-    ['monitorizacao', 2, 2, 'Monitorização', 'Registos, métricas e alertas úteis.', 'servidores', 'Deteta um problema antes de um utilizador o relatar.'],
+    ['monitorizacao', 2, 2, 'Monitorização', 'Registos, métricas e alertas úteis.', 'servidores', 'Um alerta teu deteta uma falha provocada por outra pessoa e encontras a causa só pelos registos.'],
     ['seguranca', 2, 3, 'Segurança', 'Ameaças, segredos, permissões e dados pessoais.', 'backend', 'Faz uma análise de ameaças e corrige os três riscos principais.'],
-    ['ux', 2, 4, 'UX', 'Observar pessoas e reduzir a hesitação.', 'frontend', 'Mostra uma melhoria medida entre dois testes com utilizadores.'],
+    ['ux', 2, 4, 'UX', 'Observar pessoas e reduzir a hesitação.', '', 'Mostra uma melhoria medida entre dois testes com utilizadores.'],
     ['arquitetura', 1, 5, 'Arquitetura', 'Fronteiras, compromissos e decisões registadas.', 'backend frontend', 'Defende a arquitetura do projeto final perante perguntas críticas.'],
   ]),
   tree('ia', 'Artificial Intelligence', 'Compreender, avaliar e coordenar sistemas de IA', ['Modelos', 'Agentes', 'Aplicação'], [
@@ -101,14 +103,14 @@ export const TREES: SkillTree[] = [
     ['agentes', 1, 1, 'Agentes', 'Ciclos de decisão, limites e supervisão.', 'tools llm', 'Um agente teu conclui uma tarefa real e sabes explicar cada passo.'],
     ['orquestracao', 1, 2, 'Orquestração', 'Dividir trabalho, retomar e controlar custos.', 'agentes', 'Um fluxo interrompido a meio termina sem repetir ações.'],
     ['avaliacao', 2, 0, 'Avaliação', 'Medir qualidade com casos e critérios.', '', 'Uma avaliação tua muda uma decisão que ias tomar.'],
-    ['workflows', 2, 1, 'Workflows', 'Automatizar processos com exceções e aprovação.', 'avaliacao', 'Um processo automatizado poupa tempo real durante um mês.'],
+    ['workflows', 2, 1, 'Workflows', 'Automatizar processos com exceções e aprovação.', '', 'Um processo automatizado poupa tempo real durante um mês.'],
   ]),
   tree('ent', 'Entrepreneurship', 'Da oportunidade à prova de mercado', ['Problema', 'Modelo', 'Mercado'], [
     ['oportunidade', 0, 0, 'Oportunidade', 'Encontrar problemas frequentes, caros e mal resolvidos.', '', 'Cinco pessoas descrevem o mesmo problema sem o sugerires.'],
     ['validacao', 0, 1, 'Validação', 'Procurar compromissos em vez de elogios.', 'oportunidade', 'Obtém um compromisso verificável de um potencial cliente.'],
     ['modelo', 1, 0, 'Modelo de negócio', 'Quem paga, quanto custa servir e porque fica.', '', 'Explica as contas de um negócio com números verificáveis.'],
     ['precos', 1, 1, 'Preço', 'Ligar o preço ao valor e testá-lo.', 'modelo', 'Testa dois preços reais e justifica a escolha.'],
-    ['mvp', 2, 0, 'MVP', 'O mínimo que resolve o problema de alguém.', '', 'Alguém fora do teu círculo resolve um problema com o teu produto.'],
+    ['mvp', 2, 0, 'MVP', 'O mínimo que resolve o problema de alguém.', 'oportunidade', 'Alguém fora do teu círculo resolve um problema com o teu produto.'],
     ['publicacao', 2, 1, 'Publicação', 'Pôr o produto nas mãos de outras pessoas.', 'mvp', 'O produto está público e uma pessoa usa-o sem a tua ajuda.'],
     ['tracao', 2, 2, 'Tração', 'Conversas, pedidos comerciais e aprendizagem.', 'publicacao validacao', 'Conclui a quest The Founder.'],
   ]),

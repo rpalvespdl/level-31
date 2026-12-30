@@ -6,6 +6,7 @@ import { checksum, knowledgeMarkdown, ledgerCsv, makeBackup, migrate, readBackup
 import { Store, KEEP_SNAPSHOTS } from '../../src/core/db.ts'
 import { STARTER } from '../../src/data/starter.ts'
 import { totalXp } from '../../src/core/progress.ts'
+import { perspectiveOf } from '../../src/core/config.ts'
 import { at, content, finish, lesson, start } from './helpers.ts'
 
 const D = '2027-02-01'
@@ -43,7 +44,17 @@ describe('importação', () => {
     expect(Object.keys(applyImport(content(old), planImport(r, content(old), start()), [], true).lessons)).toEqual(['l31-x'])
     const p = finish(start(), old), plan = planImport(r, content(old), p); expect(plan[0].action).toBe('done'); expect(Object.keys(applyImport(content(old), plan, [], true).lessons)).toEqual([old.id])
   })
-  it('as aulas iniciais não ocupam dias já importados', () => { const mine = lesson('2027-01-01', { id: 'minha' }), c = withStarter(content(mine), STARTER); expect(c.lessons.minha).toBeTruthy(); expect(c.lessons['l31-2027-01-01']).toBeUndefined(); expect(STARTER).toHaveLength(15) })
+  it('as aulas iniciais não ocupam dias já importados', () => { const mine = lesson('2027-01-01', { id: 'minha' }), c = withStarter(content(mine), STARTER); expect(c.lessons.minha).toBeTruthy(); expect(c.lessons['l31-2027-01-01']).toBeUndefined(); expect(STARTER.length).toBeGreaterThanOrEqual(15) })
+  it('uma atualização acrescenta e corrige aulas da app, mas não toca nas concluídas nem nas importadas', () => {
+    const v1 = lesson('2027-01-20', { origin: 'starter' }), v2 = { ...v1, title: 'Corrigida' }, extra = lesson('2027-01-21', { origin: 'starter' })
+    expect(withStarter(content(v1), [v2, extra]).lessons).toMatchObject({ [v1.id]: { title: 'Corrigida' }, [extra.id]: {} })
+    expect(withStarter(content(v1), [v2], { [v1.id]: {} }).lessons[v1.id].title).toBe(v1.title)
+    const same = content(v1); expect(withStarter(same, [v1])).toBe(same)
+  })
+  it('as aulas que vêm com a app são coerentes', () => {
+    const real = STARTER.filter(l => l.date >= '2027'); expect(new Set(real.map(l => l.date)).size).toBe(real.length)
+    for (const l of real) { expect(l.id).toBe(`l31-${l.date}`); expect(l.questions.length).toBeGreaterThanOrEqual(2); expect(l.questions.some(q => q.type === 'choice')).toBe(true); expect(l.concept && l.example && l.application).toBeTruthy(); expect(l.category).toBe(perspectiveOf(l.date)) }
+  })
   it('importa avaliações', () => { const r = parseContent(JSON.stringify({ format: 'level31-content', version: 1, assessments: [{ month: '2027-01', questions: [{ type: 'open', prompt: 'P', answer: 'R' }] }] }), D); expect(r.errors).toEqual([]); expect(r.assessments[0].questions).toHaveLength(1) })
   it('aguenta 365 aulas', () => { const t = performance.now(), days = Array.from({ length: 365 }, (_, i) => one({ id: `d${i}`, date: undefined, day: i + 1 })); expect(parseContent(env(...days), D).lessons).toHaveLength(365); expect(performance.now() - t).toBeLessThan(1000) })
 })

@@ -20,14 +20,14 @@ com.vendas|Entrevista de descoberta|Conversa 20 minutos com alguém que tenha um
 com.objecoes|O mapa das objeções|Lista as dez objeções mais prováveis à tua ideia. Para cada uma, escreve uma pergunta de clarificação e uma resposta honesta.
 com.objecoes|Treino sob pressão|Pede a alguém que interrompa a tua apresentação com objeções durante dez minutos. Regista onde ficaste sem resposta.
 com.publico|Falar para um grupo|Apresenta um tema a três ou mais pessoas, ao vivo ou por vídeo, durante cinco minutos. Recolhe uma crítica de cada uma.
-com.vendas|Ensaio geral|Marca a conversa com o potencial cliente do desafio final. Faz um ensaio completo e ajusta a proposta, o preço e o próximo passo.
+com.vendas|Ensaio geral|Confirma a conversa com o potencial cliente do desafio final. Faz um ensaio completo e ajusta a proposta, o preço e o próximo passo.
 tec.seguranca|Antes de tocar em algo|Faz a lista de verificação de segurança da tua casa: cortes de água e luz, extintor, proteção individual. Escreve o que é trabalho para um técnico certificado.
 tec.ferramentas|Conhecer a caixa|Inventaria as tuas ferramentas. Para cinco delas, escreve o uso correto e o erro mais comum.
 tec.raciocinio|Sistema em blocos|Escolhe um equipamento doméstico e desenha-o em blocos: entrada, transformação, saída e controlo.
 tec.ferramentas|Medir bem|Pratica com fita, nível, paquímetro ou multímetro em objetos desligados. Mede cinco vezes a mesma coisa e regista a variação.
 tec.raciocinio|Cinco porquês com provas|Pega numa avaria passada e percorre a cadeia de causas. Em cada passo, escreve a prova que a confirma ou elimina.
 tec.eletricidade|Tensão, corrente, resistência|Monta um circuito com pilhas e LED ou usa um simulador. Prevê os valores com a lei de Ohm antes de medir.
-tec.diagnostico|Dividir ao meio|Num circuito de pilhas, num script ou num equipamento desligado, provoca uma falha e localiza-a testando sempre a metade que mais elimina.
+tec.diagnostico|Dividir ao meio|Num aparelho a pilhas (sem lítio) ou num script, provoca uma falha e localiza-a testando sempre a metade que mais elimina.
 tec.eletricidade|Ler um esquema simples|Desenha o esquema de um aparelho a pilhas ou USB. Identifica fonte, proteção, carga e interruptor.
 tec.hardware|Dentro de um computador|Abre um computador desligado e sem alimentação, ou segue uma desmontagem documentada. Identifica dez componentes e a função de cada um.
 tec.manutencao|Plano de manutenção|Cria um plano anual para cinco equipamentos da casa ou do carro, com frequência, tarefa e sinal de alerta.
@@ -38,7 +38,7 @@ tec.manutencao|Executar uma revisão|Executa uma tarefa do teu plano de manuten�
 tec.seguranca|Análise de risco|Para o equipamento do desafio final, lista perigos, probabilidade, consequência e medida de controlo. Decide o que não vais fazer.
 tec.reparacoes|Segunda reparação|Escolhe uma reparação de outra família, por exemplo madeira, tecido, canalização acessível ou plástico, e documenta-a para outra pessoa a repetir.
 tec.projeto|Preparar o desafio|Define o equipamento a montar, diagnosticar ou reparar, o critério de sucesso, as peças e o plano de testes.
-tec.projeto|Construir e testar|Avança no desafio final. Regista cada teste e o que aprendeste com o primeiro que falhou.
+tec.projeto|Construir e testar|Conclui o desafio final até 31 de agosto. Regista cada teste e o que aprendeste com o primeiro que falhou.
 fr.pronuncia|Os sons que não temos|Trabalha as vogais nasais, o u e o r. Grava dez palavras, compara com um falante nativo e repete as três piores.
 fr.vocab|As primeiras 100 palavras|Aprende 100 palavras muito frequentes, com frase. Testa-te sem olhar e marca as que falhaste.
 fr.situacoes|Apresentar-se|Escreve e diz de cor uma apresentação de um minuto: quem és, onde vives, o que fazes e do que gostas.
@@ -99,7 +99,7 @@ se.arquitetura|Desenhar antes de construir|Desenha a arquitetura do projeto fina
 se.arquitetura|Decisões escritas|Escreve três registos de decisão técnica com contexto, opções, escolha e consequência.
 ent.oportunidade|Cinco conversas|Fala com cinco pessoas do público do teu projeto. Procura comportamentos passados, não elogios.
 se.ux|Ver alguém usar|Dá um protótipo a duas pessoas, sem explicar. Regista onde hesitam.
-se.seguranca|Pensar como atacante|Lista os dados que guardas, quem os pode querer e como entraria. Corrige os três riscos principais.
+se.seguranca|Pensar como atacante|Lista os dados que guardas, quem os pode querer e como entraria. Corrige os três riscos principais no protótipo ou na aplicação de treino.
 ent.validacao|Prova de interesse|Cria um teste que peça um compromisso real: um contacto, uma marcação ou uma pré-encomenda honesta.
 ent.mvp|Cortar até doer|Escreve tudo o que o produto podia ter. Fica com o mínimo que resolve o problema de uma pessoa.
 ent.mvp|O caminho principal|Constrói o percurso principal de ponta a ponta, mesmo que feio.

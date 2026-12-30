@@ -35,11 +35,11 @@
      "prompt": "Uma fábrica duplica a produção porque passou a funcionar com dois turnos iguais em vez de um. O que aconteceu à produtividade por hora?",
      "options": [
       "Duplicou, porque a produção duplicou",
-      "Ficou aproximadamente igual",
       "Caiu para metade",
+      "Ficou aproximadamente igual",
       "Não se pode saber sem conhecer o preço do produto"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "Produziu-se o dobro com o dobro das horas. A produção por hora não mudou. O preço não entra nesta conta."
     },
     {
@@ -74,7 +74,7 @@
    "concept": "Quando o ganho passa a gerar ganho, o crescimento acelera. Dividir 72 pela taxa anual dá, aproximadamente, os anos até duplicar.",
    "explanation": "Se guardares 1000 euros a 6% ao ano e retirares sempre os juros, recebes 60 euros todos os anos. Ao fim de 12 anos tiveste 720 euros de juros. É crescimento em linha reta.\n\nSe deixares os juros lá dentro, no segundo ano os 6% aplicam-se a 1060, depois a 1123,60, e assim por diante. No início, a diferença parece ridícula: 3,60 euros no segundo ano. Mas a base cresce todos os anos, e ao fim de 12 anos tens cerca de 2012 euros. O dinheiro duplicou. Nos 12 anos seguintes duplica outra vez, para 4000 e tal, e agora são 2000 euros novos com o mesmo esforço: nenhum.\n\nO cérebro é bom a imaginar linhas retas e mau a imaginar curvas. Por isso dá jeito um atalho: 72 a dividir pela taxa em percentagem dá os anos até duplicar. A 6%, 12 anos. A 3%, 24. A 9%, 8. É uma aproximação, e funciona bem para taxas entre cerca de 2% e 12%.\n\nA mesma matemática trabalha contra ti. Um cartão de crédito a 18% duplica a dívida em cerca de 4 anos se nada for pago. A inflação a 3% corta o poder de compra do dinheiro parado para metade em 24 anos. O fenómeno não é bom nem mau. É só uma base que cresce sobre si própria.",
    "example": "Duas pessoas investem a uma taxa hipotética de 6% ao ano. A Ana põe 1000 euros aos 30 anos. O Bruno põe 2000 aos 54. Aos 66, a Ana teve 36 anos, ou seja, três duplicações: cerca de 8000 euros. O Bruno teve 12 anos, uma duplicação: cerca de 4000. Pôs o dobro e ficou com metade.",
-   "application": "Usa a regra ao contrário para testar promessas. Se alguém te diz que o teu dinheiro duplica em dois anos, está a prometer cerca de 36% ao ano. Pergunta de onde vem esse ganho e que risco o acompanha.",
+   "application": "Usa a regra ao contrário para testar promessas. Se alguém te diz que o teu dinheiro duplica em dois anos, está a prometer cerca de 41% ao ano. Aqui a regra já falha, daria 36%, porque a taxa é demasiado alta. Pergunta de onde vem esse ganho e que risco o acompanha.",
    "extra": "O valor exato é ln 2 a dividir por ln(1 + taxa). O número 72 é prático porque se divide bem por 2, 3, 4, 6, 8, 9 e 12.",
    "sources": [],
    "skills": [],
@@ -84,12 +84,12 @@
      "type": "choice",
      "prompt": "Uma dívida cresce 12% ao ano e nada é pago. Aproximadamente, por quanto fica multiplicada ao fim de 18 anos?",
      "options": [
+      "Por 8",
       "Por 2",
       "Por 3",
-      "Por 8",
       "Por 18"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "72 ÷ 12 = 6 anos por duplicação. Em 18 anos há três duplicações: 2 × 2 × 2 = 8."
     },
     {
@@ -146,11 +146,11 @@
      "prompt": "Porque é que a água da torneira é barata, apesar de ser indispensável?",
      "options": [
       "Porque as pessoas não percebem a sua importância",
-      "Porque é abundante e a unidade seguinte serve para usos pouco valiosos",
       "Porque o seu valor de uso é baixo",
-      "Porque não dá trabalho a tratar e distribuir"
+      "Porque não dá trabalho a tratar e distribuir",
+      "Porque é abundante e a unidade seguinte serve para usos pouco valiosos"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "O valor de uso total é enorme. O que é baixo é o valor de mais um litro quando já há muitos."
     },
     {
@@ -254,11 +254,11 @@
      "prompt": "Uma empresa dá formação aos vendedores que se oferecem como voluntários, e no fim eles vendem mais do que os outros. Qual é o principal problema de concluir que a formação funcionou?",
      "options": [
       "A amostra é sempre pequena de mais",
-      "Os voluntários podiam já ser mais motivados e vender mais",
       "As vendas não se conseguem medir",
+      "Os voluntários podiam já ser mais motivados e vender mais",
       "Falta saber quanto custou a formação"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "Os grupos já podiam ser diferentes antes. É um problema de seleção: os outros vendedores não são um bom contrafactual."
     },
     {
@@ -383,7 +383,7 @@
       "Escolher o produto mais barato entre dois iguais"
      ],
      "answer": 1,
-     "explanation": "A dor de tornar a perda definitiva pesa mais do que a análise do futuro do investimento. A primeira opção é preferência temporal."
+     "explanation": "A dor de tornar a perda definitiva pesa mais do que a análise do futuro do investimento. Preferir o dinheiro hoje é preferência temporal."
     },
     {
      "id": "q2",
@@ -416,7 +416,7 @@
    ],
    "concept": "O contentor transformou o comércio porque normalizou a passagem entre transportes, onde se perdia quase todo o tempo e dinheiro.",
    "explanation": "Antes dos anos 1950, carregar um navio era um trabalho de dias. Sacos, barris e caixas de tamanhos diferentes entravam um a um, às costas de estivadores. O navio podia passar tanto tempo parado no porto como no mar. A travessia não era o problema. O problema era a passagem entre camião e navio.\n\nEm 1956, o empresário de camionagem Malcom McLean fez sair de Newark o Ideal-X, um petroleiro adaptado com 58 contentores no convés. A caixa em si era banal. A inovação foi tratar o transporte como um sistema: a mesma caixa, fechada, passa do camião para o navio e do navio para o comboio sem ninguém tocar no que está lá dentro.\n\nMas uma caixa só serve se couber em todo o lado. Durante anos houve medidas incompatíveis, e foi preciso negociar dimensões e encaixes comuns. A norma foi tão importante como o objeto. Com ela, um guindaste em Roterdão pode levantar uma caixa carregada em Singapura.\n\nOs efeitos espalharam-se muito além do mar. Portos antigos no centro das cidades fecharam, e abriram outros, com terreno para gruas e parques. Muitos estivadores perderam o trabalho. As fábricas puderam ficar longe dos clientes e dividir a produção por países.\n\nO padrão repete-se na tecnologia. Um protocolo de internet, uma tomada elétrica ou um formato de ficheiro fazem o mesmo: baixam o custo de ligar peças feitas por desconhecidos.",
-   "example": "No livro que dedicou ao tema, Marc Levinson cita contas de McLean em que carregar carga solta custava 5,86 dólares por tonelada, e carregar o Ideal-X custava menos de 16 cêntimos. O navio não ficou mais rápido. O que desapareceu foi o manuseamento.",
+   "example": "As contas da época que costumam ser citadas apontam para quase 6 dólares por tonelada a carregar carga solta e menos de 16 cêntimos a carregar o Ideal-X. O navio não ficou mais rápido. O que desapareceu foi o manuseamento.",
    "application": "Num processo teu, não comeces por acelerar a parte mais visível. Mede onde o trabalho fica parado à espera de passar de uma pessoa, ferramenta ou formato para outro. É aí que costuma estar o ganho.",
    "extra": "Em software, a palavra contentor foi escolhida de propósito: um pacote normalizado que corre da mesma forma em qualquer máquina.",
    "sources": [
@@ -436,11 +436,11 @@
      "prompt": "Qual foi o principal ganho trazido pelo contentor?",
      "options": [
       "Navios mais rápidos no mar",
-      "Menos tempo e trabalho nas passagens entre transportes",
       "Mercadorias mais leves",
-      "Rotas marítimas mais curtas"
+      "Rotas marítimas mais curtas",
+      "Menos tempo e trabalho nas passagens entre transportes"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "O tempo no mar pouco mudou. O que desapareceu foi o manuseamento peça a peça nos portos."
     },
     {
@@ -487,12 +487,12 @@
      "type": "choice",
      "prompt": "Recebes um aumento de 10% num ano em que os preços sobem 25%. Qual é a variação real exata do teu salário?",
      "options": [
-      "−15%",
       "−12%",
+      "−15%",
       "+10%",
       "−2,5%"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "1,10 ÷ 1,25 = 0,88, ou seja, −12%. A subtração simples dá −15% e falha porque as taxas são altas."
     },
     {
@@ -549,11 +549,11 @@
      "prompt": "Qual destas é a condição que cria a tragédia?",
      "options": [
       "O recurso é pequeno",
-      "Cada utilizador fica com o ganho, mas partilha o custo",
       "Os utilizadores são egoístas por natureza",
+      "Cada utilizador fica com o ganho, mas partilha o custo",
       "O recurso pertence ao Estado"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "É a estrutura dos incentivos. Pessoas razoáveis chegam ao mesmo resultado se o ganho for individual e o custo for de todos."
     },
     {
@@ -586,7 +586,7 @@
     "Distinguir mover-se na curva de deslocar a curva"
    ],
    "concept": "O preço é um sinal que coordena desconhecidos: sobe quando falta e desce quando sobra.",
-   "explanation": "Numa manhã de temporal, os barcos não saem. No mercado há metade do peixe. Ao preço de ontem apareceriam mais compradores do que peixe. O preço sobe. Alguns clientes trocam para frango, outros compram menos, e o peixe que existe vai para quem o valoriza mais e pode pagá-lo. Ninguém deu uma ordem.\n\nO preço alto diz duas coisas ao mesmo tempo. Aos compradores: poupem. Aos vendedores: tragam mais, vale a pena ir buscar peixe a outra ilha. Quando o mar acalma, a quantidade aumenta e o preço desce. É um sistema de retroação, como um termóstato, em que o preço faz de sensor e de comando.\n\nA confusão mais comum é misturar duas perguntas. Se o preço sobe, as pessoas compram menos: é um movimento ao longo da procura. Se uma notícia diz que peixe faz bem, as pessoas querem mais a qualquer preço: a própria procura deslocou-se. O truque é perguntar o que mudou primeiro. Se foi o preço, houve movimento na curva. Se foi outra coisa, como o tempo, a moda, o rendimento ou a tecnologia, a curva deslocou-se.\n\nAssim consegues ler uma notícia de trás para a frente. O preço subiu e vendeu-se menos? O choque veio da oferta. O preço subiu e vendeu-se mais? Veio da procura.\n\nO modelo tem limites. Supõe muitos vendedores e informação razoável. Falha com monopólios, com bens de que não se consegue prescindir e quando quem mais precisa não tem dinheiro. O preço mede vontade e capacidade de pagar, não necessidade.",
+   "explanation": "Numa manhã de temporal, os barcos não saem. No mercado há metade do peixe. Ao preço de ontem apareceriam mais compradores do que peixe. O preço sobe. Alguns clientes trocam para frango, outros compram menos, e o peixe que existe vai para quem o valoriza mais e pode pagá-lo. Ninguém deu uma ordem.\n\nO preço alto diz duas coisas ao mesmo tempo. Aos compradores: poupem. Aos vendedores: tragam mais, vale a pena ir buscar peixe a outra ilha. Quando o mar acalma, a quantidade aumenta e o preço desce. É um sistema de retroação, como um termóstato, em que o preço faz de sensor e de comando.\n\nA confusão mais comum é misturar duas perguntas. Se o preço sobe, as pessoas compram menos: é um movimento ao longo da procura. Se uma notícia diz que peixe faz bem, as pessoas querem mais a qualquer preço: a própria procura deslocou-se. O truque é perguntar o que mudou primeiro. Se foi o preço, houve movimento na curva. Se foi outra coisa, como o tempo, a moda, o rendimento ou a tecnologia, a curva deslocou-se.\n\nAssim consegues ler uma notícia de trás para a frente. O preço subiu e vendeu-se menos? O choque veio da oferta. O preço subiu e vendeu-se mais? Veio da procura.\n\nO modelo tem limites. Supõe muitos vendedores e informação razoável. Falha com monopólios e quando quem mais precisa não tem dinheiro. O preço mede vontade e capacidade de pagar, não necessidade.",
    "example": "Depois de um verão excelente, há o dobro das maçãs. Vende-se mais e o preço cai. Se os agricultores de uma região tiverem todos boa colheita, podem receber menos dinheiro no total do que num ano fraco. Uma boa notícia para um é má quando acontece a todos.",
    "application": "Na próxima notícia sobre preços, seja de casas, combustíveis ou placas gráficas, escreve uma frase: \"o choque veio da ___ porque o preço ___ e a quantidade ___\". Se te faltar a quantidade, falta-te metade da história.",
    "extra": "Alfred Marshall comparou oferta e procura às duas lâminas de uma tesoura: não faz sentido perguntar qual delas corta o papel.",
@@ -666,11 +666,11 @@
      "prompt": "Qual destes casos é uma externalidade?",
      "options": [
       "Uma padaria perde clientes porque abriu outra melhor ao lado",
-      "Um bar com música alta tira o sono aos vizinhos",
       "Um agricultor paga mais pelo adubo",
-      "Um cliente arrepende-se de uma compra"
+      "Um cliente arrepende-se de uma compra",
+      "Um bar com música alta tira o sono aos vizinhos"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "Os vizinhos não participam na transação e suportam um custo sem preço. A padaria sofre concorrência, que funciona através dos preços."
     },
     {
@@ -703,8 +703,8 @@
     "Relacionar confiança e velocidade do dinheiro"
    ],
    "concept": "Uma hiperinflação junta dinheiro criado para pagar défices e uma perda de confiança que se alimenta a si própria.",
-   "explanation": "No verão de 1914, um dólar valia pouco mais de quatro marcos alemães. Em novembro de 1923 valia 4,2 biliões. O número é tão grande que deixa de dizer alguma coisa. A história ajuda mais.\n\nA Alemanha financiou a guerra sobretudo com dívida, a contar que os vencidos a pagassem. Perdeu. Ficou com a dívida, com reparações a pagar e com um governo frágil, sem força para cobrar impostos suficientes. A saída mais fácil foi o banco central criar dinheiro para cobrir a diferença.\n\nEm janeiro de 1923, tropas francesas e belgas ocuparam o Ruhr, o coração industrial, por atrasos nas reparações. O governo apoiou a resistência passiva e pagou os salários de trabalhadores em greve. Passou a haver muito mais dinheiro e menos produção.\n\nDepois entra a psicologia. Quando as pessoas percebem que o dinheiro vale menos amanhã, gastam-no hoje. Os trabalhadores passaram a receber várias vezes por semana e corriam às lojas. Cada nota trocava de mãos mais depressa, o que fazia subir ainda mais os preços. É um ciclo de retroação positiva: a expectativa de inflação cria inflação.\n\nOs efeitos foram desiguais. Quem tinha poupanças e pensões perdeu tudo. Quem tinha dívidas, terras ou fábricas saiu a ganhar.\n\nTerminou depressa. Em novembro de 1923 surgiu o Rentenmark, em quantidade limitada e nominalmente garantido por terras e indústria. Mais importante do que a garantia foi o Estado parar de se financiar com dinheiro novo. A confiança voltou porque a causa mudou.",
-   "example": "Um pensionista com 50 000 marcos poupados em 1914 tinha uma vida confortável à sua frente. No fim de 1923, a mesma quantia não comprava um pão. Quem devia 50 000 marcos pela casa ficou, na prática, sem dívida.",
+   "explanation": "No verão de 1914, um dólar valia pouco mais de quatro marcos alemães. Em novembro de 1923 valia 4,2 biliões. O número é tão grande que deixa de dizer alguma coisa. A história ajuda mais.\n\nA Alemanha financiou a guerra sobretudo com dívida, a contar que os vencidos a pagassem. Perdeu. Ficou com a dívida, com reparações a pagar e com um governo frágil, sem força para cobrar impostos suficientes. A saída mais fácil foi o banco central criar dinheiro para cobrir a diferença.\n\nEm janeiro de 1923, tropas francesas e belgas ocuparam o Ruhr, o coração industrial, por atrasos nas reparações. O governo apoiou a resistência passiva e pagou os salários de trabalhadores em greve. Passou a haver muito mais dinheiro e menos produção.\n\nDepois entra a psicologia. Quando as pessoas percebem que o dinheiro vale menos amanhã, gastam-no hoje. Os trabalhadores passaram a receber várias vezes por semana e corriam às lojas. Cada nota trocava de mãos mais depressa, o que fazia subir ainda mais os preços. É um ciclo de retroação positiva: a expectativa de inflação cria inflação.\n\nOs efeitos foram desiguais. Quem tinha poupanças e pensões perdeu quase tudo. Quem tinha dívidas, terras ou fábricas saiu a ganhar.\n\nTerminou depressa. Em novembro de 1923 surgiu o Rentenmark, em quantidade limitada e nominalmente garantido por terras e indústria. Mais importante do que a garantia foi o Estado parar de se financiar com dinheiro novo. A confiança voltou porque a causa mudou.",
+   "example": "Um pensionista com 50 000 marcos poupados em 1914 tinha uma vida confortável à sua frente. No fim de 1923, a mesma quantia não comprava um pão. Quem devia 50 000 marcos pela casa ficou, nesse momento, praticamente sem dívida. Em 1925, a lei restaurou uma parte de algumas dívidas.",
    "application": "Sempre que ouvires que \"imprimir dinheiro causa inflação\", completa a cadeia: para pagar o quê, com que produção disponível e com que expectativas? A criação de dinheiro em 1923 e a que se seguiu à crise de 2008 tiveram resultados muito diferentes, porque essas três respostas eram diferentes.",
    "extra": "É comum ligar a hiperinflação de 1923 à subida de Hitler em 1933. Entre as duas houve anos de estabilidade e, depois de 1929, uma crise com queda de preços e desemprego em massa. A memória de 1923 pesou, mas a causa mais próxima foi a depressão.",
    "sources": [
@@ -721,12 +721,12 @@
      "type": "choice",
      "prompt": "Porque é que gastar o dinheiro mais depressa agravava a hiperinflação?",
      "options": [
-      "Porque aumentava os impostos",
       "Porque a mesma quantidade de moeda fazia mais compras sobre menos bens",
+      "Porque aumentava os impostos",
       "Porque reduzia a quantidade de notas",
       "Porque valorizava o marco face ao dólar"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "Maior velocidade com a mesma produção empurra os preços para cima, tal como haveria mais dinheiro em circulação."
     },
     {
@@ -784,12 +784,12 @@
      "type": "choice",
      "prompt": "Uma escola é premiada pela percentagem de alunos aprovados. Qual é o sinal mais claro de lei de Goodhart?",
      "options": [
-      "A aprovação sobe e os resultados em provas externas ficam iguais",
       "A aprovação e as provas externas sobem juntas",
       "A aprovação desce no primeiro ano",
+      "A aprovação sobe e os resultados em provas externas ficam iguais",
       "Os alunos dizem gostar mais da escola"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "A medida premiada subiu, mas uma medida independente do mesmo objetivo não. A sombra moveu-se sem o objeto."
     },
     {

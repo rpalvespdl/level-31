@@ -1,4 +1,4 @@
-"""Fonte legível das aulas iniciais. Gera src/data/starter.json no formato de importação."""
+"""Fonte legível das aulas iniciais. Gera src/data/lessons/2027-01a.json no formato de importação."""
 import json, datetime, pathlib
 L=[]
 def lesson(day,title,cat,diff,obj,concept,expl,ex,app,extra,src,skills,qs,fl):
@@ -35,7 +35,7 @@ O cérebro é bom a imaginar linhas retas e mau a imaginar curvas. Por isso dá 
 
 A mesma matemática trabalha contra ti. Um cartão de crédito a 18% duplica a dívida em cerca de 4 anos se nada for pago. A inflação a 3% corta o poder de compra do dinheiro parado para metade em 24 anos. O fenómeno não é bom nem mau. É só uma base que cresce sobre si própria.""",
 """Duas pessoas investem a uma taxa hipotética de 6% ao ano. A Ana põe 1000 euros aos 30 anos. O Bruno põe 2000 aos 54. Aos 66, a Ana teve 36 anos, ou seja, três duplicações: cerca de 8000 euros. O Bruno teve 12 anos, uma duplicação: cerca de 4000. Pôs o dobro e ficou com metade.""",
-"""Usa a regra ao contrário para testar promessas. Se alguém te diz que o teu dinheiro duplica em dois anos, está a prometer cerca de 36% ao ano. Pergunta de onde vem esse ganho e que risco o acompanha.""",
+"""Usa a regra ao contrário para testar promessas. Se alguém te diz que o teu dinheiro duplica em dois anos, está a prometer cerca de 41% ao ano. Aqui a regra já falha, daria 36%, porque a taxa é demasiado alta. Pergunta de onde vem esse ganho e que risco o acompanha.""",
 """O valor exato é ln 2 a dividir por ln(1 + taxa). O número 72 é prático porque se divide bem por 2, 3, 4, 6, 8, 9 e 12.""",
 [],[],
 [c("Uma dívida cresce 12% ao ano e nada é pago. Aproximadamente, por quanto fica multiplicada ao fim de 18 anos?",["Por 2","Por 3","Por 8","Por 18"],2,"72 ÷ 12 = 6 anos por duplicação. Em 18 anos há três duplicações: 2 × 2 × 2 = 8."),
@@ -131,7 +131,7 @@ A intensidade do efeito varia com o contexto e com a pessoa, e a investigação 
 """Em decisões pequenas e repetidas, decide por política e não caso a caso: "aceito sempre apostas favoráveis abaixo de 50 euros". Uma sequência de decisões dilui a dor de cada perda isolada.""",
 """Em negociação, a mesma proposta apresentada como perda evitada ou como ganho obtido produz reações diferentes. Usá-lo com honestidade significa que as duas descrições são verdadeiras.""",
 [dict(title="Prospect Theory: An Analysis of Decision under Risk",author="Daniel Kahneman e Amos Tversky",year=1979)],["com.persuasao"],
-[c("Qual destas situações mostra melhor a aversão à perda?",["Preferir 100 euros hoje a 100 euros daqui a um ano","Manter um investimento mau só para não assumir o prejuízo","Comprar mais quando o preço desce","Escolher o produto mais barato entre dois iguais"],1,"A dor de tornar a perda definitiva pesa mais do que a análise do futuro do investimento. A primeira opção é preferência temporal."),
+[c("Qual destas situações mostra melhor a aversão à perda?",["Preferir 100 euros hoje a 100 euros daqui a um ano","Manter um investimento mau só para não assumir o prejuízo","Comprar mais quando o preço desce","Escolher o produto mais barato entre dois iguais"],1,"A dor de tornar a perda definitiva pesa mais do que a análise do futuro do investimento. Preferir o dinheiro hoje é preferência temporal."),
  o("Porque é que o ponto de referência é tão importante nesta teoria?","Porque é ele que define o que conta como ganho ou como perda. Mudando a referência, o mesmo resultado passa a ser sentido de forma oposta.","Um aumento de 2% é ganho para quem esperava 0 e perda para quem esperava 5.")],
 f("Aversão à perda","Tendência para sentir uma perda com mais intensidade do que um ganho equivalente."))
 
@@ -146,7 +146,7 @@ Mas uma caixa só serve se couber em todo o lado. Durante anos houve medidas inc
 Os efeitos espalharam-se muito além do mar. Portos antigos no centro das cidades fecharam, e abriram outros, com terreno para gruas e parques. Muitos estivadores perderam o trabalho. As fábricas puderam ficar longe dos clientes e dividir a produção por países.
 
 O padrão repete-se na tecnologia. Um protocolo de internet, uma tomada elétrica ou um formato de ficheiro fazem o mesmo: baixam o custo de ligar peças feitas por desconhecidos.""",
-"""No livro que dedicou ao tema, Marc Levinson cita contas de McLean em que carregar carga solta custava 5,86 dólares por tonelada, e carregar o Ideal-X custava menos de 16 cêntimos. O navio não ficou mais rápido. O que desapareceu foi o manuseamento.""",
+"""As contas da época que costumam ser citadas apontam para quase 6 dólares por tonelada a carregar carga solta e menos de 16 cêntimos a carregar o Ideal-X. O navio não ficou mais rápido. O que desapareceu foi o manuseamento.""",
 """Num processo teu, não comeces por acelerar a parte mais visível. Mede onde o trabalho fica parado à espera de passar de uma pessoa, ferramenta ou formato para outro. É aí que costuma estar o ganho.""",
 """Em software, a palavra contentor foi escolhida de propósito: um pacote normalizado que corre da mesma forma em qualquer máquina.""",
 [dict(title="The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger",author="Marc Levinson",year=2006)],["se.integracoes"],
@@ -202,7 +202,7 @@ A confusão mais comum é misturar duas perguntas. Se o preço sobe, as pessoas 
 
 Assim consegues ler uma notícia de trás para a frente. O preço subiu e vendeu-se menos? O choque veio da oferta. O preço subiu e vendeu-se mais? Veio da procura.
 
-O modelo tem limites. Supõe muitos vendedores e informação razoável. Falha com monopólios, com bens de que não se consegue prescindir e quando quem mais precisa não tem dinheiro. O preço mede vontade e capacidade de pagar, não necessidade.""",
+O modelo tem limites. Supõe muitos vendedores e informação razoável. Falha com monopólios e quando quem mais precisa não tem dinheiro. O preço mede vontade e capacidade de pagar, não necessidade.""",
 """Depois de um verão excelente, há o dobro das maçãs. Vende-se mais e o preço cai. Se os agricultores de uma região tiverem todos boa colheita, podem receber menos dinheiro no total do que num ano fraco. Uma boa notícia para um é má quando acontece a todos.""",
 """Na próxima notícia sobre preços, seja de casas, combustíveis ou placas gráficas, escreve uma frase: "o choque veio da ___ porque o preço ___ e a quantidade ___". Se te faltar a quantidade, falta-te metade da história.""",
 """Alfred Marshall comparou oferta e procura às duas lâminas de uma tesoura: não faz sentido perguntar qual delas corta o papel.""",
@@ -240,10 +240,10 @@ Em janeiro de 1923, tropas francesas e belgas ocuparam o Ruhr, o coração indus
 
 Depois entra a psicologia. Quando as pessoas percebem que o dinheiro vale menos amanhã, gastam-no hoje. Os trabalhadores passaram a receber várias vezes por semana e corriam às lojas. Cada nota trocava de mãos mais depressa, o que fazia subir ainda mais os preços. É um ciclo de retroação positiva: a expectativa de inflação cria inflação.
 
-Os efeitos foram desiguais. Quem tinha poupanças e pensões perdeu tudo. Quem tinha dívidas, terras ou fábricas saiu a ganhar.
+Os efeitos foram desiguais. Quem tinha poupanças e pensões perdeu quase tudo. Quem tinha dívidas, terras ou fábricas saiu a ganhar.
 
 Terminou depressa. Em novembro de 1923 surgiu o Rentenmark, em quantidade limitada e nominalmente garantido por terras e indústria. Mais importante do que a garantia foi o Estado parar de se financiar com dinheiro novo. A confiança voltou porque a causa mudou.""",
-"""Um pensionista com 50 000 marcos poupados em 1914 tinha uma vida confortável à sua frente. No fim de 1923, a mesma quantia não comprava um pão. Quem devia 50 000 marcos pela casa ficou, na prática, sem dívida.""",
+"""Um pensionista com 50 000 marcos poupados em 1914 tinha uma vida confortável à sua frente. No fim de 1923, a mesma quantia não comprava um pão. Quem devia 50 000 marcos pela casa ficou, nesse momento, praticamente sem dívida. Em 1925, a lei restaurou uma parte de algumas dívidas.""",
 """Sempre que ouvires que "imprimir dinheiro causa inflação", completa a cadeia: para pagar o quê, com que produção disponível e com que expectativas? A criação de dinheiro em 1923 e a que se seguiu à crise de 2008 tiveram resultados muito diferentes, porque essas três respostas eram diferentes.""",
 """É comum ligar a hiperinflação de 1923 à subida de Hitler em 1933. Entre as duas houve anos de estabilidade e, depois de 1929, uma crise com queda de preços e desemprego em massa. A memória de 1923 pesou, mas a causa mais próxima foi a depressão.""",
 [dict(title="When Money Dies",author="Adam Fergusson",year=1975)],[],
@@ -270,7 +270,11 @@ A resposta não é deixar de medir. É medir com cuidado: usar várias métricas
  o("Escolhe uma métrica do teu trabalho. Qual seria a maneira mais preguiçosa de a subir, e que segunda métrica denunciaria esse truque?","Uma boa resposta identifica a métrica, um comportamento que a sobe sem melhorar o resultado e uma segunda medida que pioraria com esse comportamento.","A segunda métrica tem de puxar em sentido contrário.")],
 f("Lei de Goodhart","Quando uma medida se torna um objetivo, deixa de ser uma boa medida."))
 
+# Distribui a posição da resposta certa, para não haver padrão a adivinhar.
+for n,l in enumerate(L):
+    q=l["questions"][0]; right=q["options"].pop(q["answer"]); pos=[2,0,3,1,2,0,1,3,0,2,1,3,0,2][n]
+    q["options"].insert(pos,right); q["answer"]=pos
 out=dict(format="level31-content",version=1,lessons=L)
 p=pathlib.Path(__file__).parent.parent
-(p/"src/data/starter.json").write_text(json.dumps(out,ensure_ascii=False,indent=1))
+(p/"src/data/lessons/2027-01a.json").write_text(json.dumps(out,ensure_ascii=False,indent=1))
 (p/"examples/uma-aula.json").write_text(json.dumps(dict(format="level31-content",version=1,lessons=[L[3]]),ensure_ascii=False,indent=2))

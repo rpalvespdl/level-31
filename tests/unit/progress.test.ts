@@ -5,6 +5,7 @@ import { plannedXp, strengths, minutes, xpSeries } from '../../src/core/analytic
 import { INTERVALS, RANKS } from '../../src/core/config.ts'
 import { MISSIONS, MAJORS } from '../../src/data/missions.ts'
 import { NODES, TREES } from '../../src/data/skills.ts'
+import { DETAILS } from '../../src/data/details.ts'
 import { STARTER, PROLOGUE } from '../../src/data/starter.ts'
 import { addDays } from '../../src/core/time.ts'
 import { at, content, doDays, finish, lesson, start } from './helpers.ts'
@@ -135,6 +136,11 @@ describe('competências', () => {
     Object.keys(NODES).forEach(id => depth(id)); expect(TREES).toHaveLength(7)
     for (const l of STARTER) for (const s of l.skills) expect(NODES[s]).toBeTruthy()
   })
+  it('quem segue o calendário nunca encontra uma missão bloqueada', () => {
+    const weeks = (id: string) => MISSIONS.filter(m => m.skill === id).map(m => m.week)
+    for (const n of Object.values(NODES).filter(n => !n.month)) for (const r of n.requires) expect(weeks(r)[NODES[r].need - 1], `${n.id} precisa de ${r}`).toBeLessThanOrEqual(weeks(n.id)[0])
+  })
+  it('todas as missões têm passos e critérios', () => { for (const m of MISSIONS) { expect(DETAILS[m.key]!.steps.length, m.key).toBeGreaterThanOrEqual(3); expect(DETAILS[m.key]!.done.length).toBeGreaterThanOrEqual(2) } })
   it('completar não é dominar; dominar exige prova', () => {
     let p = start()
     for (const w of ['01', '02']) p = P.finishPractice(P.logPractice(p, `T2:W${w}`, 60, LONG, at('2027-01-20')), `T2:W${w}`, at('2027-01-20'))
