@@ -1,0 +1,1326 @@
+{
+  "T2:W01": {
+    "steps": [
+      "Escreve a mensagem central de três temas que dominas, numa frase cada.",
+      "Grava 60 segundos sobre cada tema, sem ler.",
+      "Ouve as gravações e corta tudo o que não serve a frase central.",
+      "Grava outra vez o tema mais fraco e compara as duas versões."
+    ],
+    "done": [
+      "Tens duas gravações do mesmo tema e a segunda é mais curta ou mais clara.",
+      "Consegues dizer cada mensagem central numa frase."
+    ],
+    "tip": "Se a frase precisar de um \"e\", talvez tenhas duas ideias."
+  },
+  "T2:W02": {
+    "steps": [
+      "Escolhe um conceito técnico e um exemplo do dia a dia que o ilustre.",
+      "Explica-o em cinco minutos a alguém de fora da área, começando pelo exemplo.",
+      "Pede à pessoa que o explique de volta, sem a corrigires a meio.",
+      "Regista onde se perdeu e reescreve só essa parte."
+    ],
+    "done": [
+      "A pessoa explicou o conceito por palavras dela.",
+      "Escreveste o ponto exato onde a explicação falhou e uma versão melhor."
+    ]
+  },
+  "T2:W03": {
+    "steps": [
+      "Grava dois minutos em vídeo, de pé, sobre um tema que conheces.",
+      "Vê primeiro sem som e anota postura, mãos e olhar.",
+      "Escolhe um só comportamento para mudar e grava de novo.",
+      "Mostra os dois vídeos a alguém e pergunta o que notou de diferente."
+    ],
+    "done": [
+      "Comparaste dois vídeos no mesmo comportamento.",
+      "Recebeste pelo menos uma observação de outra pessoa."
+    ],
+    "tip": "Pede o que a pessoa viu, não o que ela acha que sentias."
+  },
+  "T2:W04": {
+    "steps": [
+      "Escolhe uma história verdadeira de um minuto e marca onde faz sentido parar.",
+      "Grava três versões: depressa, devagar e com pausas intencionais.",
+      "Avalia as três em velocidade, volume, clareza e final.",
+      "Usa uma pausa de propósito numa conversa real e anota o efeito."
+    ],
+    "done": [
+      "Escolheste a melhor versão com duas razões concretas.",
+      "Usaste uma pausa intencional fora do treino."
+    ],
+    "tip": "Uma pausa depois da ideia principal vale mais do que muitas espalhadas."
+  },
+  "T2:W05": {
+    "steps": [
+      "Escolhe três decisões reais do trabalho ou de casa.",
+      "Para cada uma, escreve afirmação, razão, prova e limite.",
+      "Sublinha as provas que são opinião e procura um dado que as substitua.",
+      "Defende o melhor argumento em dois minutos, em voz alta."
+    ],
+    "done": [
+      "Tens três argumentos com as quatro partes.",
+      "Pelo menos uma opinião foi trocada por um facto com origem."
+    ],
+    "tip": "O limite responde a \"em que caso é que isto deixa de ser verdade?\"."
+  },
+  "T2:W06": {
+    "steps": [
+      "Escreve uma opinião forte tua numa frase.",
+      "Procura a melhor defesa da posição oposta, feita por quem acredita nela.",
+      "Reescreve essa posição sem ironia nem exagero.",
+      "Responde-lhe e diz o que mudou na tua opinião, mesmo que pouco."
+    ],
+    "done": [
+      "A posição contrária podia ser assinada por quem a defende.",
+      "A tua resposta trata o ponto mais forte e não o mais fácil."
+    ]
+  },
+  "T2:W07": {
+    "steps": [
+      "Escolhe dois anúncios ou discursos que te tenham chamado a atenção.",
+      "Lista as técnicas usadas em cada um, como urgência, autoridade ou prova social.",
+      "Marca cada técnica como informativa ou exploradora e explica porquê.",
+      "Reescreve a passagem mais manipuladora de forma honesta."
+    ],
+    "done": [
+      "Identificaste pelo menos três técnicas em cada exemplo.",
+      "A versão honesta mantém a mensagem e deixa a pessoa livre de recusar."
+    ],
+    "tip": "Teste simples: dirias em voz alta à outra pessoa que técnica usaste?"
+  },
+  "T2:W08": {
+    "steps": [
+      "Escolhe um pedido real que precises de fazer.",
+      "Escreve o que a outra pessoa ganha, perde e pode recear.",
+      "Reescreve o pedido a partir desses interesses, sem esconder os teus.",
+      "Faz o pedido e regista a resposta tal como foi dada."
+    ],
+    "done": [
+      "Fizeste o pedido a uma pessoa real.",
+      "Registaste a resposta e o que farias diferente, mesmo que tenha sido um não."
+    ]
+  },
+  "T2:W09": {
+    "steps": [
+      "Escolhe uma ideia e escreve cinco frases: quem, problema, consequência, solução e próximo passo.",
+      "Lê em voz alta e corta termos que só tu percebes.",
+      "Apresenta-a a uma pessoa sem dares contexto antes.",
+      "Pergunta que problema ela ouviu e corrige a frase que falhou."
+    ],
+    "done": [
+      "A pessoa descreveu o problema corretamente.",
+      "O próximo passo é um pedido concreto, com ação e data."
+    ]
+  },
+  "T2:W10": {
+    "steps": [
+      "Resume a ideia da semana anterior numa página, com uma só imagem ou número forte.",
+      "Ensaia até caber em três minutos sem acelerar.",
+      "Apresenta-a a alguém e pede as duas perguntas mais difíceis.",
+      "Responde por escrito às duas e ajusta a página."
+    ],
+    "done": [
+      "A apresentação ficou nos três minutos.",
+      "Tens duas perguntas difíceis com resposta honesta."
+    ]
+  },
+  "T2:W11": {
+    "steps": [
+      "Escolhe uma negociação real que aí venha, mesmo pequena.",
+      "Escreve a tua melhor alternativa se não houver acordo e o teu limite.",
+      "Lista os interesses prováveis do outro lado e a alternativa que ele terá.",
+      "Prepara três propostas que possam servir aos dois."
+    ],
+    "done": [
+      "Tens uma página com alternativa, limite, interesses e três propostas.",
+      "O limite foi escrito antes de a negociação começar."
+    ],
+    "tip": "O limite protege-te da pressão do momento. Não precisas de o anunciar."
+  },
+  "T2:W12": {
+    "steps": [
+      "Pega na preparação da semana anterior e escreve cinco perguntas abertas.",
+      "Conduz a negociação e faz as perguntas antes de qualquer proposta.",
+      "Troca concessões em vez de as oferecer: \"se tu, então eu\".",
+      "Compara o resultado com o limite e com as previsões."
+    ],
+    "done": [
+      "Fizeste pelo menos cinco perguntas antes de propor.",
+      "Escreveste o resultado e uma previsão tua que falhou."
+    ]
+  },
+  "T2:W13": {
+    "steps": [
+      "Escolhe um problema que te interesse e alguém que o tenha.",
+      "Prepara perguntas sobre a última vez que aconteceu, o custo e o que já tentou.",
+      "Conversa 20 minutos sem apresentar qualquer solução.",
+      "Escreve logo a seguir os factos, separados das tuas interpretações."
+    ],
+    "done": [
+      "Sabes com que frequência o problema acontece e o que a pessoa faz hoje.",
+      "A outra pessoa falou mais do que tu."
+    ],
+    "tip": "Não guardes nomes nem dados pessoais nas notas."
+  },
+  "T2:W14": {
+    "steps": [
+      "Lista as dez objeções mais prováveis à tua ideia.",
+      "Agrupa-as por preço, confiança, urgência e necessidade.",
+      "Para cada uma, escreve uma pergunta que esclareça e uma resposta honesta.",
+      "Contacta já o potencial cliente do desafio final e propõe uma data em abril."
+    ],
+    "done": [
+      "Tens dez objeções, cada uma com pergunta e resposta.",
+      "Fizeste o primeiro contacto para o desafio final."
+    ],
+    "tip": "Se a objeção for verdadeira, admite-a. Isso dá mais confiança do que contorná-la."
+  },
+  "T2:W15": {
+    "steps": [
+      "Dá a tua lista de objeções a alguém e pede-lhe que junte duas novas.",
+      "Apresenta durante dez minutos enquanto a pessoa te interrompe.",
+      "Responde sempre com uma pergunta antes de argumentares.",
+      "Regista onde bloqueaste e treina só esses momentos uma segunda vez."
+    ],
+    "done": [
+      "Fizeste duas rondas de treino.",
+      "Melhoraste a resposta às objeções em que tinhas bloqueado."
+    ]
+  },
+  "T2:W16": {
+    "steps": [
+      "Prepara cinco minutos com uma ideia, três pontos e um final claro.",
+      "Ensaia duas vezes em voz alta, com cronómetro.",
+      "Apresenta a três ou mais pessoas, ao vivo ou por vídeo.",
+      "Pede a cada uma uma coisa a manter e outra a mudar."
+    ],
+    "done": [
+      "Apresentaste a pelo menos três pessoas.",
+      "Tens uma crítica de cada uma e escolheste a que vais aplicar."
+    ],
+    "tip": "Leva tópicos e não o texto completo."
+  },
+  "T2:W17": {
+    "steps": [
+      "Confirma hora e formato da conversa com o potencial cliente.",
+      "Faz um ensaio completo com proposta, preço e próximo passo.",
+      "Ajusta as duas partes mais fracas e volta a ensaiar só essas.",
+      "Escreve o que consideras um bom resultado, incluindo um não bem explicado."
+    ],
+    "done": [
+      "A conversa está marcada até 30 de abril ou já aconteceu.",
+      "Consegues dizer o preço e o pedido sem hesitar."
+    ],
+    "tip": "Se a conversa já aconteceu, usa a semana para o balanço e o seguimento."
+  },
+  "T2:W18": {
+    "steps": [
+      "Localiza o corte geral da água e o disjuntor geral no quadro elétrico. Podes abrir a porta, mas nunca retires a tampa fixa.",
+      "Verifica extintor, estojo de primeiros socorros, luvas e óculos de proteção.",
+      "Separa dez trabalhos em três grupos: faço, faço com precauções, chamo um técnico.",
+      "Afixa ou guarda a lista com os contactos de emergência."
+    ],
+    "done": [
+      "Sabes cortar a água e onde se desliga a eletricidade no quadro.",
+      "Gás, instalação elétrica fixa e equipamentos ligados à corrente estão no grupo do técnico."
+    ],
+    "tip": "Em Portugal, o número de emergência é o 112."
+  },
+  "T2:W19": {
+    "steps": [
+      "Junta as ferramentas e regista o que tens, o estado e o que falta.",
+      "Para cinco delas, procura o uso correto e o erro mais comum.",
+      "Pratica cada uma em material de sobra, com proteção adequada.",
+      "Limpa, arruma e separa as que não estão seguras."
+    ],
+    "done": [
+      "Usaste cinco ferramentas em material de treino.",
+      "Tens um inventário e as ferramentas danificadas fora de uso."
+    ],
+    "tip": "Não compres nada já. Espera por um trabalho que o justifique."
+  },
+  "T2:W20": {
+    "steps": [
+      "Escolhe um equipamento doméstico e consulta o manual, sem o abrires.",
+      "Desenha-o em blocos: entrada, transformação, saída e controlo.",
+      "Escreve o que aconteceria se cada bloco falhasse.",
+      "Compara com um esquema ou explicação fiável e corrige o desenho."
+    ],
+    "done": [
+      "O desenho tem pelo menos quatro blocos ligados.",
+      "Previste o sintoma de duas falhas diferentes."
+    ]
+  },
+  "T2:W21": {
+    "steps": [
+      "Escolhe três objetos e o instrumento certo para cada medida.",
+      "Se usares multímetro, mede só pilhas soltas ou componentes sem alimentação.",
+      "Mede cinco vezes a mesma coisa e calcula a média e a diferença máxima.",
+      "Descobre a causa da variação e repete com melhor técnica."
+    ],
+    "done": [
+      "Registaste cinco medidas da mesma coisa e a variação.",
+      "Reduziste a variação ou sabes explicar porque se manteve."
+    ],
+    "tip": "Nunca meças corrente (A) diretamente numa pilha: é um curto-circuito. Para a pilha, usa a escala de tensão contínua (V)."
+  },
+  "T2:W22": {
+    "steps": [
+      "Escolhe uma avaria passada que conheças bem.",
+      "Pergunta \"porquê?\" até cinco vezes, uma causa por linha.",
+      "Junta a cada causa a prova que a confirma ou elimina.",
+      "Escolhe a ação que teria evitado a repetição."
+    ],
+    "done": [
+      "Cada passo tem uma prova ou está marcado como suposição.",
+      "Tens uma ação preventiva ligada à causa e não ao sintoma."
+    ],
+    "tip": "Pode haver mais do que uma causa. Abre um ramo quando fizer sentido."
+  },
+  "T2:W23": {
+    "steps": [
+      "Desenha um circuito com duas ou três pilhas de 1,5 V em série, uma resistência e um LED vermelho.",
+      "Calcula a corrente com a lei de Ohm, descontando a queda de tensão do LED.",
+      "Monta-o com pilhas ou num simulador gratuito.",
+      "Mede ou lê os valores e compara com a previsão."
+    ],
+    "done": [
+      "Escreveste a previsão antes de medir.",
+      "Explicaste a diferença entre o valor calculado e o observado."
+    ],
+    "tip": "Usa sempre resistência com o LED e nunca ligues o circuito a uma tomada."
+  },
+  "T2:W24": {
+    "steps": [
+      "Escolhe um circuito de pilhas, um script ou um aparelho a pilhas (sem lítio) que funcione.",
+      "Provoca uma falha simples, como um fio solto ou uma pilha gasta, ou pede a alguém que a provoque. Nunca um curto-circuito.",
+      "Divide o sistema ao meio e testa o ponto que mais elimina.",
+      "Repete até isolares a causa, corrige e confirma."
+    ],
+    "done": [
+      "Encontraste a causa com registo de cada teste.",
+      "O sistema voltou a funcionar depois da correção."
+    ],
+    "tip": "Muda uma coisa de cada vez."
+  },
+  "T2:W25": {
+    "steps": [
+      "Escolhe um aparelho a pilhas ou USB e desliga-o de qualquer fonte.",
+      "Aprende os símbolos de fonte, resistência, interruptor, díodo e massa.",
+      "Desenha o esquema por observação e com ajuda da documentação.",
+      "Segue com o dedo o caminho da corrente e assinala proteção e carga."
+    ],
+    "done": [
+      "O esquema mostra fonte, proteção, carga e interruptor, ou explica o que não existe.",
+      "Consegues explicar o percurso da corrente."
+    ],
+    "tip": "Não abras carregadores nem aparelhos com bateria de lítio integrada. Nesses, usa só a documentação."
+  },
+  "T2:W26": {
+    "steps": [
+      "Desliga o computador, retira o cabo e descarrega a eletricidade estática. Se não abrires nenhum, estuda uma desmontagem documentada.",
+      "Fotografa cada passo antes de tirares alguma coisa.",
+      "Identifica dez componentes e escreve a função de cada um.",
+      "Se abriste um equipamento, volta a montá-lo e fecha-o antes de ligares o cabo. Depois confirma que arranca."
+    ],
+    "done": [
+      "Identificaste dez componentes sem consultar a lista.",
+      "Sabes dizer que componente limita a máquina no uso que lhe dás."
+    ],
+    "tip": "Nunca abras a fonte de alimentação: guarda carga perigosa mesmo desligada. Num portátil, não forces, dobres nem perfures a bateria."
+  },
+  "T2:W27": {
+    "steps": [
+      "Escolhe cinco equipamentos da casa ou do carro e consulta os manuais.",
+      "Define tarefa, frequência e sinal de alerta para cada um.",
+      "Marca o que deve ser feito por um profissional.",
+      "Põe a primeira tarefa no calendário."
+    ],
+    "done": [
+      "O plano cobre cinco equipamentos com tarefa, frequência e alerta.",
+      "A primeira tarefa tem data."
+    ],
+    "tip": "Um plano pequeno que cumpres vale mais do que um completo que esqueces."
+  },
+  "T2:W28": {
+    "steps": [
+      "Escolhe um problema real num equipamento de baixo risco.",
+      "Descreve os sintomas e quando aparecem, sem dares ainda uma causa.",
+      "Escreve três hipóteses e um teste seguro para cada uma.",
+      "Faz os testes por ordem de facilidade e regista a conclusão."
+    ],
+    "done": [
+      "Tens três hipóteses, os testes e os resultados.",
+      "A conclusão diz a causa ou o que falta para a confirmar."
+    ],
+    "tip": "Não abras aparelhos de tomada, mesmo desligados: podem guardar carga. Se o teste o exigir, para e chama um técnico."
+  },
+  "T2:W29": {
+    "steps": [
+      "Mede o desempenho atual da máquina na tarefa que te interessa.",
+      "Identifica o componente que limita e confirma a compatibilidade de alternativas.",
+      "Compara custo, ganho esperado e a opção de não fazer nada.",
+      "Escreve como vais medir o resultado."
+    ],
+    "done": [
+      "Tens uma medição inicial e uma decisão justificada.",
+      "O plano indica compatibilidade, custo e método de medição."
+    ],
+    "tip": "Não precisas de comprar nada para concluir esta missão."
+  },
+  "T2:W30": {
+    "steps": [
+      "Escolhe uma reparação simples e escreve o resultado que queres.",
+      "Confirma o que está por trás da superfície antes de furar e fotografa o antes.",
+      "Faz a reparação com as ferramentas e proteção certas.",
+      "Testa, fotografa o depois e marca uma nova verificação para daqui a 30 dias."
+    ],
+    "done": [
+      "A reparação funciona no uso normal.",
+      "Tens fotografias do antes e do depois e a data da verificação."
+    ],
+    "tip": "Se não souberes se passam cabos ou canos na parede, não fures."
+  },
+  "T2:W31": {
+    "steps": [
+      "Escolhe uma tarefa do teu plano de manutenção que possas fazer em segurança.",
+      "Segue a tua instrução à letra, sem saltares passos.",
+      "Aponta cada momento em que a instrução foi vaga ou errada.",
+      "Corrige-a e regista a data e o estado do equipamento."
+    ],
+    "done": [
+      "A tarefa ficou feita e registada.",
+      "A instrução tem pelo menos uma melhoria concreta."
+    ],
+    "tip": "Desliga da tomada e deixa arrefecer antes de mexer. Nunca te metas debaixo de um carro apoiado só no macaco."
+  },
+  "T2:W32": {
+    "steps": [
+      "Escolhe o equipamento provável do desafio final e lê os avisos do fabricante.",
+      "Lista os perigos, com probabilidade e consequência de cada um.",
+      "Define uma medida de controlo para cada perigo.",
+      "Escreve o que não vais fazer (gás, instalação elétrica fixa, fontes abertas, baterias de lítio) e quem chamas nesse caso."
+    ],
+    "done": [
+      "Cada perigo tem uma medida de controlo.",
+      "Tens uma lista clara de limites e de condições para parar."
+    ],
+    "tip": "Se o maior risco não tiver controlo simples, escolhe outro equipamento."
+  },
+  "T2:W33": {
+    "steps": [
+      "Escolhe uma reparação em madeira, tecido, plástico ou canalização acessível.",
+      "Reúne o material e, se houver água, fecha primeiro a torneira de corte.",
+      "Faz a reparação e fotografa cada passo.",
+      "Dá o guia a alguém e pergunta se conseguia repetir."
+    ],
+    "done": [
+      "A reparação resiste ao uso normal.",
+      "O guia tem material, passos e um aviso de segurança."
+    ],
+    "tip": "Num trabalho com água, volta a verificar a zona no dia seguinte."
+  },
+  "T2:W34": {
+    "steps": [
+      "Fecha a escolha do equipamento e do resultado que queres provar.",
+      "Lista as peças, ferramentas, custos e alternativas gratuitas.",
+      "Escreve três testes com o resultado esperado.",
+      "Começa já pelo passo mais incerto, para teres tempo de mudar de plano."
+    ],
+    "done": [
+      "O critério de sucesso pode ser verificado por outra pessoa.",
+      "Já testaste a parte mais incerta."
+    ],
+    "tip": "O desafio termina a 31 de agosto, a meio da próxima semana da época."
+  },
+  "T2:W35": {
+    "steps": [
+      "Revê a análise de risco antes de recomeçares.",
+      "Avança por partes e testa cada uma antes de juntares a seguinte.",
+      "Regista cada teste, também os que falham.",
+      "Faz o teste final e escreve o que aprendeste com a primeira falha."
+    ],
+    "done": [
+      "O equipamento funciona, ou tens provas do motivo por que não funciona.",
+      "O registo permite a outra pessoa perceber o que fizeste."
+    ],
+    "tip": "Faz o teste final até 31 de agosto."
+  },
+  "T2:W36": {
+    "steps": [
+      "Ouve exemplos de \"on\", \"an\", \"in\", do \"u\" de \"tu\" e do \"r\".",
+      "Compara pares como \"tu\" e \"tout\", \"vent\" e \"vin\".",
+      "Grava dez palavras e ouve-as ao lado de um falante nativo.",
+      "Repete as três piores em sessões curtas de cinco minutos."
+    ],
+    "done": [
+      "Tens a gravação inicial e a final das mesmas dez palavras.",
+      "Melhoraste pelo menos três e sabes explicar o que mudou na boca."
+    ],
+    "tip": "Cinco minutos em vários dias rendem mais do que uma hora seguida."
+  },
+  "T2:W37": {
+    "steps": [
+      "Escolhe 100 palavras de uma lista de frequência.",
+      "Cria uma frase curta para cada grupo de cinco palavras.",
+      "Testa-te do português para o francês, sem olhar.",
+      "Volta a testar passados dois dias e marca as que falhaste."
+    ],
+    "done": [
+      "Fizeste dois testes com pelo menos dois dias de intervalo.",
+      "Tens a lista das palavras que ainda falhas."
+    ],
+    "tip": "Aprende os nomes com o artigo: \"la maison\" e não só \"maison\"."
+  },
+  "T2:W38": {
+    "steps": [
+      "Escreve seis frases simples sobre nome, sítio, trabalho e gostos.",
+      "Confirma a pronúncia de cada frase com áudio fiável.",
+      "Diz a apresentação de cor durante um minuto e grava-a.",
+      "Junta duas perguntas para devolver à outra pessoa."
+    ],
+    "done": [
+      "Falaste um minuto sem ler.",
+      "Sabes fazer duas perguntas de volta."
+    ]
+  },
+  "T2:W39": {
+    "steps": [
+      "Escolhe um texto curto com gravação de um falante nativo.",
+      "Ouve e marca as ligações, como em \"les amis\" e \"vous avez\".",
+      "Imita a gravação frase a frase.",
+      "Grava a leitura completa e compara o ritmo."
+    ],
+    "done": [
+      "Marcaste as ligações e leste-as na gravação.",
+      "Identificaste uma ligação que não se deve fazer, como depois de \"et\"."
+    ]
+  },
+  "T2:W40": {
+    "steps": [
+      "Revê o presente de être, avoir, aller, faire e de um verbo regular em -er.",
+      "Escreve 15 frases verdadeiras sobre a tua semana.",
+      "Corrige-as com uma gramática ou um corretor e anota o motivo de cada erro.",
+      "Diz as frases em voz alta sem ler."
+    ],
+    "done": [
+      "Tens 15 frases corrigidas.",
+      "Sabes conjugar os cinco verbos sem consultar."
+    ],
+    "tip": "Agrupa os erros por tipo. Um padrão corrige várias frases de uma vez."
+  },
+  "T2:W41": {
+    "steps": [
+      "Escolhe 60 palavras sobre trabalho, tecnologia, casa e comida.",
+      "Junta o artigo a cada nome e confirma a pronúncia.",
+      "Usa vinte palavras num texto curto sobre um dia real.",
+      "Testa as 60 passados dois dias."
+    ],
+    "done": [
+      "O texto usa pelo menos vinte das palavras novas.",
+      "Registaste quantas recordaste no segundo teste."
+    ]
+  },
+  "T2:W42": {
+    "steps": [
+      "Escolhe um áudio lento de três minutos com transcrição.",
+      "Ouve uma vez para a ideia geral e outra para os detalhes.",
+      "Transcreve 30 segundos sem ajuda.",
+      "Compara com a transcrição e classifica os erros: som, palavra ou ligação."
+    ],
+    "done": [
+      "Escreveste a ideia geral e três detalhes antes de leres a transcrição.",
+      "Sabes que tipo de erro foi o mais frequente."
+    ]
+  },
+  "T2:W43": {
+    "steps": [
+      "Prepara as frases essenciais para café, loja e estação.",
+      "Simula cada situação nos dois papéis, em voz alta.",
+      "Junta um imprevisto a cada uma, como um produto esgotado.",
+      "Treina com outra pessoa ou grava-te sem guião."
+    ],
+    "done": [
+      "Resolveste as três situações só em francês.",
+      "Lidaste com pelo menos um imprevisto sem passares ao português."
+    ],
+    "tip": "\"Je voudrais\" e \"s'il vous plaît\" resolvem metade do caminho."
+  },
+  "T2:W44": {
+    "steps": [
+      "Estuda as três formas de perguntar: entoação, \"est-ce que\" e inversão.",
+      "Pratica \"ne… pas\" e o \"de\" depois da negação, como em \"je n'ai pas de voiture\".",
+      "Escreve 20 perguntas para uma conversa real.",
+      "Responde a dez na negativa, em voz alta."
+    ],
+    "done": [
+      "As 20 perguntas usam as três formas.",
+      "Deste dez respostas negativas corretas ou corrigidas."
+    ],
+    "tip": "Na fala informal, o \"ne\" cai muitas vezes. Aprende-o primeiro e reconhece quando falta."
+  },
+  "T2:W45": {
+    "steps": [
+      "Combina cinco minutos com alguém que fale francês, presencial ou à distância.",
+      "Escolhe três temas e leva as perguntas da semana anterior.",
+      "Conversa sem tradutor e aponta só palavras soltas.",
+      "Procura as palavras que faltaram e usa cada uma numa frase."
+    ],
+    "done": [
+      "A conversa durou pelo menos cinco minutos.",
+      "Tens a lista de palavras em falta com uma frase para cada."
+    ],
+    "tip": "Combina já a conversa mais longa da semana 49."
+  },
+  "T2:W46": {
+    "steps": [
+      "Aprende a formar o passé composé com avoir e com être.",
+      "Lista os dez verbos que mais usas e os respetivos particípios.",
+      "Conta o dia de ontem em voz alta durante dois minutos.",
+      "Escreve o mesmo relato e corrige-o."
+    ],
+    "done": [
+      "Contaste o dia no passado sem ler.",
+      "Usaste pelo menos um verbo com être e a concordância certa."
+    ],
+    "tip": "Com être, o particípio concorda em regra com o sujeito: \"il est allé\", \"elle est allée\", \"ils sont allés\"."
+  },
+  "T2:W47": {
+    "steps": [
+      "Escolhe um vídeo de cinco minutos com legendas em francês.",
+      "Vê-o sem legendas e escreve um resumo.",
+      "Vê de novo com legendas e sublinha o que não ouviste.",
+      "Repete o excerto mais difícil até o reconheceres sem ler."
+    ],
+    "done": [
+      "Escreveste o resumo antes de ligares as legendas.",
+      "Reconheces de ouvido o excerto que tinhas falhado."
+    ],
+    "tip": "As legendas automáticas podem ter erros."
+  },
+  "T2:W48": {
+    "steps": [
+      "Pratica \"je vais\" seguido de infinitivo e \"je voudrais\".",
+      "Escreve cinco planos e três desejos para o próximo ano.",
+      "Fala deles durante dois minutos, só com palavras-chave à frente.",
+      "Grava, corrige e repete uma vez."
+    ],
+    "done": [
+      "Falaste dois minutos sem ler frases completas.",
+      "Usaste as duas estruturas corretamente."
+    ]
+  },
+  "T2:W49": {
+    "steps": [
+      "Prepara frases para pedir que repitam, falem devagar ou expliquem.",
+      "Pratica descrever cinco objetos sem dizer o nome.",
+      "Conversa dez minutos com alguém.",
+      "Anota quando mudaste de língua e como podias ter contornado."
+    ],
+    "done": [
+      "A conversa durou pelo menos dez minutos.",
+      "Contornaste pelo menos uma palavra que não sabias."
+    ],
+    "tip": "Marca já a conversa final, para o fim de dezembro não apertar."
+  },
+  "T2:W50": {
+    "steps": [
+      "Escolhe dez minutos de rádio ou podcast para nativos, sobre um tema que conheças.",
+      "Ouve uma vez sem parar e regista o que apanhaste.",
+      "Ouve de novo por blocos e recolhe cinco expressões.",
+      "Usa as cinco em frases tuas, em voz alta."
+    ],
+    "done": [
+      "Escreveste a ideia geral e três pormenores.",
+      "Tens cinco expressões novas usadas em contexto."
+    ],
+    "tip": "Não precisas de compreender tudo. Procura o fio da conversa."
+  },
+  "T2:W51": {
+    "steps": [
+      "Encontra um falante de francês que não conheças, num espaço seguro ou numa troca de línguas gratuita.",
+      "Prepara a apresentação, três perguntas e uma frase para quando bloqueares.",
+      "Conversa e mantém o francês o máximo que puderes.",
+      "Escreve o que correu melhor do que esperavas."
+    ],
+    "done": [
+      "Falaste em francês com alguém que não conhecias.",
+      "Identificaste um momento em que recuperaste de uma falha."
+    ],
+    "tip": "Não partilhes morada nem dados pessoais com desconhecidos."
+  },
+  "T2:W52": {
+    "steps": [
+      "Faz um ensaio de 15 minutos, com outra pessoa se possível.",
+      "Regista os três momentos em que bloqueaste.",
+      "Prepara uma saída para cada um e treina só essas partes.",
+      "Faz a conversa final até 31 de dezembro."
+    ],
+    "done": [
+      "O ensaio durou 15 minutos.",
+      "Tens uma saída treinada para cada um dos três bloqueios."
+    ],
+    "tip": "Esta semana tem oito dias. Faz o ensaio logo no início."
+  },
+  "T3:W01": {
+    "steps": [
+      "Cria uma pasta de treino, longe de ficheiros importantes.",
+      "Pratica pwd, ls, cd, mkdir, cp, mv, less, find e grep.",
+      "Junta comandos com pipes para contar as linhas que contêm uma palavra.",
+      "Escreve a tua lista de dez comandos e repete-os sem olhar."
+    ],
+    "done": [
+      "Fizeste cinco tarefas com ficheiros sem usar o rato.",
+      "Usaste um pipe e sabes explicar cada parte."
+    ],
+    "tip": "O comando rm não passa pelo lixo. Confirma a pasta com pwd antes de o usares."
+  },
+  "T3:W02": {
+    "steps": [
+      "Instala o Git e cria um repositório de treino com git init.",
+      "Faz cinco commits pequenos com mensagens que digam o porquê.",
+      "Usa git status e git diff antes de git add, e git status e git diff --staged depois.",
+      "Desenha onde está cada alteração: working tree, index e HEAD."
+    ],
+    "done": [
+      "git log mostra cinco commits com mensagens claras.",
+      "Explicas sem consultar o que muda com git add e com git commit."
+    ]
+  },
+  "T3:W03": {
+    "steps": [
+      "Cria dois ramos a partir do mesmo commit.",
+      "Altera a mesma linha nos dois e junta o primeiro ao ramo principal.",
+      "Junta o segundo, lê as marcas do conflito e escolhe o texto final.",
+      "Vê o grafo com git log --graph --oneline --all e desenha o antes e o depois."
+    ],
+    "done": [
+      "O conflito ficou resolvido e não sobram marcas no ficheiro.",
+      "Explicas porque o Git não podia decidir sozinho."
+    ],
+    "tip": "git merge --abort leva-te de volta ao estado anterior à junção."
+  },
+  "T3:W04": {
+    "steps": [
+      "Cria um repositório de treino no GitHub e envia o teu código.",
+      "Escreve um README com o que é, como se usa e o que falta.",
+      "Abre um pull request a partir de um ramo e descreve o quê, o porquê e como testaste.",
+      "Revê o diff linha a linha, corrige um ponto e junta."
+    ],
+    "done": [
+      "O pull request foi juntado com uma descrição clara.",
+      "Corrigiste pelo menos um ponto encontrado na tua revisão."
+    ],
+    "tip": "Antes de enviares, confirma que não há palavras-passe nem dados pessoais no repositório."
+  },
+  "T3:W05": {
+    "steps": [
+      "Abre um Linux de treino numa máquina virtual ou no WSL.",
+      "Cria um utilizador e um ficheiro que só ele possa ler.",
+      "Confirma a permissão ao tentar ler o ficheiro com outro utilizador normal.",
+      "Lança um processo, encontra-o com ps e lê os registos do sistema com journalctl ou em /var/log."
+    ],
+    "done": [
+      "O acesso foi recusado a quem não tinha permissão.",
+      "Explicas uma linha de ls -l e uma entrada dos registos."
+    ],
+    "tip": "Testa sem sudo: o administrador consegue ler quase tudo."
+  },
+  "T3:W06": {
+    "steps": [
+      "Escolhe um site e pergunta o endereço com dig.",
+      "Faz o pedido com curl -v e identifica ligação, TLS, pedido e resposta.",
+      "Compara com o separador de rede do browser.",
+      "Desenha a viagem completa, com uma falha possível em cada etapa."
+    ],
+    "done": [
+      "O desenho inclui DNS, TCP, TLS e HTTP pela ordem certa.",
+      "Cada etapa está ligada a uma linha observada."
+    ],
+    "tip": "Alguns sites usam HTTP/3 no browser, que corre sobre QUIC e não sobre TCP."
+  },
+  "T3:W07": {
+    "steps": [
+      "Corre um servidor local simples numa pasta de treino sem ficheiros privados. No Windows, corre-o fora do WSL.",
+      "Abre-o noutro dispositivo da mesma rede, através do IP local.",
+      "Para o servidor e observa o erro. Depois volta a ligá-lo, bloqueia a porta na firewall e compara.",
+      "Escreve uma lista de diagnóstico: endereço, porta, processo, firewall."
+    ],
+    "done": [
+      "Viste a página a partir de outro dispositivo.",
+      "Distingues uma ligação recusada de um pedido sem resposta."
+    ],
+    "tip": "python3 -m http.server serve para treinar. Desliga-o no fim e não o exponhas à internet."
+  },
+  "T3:W08": {
+    "steps": [
+      "Prepara uma máquina virtual local ou um contentor.",
+      "Põe um site estático a correr com um servidor web gratuito.",
+      "Configura o arranque automático e reinicia para confirmar.",
+      "Provoca um erro 404 e encontra-o nos registos."
+    ],
+    "done": [
+      "O site volta sozinho depois de reiniciar.",
+      "Encontraste o teu pedido nos registos."
+    ]
+  },
+  "T3:W09": {
+    "steps": [
+      "Escolhe uma API pública gratuita e lê a documentação.",
+      "Faz três pedidos com curl e observa cabeçalhos, código e corpo.",
+      "Provoca erros 400 e 404, ou os equivalentes que a API devolver.",
+      "Escreve o contrato observado: endereço, parâmetros, resposta e erros."
+    ],
+    "done": [
+      "Tens um exemplo de sucesso e dois de erro.",
+      "Assinalaste uma diferença ou dúvida entre a documentação e o que viste."
+    ],
+    "tip": "Respeita os limites de pedidos indicados pela API."
+  },
+  "T3:W10": {
+    "steps": [
+      "Escreve um cliente em Python para a API da semana anterior.",
+      "Define um tempo limite em todos os pedidos.",
+      "Repete só erros temporários, com espera crescente e número máximo de tentativas.",
+      "Guarda o resultado em CSV e testa sem ligação à internet."
+    ],
+    "done": [
+      "O programa termina com uma mensagem clara quando não há rede.",
+      "O CSV abre corretamente e tem os campos esperados."
+    ],
+    "tip": "Um erro 404 não melhora com novas tentativas."
+  },
+  "T3:W11": {
+    "steps": [
+      "Desenha três endpoints e os códigos de estado antes de programares.",
+      "Implementa-os com uma framework gratuita e dados em memória.",
+      "Valida as entradas e devolve mensagens de erro úteis.",
+      "Testa cada endpoint com um caso válido e um inválido."
+    ],
+    "done": [
+      "Os três endpoints respondem com códigos corretos.",
+      "Uma entrada inválida nunca causa um erro 500."
+    ]
+  },
+  "T3:W12": {
+    "steps": [
+      "Escolhe uma origem e um destino simples, como uma API e um ficheiro ou base de dados.",
+      "Define a chave que identifica cada registo.",
+      "Escreve o script que cria ou atualiza com base nessa chave.",
+      "Corre-o duas vezes e compara o número de registos."
+    ],
+    "done": [
+      "A segunda execução não criou duplicados.",
+      "Uma alteração na origem atualiza o registo existente."
+    ],
+    "tip": "Isto chama-se idempotência e vai voltar a ser preciso nos agentes."
+  },
+  "T3:W13": {
+    "steps": [
+      "Cria um endpoint local que receba um evento de teste.",
+      "Assina o evento com um segredo e rejeita assinaturas erradas.",
+      "Guarda o evento, responde logo e trata-o depois num passo separado.",
+      "Envia o mesmo evento duas vezes e confirma que só conta uma."
+    ],
+    "done": [
+      "Uma assinatura errada é recusada.",
+      "O evento repetido não duplica o trabalho."
+    ],
+    "tip": "Guarda o segredo numa variável de ambiente e nunca no código."
+  },
+  "T3:W14": {
+    "steps": [
+      "Escolhe uma pequena aplicação e escreve as perguntas a que os dados têm de responder.",
+      "Desenha as tabelas com chaves primárias e estrangeiras.",
+      "Junta restrições, como campos obrigatórios e valores únicos.",
+      "Cria tudo em SQLite e tenta inserir três dados inválidos."
+    ],
+    "done": [
+      "A base de dados rejeitou os três dados inválidos.",
+      "Cada facto está guardado num só sítio, ou justificas a exceção."
+    ],
+    "tip": "Em SQLite, as chaves estrangeiras só são verificadas se correres PRAGMA foreign_keys = ON em cada ligação."
+  },
+  "T3:W15": {
+    "steps": [
+      "Carrega dados teus, ou inventados, numa base de dados local.",
+      "Escreve dez consultas, incluindo JOIN e GROUP BY.",
+      "Em SQLite, gera linhas até uma delas ficar lenta. Mede-a e guarda o plano com EXPLAIN QUERY PLAN.",
+      "Cria um índice, volta a ver o plano e mede de novo."
+    ],
+    "done": [
+      "Tens dez consultas com resultados que confirmaste.",
+      "Comparaste tempo e plano antes e depois do índice."
+    ],
+    "tip": "Um índice acelera leituras, mas ocupa espaço e atrasa escritas."
+  },
+  "T3:W16": {
+    "steps": [
+      "Liga a API da semana 11 à base de dados.",
+      "Separa a validação, as regras e o acesso aos dados.",
+      "Escolhe duas escritas que têm de acontecer juntas e usa uma transação.",
+      "Provoca um erro entre as duas e confirma que nada ficou a meio."
+    ],
+    "done": [
+      "Os dados continuam lá depois de reiniciar a API.",
+      "A falha provocada não deixou dados incompletos."
+    ],
+    "tip": "Usa sempre parâmetros nas consultas, nunca texto concatenado."
+  },
+  "T3:W17": {
+    "steps": [
+      "Cria uma página que mostre os dados da tua API.",
+      "Trata os estados de carregamento, vazio e erro.",
+      "Junta um formulário e mostra as mensagens de validação.",
+      "Testa num ecrã de telemóvel e só com o teclado."
+    ],
+    "done": [
+      "Viste os três estados a funcionar.",
+      "Consegues usar o formulário no telemóvel e sem rato."
+    ],
+    "tip": "Abranda a rede nas ferramentas do browser para veres o estado de carregamento."
+  },
+  "T3:W18": {
+    "steps": [
+      "Conta os tokens de cinco textos com um contador gratuito, incluindo português e código.",
+      "Explica com um exemplo o que acontece quando a janela de contexto enche.",
+      "Corre a mesma pergunta três vezes num modelo local, com temperaturas diferentes.",
+      "Compara o que mudou na forma e nos factos."
+    ],
+    "done": [
+      "Tens três respostas comparadas à mesma pergunta.",
+      "Explicas tokens, contexto e temperatura com exemplos teus."
+    ],
+    "tip": "Temperatura baixa dá respostas mais estáveis, não mais verdadeiras."
+  },
+  "T3:W19": {
+    "steps": [
+      "Escolhe uma tarefa repetitiva com dez entradas reais sem dados pessoais.",
+      "Escreve o critério de aprovação antes de testares.",
+      "Cria um prompt com objetivo, contexto, formato e critérios.",
+      "Mede quantas passam, muda uma coisa e mede de novo."
+    ],
+    "done": [
+      "Tens os resultados das dez entradas para duas versões.",
+      "Escolheste a versão com base na contagem."
+    ]
+  },
+  "T3:W20": {
+    "steps": [
+      "Escreve 30 frases sobre três temas, algumas com negações ou palavras de duplo sentido.",
+      "Cria os embeddings com um modelo local gratuito.",
+      "Calcula a semelhança e vê as três frases mais próximas de cada uma.",
+      "Procura dois casos em que a proximidade engana e explica porquê."
+    ],
+    "done": [
+      "Tens uma tabela com as frases mais próximas.",
+      "Explicaste dois erros, por exemplo uma negação ou uma palavra ambígua."
+    ],
+    "tip": "Escolhe um modelo que suporte português."
+  },
+  "T3:W21": {
+    "steps": [
+      "Escolhe notas tuas sem dados sensíveis e divide-as em excertos.",
+      "Cria o índice com embeddings e guarda a origem de cada excerto.",
+      "Escreve dez perguntas e a nota onde está a resposta de cada uma.",
+      "Mede quantas vezes o excerto certo aparece nos três primeiros. Muda o tamanho dos excertos e repete."
+    ],
+    "done": [
+      "Tens o resultado das dez perguntas.",
+      "Mudaste o tamanho dos excertos e comparaste."
+    ],
+    "tip": "Avalia a pesquisa antes de juntares geração."
+  },
+  "T3:W22": {
+    "steps": [
+      "Junta um modelo local à pesquisa da semana anterior.",
+      "Obriga a resposta a indicar o excerto usado.",
+      "Junta três perguntas sem resposta nas notas.",
+      "Verifica à mão se cada citação apoia mesmo o que foi dito."
+    ],
+    "done": [
+      "Cada resposta indica a origem ou diz que não sabe.",
+      "Contaste respostas certas, erradas e sem apoio."
+    ],
+    "tip": "Uma citação pode existir e não provar a frase. Abre sempre o excerto."
+  },
+  "T3:W23": {
+    "steps": [
+      "Define duas ferramentas simples e só de leitura, como calcular e procurar numa nota.",
+      "Escreve nome, descrição e argumentos de cada uma.",
+      "Valida os argumentos no teu código antes de executares.",
+      "Testa dez pedidos, incluindo dois que não precisam de ferramenta."
+    ],
+    "done": [
+      "Um argumento inválido é recusado com uma mensagem clara.",
+      "Registaste as escolhas erradas do modelo e a causa provável, ou que acertou nos dez pedidos."
+    ]
+  },
+  "T3:W24": {
+    "steps": [
+      "Desenha o ciclo observar, decidir, agir e a condição de paragem.",
+      "Implementa-o com um modelo local, ou simula as decisões à mão.",
+      "Define um máximo de passos e regista cada um.",
+      "Dá-lhe uma tarefa impossível e confirma que para."
+    ],
+    "done": [
+      "O agente termina por sucesso ou por limite, nunca em ciclo infinito.",
+      "Explicas cada passo de uma execução."
+    ],
+    "tip": "Usa só ferramentas que não apaguem nem enviem nada."
+  },
+  "T3:W25": {
+    "steps": [
+      "Escolhe uma tarefa pequena num repositório de treino e um agente gratuito ou com um modelo local.",
+      "Escreve o objetivo, os limites e os critérios de aceitação.",
+      "Deixa o agente trabalhar num ramo próprio.",
+      "Revê o diff linha a linha, corre os testes e pede uma correção."
+    ],
+    "done": [
+      "Explicas todas as linhas que aceitaste.",
+      "Tens uma lista do que terias deixado passar sem revisão."
+    ],
+    "tip": "Se não consegues explicar uma alteração, ainda não a aceites."
+  },
+  "T3:W26": {
+    "steps": [
+      "Reúne 20 casos com resultado esperado, incluindo casos difíceis.",
+      "Define como cada caso passa ou falha.",
+      "Corre duas versões do teu prompt ou agente nos mesmos casos.",
+      "Lê os erros um a um e agrupa-os por tipo."
+    ],
+    "done": [
+      "Tens a taxa de acerto das duas versões.",
+      "Tomaste uma decisão com base nos erros e não na impressão geral."
+    ],
+    "tip": "Com 20 casos, uma diferença de um ou dois pode ser acaso."
+  },
+  "T3:W27": {
+    "steps": [
+      "Lista processos que repetes e escolhe um pelo tempo que gasta.",
+      "Mede quanto demora hoje, em três execuções ou numa estimativa assinalada.",
+      "Desenha gatilho, passos, exceções e decisões.",
+      "Marca onde uma pessoa tem de aprovar."
+    ],
+    "done": [
+      "O desenho inclui pelo menos duas exceções e um ponto de aprovação.",
+      "Sabes quanto tempo o processo gasta hoje."
+    ],
+    "tip": "Às vezes, a melhor automação é apagar um passo."
+  },
+  "T3:W28": {
+    "steps": [
+      "Implementa o caminho principal com um script ou uma ferramenta gratuita.",
+      "Usa dados de teste até tudo funcionar.",
+      "Junta o ponto de aprovação antes de qualquer ação com efeito externo.",
+      "Provoca duas falhas e melhora a forma como são tratadas."
+    ],
+    "done": [
+      "O processo corre do princípio ao fim com dados de teste.",
+      "As duas falhas dão um aviso claro e não deixam trabalho a meio."
+    ]
+  },
+  "T3:W29": {
+    "steps": [
+      "Escolhe uma tarefa com critério de qualidade e três casos.",
+      "Resolve-a com um só agente.",
+      "Resolve-a com dois papéis, por exemplo quem faz e quem revê.",
+      "Compara tempo, tokens e qualidade nos mesmos casos."
+    ],
+    "done": [
+      "Tens uma tabela com as duas abordagens nos três casos.",
+      "Dizes quando vale a pena usar mais do que um agente."
+    ],
+    "tip": "Usa um modelo local ou uma opção gratuita e define um limite de passos."
+  },
+  "T3:W30": {
+    "steps": [
+      "Divide o teu fluxo em passos com estado guardado.",
+      "Dá um identificador único a cada ação.",
+      "Interrompe o fluxo a meio e volta a corrê-lo.",
+      "Confirma que os passos feitos não se repetem."
+    ],
+    "done": [
+      "O fluxo retomou no passo certo.",
+      "Nenhuma ação foi executada duas vezes."
+    ],
+    "tip": "Pensa no pior momento para falhar: depois de agir e antes de guardar."
+  },
+  "T3:W31": {
+    "steps": [
+      "Escolhe uma função que faria estragos se falhasse.",
+      "Escreve testes para o caso normal, os limites e as entradas inválidas.",
+      "Estraga o código de três formas diferentes.",
+      "Melhora os testes que não deram por isso."
+    ],
+    "done": [
+      "Pelo menos três erros propositados são apanhados.",
+      "O nome de cada teste diz o que é esperado."
+    ]
+  },
+  "T3:W32": {
+    "steps": [
+      "Escreve um teste que ligue a API a uma base de dados de teste.",
+      "Escreve outro que percorra a página como um utilizador.",
+      "Garante que cada teste prepara e limpa os seus dados.",
+      "Corre tudo três vezes seguidas."
+    ],
+    "done": [
+      "Os dois testes passam três vezes seguidas.",
+      "Explicas o que cada nível apanha que os outros não apanham."
+    ]
+  },
+  "T3:W33": {
+    "steps": [
+      "Cria um workflow de testes no teu repositório de treino.",
+      "Faz um push e lê o registo passo a passo.",
+      "Parte um teste de propósito e confirma o aviso.",
+      "Corrige-o e mostra o estado dos testes no README."
+    ],
+    "done": [
+      "O pipeline falhou com o erro e passou com a correção.",
+      "Explicas cada passo do ficheiro de configuração."
+    ],
+    "tip": "O GitHub Actions é gratuito em repositórios públicos com as máquinas padrão."
+  },
+  "T3:W34": {
+    "steps": [
+      "Escolhe um alojamento gratuito que não peça cartão.",
+      "Automatiza a publicação só quando os testes passam.",
+      "Publica uma alteração visível e confirma-a.",
+      "Volta à versão anterior e escreve os passos."
+    ],
+    "done": [
+      "A publicação aconteceu sem passos manuais.",
+      "Voltaste à versão anterior e sabes quanto demorou."
+    ],
+    "tip": "Se houver alterações na base de dados, voltar atrás no código pode não chegar."
+  },
+  "T3:W35": {
+    "steps": [
+      "Adiciona registos estruturados aos passos importantes, sem dados pessoais.",
+      "Escolhe uma métrica ligada ao que o utilizador sente, como erros ou tempo de resposta.",
+      "Cria um alerta gratuito com um limite definido.",
+      "Provoca a falha e segue os registos até à causa."
+    ],
+    "done": [
+      "O alerta chegou quando provocaste a falha.",
+      "Escreveste causa, impacto e uma medida para evitar a repetição."
+    ],
+    "tip": "Um alerta que não pede nenhuma ação acaba ignorado."
+  },
+  "T3:W36": {
+    "steps": [
+      "Escolhe um SaaS que uses e lê a página de preços.",
+      "Descreve cliente, problema, alternativa atual e plano pago.",
+      "Estima receitas e custos e assinala o que é suposição.",
+      "Escreve o que perderia um cliente que cancelasse."
+    ],
+    "done": [
+      "A análise separa factos de estimativas.",
+      "Explicas a diferença entre receita, margem e retenção com este exemplo."
+    ]
+  },
+  "T3:W37": {
+    "steps": [
+      "Descreve o valor da tua ideia em tempo, dinheiro ou risco evitado.",
+      "Recolhe os preços de três alternativas, incluindo não fazer nada.",
+      "Define três preços e o que cada um inclui.",
+      "Escreve que resposta de clientes te faria escolher cada um."
+    ],
+    "done": [
+      "Tens três preços com justificação.",
+      "Cada preço tem uma prova que o podia confirmar ou afastar."
+    ]
+  },
+  "T3:W38": {
+    "steps": [
+      "Escreve os requisitos e limites do projeto final numa página.",
+      "Desenha as partes, as fronteiras e o caminho dos dados.",
+      "Para cada parte, diz o que acontece quando falha.",
+      "Remove uma peça que não seja mesmo precisa."
+    ],
+    "done": [
+      "O desenho mostra onde os dados entram, ficam e saem.",
+      "Cada parte tem um comportamento definido em caso de falha."
+    ],
+    "tip": "Começa pela solução mais simples que cumpre os requisitos."
+  },
+  "T3:W39": {
+    "steps": [
+      "Escolhe três decisões difíceis de reverter no teu projeto.",
+      "Para cada uma, regista contexto, duas ou mais opções e escolha.",
+      "Junta as consequências, também as más.",
+      "Escreve o sinal que te faria rever a decisão."
+    ],
+    "done": [
+      "Tens três registos de uma página ou menos.",
+      "Cada um mostra o que ganhas, o que perdes e uma condição para rever."
+    ]
+  },
+  "T3:W40": {
+    "steps": [
+      "Define o público numa frase e encontra cinco pessoas que encaixem.",
+      "Prepara perguntas sobre a última vez que tiveram o problema.",
+      "Conversa com cada uma sem apresentar a tua solução.",
+      "Procura padrões e o que contradiz a tua ideia."
+    ],
+    "done": [
+      "Fizeste cinco conversas sobre comportamentos passados.",
+      "Escreveste um padrão e uma contradição."
+    ],
+    "tip": "Começa os contactos cedo e guarda as notas sem nomes."
+  },
+  "T3:W41": {
+    "steps": [
+      "Prepara um protótipo simples, mesmo em papel ou numa ferramenta gratuita.",
+      "Escreve uma tarefa sem revelar o caminho.",
+      "Observa duas pessoas em silêncio e regista onde hesitam.",
+      "Corrige o problema mais grave."
+    ],
+    "done": [
+      "Observaste duas pessoas a tentar a mesma tarefa.",
+      "Tens uma lista de hesitações e uma correção feita."
+    ],
+    "tip": "Quando te perguntarem o que fazer, responde: \"o que farias se eu não estivesse aqui?\"."
+  },
+  "T3:W42": {
+    "steps": [
+      "Lista os dados que guardas, deixa de recolher os que não precisas e apaga os que já tens a mais.",
+      "Escreve quem os podia querer e por onde entraria.",
+      "Compara com a lista OWASP Top 10.",
+      "Corrige os três riscos principais e testa cada correção."
+    ],
+    "done": [
+      "Os três riscos têm uma correção testada.",
+      "Não há segredos no código nem no histórico do Git."
+    ],
+    "tip": "Se um segredo foi publicado, troca-o. Apagá-lo do ficheiro não chega."
+  },
+  "T3:W43": {
+    "steps": [
+      "Escolhe a hipótese que mais ameaça o projeto.",
+      "Define a ação que conta como compromisso e o resultado mínimo, antes de começares.",
+      "Cria um teste honesto, que diga claramente o que já existe e o que não existe.",
+      "Mostra-o ao público certo e regista os resultados."
+    ],
+    "done": [
+      "O critério de sucesso foi escrito antes do teste.",
+      "Tens números e uma decisão: avançar, mudar ou parar."
+    ],
+    "tip": "Pede só os dados necessários e não recebas dinheiro por algo que não podes entregar."
+  },
+  "T3:W44": {
+    "steps": [
+      "Escreve tudo o que o produto podia ter.",
+      "Escolhe uma pessoa e um problema concretos.",
+      "Fica só com o que é preciso para resolver esse problema.",
+      "Guarda o resto numa lista \"não agora\" e define o que é estar pronto."
+    ],
+    "done": [
+      "O âmbito cabe em quatro semanas ao ritmo previsto.",
+      "Cada funcionalidade que ficou está ligada ao problema escolhido."
+    ]
+  },
+  "T3:W45": {
+    "steps": [
+      "Escreve o percurso principal em cinco passos ou menos.",
+      "Constrói primeiro uma versão que o atravesse de ponta a ponta.",
+      "Usa dados simples e adia os detalhes visuais.",
+      "Percorre-o de início ao fim num telemóvel."
+    ],
+    "done": [
+      "Consegues completar o percurso sem mexer no código a meio.",
+      "Tens uma lista curta do que falta, por ordem de importância."
+    ]
+  },
+  "T3:W46": {
+    "steps": [
+      "Percorre cada passo e lista o que pode falhar.",
+      "Trata os erros mais prováveis com mensagens que digam o que fazer.",
+      "Confirma que os dados ficam guardados, protegidos e recuperáveis.",
+      "Escreve um teste automático do percurso principal."
+    ],
+    "done": [
+      "O teste do percurso principal passa.",
+      "Restauraste os dados a partir de uma cópia de segurança."
+    ]
+  },
+  "T3:W47": {
+    "steps": [
+      "Pede a alguém que nunca viu o produto que o use durante cinco minutos.",
+      "Observa sem ajudar e marca o momento em que percebe para que serve.",
+      "Muda o texto ou o passo que causou mais dúvidas.",
+      "Repete com outra pessoa."
+    ],
+    "done": [
+      "Observaste duas pessoas, antes e depois da mudança.",
+      "A segunda chegou ao primeiro resultado sem a tua ajuda, ou sabes o que a travou."
+    ]
+  },
+  "T3:W48": {
+    "steps": [
+      "Fecha a lista de funcionalidades.",
+      "Separa os problemas em \"impede\" e \"pode esperar\".",
+      "Corrige só os que impedem alguém de obter valor.",
+      "Faz uma verificação final com testes, segurança, cópias de segurança e telemóvel."
+    ],
+    "done": [
+      "Não há problemas conhecidos no grupo \"impede\".",
+      "Tens uma versão identificada, pronta a publicar."
+    ],
+    "tip": "Uma ideia nova esta semana vai para a lista \"não agora\"."
+  },
+  "T3:W49": {
+    "steps": [
+      "Publica a versão candidata num alojamento gratuito.",
+      "Escreve uma página que diga para quem é, que problema resolve e o que ainda não faz.",
+      "Junta uma forma de contacto e uma nota curta de privacidade.",
+      "Pede a alguém de fora que o use a partir do endereço público."
+    ],
+    "done": [
+      "O endereço abre num dispositivo que não é teu.",
+      "Uma pessoa concluiu o percurso principal sem ajuda."
+    ],
+    "tip": "Usa um contacto criado para o produto, em vez do teu pessoal."
+  },
+  "T3:W50": {
+    "steps": [
+      "Lista dez pessoas do público certo e onde as podes contactar.",
+      "Escreve uma mensagem curta e adapta-a a cada uma.",
+      "Mostra o produto e pergunta o que fariam a seguir.",
+      "Regista resposta, dúvida principal e próximo passo."
+    ],
+    "done": [
+      "Contactaste dez pessoas, uma a uma.",
+      "Cada contacto tem resposta registada ou a indicação de que não respondeu."
+    ],
+    "tip": "Não envies mensagens em massa. Se alguém disser que não, respeita."
+  },
+  "T3:W51": {
+    "steps": [
+      "Escolhe três pessoas que mostraram interesse real.",
+      "Prepara uma oferta com o que inclui, preço e data.",
+      "Faz o pedido de forma clara e espera pela resposta.",
+      "Pergunta o motivo de cada não, sem insistir."
+    ],
+    "done": [
+      "Fizeste três pedidos comerciais com preço.",
+      "Registaste cada resposta e a razão dada."
+    ],
+    "tip": "Antes de receberes dinheiro, confirma as obrigações fiscais e legais."
+  },
+  "T3:W52": {
+    "steps": [
+      "Junta os números do ano: conversas, utilizadores, pedidos e compromissos.",
+      "Compara com o critério que escreveste na semana 43.",
+      "Escreve o que farias igual, o que farias diferente e o que ainda não sabes.",
+      "Decide continuar, mudar ou parar, com um primeiro passo datado."
+    ],
+    "done": [
+      "A retrospetiva separa dados de opiniões.",
+      "Tens uma decisão escrita com motivo e próximo passo."
+    ],
+    "tip": "Parar por boas razões também é um resultado válido."
+  }
+}
