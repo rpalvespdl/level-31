@@ -10,6 +10,7 @@ Atualizado a 2026-12-30.
 
 - As fontes de livros e artigos das aulas de 1 a 14 são obras conhecidas, citadas de memória e sem consulta do texto original. As de 15 a 31 têm endereço.
 - A app não envia notificações; o lembrete é um evento de calendário.
+- As aulas de 2, 3, 14, 18, 24, 25 e 29 de maio falam de situações ainda em mudança, datadas de fim de 2026. Rever em abril de 2027.
 
 ## Próximo passo
 
