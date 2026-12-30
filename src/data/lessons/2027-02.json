@@ -1,0 +1,1855 @@
+{
+ "format": "level31-content",
+ "version": 1,
+ "lessons": [
+  {
+   "id": "l31-2027-02-01",
+   "date": "2027-02-01",
+   "day": 32,
+   "title": "O órgão mais caro que tens",
+   "theme": "Cérebro e comportamento humano",
+   "category": "economia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Estimar a potência do cérebro",
+    "Explicar porque atenção e memória são recursos escassos"
+   ],
+   "concept": "O cérebro gasta muito e gasta quase sempre o mesmo. Por isso a evolução favoreceu atalhos, e não cálculos perfeitos.",
+   "explanation": "O teu cérebro pesa cerca de 2% do teu corpo e consome cerca de 20% da energia. Por quilo, sai dez vezes mais caro do que a média do corpo. Em janeiro aprendeste a perguntar pelo custo de oportunidade. Aqui, a pergunta faz sentido à letra: durante quase toda a história humana, cada caloria gasta a pensar era uma caloria que alguém teve de encontrar.\n\nA surpresa vem a seguir. Resolver um problema difícil quase não altera a fatura. Quando te concentras, há zonas que recebem mais sangue, mas a variação local costuma ser de 5% ou menos, e o consumo total mal se mexe. A maior parte da energia vai para a atividade de fundo: neurónios a trocar sinais e a repor o equilíbrio elétrico depois de cada um.\n\nEntão porque é que pensar cansa? Ainda não há uma resposta fechada. Mas a explicação popular, a de que o cérebro fica sem combustível, combina mal com um consumo tão estável.\n\nO custo alto deixou marca na arquitetura. Um sistema caro não pode ter tudo ligado no máximo ao mesmo tempo, e por isso seleciona. Ignora quase tudo o que os sentidos lhe entregam, guarda resumos em vez de gravações e responde ao que é familiar por hábito. Muito do que vais estudar este mês, da atenção à memória, pode ser visto como a gestão de um orçamento apertado.\n\nConvém ter cuidado com um mito que nasce daqui: o de que só usamos 10% do cérebro. Um órgão que consome um quinto da energia não estaria nove décimos parado. Usamos o cérebro todo, embora não todas as zonas com a mesma intensidade em cada instante.\n\nRepara no tipo de raciocínio que fizeste. Não precisaste de ver um neurónio para desconfiar do mito. Bastou olhar para a conta.",
+   "example": "Uma pessoa que gasta 2000 quilocalorias por dia dedica cerca de 400 ao cérebro. São 1,67 milhões de joules. Divididos pelos 86 400 segundos do dia, dão cerca de 19 watts, a potência de uma lâmpada LED forte. É com isso que lês esta frase, manténs o equilíbrio e te lembras do teu nome.",
+   "application": "Trata a atenção como um orçamento e não como uma virtude. Durante um dia, repara em que decisões repetidas a gastas: o que vestir, o que comer, por onde começar. Escolhe uma e transforma-a em regra fixa. O objetivo não é poupar calorias, é deixar de decidir o que já está decidido.",
+   "extra": "A ideia de que o cérebro mantém uma atividade intensa em repouso levou ao estudo das redes que ficam mais ativas quando não estamos a fazer nada de especial.",
+   "sources": [
+    {
+     "title": "Appraising the brain's energy budget",
+     "author": "Marcus E. Raichle e Debra A. Gusnard",
+     "year": 2002,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC124895"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Passas uma hora a resolver um problema de matemática difícil. O que acontece ao consumo total de energia do cérebro?",
+     "options": [
+      "Duplica, porque o esforço é grande",
+      "Desce, porque as outras zonas se desligam",
+      "Muda pouco",
+      "Sobe até o açúcar no sangue se esgotar"
+     ],
+     "answer": 2,
+     "explanation": "O consumo global é notavelmente constante. O que muda é a distribuição local, e mesmo essa varia pouco."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Usa o consumo de energia do cérebro para argumentar contra a ideia de que só usamos 10% dele.",
+     "answer": "Um órgão com 2% do peso e 20% do consumo seria um desperdício enorme se quase todo estivesse parado. A energia é gasta em atividade real, mesmo em repouso.",
+     "explanation": "A força do argumento está em ligar custo e utilidade."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Peso e consumo do cérebro",
+     "back": "Cerca de 2% do peso do corpo e 20% da energia."
+    },
+    {
+     "id": "f2",
+     "front": "Potência aproximada do cérebro",
+     "back": "Cerca de 20 watts."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-02",
+   "date": "2027-02-02",
+   "day": 33,
+   "title": "Como um neurónio diz alguma coisa",
+   "theme": "Cérebro e comportamento humano",
+   "category": "ciencia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Descrever um potencial de ação",
+    "Explicar como um sinal igual pode transmitir intensidades diferentes"
+   ],
+   "concept": "Um neurónio ou dispara ou não dispara. A mensagem está em quantas vezes o faz e para quem.",
+   "explanation": "Tens cerca de 86 mil milhões de neurónios. Cada um passa a vida a fazer a mesma pergunta: já chega?\n\nUm neurónio recebe sinais de milhares de outros. Uns empurram-no para disparar, outros travam-no. Se a soma passar um **limiar**, dispara: um impulso elétrico percorre a fibra de uma ponta à outra. Chama-se **potencial de ação**. Se não passar, nada segue. Não há meio disparo.\n\nIsto cria um problema curioso. Se todos os impulsos são iguais, como distingues um toque leve de um aperto? Pela **frequência**. Um estímulo mais forte não faz impulsos maiores, faz mais impulsos por segundo, e em mais neurónios. É parecido com um código digital: o que conta é a sequência e não o tamanho de cada sinal.\n\nChegado ao fim da fibra, o impulso encontra quase sempre um intervalo minúsculo, a **sinapse**. Aí a linguagem muda de elétrica para química. Libertam-se moléculas, os neurotransmissores, que atravessam o intervalo e se ligam ao neurónio seguinte. Conforme a molécula e o recetor, o efeito é empurrar, travar ou alterar a sensibilidade.\n\nPorque é que a sinapse interessa tanto? Porque é lá que quase tudo se ajusta. A maioria dos medicamentos que alteram o humor, a dor ou o sono atua nesse intervalo. E aprender é, em grande parte, mudar a força dessas ligações.\n\nA velocidade também surpreende. Os impulsos mais rápidos andam a dezenas de metros por segundo, muito depressa para um corpo e muito devagar ao lado da eletricidade num fio. O cérebro não ganha por velocidade. Ganha porque faz uma quantidade enorme de coisas ao mesmo tempo.\n\nGuarda esta imagem para o resto do mês: nenhum neurónio sabe nada. O que sabes está no padrão das ligações.",
+   "example": "Bates com o dedo do pé. A 60 metros por segundo, o sinal rápido percorre cerca de 1,7 metros em menos de três centésimos de segundo. Mas outras fibras conduzem a perto de 1 metro por segundo e demoram quase dois segundos inteiros. É por isso que sentes primeiro o choque e só depois a dor surda.",
+   "application": "Procura à tua volta sistemas com limiar: um termóstato, um disjuntor, um alarme. Em todos há uma variável contínua transformada numa decisão de sim ou não. Pergunta sempre onde está o limiar e o que o faz mudar. É a pergunta que um farmacologista faz a um neurónio.",
+   "extra": "Nem todas as sinapses são químicas. Em algumas, os neurónios estão ligados diretamente e a corrente passa de um para o outro, o que permite sincronizar grupos com grande rapidez.",
+   "sources": [
+    {
+     "title": "Introduction to Behavioral Neuroscience, secção 2.1: Neural Communication",
+     "author": "Elizabeth D. Kirby, Melissa J. Glenn, Noah J. Sandstrom e Christina L. Williams, OpenStax",
+     "year": 2024,
+     "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/2-1-neural-communication"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Um neurónio sensorial responde a uma pressão que duplicou. O que muda no sinal que envia?",
+     "options": [
+      "Dispara com maior frequência",
+      "Cada impulso fica duas vezes mais alto",
+      "Cada impulso viaja duas vezes mais depressa",
+      "O limiar deixa de existir"
+     ],
+     "answer": 0,
+     "explanation": "Os impulsos de um neurónio são todos semelhantes. A intensidade é codificada sobretudo na frequência e no número de neurónios ativos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que se diz que o conhecimento está nas ligações e não nos neurónios?",
+     "answer": "Porque cada neurónio só soma sinais e dispara ou não. O que faz surgir uma recordação ou uma capacidade é o padrão de ligações e a sua força, que mudam com a experiência.",
+     "explanation": "Bónus se referires a sinapse como o sítio onde se ajusta essa força."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Potencial de ação",
+     "back": "Impulso elétrico de tudo ou nada, disparado quando se passa um limiar."
+    },
+    {
+     "id": "f2",
+     "front": "Como codifica um neurónio a intensidade?",
+     "back": "Com mais impulsos por segundo, e não com impulsos maiores."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-03",
+   "date": "2027-02-03",
+   "day": 34,
+   "title": "Phineas Gage e a história que cresceu demais",
+   "theme": "Cérebro e comportamento humano",
+   "category": "historia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Contar o que se sabe do caso Gage",
+    "Reconhecer como um caso real se transforma em lenda"
+   ],
+   "concept": "Um acidente mostrou que o cérebro participa na personalidade. O que os livros acrescentaram depois mostra como a ciência também conta histórias.",
+   "explanation": "Em setembro de 1848, no Vermont, Phineas Gage preparava uma explosão para abrir caminho a uma linha de comboio. A pólvora rebentou cedo demais. A barra de ferro com que a calcava, com mais de um metro, entrou-lhe por baixo do olho, atravessou a parte da frente do cérebro e saiu pelo topo do crânio. Gage sobreviveu. Minutos depois estava sentado a falar.\n\nO médico, John Harlow, descreveu mais tarde a mudança: o capataz responsável e equilibrado ficara impaciente, grosseiro, incapaz de manter um plano. Os amigos diziam que já não era Gage. O caso tornou-se famoso porque sugeria algo novo na época: uma lesão no lobo frontal podia alterar o carácter e deixar a inteligência quase intacta.\n\nDepois a história começou a crescer. Em muitas versões, Gage passa o resto da vida como um vagabundo violento, exibido em feiras. O problema é que as fontes não sustentam isso. Sabe-se que foi para o Chile e que trabalhou anos como condutor de diligências, a controlar seis cavalos e a lidar com passageiros. É um trabalho que exige planeamento, atenção e trato com pessoas. Tudo aponta para uma recuperação considerável.\n\nQuando um investigador analisou manuais de psicologia recentes, encontrou poucos que falassem do Chile ou da recuperação. A versão dramática ensina melhor e copia-se mais depressa.\n\nHá aqui duas lições. A primeira continua de pé: o lobo frontal está envolvido no controlo do comportamento, e isso confirmou-se em muitos outros doentes. A segunda é sobre método. Um caso único é um ponto de partida poderoso e uma prova fraca. Não sabemos ao certo como Gage era antes, o que mudou por causa da lesão e o que mudou por ter sobrevivido a uma coisa daquelas.",
+   "example": "O relato mais completo de Harlow saiu vinte anos depois do acidente. Imagina que te pediam hoje para descrever a personalidade de um conhecido há vinte anos, sabendo que toda a gente espera ouvir como mudou. Quanto do teu relato seria memória, e quanto seria narrativa?",
+   "application": "Quando uma história explica bem demais, procura três coisas: quem a contou primeiro, quanto tempo depois e que pormenor não encaixa. Experimenta com um caso célebre da tua área ou da tua empresa. O pormenor incómodo, como as diligências de Gage, costuma ser o mais instrutivo.",
+   "extra": "O crânio de Gage e a barra de ferro estão guardados num museu da Universidade de Harvard. Reconstruções feitas por computador a partir do crânio sugerem que a lesão se limitou ao lobo frontal esquerdo.",
+   "sources": [
+    {
+     "title": "What the textbooks don’t tell you about Phineas Gage",
+     "author": "British Psychological Society, Research Digest",
+     "year": 2015,
+     "url": "https://bps.org.uk/research-digest/what-textbooks-dont-tell-you-about-phineas-gage"
+    },
+    {
+     "title": "Phineas Gage",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Phineas_Gage"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que facto contraria mais diretamente a versão de que Gage ficou incapaz de planear e de conviver?",
+     "options": [
+      "Ter falado minutos depois do acidente",
+      "Ter trabalhado anos a conduzir diligências no Chile",
+      "A barra ter atravessado o lobo frontal",
+      "Os amigos dizerem que já não era o mesmo"
+     ],
+     "answer": 1,
+     "explanation": "Conduzir seis cavalos com passageiros exige precisamente as capacidades que a lenda diz perdidas. Falar logo a seguir não diz nada sobre planeamento a longo prazo."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que um caso único, como o de Gage, pode sugerir uma hipótese mas não chega para a provar?",
+     "answer": "Porque não há comparação: não sabemos bem como era antes, outras causas mudaram ao mesmo tempo e o caso pode ser excecional. É preciso ver o mesmo padrão em muitos casos ou em condições controladas.",
+     "explanation": "Liga ao contrafactual, que estudaste no dia 5 de janeiro."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O que ensina de sólido o caso Gage?",
+     "back": "Que o lobo frontal participa no controlo do comportamento, ideia confirmada em muitos outros casos."
+    },
+    {
+     "id": "f2",
+     "front": "O que falta em muitas versões da história de Gage?",
+     "back": "A recuperação e os anos de trabalho no Chile."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-04",
+   "date": "2027-02-04",
+   "day": 35,
+   "title": "O gorila que os radiologistas não viram",
+   "theme": "Cérebro e comportamento humano",
+   "category": "psicologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a cegueira por desatenção",
+    "Distinguir olhar de ver"
+   ],
+   "concept": "Só damos conta de uma parte do que nos entra pelos olhos. O que não procuramos pode passar à nossa frente sem deixar rasto.",
+   "explanation": "Em 1999, Daniel Simons e Christopher Chabris mostraram um vídeo com duas equipas a passar uma bola e pediram às pessoas que contassem os passes de uma delas. A meio, uma pessoa vestida de gorila atravessa o ecrã, para e bate no peito. Cerca de metade dos espectadores não a viu.\n\nA reação habitual é pensar que com especialistas seria diferente. Em 2013, uma equipa pôs isso à prova. Pediu a 24 radiologistas que procurassem nódulos em imagens de pulmões, o que fazem todos os dias. Em algumas imagens tinha colado a figura de um gorila, 48 vezes maior do que um nódulo médio. Vinte dos 24 não o viram. O registo dos movimentos dos olhos mostrou que 12 desses 20 tinham olhado diretamente para ele.\n\nChama-se **cegueira por desatenção**. Os olhos funcionavam e a imagem chegou ao cérebro. Faltou a atenção, que estava ocupada com outra tarefa. Os radiologistas não foram incompetentes. No que procuravam, foram muito melhores do que os leigos. O preço de procurar bem uma coisa é ficar menos sensível às outras.\n\nO que torna o fenómeno perigoso não é a falha. É não sabermos que ela existe. Quando não vemos algo, também não vemos que não vimos. Por isso confiamos demais na frase \"eu teria reparado\".\n\nIsto muda a maneira de julgar erros. O condutor que diz que o ciclista apareceu do nada pode estar a falar verdade sobre a sua experiência. Continua a ser responsável, mas pedir-lhe que olhe com mais atenção ajuda pouco. Ajuda mais tornar o ciclista inesperado em esperado, com sinalização, com hábito, com desenho da estrada.\n\nA atenção parece um foco de luz numa sala escura. É ótimo no que ilumina. O erro é acreditar que a sala está toda acesa.",
+   "example": "Uma equipa revê um relatório à procura de erros nos números e encontra todos. Ninguém repara que o nome do cliente está errado na capa. Não foi preguiça: a tarefa definida foi números. Uma segunda leitura, feita por alguém sem essa tarefa, apanharia a capa em segundos.",
+   "application": "Para verificar algo importante, faz duas passagens com perguntas diferentes. Na primeira, procura o que esperas encontrar. Na segunda, pergunta: o que está aqui que não devia estar? Melhor ainda, entrega a segunda a alguém que não saiba o que procuraste na primeira.",
+   "extra": "Quando os investigadores perguntaram diretamente e voltaram a mostrar a imagem, todos os radiologistas viram o gorila. A figura não era difícil de ver. Era difícil de esperar.",
+   "sources": [
+    {
+     "title": "The Invisible Gorilla Strikes Again: Sustained Inattentional Blindness in Expert Observers",
+     "author": "Trafton Drew, Melissa L.-H. Võ e Jeremy M. Wolfe",
+     "year": 2013,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3964612"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que prova que os radiologistas não falharam por não terem olhado para o sítio certo?",
+     "options": [
+      "Encontraram mais nódulos do que os leigos",
+      "O gorila era 48 vezes maior do que um nódulo",
+      "Todos viram o gorila quando lhes foi mostrado",
+      "Mais de metade dos que não o viram tinha fixado os olhos nele"
+     ],
+     "answer": 3,
+     "explanation": "O registo ocular separa olhar de ver. O tamanho e a revelação posterior mostram que era visível, mas não dizem para onde olharam."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que \"prestar mais atenção\" é um conselho fraco para evitar este tipo de erro?",
+     "answer": "Porque a atenção já estava toda usada na tarefa. Mais esforço no mesmo foco pode até agravar. Funciona melhor mudar o sistema: segunda passagem com outra pergunta, outra pessoa ou tornar o inesperado mais previsível.",
+     "explanation": "Procura a diferença entre corrigir a pessoa e corrigir o processo."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Cegueira por desatenção",
+     "back": "Não dar conta de algo visível porque a atenção está ocupada com outra coisa."
+    },
+    {
+     "id": "f2",
+     "front": "Porque confiamos demais no que vimos?",
+     "back": "Porque, quando não vemos algo, também não notamos a falha."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-05",
+   "date": "2027-02-05",
+   "day": 36,
+   "title": "O salmão morto que ensinou estatística",
+   "theme": "Cérebro e comportamento humano",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Dizer o que a ressonância funcional mede",
+    "Explicar o problema das comparações múltiplas"
+   ],
+   "concept": "As imagens coloridas do cérebro não são fotografias do pensamento. São mapas estatísticos, e uma estatística descuidada vê vida onde não há.",
+   "explanation": "Uma equipa pôs um salmão num aparelho de ressonância magnética e mostrou-lhe fotografias de pessoas em situações sociais. Pediu-lhe que indicasse que emoção cada pessoa sentia. O salmão estava morto. Ainda assim, uma análise estatística habitual encontrou atividade no cérebro do peixe.\n\nPara perceber o que aconteceu, vê o que o aparelho mede. A **ressonância magnética funcional** não capta impulsos dos neurónios. Capta alterações no oxigénio do sangue. Quando uma zona trabalha mais, recebe mais sangue uns segundos depois. É uma medida indireta e lenta: diz mais ou menos onde, com atraso, e nunca o quê.\n\nO cérebro é dividido em pequenos cubos, cerca de 130 mil numa análise típica. Em cada um pergunta-se: a atividade mudou mais do que o acaso explicaria? O critério usado parece exigente, por exemplo, que um resultado assim, se não houvesse efeito nenhum, só aparecesse uma vez em mil. Mas faz as contas: 130 mil perguntas, com um engano em cada mil, dão 130 cubos acesos por puro acaso. Alguns ficam lado a lado e parecem uma descoberta.\n\nÉ o problema das **comparações múltiplas**. Se lançares moedas suficientes, alguma dará dez caras seguidas. Os métodos para o corrigir existiam. Quando a equipa os aplicou, o salmão voltou a estar morto. O ponto do artigo era que, em 2008, entre um quarto e 40% dos estudos de várias revistas ainda não os usavam.\n\nIsto não invalida a ressonância funcional. Usada com cuidado, serve para planear cirurgias e mapear funções. O que invalida é a leitura apressada. \"O cérebro ilumina-se quando vê chocolate\" diz pouco: uma zona participa em muitas tarefas, e ver qual acendeu não permite recuar até ao que a pessoa sentia.\n\nO salmão é uma piada com um objetivo sério. Uma ferramenta impressionante aumenta a confiança mais depressa do que aumenta o conhecimento.",
+   "example": "Uma loja testa 40 cores de botão e declara vencedora a que tiver uma diferença que, se a cor não contasse, só apareceria por acaso em 5% dos testes. Mesmo que a cor não tenha efeito nenhum, espera-se que duas passem o teste: 40 × 0,05 = 2. Alguém vai escrever um artigo a explicar porque o verde vende mais.",
+   "application": "Quando te mostrarem um resultado surpreendente, pergunta: quantas coisas foram testadas até aparecer esta? Aplica-o a indicadores da bolsa, a testes numa página e a gráficos do teu próprio trabalho. Se analisas dados, decide a pergunta antes de olhares para eles.",
+   "extra": "A correção mais simples, a de Bonferroni, divide o critério pelo número de testes. É segura mas severa: evita falsos alarmes e deixa escapar efeitos verdadeiros. Há métodos mais equilibrados, que controlam a proporção de falsas descobertas.",
+   "sources": [
+    {
+     "title": "Neural Correlates of Interspecies Perspective Taking in the Post-Mortem Atlantic Salmon: An Argument For Proper Multiple Comparisons Correction",
+     "author": "Craig M. Bennett, Abigail A. Baird, Michael B. Miller e George L. Wolford",
+     "url": "https://w.mriquestions.com/uploads/3/4/5/7/34572113/bennett_salmon_journal_serendipity.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Um estudo testa 1000 genes, nenhum com efeito real, e aceita como descoberta todo o resultado que, sem efeito real, só apareceria em 1% dos testes. Quantas descobertas falsas se esperam?",
+     "options": [
+      "Nenhuma, porque nenhum gene tem efeito",
+      "Cerca de 1",
+      "Cerca de 10",
+      "Cerca de 100"
+     ],
+     "answer": 2,
+     "explanation": "1000 × 0,01 = 10. O critério protege cada teste isolado, mas não o conjunto."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Lês: \"Esta zona do cérebro acendeu, logo a pessoa sentiu medo.\" Que dois problemas tem a frase?",
+     "answer": "A ressonância mede oxigénio no sangue e não emoções. E uma mesma zona participa em várias tarefas, por isso não se pode concluir a emoção a partir da zona ativa.",
+     "explanation": "Um terceiro problema possível é não saber quantas zonas foram testadas."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O que mede a ressonância funcional?",
+     "back": "Alterações no oxigénio do sangue, um sinal indireto e lento da atividade."
+    },
+    {
+     "id": "f2",
+     "front": "Problema das comparações múltiplas",
+     "back": "Com muitos testes, alguns dão positivo por acaso, mesmo sem efeito real."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-06",
+   "date": "2027-02-06",
+   "day": 37,
+   "title": "Sono: a pressão e o relógio",
+   "theme": "Cérebro e comportamento humano",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir pressão do sono e ritmo circadiano",
+    "Usar os dois para planear descanso e café"
+   ],
+   "concept": "Adormecer depende de duas coisas: há quanto tempo estás acordado e que horas marca o teu relógio interno.",
+   "explanation": "Passaste a noite em branco e estás exausto às seis da manhã. Às onze, sem teres dormido, sentes-te um pouco melhor. Como é possível, se estás acordado há ainda mais tempo?\n\nPorque há dois sistemas a trabalhar em conjunto. O primeiro é a **pressão do sono**: acumula-se enquanto estás acordado e alivia-se quando dormes. O segundo é o **relógio circadiano**, um ritmo de cerca de 24 horas que empurra para a vigília durante o dia e para o sono à noite, estejas ou não cansado. De manhã, o relógio sobe e disfarça parte da pressão. Não a paga.\n\nO relógio acerta-se sobretudo pela **luz**. Luz forte à noite tende a atrasá-lo. Luz forte de manhã tende a adiantá-lo. Não muda de um dia para o outro: ajusta-se devagar, e é por isso que o jet lag e os horários rotativos custam tanto. Quem dorme de dia, depois de trabalhar de noite, tem muita pressão a favor e o relógio contra. Dorme, mas costuma dormir menos e pior.\n\nO café atua sobre a primeira peça. A cafeína tapa os recetores de uma substância que se acumula com a vigília, a adenosina. Não elimina o cansaço, esconde o sinal. E dura. Num estudo pequeno, com 12 pessoas, uma dose alta tomada seis horas antes de deitar ainda reduziu o sono em cerca de uma hora. No diário dos participantes, a perda parecia menor e não chegava a ser estatisticamente clara. Podes dormir pior sem dares bem por isso.\n\nCom o modelo na mão, quase tudo se torna planeamento. Uma sesta curta alivia pressão. Uma sesta longa ao fim da tarde rouba pressão à noite. Uma hora fixa de acordar mantém o relógio certo. Um quarto escuro protege o sono de quem tem de dormir com sol.\n\nNão há truque que substitua as horas em falta. Há maneiras de deixar de lutar contra o próprio relógio.",
+   "example": "Deitas-te às 23 horas. Bebes dois cafés grandes às 17, com cerca de 400 miligramas de cafeína ao todo: é a dose do estudo, seis horas antes. Adormeces bem e achas que a cafeína não te afeta. Podes ter perdido uma hora de sono e estar a compensá-la amanhã com mais café.",
+   "application": "Escolhe um alvo para a próxima semana: uma hora limite para a cafeína, um quarto mais escuro, ou luz do dia logo depois de acordares. Muda só um e regista como te sentes. Se o cansaço te afeta a condução ou a segurança, ou se dormes mal há semanas, fala com um médico.",
+   "extra": "Há pessoas naturalmente mais matutinas e outras mais noturnas. Depende em parte da genética e muda com a idade: os adolescentes tendem a ter o relógio mais tarde.",
+   "sources": [
+    {
+     "title": "Adaptation to Shift Work: Physiologically Based Modeling of the Effects of Lighting and Shifts’ Start Time",
+     "author": "Svetlana Postnova, Peter A. Robinson e Dmitry D. Postnov",
+     "year": 2013,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3537665"
+    },
+    {
+     "title": "Caffeine Effects on Sleep Taken 0, 3, or 6 Hours before Going to Bed",
+     "author": "Christopher Drake, Timothy Roehrs, John Shambroom e Thomas Roth",
+     "year": 2013,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807"
+    },
+    {
+     "title": "NIOSH Training for Nurses on Shift Work and Long Work Hours",
+     "author": "NIOSH, Centers for Disease Control and Prevention",
+     "url": "https://cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod2/10.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Depois de uma noite sem dormir, sentes mais energia a meio da manhã. Qual é a melhor explicação?",
+     "options": [
+      "O relógio circadiano está a subir e disfarça a pressão do sono",
+      "A pressão do sono desapareceu sozinha",
+      "O corpo habituou-se a não dormir",
+      "A cafeína da véspera começou a fazer efeito"
+     ],
+     "answer": 0,
+     "explanation": "A pressão continua a acumular-se. O que mudou foi o impulso do relógio para a vigília."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que alguém que trabalhou de noite pode estar exausto e, mesmo assim, dormir mal de manhã?",
+     "answer": "A pressão do sono é alta, mas o relógio circadiano está a empurrar para a vigília e a luz reforça-o. Os dois sistemas estão em conflito.",
+     "explanation": "Uma boa resposta menciona os dois sistemas e não só o ruído ou a luz."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Os dois processos do sono",
+     "back": "A pressão, que cresce com o tempo acordado, e o relógio circadiano de cerca de 24 horas."
+    },
+    {
+     "id": "f2",
+     "front": "O que faz a cafeína ao cansaço?",
+     "back": "Esconde o sinal ao bloquear a adenosina. Não paga a dívida de sono."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-07",
+   "date": "2027-02-07",
+   "day": 38,
+   "title": "O teu cérebro decidiu antes de ti?",
+   "theme": "Cérebro e comportamento humano",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever a experiência de Libet e a sua releitura",
+    "Separar um resultado experimental da conclusão filosófica"
+   ],
+   "concept": "Um sinal cerebral que antecede a intenção consciente foi lido como prova de que não somos livres. O sinal existe. A leitura está em causa.",
+   "explanation": "Mexe um dedo quando te apetecer. Simples. Nos anos 1980, Benjamin Libet pediu isso a voluntários, enquanto media a atividade elétrica do cérebro. Pediu-lhes também que indicassem, num relógio, o instante em que sentiam a vontade de mexer.\n\nA atividade começava a crescer meio segundo ou mais antes do movimento. A vontade consciente surgia cerca de dois décimos de segundo antes. A conclusão parecia inevitável: o cérebro decide primeiro e só depois te informa. O livre-arbítrio seria uma ilusão contada a posteriori.\n\nDurante décadas foi esta a versão mais citada. Em 2012, Aaron Schurger e colegas propuseram outra. A atividade do cérebro oscila sempre, um pouco ao acaso. Se não há razão para mexer agora ou daqui a três segundos, o movimento acontece quando uma dessas oscilações passa um **limiar**. Se depois juntares centenas de registos alinhados pelo momento do movimento, verás sempre uma subida antes. Não porque a decisão tenha sido tomada cedo, mas porque escolheste olhar para os momentos em que a oscilação subiu.\n\nNesta leitura, o início da subida não é uma decisão. A decisão é passar o limiar, e isso acontece perto da altura em que a sentimos. O debate não está encerrado, mas a prova deixou de ser o que parecia.\n\nFalta a pergunta filosófica, que nenhum aparelho resolve sozinho. Mexer um dedo sem motivo é um bom exemplo de liberdade? Os **compatibilistas** dizem que ser livre não é agir sem causas. É agir pelas tuas razões, sem coação, e poder responder por elas. Para outros, isso é pouco: se tudo tem causas anteriores a ti, a última palavra nunca foi tua.\n\nRepara no que se passou. A mesma curva serviu para duas histórias opostas. Os dados limitam o que podes dizer, mas não escrevem a conclusão.",
+   "example": "Imagina que filmas mil pessoas a decidir levantar-se do sofá e alinhas os vídeos pelo instante em que se levantam. Nos segundos anteriores, em média, vês mais agitação. Concluir que a decisão foi tomada no primeiro movimento da perna seria um erro: muitas vezes a perna mexe-se e a pessoa fica sentada. Esses vídeos ficaram de fora.",
+   "application": "Revisão da semana: escolhe uma decisão importante que tomaste. Consegues apontar o momento em que decidiste, ou construíste-o depois? Em seguida pergunta se saber as causas dela a torna menos tua. Compara com o caso de Gage, do dia 3 de fevereiro: até que ponto somos responsáveis quando o cérebro muda?",
+   "extra": "O próprio Libet não negava o livre-arbítrio por completo. Achava que a consciência ainda podia vetar o movimento no último instante.",
+   "sources": [
+    {
+     "title": "What Is the Readiness Potential?",
+     "author": "Aaron Schurger, Pengbo Hu, Joanna Pak e Adina L. Roskies",
+     "year": 2021,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8192467"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Segundo a releitura de Schurger, porque aparece uma subida de atividade antes do movimento?",
+     "options": [
+      "Porque o cérebro planeia tudo com um segundo de avanço",
+      "Porque os voluntários liam mal o relógio",
+      "Porque os aparelhos dos anos 1980 falhavam",
+      "Porque se alinham os registos por momentos em que uma oscilação passou o limiar"
+     ],
+     "answer": 3,
+     "explanation": "A subida é real, mas resulta em parte da forma de escolher e juntar os registos. Olha-se apenas para as oscilações que acabaram em movimento."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que, mesmo aceitando os dados de Libet, não se segue logo que o livre-arbítrio não existe?",
+     "answer": "Porque depende do que se entende por liberdade. Para um compatibilista, agir pelas próprias razões é ser livre, mesmo que haja causas cerebrais. Além disso, mexer um dedo sem motivo não representa decisões ponderadas.",
+     "explanation": "Procura a distância entre o dado e a definição de liberdade."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 4 de fevereiro: o que é a cegueira por desatenção?",
+     "answer": "É não dar conta de algo perfeitamente visível porque a atenção está ocupada com outra tarefa.",
+     "explanation": "O exemplo dos radiologistas mostra que acontece também a especialistas."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 5 de fevereiro: porque pareceu haver atividade no cérebro de um salmão morto?",
+     "answer": "Porque se fizeram milhares de testes sem corrigir o número de comparações, e alguns deram positivo por acaso.",
+     "explanation": "A expressão a recuperar é comparações múltiplas."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Compatibilismo",
+     "back": "A ideia de que ser livre é agir pelas próprias razões, mesmo que o mundo tenha causas."
+    },
+    {
+     "id": "f2",
+     "front": "Porque foi revista a interpretação de Libet?",
+     "back": "Porque o sinal pode refletir oscilações que passam um limiar, e não uma decisão antecipada."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-08",
+   "date": "2027-02-08",
+   "day": 39,
+   "title": "A opção que ninguém escolheu",
+   "theme": "Cérebro e comportamento humano",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o poder da opção por defeito",
+    "Avaliar um efeito depois de descontar o enviesamento de publicação"
+   ],
+   "concept": "Muita gente fica com o que já vem marcado. Quem desenha o formulário influencia o resultado, mas menos do que se chegou a anunciar.",
+   "explanation": "Instalas uma aplicação e aparece uma lista de definições já marcadas. Quantas mudas? A maioria das pessoas muda poucas. A **opção por defeito** é a que vale se não fizeres nada, e não fazer nada é muito popular.\n\nHá três razões. Mudar dá trabalho, mesmo que pouco. A opção que já lá está parece uma recomendação. E, como viste em janeiro, abdicar do que já temos custa mais do que não o receber.\n\nDaqui nasceu a ideia do **empurrão**: melhorar decisões sem proibir nem pagar, mudando apenas a forma como as opções são apresentadas. Inscrever automaticamente os trabalhadores num plano de poupança, com liberdade para sair. Pôr a fruta à altura dos olhos. Dezenas de governos criaram equipas para o fazer.\n\nFunciona? Em 2021, uma análise que juntou mais de 200 estudos concluiu que sim, com um efeito médio razoável, e que as opções por defeito eram das técnicas mais fortes. Meses depois, outra equipa pegou nos mesmos dados e descontou o **enviesamento de publicação**: estudos com resultados bonitos são publicados, os outros ficam na gaveta. Feita a correção, o efeito médio quase desaparecia.\n\nQuem tem razão? As duas análises dizem algo útil. A média de coisas tão diferentes como pratos mais pequenos e planos de reforma não significa grande coisa. É possível que alguns empurrões funcionem, e os que mudam a estrutura da escolha são os candidatos mais fortes, mas a prova ficou inconclusiva. Muitos parecem não fazer nada. O erro foi tratar uma caixa de ferramentas variada como se fosse uma só ferramenta.\n\nSobra uma questão que não é estatística. Não existe formulário neutro. Alguma opção tem de vir marcada ou nenhuma, e ambas são escolhas de quem o desenhou. A diferença entre ajudar e manipular está em três perguntas: a pessoa sabe? Sair é fácil? E a quem serve a opção marcada?",
+   "example": "Uma empresa oferece um plano de poupança. Na versão A, o trabalhador preenche um papel para entrar. Na versão B, está inscrito e preenche o mesmo papel para sair. O dinheiro, as regras e a liberdade são iguais. É de esperar mais gente na versão B, e muita dela nunca terá tomado uma decisão.",
+   "application": "Faz uma ronda pelas tuas próprias opções por defeito: subscrições que se renovam, notificações, privacidade, o banco onde tens o dinheiro. Para cada uma, pergunta: se hoje não a tivesse, escolhia-a? Depois usa o truque a teu favor e deixa automática uma coisa que queres mesmo fazer.",
+   "extra": "Ao empurrão com má intenção chama-se por vezes padrão obscuro: o botão de aceitar enorme e o de recusar escondido três ecrãs depois. A psicologia é a mesma, o beneficiário é que muda.",
+   "sources": [
+    {
+     "title": "The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains",
+     "author": "Stephanie Mertens, Mario Herberz, Ulf J. J. Hahnel e Tobias Brosch",
+     "year": 2021,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8740589"
+    },
+    {
+     "title": "No evidence for nudging after adjusting for publication bias",
+     "author": "Maximilian Maier e colegas",
+     "year": 2022,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9351501"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que é o enviesamento de publicação?",
+     "options": [
+      "Publicar só autores conhecidos",
+      "Estudos com resultados positivos serem mais publicados do que os outros",
+      "Os leitores preferirem artigos curtos",
+      "Os participantes dizerem o que o investigador quer ouvir"
+     ],
+     "answer": 1,
+     "explanation": "Se os resultados nulos ficam na gaveta, a média do que se publica exagera o efeito verdadeiro."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que critérios usarias para distinguir uma opção por defeito aceitável de uma manipulação?",
+     "answer": "Ver se é transparente, se é fácil escolher outra coisa e se serve o interesse de quem escolhe e não apenas de quem desenha. Por exemplo, inscrição automática com saída simples, contra uma subscrição difícil de cancelar.",
+     "explanation": "Bastam dois critérios bem justificados."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Porque ficamos com a opção por defeito?",
+     "back": "Mudar dá trabalho, parece recomendada, e abdicar custa."
+    },
+    {
+     "id": "f2",
+     "front": "Enviesamento de publicação",
+     "back": "Os estudos com resultado positivo aparecem mais, o que exagera a média."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-09",
+   "date": "2027-02-09",
+   "day": 40,
+   "title": "O mapa de Londres dentro da cabeça",
+   "theme": "Cérebro e comportamento humano",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Dizer o que se provou sobre plasticidade em adultos",
+    "Explicar porque seguir as mesmas pessoas é mais convincente"
+   ],
+   "concept": "O cérebro adulto muda com a aprendizagem intensa. A mudança é específica, exige esforço prolongado e pode ter custos.",
+   "explanation": "Para conduzir um táxi preto em Londres, é preciso passar um exame a que chamam o Conhecimento: cerca de 25 mil ruas e milhares de locais, de cor. A preparação demora em regra três a quatro anos e muita gente desiste.\n\nSabia-se que os taxistas experientes tinham mais volume na parte de trás do **hipocampo**, uma estrutura ligada à memória e à orientação. Mas isso não prova nada sozinho. Talvez as pessoas com esse hipocampo sejam as que conseguem passar no exame. É o problema de seleção que viste em janeiro.\n\nKatherine Woollett e Eleanor Maguire resolveram-no da forma mais paciente possível: mediram antes e depois. Acompanharam 79 candidatos desde o início da formação e um grupo de comparação. No começo, os cérebros eram semelhantes. Anos mais tarde, 39 tinham passado. Nesses, e só nesses, o volume na parte de trás do hipocampo aumentou. Nos que falharam e nos que nunca estudaram, não houve mudança visível.\n\nA capacidade de o cérebro se alterar com a experiência chama-se **plasticidade**. Este estudo é uma das melhores demonstrações em adultos, e ensina também os seus limites.\n\nPrimeiro, o ganho foi específico. Os novos taxistas ficaram melhores a avaliar distâncias entre pontos de Londres. Não ficaram com melhor memória para tudo. Segundo, houve sinais de um custo: num teste de memória visual, saíram-se pior do que os outros. Terceiro, foi preciso muito tempo e esforço a sério. Quem não chegou ao nível exigido não mostrou a mudança.\n\nÉ uma boa vacina contra promessas fáceis. O cérebro treina-se naquilo que praticas. Um jogo que promete melhorar a memória em geral ensina-te, sobretudo, a jogar esse jogo. Se queres falar melhor, fala. Se queres negociar melhor, negoceia.",
+   "example": "Compara duas provas. A: os nadadores têm ombros largos, logo nadar alarga os ombros. B: medimos os ombros de cem pessoas, metade nadou dois anos, e voltámos a medir. Na A, talvez quem tem ombros largos escolha a natação. A B segue as mesmas pessoas e tem com quem comparar. Foi esse o salto do estudo dos taxistas.",
+   "application": "Escreve a competência que mais queres desenvolver este ano. Depois olha para o que praticaste na última semana e pergunta se se parece com a situação real em que a vais usar. Ler sobre apresentações treina a leitura. Aproxima a prática do uso, mesmo que fique mais desconfortável.",
+   "extra": "O volume visto na ressonância não diz que células mudaram. Pode refletir novas ligações, células de suporte ou vasos sanguíneos. Sabemos que algo mudou, e ainda não exatamente o quê.",
+   "sources": [
+    {
+     "title": "Acquiring “the Knowledge” of London's Layout Drives Structural Brain Changes",
+     "author": "Katherine Woollett e Eleanor A. Maguire",
+     "year": 2011,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3268356"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que pormenor do estudo mais enfraquece a ideia de que os taxistas já nasciam com um hipocampo diferente?",
+     "options": [
+      "O exame inclui 25 mil ruas",
+      "Os candidatos que falharam também estudaram",
+      "No início, os que viriam a passar eram semelhantes aos outros",
+      "Os taxistas ficaram melhores a avaliar distâncias"
+     ],
+     "answer": 2,
+     "explanation": "Se a diferença não existia à partida e apareceu depois, a seleção explica pouco. Continua possível que os que passaram tivessem maior capacidade de mudar."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Uma aplicação promete que dez minutos de jogos por dia melhoram a tua memória em geral. Que dúvida levantas com base neste estudo?",
+     "answer": "A mudança foi específica do que se treinou, exigiu anos e até trouxe um custo noutra memória. É provável que os jogos melhorem o desempenho nos próprios jogos, e seria preciso prova de transferência para outras tarefas.",
+     "explanation": "A palavra que interessa é transferência."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Plasticidade",
+     "back": "Capacidade de o cérebro se alterar com a experiência, também em adultos."
+    },
+    {
+     "id": "f2",
+     "front": "O que mostraram os taxistas de Londres?",
+     "back": "Que aprender milhares de ruas mudou uma zona específica, só em quem chegou ao fim."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-10",
+   "date": "2027-02-10",
+   "day": 41,
+   "title": "O homem que vivia no presente",
+   "theme": "Cérebro e comportamento humano",
+   "category": "historia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir tipos de memória",
+    "Explicar o que o caso H. M. mudou na ciência"
+   ],
+   "concept": "A memória não é uma coisa só. Perder uma parte pode deixar as outras intactas.",
+   "explanation": "Em 1953, um homem de 27 anos foi operado para travar uma epilepsia que já não o deixava trabalhar. O cirurgião retirou-lhe partes interiores dos dois lobos temporais, incluindo grande parte do hipocampo. Sabe-se hoje que a porção de trás ficou lá. As crises diminuíram. Mas Henry Molaison, conhecido durante décadas apenas como H. M., deixou de conseguir formar novas recordações.\n\nConversava normalmente, raciocinava bem e lembrava-se da infância. Bastava distrair-se e a conversa apagava-se. Voltava a apresentar-se a quem o estudava há anos. Lia a mesma revista como se fosse nova.\n\nA psicóloga Brenda Milner deu-lhe uma tarefa: desenhar o contorno de uma estrela vendo a mão apenas ao espelho. É difícil para toda a gente e melhora com o treino. H. M. melhorou ao longo de três dias, como qualquer pessoa. E, em cada dia, garantia que nunca tinha feito aquilo.\n\nA mão sabia o que ele não sabia que sabia. A conclusão mudou a neurociência: há pelo menos dois grandes tipos de memória, com bases diferentes no cérebro. A **memória declarativa** guarda factos e episódios, aquilo que consegues contar. A **memória procedimental** guarda o que sabes fazer, como andar de bicicleta. O hipocampo é essencial para formar a primeira e dispensável para a segunda.\n\nEnsinou ainda outra coisa. Se H. M. se lembrava da infância, as recordações antigas não estavam no que lhe foi retirado. O hipocampo parece funcionar como uma oficina onde as memórias novas são montadas e consolidadas, e não como o armazém final.\n\nH. M. colaborou com cientistas durante mais de cinquenta anos, até morrer em 2008. Nunca pôde lembrar-se de que o tinha feito. A operação não voltou a ser repetida daquela forma, e o caso obriga a uma pergunta que ainda nos acompanha: o que se deve a quem ensina tanto à custa de tanto?",
+   "example": "Pensa em como apertas os atacadores. Fazes sem pensar. Agora tenta explicar por telefone, passo a passo, a alguém que nunca o fez. A dificuldade que sentes é a distância entre a memória procedimental, que tens, e a declarativa, que nesse assunto quase perdeste.",
+   "application": "Quando quiseres aprender algo, decide de que tipo de memória precisas. Para factos, testa-te e explica. Para uma capacidade, pratica com repetição e correção. Decorar as regras de uma apresentação não te ensina a apresentar, tal como apresentar cem vezes não te garante que saibas explicar porque resulta.",
+   "extra": "H. M. também tornou clara a diferença entre memória imediata e memória duradoura. Conseguia reter um número durante minutos se o repetisse sem parar. Quando deixava de o repetir, desaparecia.",
+   "sources": [
+    {
+     "title": "The Legacy of Patient H.M. for Neuroscience",
+     "author": "Larry R. Squire",
+     "year": 2009,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2649674"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "H. M. melhorou no desenho ao espelho sem se lembrar de o ter treinado. O que mostra isto?",
+     "options": [
+      "Que o hipocampo guarda as capacidades motoras",
+      "Que aprender a fazer não depende do mesmo sistema que recordar factos",
+      "Que a amnésia tinha passado",
+      "Que a tarefa era demasiado fácil"
+     ],
+     "answer": 1,
+     "explanation": "A capacidade foi adquirida com o hipocampo gravemente lesado e sem recordação consciente. São sistemas distintos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que o facto de H. M. recordar a infância é importante para perceber o papel do hipocampo?",
+     "answer": "Mostra que as recordações antigas não dependiam da zona retirada. O hipocampo serve para formar e consolidar memórias novas, que depois ficam distribuídas noutras áreas.",
+     "explanation": "A imagem da oficina e do armazém ajuda a organizar a resposta."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Memória declarativa e procedimental",
+     "back": "A primeira guarda factos e episódios. A segunda guarda capacidades."
+    },
+    {
+     "id": "f2",
+     "front": "Para que serve sobretudo o hipocampo, segundo o caso H. M.?",
+     "back": "Para formar novas memórias declarativas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-11",
+   "date": "2027-02-11",
+   "day": 42,
+   "title": "Lembrar é reconstruir",
+   "theme": "Cérebro e comportamento humano",
+   "category": "psicologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como uma pergunta pode alterar uma recordação",
+    "Fazer perguntas que contaminam menos a resposta"
+   ],
+   "concept": "A memória não reproduz o que aconteceu. Reconstrói-o de cada vez, com pistas do presente.",
+   "explanation": "Em 1974, Elizabeth Loftus e John Palmer mostraram a estudantes filmes curtos de acidentes de carro. Depois perguntaram a que velocidade iam os carros quando se tocaram. Ou quando bateram. Ou quando se esmagaram. O filme era o mesmo, só mudava o verbo. Com o mais fraco, a estimativa média foi de 31,8 milhas por hora. Com o mais violento, 40,8.\n\nTalvez o verbo tenha mudado apenas a resposta, e não a recordação. Por isso fizeram outra experiência. Uma semana depois, perguntaram a 150 pessoas se tinham visto vidros partidos. Não havia vidros partidos no filme. Entre quem ouvira o verbo violento, 32% disseram que sim. Entre quem ouvira um mais neutro, 14%.\n\nChama-se **efeito da desinformação**. Uma informação recebida depois do acontecimento mistura-se com a lembrança dele. Não é mentira. A pessoa descreve com sinceridade o que agora recorda.\n\nA imagem de uma câmara de vídeo, que tantas vezes usamos para a memória, está errada. Guardamos fragmentos e o significado geral, e quando recordamos preenchemos os espaços com o que é plausível. Na maior parte dos dias isso é ótimo: não precisas de todos os pormenores, precisas do essencial. Em tribunal pode ser desastroso.\n\nConvém não exagerar para o outro lado. São vídeos vistos por estudantes, e há críticos que defendem que parte do efeito é adivinhação e não memória alterada. O que é central e foi bem visto resiste melhor. A memória é falível, mas não é uma ficção.\n\nA consequência mais prática é sobre confiança. Uma recordação nítida e contada com segurança pode estar errada, e o que a torna nítida é, muitas vezes, já a termos contado muitas vezes. Cada versão deixa a sua marca na seguinte.",
+   "example": "Um colega pergunta-te: \"Reparaste como o cliente estava irritado na reunião?\" Mesmo que não tenhas reparado, começas a rever a cena à procura de irritação, e encontras uma sobrancelha. Uma semana depois, dirás que o cliente estava irritado. Se ele tivesse perguntado como estava o cliente, talvez recordasses outra coisa.",
+   "application": "Depois de um incidente ou de uma reunião importante, escreve o que viste antes de falares com os outros. E quando perguntares a alguém, começa aberto: o que aconteceu? Só depois avança para pormenores, sem lá meteres a resposta. Serve para avarias, entrevistas e discussões em casa.",
+   "extra": "É por isso que boas práticas de investigação separam as testemunhas e pedem um relato livre antes de qualquer pergunta. O objetivo é recolher a recordação antes de a contaminar.",
+   "sources": [
+    {
+     "title": "Loftus and Palmer (1974): Car Crash Experiment",
+     "author": "Simply Psychology",
+     "url": "https://simplypsychology.org/loftus-palmer.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que resultado sugere que a pergunta mudou mais do que a estimativa de velocidade?",
+     "options": [
+      "Uma semana depois, mais pessoas do grupo do verbo violento recordavam vidros que não existiam",
+      "As estimativas mudaram com o verbo",
+      "Os participantes eram estudantes",
+      "Os filmes eram curtos"
+     ],
+     "answer": 0,
+     "explanation": "As estimativas podiam ser só uma resposta influenciada. Recordar vidros inexistentes, dias depois, sugere que a própria lembrança incorporou a sugestão."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Reescreve esta pergunta para não contaminar a resposta: \"A que horas é que o técnico se esqueceu de fechar a válvula?\"",
+     "answer": "Por exemplo: \"O que aconteceu com a válvula nesse dia?\" ou \"Em que estado encontraste a válvula?\". A original assume que alguém se esqueceu e quem foi.",
+     "explanation": "Verifica se a tua versão ainda supõe uma causa ou um culpado."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Efeito da desinformação",
+     "back": "Informação posterior ao acontecimento mistura-se com a recordação dele."
+    },
+    {
+     "id": "f2",
+     "front": "Uma memória nítida e segura é sempre exata?",
+     "back": "Não. A confiança cresce também por a termos contado muitas vezes."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-12",
+   "date": "2027-02-12",
+   "day": 43,
+   "title": "Ligar um microfone ao cérebro",
+   "theme": "Cérebro e comportamento humano",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como funciona um implante coclear",
+    "Reconhecer o papel da aprendizagem numa prótese"
+   ],
+   "concept": "Um implante coclear não repara o ouvido. Dá ao cérebro um sinal novo e pobre, e o cérebro aprende a ouvi-lo.",
+   "explanation": "No ouvido, o som transforma-se em vibração, e milhares de células com pelos minúsculos transformam a vibração em sinais nervosos. Quando essas células morrem, não voltam a crescer. Um aparelho auditivo comum amplifica o som, mas de pouco serve gritar para um microfone avariado.\n\nO **implante coclear** contorna o problema. Um microfone, atrás da orelha, capta o som. Um processador separa-o em faixas, dos graves aos agudos. O sinal atravessa a pele por rádio e chega a uma fila de elétrodos colocada dentro da cóclea, a parte do ouvido interno em forma de caracol. Cada elétrodo estimula uma zona do nervo auditivo.\n\nPorque resulta? Porque a cóclea está organizada como um teclado: uma ponta responde aos agudos, a outra aos graves. Estimular um sítio produz a sensação de um tom. Os engenheiros aproveitaram um mapa que já lá estava.\n\nO espantoso é a diferença de escala. Onde havia cerca de 3500 células principais, passa a haver uma ou duas dezenas de elétrodos. Quem começa a usar um implante em adulto descreve muitas vezes um som metálico, estranho, difícil de compreender. Ao longo de meses, com treino, muitas pessoas passam a seguir uma conversa. O aparelho vai sendo afinado, mas o essencial da melhoria vem do cérebro, que aprende o novo código.\n\nÉ a plasticidade do dia 9 ao serviço de uma máquina. E tem condições. Os resultados variam bastante, e pesa muito se a pessoa já tinha aprendido a ouvir ou se recebeu o implante cedo.\n\nEm 2022, já se tinha passado o primeiro milhão de implantes no mundo. É talvez a interface entre cérebro e máquina com mais utilizadores, e raramente aparece nas notícias sobre o futuro. A lição de engenharia vale para outras áreas: não é preciso reproduzir a natureza toda. Basta um sinal consistente, e um sistema capaz de aprender do outro lado.",
+   "example": "Imagina uma fotografia reduzida a 20 quadrados cinzentos. À primeira, não reconheces nada. Mas se vires todos os dias o mundo assim e te disserem o que cada imagem é, ao fim de meses distingues uma cara de uma porta. A imagem continua pobre. O leitor é que ficou melhor.",
+   "application": "Ao desenhar qualquer sistema para pessoas, separa duas perguntas: que informação mínima é indispensável, e o que pode o utilizador aprender? Um sinal simples e sempre igual ganha muitas vezes a um sinal rico que muda de comportamento. Pensa nisso num painel, num alarme ou num relatório.",
+   "extra": "Nem toda a gente vê a surdez como algo a corrigir. Muitas pessoas surdas pertencem a comunidades com língua gestual e cultura próprias, e a decisão de implantar crianças é discutida também por esse lado.",
+   "sources": [
+    {
+     "title": "Cochlear Implants",
+     "author": "National Institute on Deafness and Other Communication Disorders",
+     "url": "https://www.nidcd.nih.gov/health/cochlear-implants"
+    },
+    {
+     "title": "Celebrating the one millionth cochlear implant",
+     "author": "Fan-Gang Zeng",
+     "year": 2022,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36154048/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual é a diferença essencial entre um aparelho auditivo e um implante coclear?",
+     "options": [
+      "O implante amplifica mais",
+      "O implante regenera as células do ouvido",
+      "O aparelho exige cirurgia",
+      "O implante estimula diretamente o nervo auditivo, sem passar pelas células danificadas"
+     ],
+     "answer": 3,
+     "explanation": "O aparelho torna o som mais forte para o que resta do ouvido. O implante contorna a parte avariada."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que a compreensão da fala melhora ao longo de meses, se os elétrodos são sempre os mesmos?",
+     "answer": "Porque o cérebro aprende a interpretar o novo padrão de estimulação. A melhoria vem sobretudo da plasticidade e do treino, com a ajuda de afinações no aparelho.",
+     "explanation": "Liga a tua resposta ao estudo dos taxistas."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O que faz um implante coclear?",
+     "back": "Transforma o som em impulsos elétricos que estimulam diretamente o nervo auditivo."
+    },
+    {
+     "id": "f2",
+     "front": "Porque bastam poucos elétrodos?",
+     "back": "Porque o sinal é consistente e o cérebro aprende o código."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-13",
+   "date": "2027-02-13",
+   "day": 44,
+   "title": "Um hábito não demora 21 dias",
+   "theme": "Cérebro e comportamento humano",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Descrever como se forma um hábito",
+    "Desenhar um hábito com uma pista concreta"
+   ],
+   "concept": "Um hábito forma-se quando repetes a mesma ação no mesmo contexto até deixares de precisar de decidir. O tempo varia muito.",
+   "explanation": "De onde vem a regra dos 21 dias? Provavelmente de um cirurgião plástico, Maxwell Maltz, que escreveu em 1960 que os doentes demoravam cerca de três semanas a habituar-se à nova cara. Habituar-se a uma cara não é criar um hábito, mas o número era redondo e espalhou-se.\n\nQuando investigadores de Londres foram medir, encontraram outra coisa. Pediram a voluntários que escolhessem um comportamento simples e o ligassem a uma situação diária, como beber água depois do pequeno-almoço. Todos os dias registavam se já o faziam sem pensar. Entre as pessoas em que foi possível fazer a estimativa, metade chegou lá em 66 dias ou menos. Mas esse número esconde o essencial: uma pessoa chegou lá em 18 dias, e para outra a estimativa apontava para 254.\n\nA curva também é instrutiva. As primeiras repetições rendem muito, e depois cada uma acrescenta menos. E falhar um dia não estragou o processo. Quem falhava com frequência é que não chegava lá.\n\nO que é, afinal, um **hábito**? É uma ligação entre uma pista e uma ação. Vês o cinto e puxa-lo. A decisão desaparece, e com ela o esforço. É por isso que a força de vontade é um mau alicerce: serve para começar, mas o hábito é precisamente aquilo que funciona nos dias em que ela falta.\n\nDaqui sai uma receita curta. Escolhe uma ação pequena. Prende-a a uma pista que já exista e que não dependa do relógio, como depois de lavar os dentes. Torna-a tão fácil que pareça ridícula. Só aumentas quando já for automática.\n\nA pista ligada a um acontecimento resiste melhor a horários irregulares do que uma hora marcada. O pequeno-almoço existe sempre, seja às seis da manhã ou às duas da tarde.",
+   "example": "Queres ler mais. \"Vou ler mais\" não tem pista. \"Às 22 horas leio meia hora\" falha em cada dia fora do normal. \"Quando pousar o telemóvel a carregar, leio uma página\" tem pista, é pequena e acontece todas as noites. Muitas vezes lerás dez páginas. O hábito, porém, é a primeira.",
+   "application": "Escreve uma frase com esta forma: depois de ___, vou ___. A primeira lacuna é algo que já fazes todos os dias, a segunda demora menos de dois minutos. Experimenta durante duas semanas. Se falhares um dia, retoma no seguinte sem compensar: compensar transforma um hábito pequeno numa dívida.",
+   "extra": "Para largar um hábito, a mesma lógica ajuda ao contrário: muda ou esconde a pista. Deixar o telemóvel noutra divisão costuma resultar melhor do que decidir não lhe tocar.",
+   "sources": [
+    {
+     "title": "How long does it take to form a habit?",
+     "author": "University College London",
+     "year": 2009,
+     "url": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit"
+    },
+    {
+     "title": "Busting the 21 days habit formation myth",
+     "author": "University College London, Health Behaviour Research Centre",
+     "year": 2012,
+     "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Falhaste um dia do hábito que estás a criar. Segundo o estudo, o que é mais razoável?",
+     "options": [
+      "Recomeçar a contagem do zero",
+      "Fazer o dobro no dia seguinte",
+      "Retomar no dia seguinte, porque uma falha isolada não compromete o processo",
+      "Escolher outro hábito, porque este não é natural"
+     ],
+     "answer": 2,
+     "explanation": "Falhar uma oportunidade não teve efeito significativo na formação do hábito. O que a impede é a irregularidade constante."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que \"depois do pequeno-almoço\" pode ser melhor pista do que \"às 8 da manhã\"?",
+     "answer": "Porque é um acontecimento que já existe e dá um sinal claro, mesmo quando os horários mudam. A hora marcada depende de estares atento ao relógio e falha em dias diferentes.",
+     "explanation": "A ideia central é ligar a ação a um contexto estável."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Quanto demora a formar um hábito?",
+     "back": "Varia muito. A mediana de um estudo foi de 66 dias, com estimativas de 18 a 254."
+    },
+    {
+     "id": "f2",
+     "front": "Fórmula para começar um hábito",
+     "back": "Depois de uma pista que já existe, uma ação muito pequena."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-14",
+   "date": "2027-02-14",
+   "day": 45,
+   "title": "As emoções leem-se na cara?",
+   "theme": "Cérebro e comportamento humano",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Comparar duas teorias da emoção",
+    "Avaliar uma tecnologia pela teoria em que assenta"
+   ],
+   "concept": "Uma cara diz-nos menos sobre a emoção do que julgamos. Sem contexto, um franzir de sobrolho não é prova de raiva.",
+   "explanation": "Vês alguém de sobrolho franzido. Está zangado? Talvez. Ou concentrado, com dores, com o sol nos olhos, a tentar lembrar-se de um nome.\n\nA ideia mais difundida diz que existem algumas emoções básicas, com as quais nascemos, e que cada uma tem a sua expressão universal: raiva, medo, alegria, tristeza, nojo, surpresa. É intuitiva, está em cartazes de escolas e serve de base a programas que prometem ler emoções em vídeo.\n\nEm 2019, um grupo de cinco cientistas com opiniões diferentes entre si reviu centenas de estudos sobre o assunto. A conclusão foi prudente e incómoda. As pessoas franzem o sobrolho quando estão zangadas mais vezes do que por acaso, mas muitas vezes não o fazem. E franzem-no em muitas outras situações. A ligação existe, e é demasiado fraca para se concluir uma emoção a partir de uma cara.\n\nPor trás está uma discussão antiga. Para uns, a emoção é um **programa** herdado, que dispara e se mostra. Para outros, é uma **construção**: o cérebro recebe sinais do corpo, como o coração acelerado, e interpreta-os com o que sabe e com a situação em que está. O mesmo aperto no peito pode ser medo antes de um exame e entusiasmo antes de um concerto. A segunda visão explica melhor a variação, a primeira explica melhor porque nos entendemos em parte entre culturas. Nenhuma ganhou ainda.\n\nA pergunta filosófica é o que é, então, sentir raiva. Está na cara, no corpo, no pensamento, ou na história que liga os três?\n\nE há uma consequência prática imediata. Um programa que classifica caras em entrevistas de emprego ou em aulas mede movimentos de músculos. Chamar-lhe emoção é um salto, e quem o paga é a pessoa avaliada. A União Europeia proibiu inferir emoções no trabalho e na escola, salvo por razões médicas ou de segurança.",
+   "example": "Uma câmara analisa um candidato durante a entrevista e atribui-lhe 70% de hostilidade. O candidato franze o sobrolho porque a ligação tem eco e ele se esforça por ouvir. O programa acertou no músculo e errou na pessoa. Um entrevistador humano, que também ouve o eco, tinha o contexto que faltava.",
+   "application": "Revisão da semana: durante um dia, sempre que decidires o que alguém sente, procura uma segunda explicação para a mesma cara. Se for importante, pergunta. Repara na ligação com o dia 11: também a tua memória da expressão de alguém é, em parte, uma reconstrução.",
+   "extra": "Dar nomes mais precisos ao que sentes pode ajudar a lidar com isso. Entre \"estou mal\" e \"estou desiludido porque esperava ser ouvido\", só a segunda frase sugere o que fazer a seguir.",
+   "sources": [
+    {
+     "title": "Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements",
+     "author": "Lisa Feldman Barrett, Ralph Adolphs, Stacy Marsella, Aleix M. Martinez e Seth D. Pollak",
+     "year": 2019,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856"
+    },
+    {
+     "title": "Regulamento da Inteligência Artificial, artigo 5.º",
+     "author": "União Europeia",
+     "year": 2024,
+     "url": "https://artificialintelligenceact.eu/article/5/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual destas frases resume melhor a revisão de 2019?",
+     "options": [
+      "Há alguma ligação entre expressões e emoções, mas fraca demais para deduzir uma da outra",
+      "As expressões faciais nada têm a ver com emoções",
+      "Cada emoção tem uma expressão universal e fiável",
+      "Só os especialistas conseguem ler emoções na cara"
+     ],
+     "answer": 0,
+     "explanation": "A associação está acima do acaso. O que falha é a fiabilidade e a especificidade: a mesma cara acontece noutras situações e a emoção acontece sem essa cara."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Como explicaria a teoria da construção que o mesmo coração acelerado seja medo numa situação e entusiasmo noutra?",
+     "answer": "O cérebro interpreta o sinal do corpo com base no contexto e na experiência passada. O sinal é parecido, mas a interpretação muda, e com ela a emoção.",
+     "explanation": "A resposta deve ter três peças: sinal do corpo, contexto e interpretação."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 10: que dois tipos de memória separou o caso H. M.?",
+     "answer": "A declarativa, de factos e episódios, que perdeu para acontecimentos novos, e a procedimental, de capacidades, que manteve.",
+     "explanation": "O desenho ao espelho é a prova a recordar."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 8: porque pode uma média de muitos estudos publicados exagerar um efeito?",
+     "answer": "Porque os estudos com resultado positivo são mais publicados. Os que não encontraram nada ficam de fora da conta.",
+     "explanation": "Chama-se enviesamento de publicação."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Emoção como programa ou como construção",
+     "back": "No primeiro caso, uma reação herdada com expressão própria. No segundo, uma interpretação do corpo e do contexto."
+    },
+    {
+     "id": "f2",
+     "front": "O que mede um programa que lê emoções em caras?",
+     "back": "Movimentos de músculos, e não o que a pessoa sente."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-15",
+   "date": "2027-02-15",
+   "day": 46,
+   "title": "O marshmallow e o preço de esperar",
+   "theme": "Cérebro e comportamento humano",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a preferência pelo presente",
+    "Interpretar o teste do marshmallow à luz da replicação"
+   ],
+   "concept": "Preferimos o que está perto no tempo, e por isso mudamos de ideias quando o momento chega. Prever isso é mais útil do que ter mais força de vontade.",
+   "explanation": "Preferes 100 euros hoje ou 110 amanhã? Muita gente escolhe os 100. E preferes 100 euros daqui a 30 dias ou 110 daqui a 31? Agora quase todos esperam o dia extra. A diferença é a mesma: um dia, dez euros. O que mudou foi a proximidade.\n\nChama-se **preferência pelo presente**. Não é apenas descontar o futuro, coisa que faz sentido, porque o futuro é incerto. É descontá-lo de forma desigual: o primeiro dia de espera pesa muito mais do que o trigésimo. O resultado é um conflito contigo próprio. A pessoa que faz o plano na segunda-feira não é a que o executa na sexta.\n\nO teste mais famoso sobre isto usa doces. Uma criança pode comer um marshmallow já ou esperar e receber dois. Os primeiros estudos, com poucas crianças de um meio privilegiado, sugeriram que quem esperava tinha melhores resultados anos depois. Nasceu a lenda: o autocontrolo aos quatro anos decide a vida.\n\nEm 2018, Tyler Watts e colegas repetiram a análise com 918 crianças de origens mais variadas. A ligação com o desempenho escolar aos 15 anos existia, mas tinha metade do tamanho. Quando compararam crianças com famílias, casas e capacidades iniciais parecidas, encolheu mais cerca de dois terços.\n\nFaz sentido económico. Esperar só é boa ideia se confiares que o segundo doce vem mesmo. Para quem cresceu com promessas falhadas ou com pouco, comer já pode ser a decisão inteligente.\n\nFica uma lição melhor do que a original. Se sabes que o teu eu de sexta-feira vai preferir o presente, não lhe peças heroísmo. Decide antes, quando a tentação está longe, e torna difícil voltar atrás. Os economistas chamam-lhe **compromisso prévio**. Ulisses fez o mesmo quando pediu que o amarrassem ao mastro.",
+   "example": "Alguém quer poupar 200 euros por mês. No plano A, transfere o que sobrar no fim do mês. No plano B, a transferência é automática no dia do salário. O valor é igual. No A, a decisão repete-se trinta vezes, sempre com algo apetecível à frente. No B, foi tomada uma vez, com a cabeça fria.",
+   "application": "Pensa num plano que falhas sempre no mesmo ponto. Que decisão poderias tomar com antecedência, de modo a que desistir desse trabalho? Pagar a inscrição, combinar com alguém, apagar a aplicação, preparar a roupa na véspera. Escolhe uma e fá-la agora, enquanto a tentação está longe.",
+   "extra": "A este tipo de desconto chama-se hiperbólico, por causa da curva: cai muito depressa no início e devagar depois. Se descontássemos sempre à mesma taxa, a curva seria exponencial e nunca mudaríamos de ideias só por o momento se aproximar.",
+   "sources": [
+    {
+     "title": "Revisiting the Marshmallow Test: A Conceptual Replication Investigating Links Between Early Delay of Gratification and Later Outcomes",
+     "author": "Tyler W. Watts, Greg J. Duncan e Haonan Quan",
+     "year": 2018,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6050075"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Alguém prefere 100 euros hoje a 110 amanhã, mas prefere 110 daqui a 31 dias a 100 daqui a 30. O que revela este padrão?",
+     "options": [
+      "Que não sabe fazer contas",
+      "Que desconta mais a espera imediata do que a espera distante",
+      "Que desconta o futuro sempre à mesma taxa",
+      "Que não liga ao dinheiro"
+     ],
+     "answer": 1,
+     "explanation": "Com uma taxa constante, a escolha seria igual nos dois casos. A inversão mostra que o presente tem um peso especial."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que mudou na interpretação do teste do marshmallow depois do estudo de 2018?",
+     "answer": "A ligação com o sucesso posterior é mais fraca do que se dizia e deve-se em boa parte ao contexto familiar e às capacidades iniciais. Uma interpretação razoável, que o estudo não prova, é que esperar também reflete a confiança em que a recompensa chega.",
+     "explanation": "Duas ideias chegam: efeito menor e papel do contexto."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Preferência pelo presente",
+     "back": "Dar um peso especial ao que é imediato, e por isso mudar de ideias quando o momento chega."
+    },
+    {
+     "id": "f2",
+     "front": "Compromisso prévio",
+     "back": "Decidir antes da tentação e tornar difícil voltar atrás."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-16",
+   "date": "2027-02-16",
+   "day": 47,
+   "title": "A dopamina não é a molécula do prazer",
+   "theme": "Cérebro e comportamento humano",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Definir erro de previsão de recompensa",
+    "Prever a resposta da dopamina em três situações"
+   ],
+   "concept": "Os neurónios de dopamina assinalam sobretudo a diferença entre o que esperavas e o que recebeste. É um sinal de aprendizagem.",
+   "explanation": "Lê-se por todo o lado que as redes sociais dão doses de dopamina e que a dopamina é prazer. A experiência que mudou esta ideia foi feita com macacos, sumo e uma luz.\n\nWolfram Schultz registou a atividade de neurónios que libertam dopamina. No início, uma gota de sumo inesperada fazia-os disparar. Até aqui, parece prazer. Depois, acendia-se uma luz antes de cada gota. Passado algum treino, os neurónios disparavam com a luz e já não com o sumo. O sumo continuava a ser bom. Só deixou de ser novidade.\n\nE se a luz se acendesse e o sumo não viesse? No instante em que devia chegar, a atividade descia abaixo do normal.\n\nAs três observações cabem numa conta: o que recebi menos o que esperava. Chama-se **erro de previsão de recompensa**. Melhor do que o esperado, o sinal sobe. Igual, nada muda. Pior, desce.\n\nPara que serve? Para aprender. Se correu melhor do que previas, vale a pena repetir e corrigir a previsão para cima. Se correu como previas, não há nada para corrigir. Curiosamente, os programadores que ensinam máquinas por tentativa e erro tinham chegado a uma equação muito parecida. Foi uma das raras vezes em que a informática e a neurociência se encontraram a meio caminho.\n\nIsto ajuda a entender porque é que a antecipação é tantas vezes mais intensa do que a coisa. E porque é que o segundo aumento sabe a menos do que o primeiro: a tua previsão já o incluiu.\n\nTambém aconselha prudência. A dopamina participa no movimento, na motivação e na atenção, e faz coisas diferentes em zonas diferentes. A falta dela na doença de Parkinson causa sobretudo dificuldade em mexer-se, e muitas vezes também apatia ou depressão, em que intervêm outros sistemas além da dopamina. Fazer um \"jejum de dopamina\" não a esvazia nem a repõe, embora afastares-te de distrações possa ser boa ideia por outras razões.",
+   "example": "Esperas um bónus de 500 euros. Recebes 500: ficas satisfeito, sem surpresa. Recebes 800: ficas eufórico. Recebes 300: ficas desiludido, embora tenhas mais 300 euros do que ontem. O dinheiro explica pouco. A diferença face à previsão, +300 e −200, explica quase tudo.",
+   "application": "Repara hoje em três momentos de desilusão ou de surpresa boa e escreve a previsão que tinhas. Muitas vezes nem sabias que a tinhas. Se quiseres aprender mais depressa, faz previsões explícitas antes de agir. Sem previsão não há erro, e sem erro há pouco para corrigir.",
+   "extra": "As recompensas imprevisíveis mantêm o erro de previsão vivo, porque nunca se aprende a esperá-las. É uma das razões para as máquinas de jogo prenderem tanto.",
+   "sources": [
+    {
+     "title": "Dopamine reward prediction error coding",
+     "author": "Wolfram Schultz",
+     "year": 2016,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4826767"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Um animal já aprendeu que uma luz anuncia sempre sumo. A luz acende e o sumo chega, como habitual. O que fazem os neurónios de dopamina quando o sumo chega?",
+     "options": [
+      "Disparam muito, porque o sumo é bom",
+      "Descem abaixo do normal",
+      "Quase não alteram a atividade",
+      "Deixam de funcionar para sempre"
+     ],
+     "answer": 2,
+     "explanation": "A recompensa estava prevista, por isso não há erro. A resposta passou para a luz, que é a parte ainda não prevista."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Usa o erro de previsão para explicar porque é que uma boa notícia já esperada nos entusiasma pouco.",
+     "answer": "Porque o sinal depende da diferença entre o recebido e o esperado. Se a notícia já estava prevista, a diferença é quase zero, mesmo que seja muito boa. O entusiasmo aconteceu quando a previsão se formou.",
+     "explanation": "A fórmula recebido menos esperado resolve a pergunta."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Erro de previsão de recompensa",
+     "back": "Recompensa recebida menos recompensa esperada."
+    },
+    {
+     "id": "f2",
+     "front": "Recompensa prevista que não chega",
+     "back": "A atividade da dopamina desce abaixo do normal."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-17",
+   "date": "2027-02-17",
+   "day": 48,
+   "title": "Milgram: obediência ou convicção?",
+   "theme": "Cérebro e comportamento humano",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever o resultado de Milgram e o que variou",
+    "Comparar duas explicações para o mesmo comportamento"
+   ],
+   "concept": "Pessoas comuns fizeram algo que condenavam porque a situação as levou até lá. A explicação não é tão simples como obediência cega.",
+   "explanation": "Em 1961, em Yale, Stanley Milgram anunciou um estudo sobre memória. Cada participante devia dar um choque a outra pessoa sempre que ela errasse, e subir a intensidade a cada erro. Os choques eram falsos, e a pessoa era um ator. O participante não sabia.\n\nAos 150 volts, o ator protestava e pedia para sair. Se o participante hesitava, um homem de bata insistia que a experiência tinha de continuar. Na versão mais conhecida, 65% foram até ao último botão, de 450 volts. Muitos suavam, tremiam e protestavam, mas continuavam.\n\nO julgamento de Adolf Eichmann decorria nesse mesmo ano, e a leitura impôs-se: qualquer pessoa, perante uma autoridade, obedece.\n\nOs pormenores complicam a história. Milgram fez muitas variantes, e o resultado mudava imenso com a proximidade da vítima, com a presença do homem de bata ou com outra pessoa a recusar-se. A obediência dependia muito da situação, e não só das pessoas.\n\nInvestigadores posteriores propuseram outra explicação. Os participantes não obedeciam às cegas: **identificavam-se** com o objetivo. Achavam que estavam a ajudar a ciência, numa universidade respeitada. Faziam mal convencidos de que serviam um bem maior. É uma versão mais inquietante, porque ninguém nela se vê como alguém que apenas cumpre ordens.\n\nEm 2006, Jerry Burger repetiu uma parte, com limites éticos e parando logo depois dos 150 volts. Cerca de 70% estavam dispostos a continuar, uma diferença para o original que não era estatisticamente significativa.\n\nA experiência completa não seria hoje permitida. Os participantes foram enganados e sujeitos a grande tensão. É outra das suas heranças: ajudou a criar as regras que protegem quem participa em estudos. Aprendemos muito com algo que não devíamos repetir.",
+   "example": "Um chefe pede que se envie um relatório com um número arredondado a favor da empresa. Depois, que se omita uma nota. Depois, que se altere um valor. Ninguém aceitaria o último pedido se fosse o primeiro. Nos choques de Milgram também se subia 15 volts de cada vez. Cada passo é pequeno quando comparado com o anterior.",
+   "application": "Escolhe uma linha que não queres passar no trabalho e escreve-a agora, antes de alguém ta pedir. Compara sempre com essa linha e não com o passo anterior. E se vires algo errado, diz em voz alta. Nas variantes de Milgram, ver outra pessoa recusar tornava muito mais fácil recusar também.",
+   "extra": "Os arquivos de Yale mostraram ainda que alguns participantes duvidavam que os choques fossem reais. Quanto isso altera os resultados continua em discussão.",
+   "sources": [
+    {
+     "title": "Replicating Milgram",
+     "author": "American Psychological Association",
+     "year": 2008,
+     "url": "https://www.apa.org/news/press/releases/2008/12/replicating-milgram"
+    },
+    {
+     "title": "Not Obedience But Followership",
+     "author": "Association for Psychological Science, sobre o trabalho de Stephen Reicher, Alexander Haslam e Joanne Smith",
+     "year": 2012,
+     "url": "https://www.psychologicalscience.org/publications/observer/obsonline/not-obedience-but-followership.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Segundo a explicação da identificação, porque continuavam os participantes?",
+     "options": [
+      "Porque tinham medo de ser castigados",
+      "Porque gostavam de magoar",
+      "Porque não percebiam que os choques doíam",
+      "Porque acreditavam estar a contribuir para um objetivo valioso"
+     ],
+     "answer": 3,
+     "explanation": "Não era obediência cega nem crueldade. Identificavam-se com o projeto científico e com quem o conduzia."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que diferença prática faz saber que o resultado dependia muito da situação e não só das pessoas?",
+     "answer": "Mostra que se pode prevenir mudando a situação: tornar as vítimas visíveis, permitir recusas, criar quem possa discordar, evitar escaladas graduais. Procurar apenas pessoas boas não chega.",
+     "explanation": "Uma boa resposta propõe uma mudança concreta no sistema."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O que mudava muito o resultado de Milgram?",
+     "back": "A situação: a distância da vítima, a presença da autoridade e ver outros recusar."
+    },
+    {
+     "id": "f2",
+     "front": "Obediência cega ou identificação?",
+     "back": "A segunda diz que as pessoas continuavam por acreditarem no objetivo."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-18",
+   "date": "2027-02-18",
+   "day": 49,
+   "title": "A regra que quase ninguém encontra",
+   "theme": "Cérebro e comportamento humano",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Reconhecer a estratégia de teste positivo",
+    "Formular um teste que possa provar que estás errado"
+   ],
+   "concept": "Tendemos a testar as nossas ideias com casos em que elas acertam. Quando a ideia é estreita demais, nunca descobrimos o erro.",
+   "explanation": "Vou pensar numa regra para grupos de três números. O grupo 2, 4, 6 obedece-lhe. Podes propor outros grupos, e eu digo-te se obedecem. Quando tiveres a certeza, diz-me a regra.\n\nAntes de leres mais, que grupo propunhas?\n\nEm 1960, Peter Wason fez isto com estudantes. A maioria propunha coisas como 8, 10, 12. Sim. 20, 22, 24. Sim. E anunciava com confiança: números pares seguidos. Errado. A regra era apenas três números por ordem crescente. 1, 2, 3 também servia. E 5, 17, 90.\n\nO que correu mal? Todos os testes eram casos em que a hipótese previa um sim. Recebiam sins e sentiam-se cada vez mais seguros. Mas cada sim era compatível com a regra deles e com a verdadeira. Só um grupo a que a hipótese dissesse não e a regra verdadeira dissesse sim, como 3, 5, 7, poderia mostrar a diferença.\n\nWason viu aqui um **viés de confirmação**. Mais tarde, Joshua Klayman e Young-Won Ha fizeram uma distinção importante. Testar casos em que esperamos um sim é, muitas vezes, uma boa estratégia. Se procuras o que causa uma avaria rara, faz sentido olhares para onde achas que ela está. O problema aparece quando a tua hipótese é mais estreita do que a verdade. Aí, os sins nunca te vão corrigir.\n\nComo não sabes de antemão em que situação estás, a solução é incluir sempre pelo menos um teste que possa falhar. Pergunta: se eu estivesse errado, o que veria? E vai ver.\n\nNa vida real, a experiência é mais difícil, porque não procuramos só provas favoráveis. Também lemos com mais exigência as contrárias, e recordamos melhor as que nos dão razão. Dois amigos com opiniões opostas podem ler o mesmo artigo e sair ambos mais convencidos.",
+   "example": "Um gestor acredita que as segundas-feiras são os piores dias de vendas. Vai ver três segundas-feiras fracas e confirma. Não olhou para as terças. Se tivesse visto que as terças eram iguais, perceberia que não era o dia: era o mês.",
+   "application": "Escolhe uma convicção sobre o teu trabalho ou os teus investimentos. Escreve que observação, concreta e possível, te faria mudar de ideias. Se não conseguires pensar em nenhuma, não tens uma hipótese, tens uma lealdade. Se conseguires, vai procurá-la esta semana.",
+   "extra": "Em programação, é a diferença entre testar que a função dá o resultado certo com dados normais e tentar parti-la com uma lista vazia, um número negativo ou texto onde se esperava um valor.",
+   "sources": [
+    {
+     "title": "Confirmation, Disconfirmation, and Information in Hypothesis Testing",
+     "author": "Joshua Klayman e Young-Won Ha",
+     "year": 1987,
+     "url": "https://pages.ucsd.edu/~mckenzie/KlaymanHaPsychReview1987.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "A tua hipótese é \"números pares seguidos\". Qual destes grupos é o teste mais útil?",
+     "options": [
+      "3, 5, 9",
+      "10, 12, 14",
+      "100, 102, 104",
+      "22, 24, 26"
+     ],
+     "answer": 0,
+     "explanation": "A tua hipótese prevê um não. Se a resposta for sim, sabes que está errada. Os outros três dão sim em ambas as regras e não distinguem nada."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que testar só casos em que esperas um sim não é sempre um erro?",
+     "answer": "Porque muitas vezes é eficiente, por exemplo quando se procura algo raro, e pode dar um não que corrige a hipótese. Só falha quando a hipótese é mais estreita do que a regra verdadeira, porque todos os testes dão sim.",
+     "explanation": "A distinção entre estratégia razoável e viés é o centro da resposta."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Pergunta contra o viés de confirmação",
+     "back": "Se eu estivesse errado, o que veria?"
+    },
+    {
+     "id": "f2",
+     "front": "Quando falham os testes positivos?",
+     "back": "Quando a hipótese é mais estreita do que a verdade."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-19",
+   "date": "2027-02-19",
+   "day": 50,
+   "title": "O imposto invisível de mudar de tarefa",
+   "theme": "Cérebro e comportamento humano",
+   "category": "tecnologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o custo de alternância",
+    "Organizar notificações para o reduzir"
+   ],
+   "concept": "Em tarefas que exigem pensar, não fazemos duas ao mesmo tempo. Alternamos, e cada troca tem um custo.",
+   "explanation": "Experimenta. Diz em voz alta os números de 1 a 10. Agora as letras de A a J. Fácil. Agora alterna: 1, A, 2, B, 3, C. São os mesmos vinte itens e demoras muito mais.\n\nA lentidão vem do **custo de alternância**. Segundo Joshua Rubinstein, David Meyer e Jeffrey Evans, mudar de tarefa obriga a duas operações. Primeiro, mudar de objetivo: agora vou fazer isto em vez daquilo. Depois, mudar de regras: desligar as da tarefa antiga e carregar as da nova. Cada troca custa apenas umas décimas de segundo, mais se as tarefas forem difíceis ou desconhecidas.\n\nDécimas de segundo parecem nada. Mas somam-se, e há outra perda: ao voltar, tens de reconstruir onde ias. Meyer chegou a estimar que os bloqueios podem custar até 40% do tempo produtivo de alguém. Trata o número como limite superior de um investigador, e não como uma medição do teu dia.\n\nÉ aqui que entra a tecnologia. O telemóvel é uma máquina de criar alternâncias. Cada notificação faz uma pergunta, queres mudar de tarefa?, e mesmo dizer que não obriga a parar para decidir.\n\nEntão porque nos sentimos tão produtivos a fazer várias coisas? Porque há muita atividade, e a atividade parece progresso. É uma métrica que engana, como as de Goodhart em janeiro.\n\nNem toda a combinação é má. Podes andar e conversar, ou ouvir música e arrumar, porque uma das tarefas é quase automática. O conflito aparece quando as duas precisam da mesma coisa: linguagem, decisão, atenção. Conduzir parece automático até ao momento em que deixa de ser, e nessa altura as décimas de segundo medem-se em metros. A 120 quilómetros por hora, um segundo são 33 metros.\n\nA solução não é concentração heroica. É ter menos portas abertas.",
+   "example": "Tens de responder a 12 mensagens e escrever um relatório. Se intercalares, fazes até 24 mudanças: sair do relatório e voltar, doze vezes. Se juntares as mensagens em dois blocos, fazes quatro. O trabalho é o mesmo. A diferença é quantas vezes tens de perguntar a ti próprio onde ias.",
+   "application": "Hoje, durante 25 minutos, faz uma só coisa com o telemóvel noutra divisão. Tem um papel ao lado: quando te lembrares de outro assunto, escreve-o e continua. Depois revê as notificações do telemóvel e deixa apenas as que vêm de pessoas ou que exigem ação no próprio dia.",
+   "extra": "Antes de uma interrupção inevitável, deixa uma nota com o próximo passo exato, por exemplo: falta confirmar a tabela 3. Ajuda-te a retomar sem reconstruir tudo de novo.",
+   "sources": [
+    {
+     "title": "Multitasking: Switching costs",
+     "author": "American Psychological Association",
+     "year": 2006,
+     "url": "https://www.apa.org/topics/research/multitasking"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual destas combinações tem maior probabilidade de criar um custo de alternância elevado?",
+     "options": [
+      "Ouvir música sem letra enquanto se arruma a cozinha",
+      "Escrever um email enquanto se participa numa reunião",
+      "Caminhar enquanto se conversa",
+      "Dobrar roupa enquanto se ouve rádio"
+     ],
+     "answer": 1,
+     "explanation": "As duas tarefas disputam a linguagem e a decisão. Nas outras, uma das tarefas é quase automática."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que recusar uma notificação também tem custo?",
+     "answer": "Porque chama a atenção e obriga a decidir se se muda de tarefa. Mesmo que a resposta seja não, houve interrupção e é preciso retomar.",
+     "explanation": "A ideia essencial é que a decisão, só por si, já é uma troca."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "As duas operações de mudar de tarefa",
+     "back": "Mudar de objetivo e mudar de regras."
+    },
+    {
+     "id": "f2",
+     "front": "Quando é possível fazer duas coisas ao mesmo tempo?",
+     "back": "Quando uma delas é quase automática e não disputam o mesmo recurso."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-20",
+   "date": "2027-02-20",
+   "day": 51,
+   "title": "Listas de verificação para pessoas competentes",
+   "theme": "Cérebro e comportamento humano",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Dizer porque especialistas também falham por omissão",
+    "Escrever uma lista de verificação curta e útil"
+   ],
+   "concept": "Uma boa lista não ensina o que fazer. Garante que o que toda a gente sabe não é esquecido no dia em que mais importa.",
+   "explanation": "Um cirurgião experiente não precisa de um papel que lhe diga como operar. Mas pode, num dia mau, esquecer-se de confirmar uma alergia. Não por ignorância. Porque a memória falha precisamente no que é rotineiro, quando há pressa ou uma interrupção.\n\nHá dois tipos de erro. Os de **conhecimento**: não sabíamos. E os de **execução**: sabíamos e não fizemos. Para os primeiros, estuda-se. Para os segundos, estudar mais não resolve nada. A aviação percebeu isto cedo, e por isso os pilotos leem listas em voz alta, tenham dez horas de voo ou dez mil.\n\nEm 2007 e 2008, a Organização Mundial da Saúde testou uma lista em oito hospitais de oito cidades, de Seattle a Ifakara, na Tanzânia. Tinha três momentos: antes da anestesia, antes do corte, antes de sair da sala. As complicações graves desceram de 11% para 7% e as mortes de 1,5% para 0,8%.\n\nParece mágico, e aqui convém o cuidado que tens treinado este mês. Era uma comparação de antes e depois. Quando a província canadiana do Ontário tornou a lista obrigatória, um estudo com 101 hospitais não encontrou melhoria significativa. Já tinham poucos problemas à partida? Assinavam o papel sem fazer a pausa? Provavelmente um pouco de ambos.\n\nA diferença ensina o essencial. A lista não é o papel. É a **pausa** em que uma equipa para, diz os nomes e confirma em voz alta. Se for preenchida no fim, para a auditoria, é burocracia com quadradinhos.\n\nUma lista útil é curta, com cinco a nove pontos. Só inclui passos que se esquecem e que magoam quando falham. Tem um momento certo para ser lida. E é escrita e corrigida por quem a usa.",
+   "example": "Uma lista para sair de um trabalho numa máquina: ferramentas contadas, proteções montadas, zona livre, energia reposta só depois de avisar toda a gente. São quatro pontos. Não explica como se faz a reparação. Protege contra o esquecimento das cinco da tarde.",
+   "application": "Pensa num erro que cometeste mais do que uma vez embora soubesses evitá-lo. Escreve uma lista de cinco linhas para o momento exato em que acontece. Usa-a três vezes, risca o que não serviu e acrescenta o que faltou. A segunda versão é que costuma ser boa.",
+   "extra": "Há dois formatos. Fazer e depois confirmar tudo de uma vez, bom para quem conhece bem a tarefa. Ou ler e fazer passo a passo, melhor para situações raras e de emergência, em que ninguém tem o procedimento fresco.",
+   "sources": [
+    {
+     "title": "Safe surgery saves lives: frequently asked questions",
+     "author": "Organização Mundial da Saúde",
+     "url": "https://www.who.int/news-room/questions-and-answers/item/safe-surgery-saves-lives-frequently-asked-questions"
+    },
+    {
+     "title": "Introduction of Surgical Safety Checklists in Ontario, Canada",
+     "author": "David R. Urbach e colegas",
+     "year": 2014,
+     "url": "https://core.ac.uk/download/357609565.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Para qual destes erros uma lista de verificação é a melhor resposta?",
+     "options": [
+      "Um técnico não sabe interpretar um esquema novo",
+      "Uma equipa discorda sobre a melhor solução",
+      "Um técnico experiente esqueceu-se de voltar a ligar um sensor antes de fechar a tampa",
+      "Uma peça foi mal projetada"
+     ],
+     "answer": 2,
+     "explanation": "É um erro de execução: sabia-se o que fazer e não se fez. Os outros pedem formação, decisão ou engenharia."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Uma lista resultou num hospital e não noutro. Dá duas explicações plausíveis.",
+     "answer": "O segundo podia já ter poucos erros evitáveis. Ou a lista foi preenchida como formalidade, sem pausa nem conversa. Também é possível que a melhoria no primeiro se devesse a outras mudanças na mesma altura.",
+     "explanation": "Repara que a terceira hipótese é o problema do antes e depois."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Erro de conhecimento ou de execução?",
+     "back": "No primeiro não sabíamos. No segundo sabíamos e não fizemos. As listas ajudam no segundo."
+    },
+    {
+     "id": "f2",
+     "front": "O que faz funcionar uma lista?",
+     "back": "A pausa em equipa no momento certo, e não o papel preenchido."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-21",
+   "date": "2027-02-21",
+   "day": 52,
+   "title": "O que falta a quem sabe tudo sobre a cor",
+   "theme": "Cérebro e comportamento humano",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o argumento de Mary",
+    "Distinguir explicar uma função de explicar uma experiência"
+   ],
+   "concept": "Podemos explicar o que o cérebro faz. Explicar porque se sente alguma coisa ao fazê-lo é outra pergunta, e ainda não sabemos se tem resposta.",
+   "explanation": "Mary é a maior especialista do mundo em visão das cores. Sabe tudo o que há para saber sobre luz, olhos e neurónios. Mas viveu sempre num quarto a preto e branco. Um dia, a porta abre-se e ela vê um tomate maduro. Aprende alguma coisa?\n\nO filósofo Frank Jackson criou esta história em 1982. Se achas que sim, segue-se um problema. Mary já conhecia todos os factos físicos. Se aprendeu algo de novo, então os factos físicos não são tudo. Falta-lhes o **como é** ver vermelho.\n\nAo que se sente por dentro, o vermelho do vermelho, a dor da dor, os filósofos chamam **qualia**. David Chalmers deu nome à dificuldade. Há problemas fáceis, ainda que levem um século: como o cérebro distingue cores, guarda memórias, controla a fala. E há o **problema difícil**: porque é que tudo isso não acontece às escuras, sem ninguém a sentir nada?\n\nNem todos aceitam o argumento. Uma resposta diz que Mary não ganha um facto, ganha uma capacidade: passa a conseguir imaginar e reconhecer o vermelho, como quem aprende a andar de bicicleta. Outra diz que ganha uma nova maneira de pensar num facto que já conhecia, tal como podes saber muito sobre a estrela da manhã sem saberes que é a estrela da tarde. O próprio Jackson acabou por abandonar a sua conclusão.\n\nPorque interessa isto fora das aulas de filosofia? Porque há decisões que dependem dela. Um peixe sente dor ou apenas reage? Um doente que não responde está lá? Uma máquina que diz estar triste sente alguma coisa? Em todos os casos, vemos o comportamento e temos de adivinhar o interior.\n\nRepara numa coisa estranha. A experiência consciente é o que conheces mais diretamente, e é o que menos sabemos encaixar no resto do que sabemos.",
+   "example": "Podes ler tudo sobre o café: a química, os recetores, a história do cultivo. Podes até prever que expressão fará quem o prova. Se nunca o provaste, falta-te alguma coisa? E essa coisa é um facto sobre o café, uma capacidade tua ou apenas uma forma nova de pensar no que já sabias?",
+   "application": "Revisão da semana: escolhe um animal, uma pessoa muito diferente de ti e um programa de conversação. Para cada um, escreve o que te leva a acreditar que sente ou não sente algo. Vais notar que usas critérios diferentes. Pergunta se consegues justificá-los.",
+   "extra": "Há quem defenda que o problema difícil é uma ilusão: o cérebro constrói uma descrição simplificada de si próprio, e é essa descrição que nos faz crer que há um mistério.",
+   "sources": [
+    {
+     "title": "Qualia: The Knowledge Argument",
+     "author": "Martine Nida-Rümelin, Stanford Encyclopedia of Philosophy",
+     "year": 2002,
+     "url": "https://plato.stanford.edu/archives/win2005/entries/qualia-knowledge/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual destas é uma formulação do problema difícil da consciência?",
+     "options": [
+      "Que neurónios respondem à cor vermelha?",
+      "Como guarda o cérebro a imagem de um tomate?",
+      "Porque é que o processamento da cor é acompanhado de uma experiência?",
+      "Que zona do cérebro permite nomear cores?"
+     ],
+     "answer": 2,
+     "explanation": "As outras pedem um mecanismo ou uma função. Esta pergunta porque existe alguém a sentir."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Como responde ao argumento de Mary quem diz que ela só ganha uma capacidade?",
+     "answer": "Diz que ela não aprende um facto novo. Passa a conseguir imaginar, recordar e reconhecer o vermelho. Se for assim, o argumento já não mostra que existam factos não físicos.",
+     "explanation": "A distinção entre saber que e saber como é a chave."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 16: o que assinalam sobretudo os neurónios de dopamina?",
+     "answer": "A diferença entre a recompensa recebida e a esperada, ou seja, o erro de previsão de recompensa.",
+     "explanation": "Se respondeste prazer, volta ao exemplo do bónus."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 18: que tipo de teste deves incluir sempre para uma hipótese tua?",
+     "answer": "Um que possa falhar: um caso em que a hipótese prevê um não, ou uma observação que verias se estivesses errado.",
+     "explanation": "O exemplo é 3, 5, 9 na regra dos números."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Qualia",
+     "back": "O modo como se sente uma experiência por dentro, como o vermelho ou a dor."
+    },
+    {
+     "id": "f2",
+     "front": "O problema difícil da consciência",
+     "back": "Porque é que o processamento do cérebro é acompanhado de experiência."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-22",
+   "date": "2027-02-22",
+   "day": 53,
+   "title": "Deitar dinheiro fora por uma questão de justiça",
+   "theme": "Cérebro e comportamento humano",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever o jogo do ultimato",
+    "Explicar o que varia e o que não varia entre culturas"
+   ],
+   "concept": "Muita gente prefere perder dinheiro a aceitar uma divisão que considera injusta. O que é injusto depende, em parte, de onde se cresceu.",
+   "explanation": "Dou-te 100 euros para dividires com um desconhecido. Fazes uma proposta. Se ele aceitar, cada um fica com a sua parte. Se recusar, ninguém recebe nada. Jogam uma única vez, sem se conhecerem. Quanto ofereces?\n\nUma teoria que suponha pessoas interessadas apenas no seu dinheiro faz uma previsão clara. O outro devia aceitar um euro, porque um é mais do que zero. Sabendo isso, devias oferecer um euro.\n\nQuase ninguém joga assim. Entre estudantes universitários, a oferta média fica entre 42 e 48%, e as ofertas baixas são muitas vezes recusadas. É o **jogo do ultimato**, e a recusa é a parte interessante: alguém paga do seu bolso para castigar uma injustiça.\n\nDurante anos, os estudantes eram quase os únicos participantes. Um grupo de antropólogos e economistas levou então o jogo a quinze pequenas sociedades, entre caçadores, pastores e agricultores. As médias foram de 25 a 57%. Entre os Machiguenga, da Amazónia peruana, as ofertas eram baixas e quase ninguém as recusava. Em dois grupos da Papua-Nova Guiné, recusavam-se também ofertas generosas, acima de metade. Lá, aceitar um grande presente cria uma dívida que ninguém quer ter.\n\nDois fatores ajudavam a explicar as diferenças. Onde as pessoas dependiam mais de cooperar para viver e onde havia mais trocas em mercados, as ofertas eram mais altas. É o contrário do que muitos esperavam: o mercado não tornava as pessoas mais egoístas nesta situação.\n\nO que não apareceu em lado nenhum foi a personagem dos manuais, a que aceita tudo e oferece o mínimo. Em nenhuma das quinze sociedades o comportamento encaixou no egoísmo puro.\n\nPara negociar, a lição é direta. Do outro lado não está uma calculadora. Uma proposta vantajosa pode ser recusada por ofender.",
+   "example": "Uma empresa vende por um milhão e oferece ao programador que fez o produto 2000 euros de prémio. São mais 2000 euros do que ontem. Ele demite-se. Não calculou mal. Comparou a oferta com o que achava justo, e o respeito tinha um preço mais alto do que o prémio.",
+   "application": "Na próxima negociação, prepara duas contas. O que ganha a outra pessoa se aceitar? E como lhe vai parecer a divisão? Se a segunda resposta for má, explica o critério antes do número: porque é esta a proposta e que alternativa tiveste em conta. Um critério visível torna uma oferta mais fácil de aceitar.",
+   "extra": "Muitas conclusões da psicologia vieram de estudantes de países ricos e ocidentais. Os investigadores chamam-lhes WEIRD, sigla que em inglês também quer dizer estranho, para lembrar que representam uma minoria da humanidade.",
+   "sources": [
+    {
+     "title": "Foundations of Human Sociality: Overview and Synthesis",
+     "author": "Joseph Henrich, Robert Boyd, Samuel Bowles, Colin Camerer, Ernst Fehr, Herbert Gintis e colegas",
+     "year": 2004,
+     "url": "https://henrich.fas.harvard.edu/sites/scholar.harvard.edu/files/henrich/files/henrich_et_al_2004.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é que a recusa de uma oferta baixa é difícil de explicar para quem supõe pessoas interessadas só em dinheiro?",
+     "options": [
+      "Porque a oferta era ilegal",
+      "Porque quem recusa não percebeu as regras",
+      "Porque quem recusa ganha mais na ronda seguinte",
+      "Porque quem recusa perde dinheiro e joga uma só vez"
+     ],
+     "answer": 3,
+     "explanation": "Sem rondas futuras, não há reputação a defender nem ganho posterior. A recusa só tem custo, e mesmo assim acontece."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que mostrou o estudo das quinze sociedades que não se podia ver com estudantes?",
+     "answer": "Que o sentido de justiça varia com a cultura e com a forma de vida, com ofertas mais altas onde há mais cooperação e mais mercado. E que o egoísmo puro não descreveu nenhuma sociedade.",
+     "explanation": "Uma resposta completa inclui o que variou e o que se manteve."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Jogo do ultimato",
+     "back": "Um propõe como dividir. Se o outro recusar, ninguém recebe nada."
+    },
+    {
+     "id": "f2",
+     "front": "Que lição tira um negociador deste jogo?",
+     "back": "Uma oferta vantajosa pode ser recusada se parecer injusta."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-23",
+   "date": "2027-02-23",
+   "day": 54,
+   "title": "Há um buraco na tua visão",
+   "theme": "Cérebro e comportamento humano",
+   "category": "ciencia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Encontrar o teu ponto cego",
+    "Explicar porque não o vês no dia a dia"
+   ],
+   "concept": "O cérebro não mostra a imagem dos olhos. Constrói uma cena provável e não avisa onde teve de a completar.",
+   "explanation": "Neste momento há duas zonas do mundo para as quais estás cego, uma em cada olho. Cada uma é maior do que nove luas cheias lado a lado no céu. E nunca reparaste.\n\nO motivo é uma questão de cablagem. A retina, no fundo do olho, transforma luz em sinais. Os cabos que levam esses sinais ao cérebro juntam-se num feixe, o nervo ótico, e têm de sair por algum lado. No sítio por onde saem não cabem recetores. É o **ponto cego**.\n\nPorque não vês um buraco? Em parte, porque um olho tapa a falha do outro. Mas fecha um olho e continuas sem o ver. O cérebro **preenche** a zona com o que está à volta. Se o fundo é branco, ficas com branco. Se uma linha entra por um lado e sai pelo outro, vês uma linha contínua.\n\nIsto não é um remendo raro. É a maneira normal de funcionar. Só a parte central da retina vê com muito pormenor, uma área do tamanho do teu polegar com o braço esticado. O resto é desfocado e com menos cor. Tens a sensação de uma cena nítida de ponta a ponta porque os olhos saltam várias vezes por segundo e porque o cérebro supõe que o que viu há pouco continua lá.\n\nUma forma de resumir é dizer que ver é, em parte, **prever**. O cérebro usa o que sabe para adivinhar a causa mais provável dos sinais que recebe, e corrige quando os sinais o contrariam. Quando o palpite é bom, não dás por ele. Quando falha, chamas-lhe ilusão de ótica.\n\nÉ a terceira vez este mês que encontras o mesmo padrão. A memória preenche falhas sem avisar. A atenção não mostra o que deixou de fora. A visão completa o que não vê. Em nenhum dos casos há um alarme.",
+   "example": "Desenha uma cruz e, 8 centímetros à direita, um ponto do tamanho de uma ervilha. Tapa o olho esquerdo e olha para a cruz com o direito. Começa a uns 40 centímetros e aproxima o papel devagar, sem tirar os olhos da cruz. Perto dos 30, o ponto desaparece e fica apenas papel.",
+   "application": "Faz a experiência agora, com papel e caneta. Depois passa uma linha horizontal por cima do ponto e repete: o ponto some-se e a linha parece inteira. Ao conduzir, lembra-te de que um olhar rápido pode falhar um motociclista. Move a cabeça e olha duas vezes.",
+   "extra": "Os polvos têm olhos parecidos com os nossos, mas com os cabos por trás dos recetores. Não têm ponto cego. A evolução chegou duas vezes a uma boa câmara, com ligações diferentes.",
+   "sources": [
+    {
+     "title": "Mind the Gap",
+     "author": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/mind-the-gap/"
+    },
+    {
+     "title": "Blind Spot",
+     "author": "Exploratorium",
+     "url": "https://annex.exploratorium.edu/xref/exhibits/blind_spot.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Fechas um olho e, mesmo assim, não vês nenhum buraco. Porquê?",
+     "options": [
+      "Porque o cérebro completa a zona com base no que está à volta",
+      "Porque o ponto cego só existe com os dois olhos abertos",
+      "Porque o outro olho continua a ver através da pálpebra",
+      "Porque o ponto cego é microscópico"
+     ],
+     "answer": 0,
+     "explanation": "Com um olho fechado, já não há o outro a compensar. O que resta é o preenchimento feito pelo cérebro."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que têm em comum o ponto cego, a memória reconstruída e a cegueira por desatenção?",
+     "answer": "Em todos falta informação e o cérebro não o assinala. Completa ou ignora, e ficamos com a sensação de que vimos ou recordámos tudo.",
+     "explanation": "A ideia comum é a ausência de alarme."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Porque existe o ponto cego?",
+     "back": "É por onde o nervo ótico sai do olho, e aí não há recetores."
+    },
+    {
+     "id": "f2",
+     "front": "Ver é prever",
+     "back": "O cérebro escolhe a causa mais provável dos sinais e completa o que falta."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-24",
+   "date": "2027-02-24",
+   "day": 55,
+   "title": "Egas Moniz e o Nobel mais discutido",
+   "theme": "Cérebro e comportamento humano",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Contar a ascensão e queda da lobotomia",
+    "Identificar as falhas de método que a permitiram"
+   ],
+   "concept": "Uma intervenção irreversível espalhou-se pelo mundo com provas fracas, porque o problema era grave e a solução parecia rápida.",
+   "explanation": "António Egas Moniz já era um homem ilustre quando fez a operação que o tornou célebre. Tinha sido deputado e ministro. E em 1927 inventara a angiografia cerebral: injetar um contraste nas artérias para ver, com raios X, os vasos do cérebro. Foi uma ideia brilhante, que a medicina ainda usa, muito melhorada.\n\nA 12 de novembro de 1935, em Lisboa, tentou outra coisa. Achava que certas doenças mentais resultavam de ligações fixas nos lobos frontais, e que cortá-las libertaria o doente. Com o neurocirurgião Almeida Lima, fez a primeira **leucotomia**. Pouco depois anunciava bons resultados.\n\nPara perceber o entusiasmo, é preciso ver o que havia. Os hospitais psiquiátricos estavam cheios, em condições terríveis, e quase não existiam tratamentos. Nos Estados Unidos, Walter Freeman adotou a técnica, chamou-lhe lobotomia e simplificou-a até a fazer em minutos. Em 1949, Moniz recebeu o Prémio Nobel. Nesse mesmo ano terão sido feitas cerca de cinco mil operações nos Estados Unidos. As estimativas do total americano variam muito e chegam a 40 mil.\n\nMuitos doentes ficaram mais calmos. Também ficaram apáticos, sem iniciativa, com danos permanentes. Alguns morreram. As mulheres foram operadas com mais frequência do que os homens.\n\nAs falhas estavam à vista desde o início. Os doentes foram acompanhados pouco tempo. Não havia grupo de comparação. Quem operava era quem avaliava. E o critério de sucesso era muitas vezes dar menos trabalho ao hospital, o que não é o mesmo que estar melhor.\n\nA partir dos anos 1950, os medicamentos antipsicóticos e as críticas fizeram-na desaparecer.\n\nÉ tentador ver aqui apenas vilões. Seria mais confortável do que a verdade: médicos respeitados, com vontade de ajudar, sem as regras que os obrigassem a descobrir que estavam enganados.",
+   "example": "Compara duas frases sobre o mesmo doente. \"Deixou de gritar e já não tenta fugir.\" \"Deixou de falar da filha e passa o dia sentado.\" As duas podem ser verdade. Quem escolhe qual delas entra na estatística decide se a operação foi um sucesso.",
+   "application": "Quando avaliares uma solução drástica, no trabalho ou na vida, faz quatro perguntas. É reversível? Quem mede o resultado, e ganha com isso? Comparado com quê? O que diria daqui a cinco anos a pessoa afetada? Uma mudança irreversível exige mais provas do que uma que se pode desfazer.",
+   "extra": "Moniz tinha sido proposto antes para o Nobel, pela angiografia. Se o tivesse recebido por ela, a história provavelmente recordá-lo-ia de outra maneira.",
+   "sources": [
+    {
+     "title": "António Egas Moniz (1874–1955): Lobotomy pioneer and Nobel laureate",
+     "author": "Siang Yong Tan e Angela Yip",
+     "year": 2014,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4291941"
+    },
+    {
+     "title": "Lobotomy",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lobotomy"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual destas falhas torna mais difícil saber se a operação ajudava os doentes?",
+     "options": [
+      "Ter sido feita em Lisboa",
+      "Não haver um grupo semelhante de doentes não operados",
+      "Usar um instrumento novo",
+      "Ter recebido um prémio internacional"
+     ],
+     "answer": 1,
+     "explanation": "Sem comparação, não se sabe quantos melhorariam sozinhos nem quantos piorariam. É o mesmo problema do contrafactual."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que explicar a lobotomia apenas com médicos mal-intencionados é uma má lição?",
+     "answer": "Porque muitos queriam ajudar. O que falhou foi o sistema: provas fracas, avaliação por quem operava, critérios errados e falta de regras. Se a culpa for só de pessoas más, não se corrige o que permitiria repeti-la.",
+     "explanation": "Compara com a lição de Milgram sobre pessoas e situações."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O que inventou Egas Moniz em 1927?",
+     "back": "A angiografia cerebral, que mostra os vasos do cérebro com raios X."
+    },
+    {
+     "id": "f2",
+     "front": "Porque se espalhou a lobotomia?",
+     "back": "Doença grave, poucas alternativas, resultados avaliados por quem operava e sem comparação."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-25",
+   "date": "2027-02-25",
+   "day": 56,
+   "title": "Quando a psicologia se pôs à prova",
+   "theme": "Cérebro e comportamento humano",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a crise de replicação",
+    "Usar sinais simples para avaliar um estudo"
+   ],
+   "concept": "Uma descoberta só vale depois de resistir a quem a repete. Uma área que se corrige em público merece mais confiança, e não menos.",
+   "explanation": "Em 2015, 270 investigadores publicaram o resultado de um esforço invulgar. Pegaram em 100 estudos de três revistas de psicologia e repetiram-nos. Nos originais, 97% tinham um resultado estatisticamente significativo. Nas repetições, 36%. E os efeitos tinham, em média, cerca de metade do tamanho.\n\nChamou-se **crise de replicação**. Isto não quer dizer que dois terços da psicologia sejam falsos. Uma repetição também pode falhar por azar, ou por diferenças de contexto. Mas é claro que muitas certezas eram menos sólidas do que pareciam.\n\nComo se chegou ali sem fraude? Já conheces os ingredientes. Amostras pequenas, em que o acaso faz grandes diferenças. Muitas análises até uma dar positivo, como no salmão. E revistas que preferem resultados surpreendentes, o enviesamento do dia 8. Junta-lhes carreiras que dependem de publicar, e o sistema produz descobertas frágeis com gente honesta.\n\nHá uma ilusão estatística que agrava tudo. Num estudo pequeno, só um efeito enorme consegue ser significativo. Por isso, os estudos pequenos que chegam a ser publicados tendem a exagerar.\n\nAs respostas foram práticas. **Pré-registo**: escrever a hipótese e a análise antes de ver os dados. Amostras maiores. Dados abertos. Repetições feitas por muitos laboratórios ao mesmo tempo. Outras áreas, como a biologia do cancro ou a economia, fizeram o mesmo exame e encontraram problemas parecidos.\n\nNestas aulas procuro dizer-te quando uma ideia vacilou, como o marshmallow ou os empurrões. O que não vacilou também conta: a cegueira por desatenção, por exemplo, tem sido encontrada vezes sem conta.\n\nUm estudo é uma notícia. Dez estudos independentes começam a ser conhecimento.",
+   "example": "Lanças uma moeda equilibrada 10 vezes e saem 8 caras. Acontece, com 8 ou mais, em cerca de 5% dos casos. Se 100 pessoas fizerem o mesmo, umas cinco terão uma descoberta para publicar. Agora lança 1000 vezes: 800 caras por acaso é praticamente impossível.",
+   "application": "Na próxima vez que leres que um estudo descobriu algo, procura quatro sinais: quantas pessoas participaram, se já foi repetido por outros, se a hipótese foi registada antes, e se o efeito é grande o suficiente para interessar. Dois sinais em falta não provam que é falso. Pedem que esperes antes de mudar a tua vida.",
+   "extra": "Só 39% das repetições foram consideradas, pelas próprias equipas, uma reprodução do resultado original. O número parecido com os 36% é coincidência: um mede significância estatística, o outro é um juízo.",
+   "sources": [
+    {
+     "title": "Estimating the reproducibility of psychological science",
+     "author": "Open Science Collaboration",
+     "year": 2015,
+     "url": "https://research-portal.uu.nl/en/publications/estimating-the-reproducibility-of-psychological-science/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é que os estudos pequenos publicados tendem a exagerar os efeitos?",
+     "options": [
+      "Porque os investigadores mentem mais",
+      "Porque as amostras pequenas são sempre mal escolhidas",
+      "Porque só um efeito observado muito grande chega a ser significativo e a ser publicado",
+      "Porque os efeitos pequenos não existem"
+     ],
+     "answer": 2,
+     "explanation": "O filtro da significância deixa passar, nos estudos pequenos, sobretudo os casos em que o acaso empurrou o efeito para cima."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que é o pré-registo e que problema ajuda a evitar?",
+     "answer": "É registar a hipótese e a análise antes de ver os dados. Evita que se experimentem muitas análises e se apresente como previsão a que calhou dar positivo.",
+     "explanation": "Liga-o às comparações múltiplas do dia 5."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Projeto de 2015: 97% e 36%",
+     "back": "Percentagem de resultados significativos nos estudos originais e nas repetições."
+    },
+    {
+     "id": "f2",
+     "front": "Pré-registo",
+     "back": "Registar a hipótese e a análise antes de ver os dados."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-26",
+   "date": "2027-02-26",
+   "day": 57,
+   "title": "Neurónios de silício: o que copiaram do cérebro",
+   "theme": "Cérebro e comportamento humano",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Calcular a saída de um neurónio artificial",
+    "Comparar como aprendem uma rede e uma criança"
+   ],
+   "concept": "As redes neuronais artificiais inspiraram-se no cérebro numa ideia simples: ajustar a força das ligações. Quase tudo o resto é diferente.",
+   "explanation": "Um neurónio artificial é uma conta curta. Recebe números, multiplica cada um por um **peso**, soma tudo e aplica uma regra para decidir o que passa adiante. Os pesos fazem o papel da força das sinapses que viste no dia 2. Uma rede é uma enorme quantidade destas contas ligadas em camadas.\n\nAprender é ajustar os pesos. Mostras uma imagem, a rede responde, medes o erro, e cada peso é corrigido um pouco no sentido que o reduz. Repete muitos milhões de vezes. Ninguém escreve a regra para reconhecer um gato. Ela fica espalhada pelos pesos, e é por isso que é tão difícil de explicar.\n\nAs semelhanças acabam depressa. Um neurónio real é uma célula viva, com química, ritmo e milhares de ligações, e uma só destas células faz contas muito mais complicadas. O cérebro funciona com cerca de 20 watts. E a correção do erro, tal como é feita nas máquinas, não tem um equivalente claro no cérebro.\n\nA diferença mais instrutiva é a quantidade de exemplos. O neurocientista Anthony Zador fez uma conta: para receber tantas respostas certas como certos sistemas treinados com dez milhões de exemplos, uma criança teria de fazer uma pergunta por segundo, sempre que estivesse acordada, durante mais de meio ano. Não o faz, e aprende na mesma.\n\nComo? Zador defende que chegamos ao mundo com muito trabalho feito. Um potro anda poucas horas depois de nascer. O genoma não consegue descrever cada ligação, é pequeno demais, mas descreve **regras para ligar**, afinadas por centenas de milhões de anos. A evolução fez o treino longo, e a vida faz o ajuste final.\n\nPor isso, o cérebro é uma fraca prova do que as máquinas farão, para um lado e para outro. Um avião não bate as asas. Voa à mesma, e por razões que vale a pena perceber em si mesmas.",
+   "example": "Um neurónio artificial decide se levas guarda-chuva. Entradas: céu escuro (1), previsão de chuva (1), vais de carro (1). Pesos: 0,4, 0,7 e −0,5. A soma é 0,6. Se a regra for \"leva quando passar de 0,5\", leva. Sem previsão de chuva, a soma desce para −0,1, e fica em casa. Aprender seria afinar os pesos de cada vez que te molhas.",
+   "application": "Se sabes Python, escreve este neurónio em cinco linhas e muda os pesos à mão. Depois pergunta: que situações nunca conseguirá distinguir com uma só soma? Um exemplo clássico é \"um ou outro, mas não ambos\". É por isso que as redes precisam de várias camadas.",
+   "extra": "As redes convolucionais, muito usadas em imagens, têm uma estrutura inspirada em estudos da visão de gatos: olham para pequenas zonas e repetem o mesmo detetor em toda a imagem. A inspiração esteve na arquitetura, mais do que na aprendizagem.",
+   "sources": [
+    {
+     "title": "A critique of pure learning and what artificial neural networks can learn from animal brains",
+     "author": "Anthony M. Zador",
+     "year": 2019,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6704116"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Segundo Zador, porque aprende um animal com tão poucos exemplos?",
+     "options": [
+      "Porque nasce com uma estrutura de ligações moldada pela evolução",
+      "Porque tem mais memória do que um computador",
+      "Porque o genoma descreve cada ligação do cérebro",
+      "Porque só aprende tarefas fáceis"
+     ],
+     "answer": 0,
+     "explanation": "O genoma não tem espaço para descrever cada ligação. Transmite regras de construção que deixam o cérebro preparado para aprender depressa."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Explica a alguém sem formação técnica o que significa dizer que uma rede neuronal aprendeu.",
+     "answer": "Que os pesos das ligações foram ajustados, exemplo a exemplo, para reduzir o erro. Não há uma regra escrita: o que a rede sabe está espalhado por esses números.",
+     "explanation": "Evita a palavra compreendeu e vê se a explicação aguenta."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Neurónio artificial",
+     "back": "Soma de entradas multiplicadas por pesos, seguida de uma regra de saída."
+    },
+    {
+     "id": "f2",
+     "front": "O que muda quando uma rede aprende?",
+     "back": "Os pesos das ligações, ajustados para reduzir o erro."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-27",
+   "date": "2027-02-27",
+   "day": 58,
+   "title": "Tens a certeza? De quanto?",
+   "theme": "Cérebro e comportamento humano",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Avaliar a tua calibração",
+    "Usar probabilidades para aprender com as previsões"
+   ],
+   "concept": "Estar bem calibrado é acertar 80% das vezes em que dizes 80%. É uma competência que se mede e se treina.",
+   "explanation": "De zero a cem, que certeza tens de que Sydney é a capital da Austrália? Não é. É Camberra. Se disseste 95, não há problema em errar uma vez. O problema é se erras assim muitas vezes.\n\nDuas qualidades confundem-se com facilidade. **Acertar** é ter razão. Estar **calibrado** é saber quando é provável que tenhas razão. De todas as vezes em que dizes 70%, devias acertar em cerca de 70%. Quem acerta mais do que diz é tímido. Quem acerta menos é excessivamente confiante, e é o caso mais comum.\n\nUm grande torneio de previsões geopolíticas permitiu medi-lo durante anos, com milhares de pessoas. No conjunto, estavam razoavelmente calibradas: 65% de confiança média, 63% de acertos. A falha estava nas pontas. Quando diziam ter certeza absoluta, acertavam 84% das vezes. Parece bom, mas quer dizer que o \"impossível\" acontecia cerca de uma vez em cada seis.\n\nA boa notícia é que melhora. Uma hora de formação sobre probabilidades reduziu o excesso de confiança durante o ano seguinte, e trabalhar em equipa também ajudou. O ingrediente comum é o **retorno**: previsões claras, resultado conhecido, contas feitas.\n\nÉ isso que falta no dia a dia. Dizemos \"acho que sim\" e \"provavelmente\", palavras que nunca podem estar erradas. Quando o resultado chega, a memória, que reconstrói, garante-nos que já sabíamos.\n\nUsar números tem uma vantagem que não é matemática. Se eu digo 60 e tu dizes 90, temos uma conversa: o que sabes tu que eu não sei? Se ambos dissermos que é provável, pensamos que concordamos.\n\nUm cuidado final. Uma previsão de 70% que falha não era necessariamente má. Avalia-se o conjunto, nunca um lançamento.",
+   "example": "O Bruno escreveu dez previsões com 80% de certeza e acertou em seis. Uma só não provaria nada, mas o padrão sugere que os 80% dele valem uns 60. Na próxima vez que sentir a mesma segurança, já sabe o desconto a aplicar. É mais útil do que saber que falhou quatro.",
+   "application": "Escreve hoje dez previsões verificáveis para o próximo mês, cada uma com uma percentagem entre 50 e 100. Por exemplo: acabo este curso até dia 20, 70%. Marca a data para as conferires. Guarda-as no diário da app e agrupa-as: das que tinham 80%, quantas aconteceram?",
+   "extra": "Para pontuar previsões usa-se muitas vezes a nota de Brier: o quadrado da diferença entre a probabilidade e o resultado, 1 ou 0. Dizer 0,9 e acertar custa 0,01. Dizer 0,9 e falhar custa 0,81. Quanto mais baixa a nota, melhor.",
+   "sources": [
+    {
+     "title": "Confidence Calibration in a Multiyear Geopolitical Forecasting Competition",
+     "author": "Don A. Moore, Samuel A. Swift, Angela Minster, Barbara Mellers, Lyle Ungar, Philip Tetlock e colegas",
+     "year": 2016,
+     "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/moore_swift.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Uma meteorologista diz \"70% de probabilidade de chuva\" em cem dias diferentes. Chove em 71 deles. O que concluis?",
+     "options": [
+      "Errou em 29 dias",
+      "Está bem calibrada",
+      "Teve sorte",
+      "Devia ter dito 100% nos dias em que choveu"
+     ],
+     "answer": 1,
+     "explanation": "Setenta por cento significa que não deve chover em cerca de 30 desses dias. A previsão cumpriu exatamente o que prometia."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que frases como \"é provável\" dificultam aprender com os erros?",
+     "answer": "Porque nunca se sabe se falharam: não há número a comparar com o resultado. Além disso, cada pessoa entende um grau diferente, e depois a memória ajusta o que quisemos dizer.",
+     "explanation": "Um número e uma data tornam a previsão verificável."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Estar bem calibrado",
+     "back": "Acertar cerca de X% das vezes em que se diz X%."
+    },
+    {
+     "id": "f2",
+     "front": "Nota de Brier",
+     "back": "Quadrado da diferença entre a probabilidade dada e o resultado. Quanto menor, melhor."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-02-28",
+   "date": "2027-02-28",
+   "day": 59,
+   "title": "Quem és tu, afinal?",
+   "theme": "Cérebro e comportamento humano",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Comparar respostas ao problema da identidade pessoal",
+    "Ligar as principais ideias do mês"
+   ],
+   "concept": "O teu corpo muda, a tua memória reescreve-se e as tuas razões são em parte construídas. Dizer o que faz de ti a mesma pessoa é mais difícil do que parece.",
+   "explanation": "Olha para uma fotografia tua aos cinco anos. És a mesma pessoa? O corpo é outro, as ideias também, e quase não te lembras de nada desse dia.\n\nJohn Locke, no século XVII, propôs a **memória**: és a mesma pessoa que aquela de que te lembras ser. Este mês dá-te razões para hesitares. H. M. deixou de formar memórias e ninguém diria que passou a ser outra pessoa a cada minuto. E as memórias que temos são reconstruções.\n\nTalvez seja o **cérebro**. Mas o cérebro traz os seus próprios enigmas. Para tratar epilepsias graves, cortou-se a alguns doentes o feixe de fibras que liga os dois hemisférios. No dia a dia pareciam iguais. Em testes cuidadosos, acontecia algo estranho: mostrava-se uma palavra só ao hemisfério direito, a mão esquerda desenhava a resposta certa, e a pessoa, que fala com o esquerdo, não sabia explicar o desenho. Alguns inventavam um motivo, com toda a naturalidade. Haveria ali duas mentes? Os especialistas ainda discordam.\n\nDerek Parfit tirou uma conclusão radical. Talvez a identidade não seja tudo ou nada. O que existe é uma **continuidade**, mais forte ou mais fraca, de memórias, intenções e carácter. Entre ti e a criança da fotografia há uma corrente comprida de elos. Perguntar se são exatamente a mesma pessoa pode ser como perguntar em que momento um monte de areia deixa de ser um monte. Parfit achava a ideia libertadora: a parede entre ele e os outros parecia-lhe menos espessa.\n\nOutros respondem que somos a **história** que contamos sobre nós, e que essa história nos compromete com o que prometemos.\n\nO mês mostrou um cérebro que poupa, preenche, prevê e justifica. Nada disto te diminui. Mas aconselha alguma modéstia sobre o que julgas saber, incluindo sobre ti.",
+   "example": "Mostram a palavra Texas apenas ao hemisfério direito de um doente. A mão esquerda desenha um chapéu de cowboy. Perguntam-lhe porquê, e ele não sabe dizer. Agora pensa na última compra que fizeste por impulso e na razão que deste a seguir. Tens a certeza de que a razão veio primeiro?",
+   "application": "Revisão do mês: sem consultar nada, escreve uma frase sobre cada uma destas palavras: atenção, memória, hábito, previsão, replicação. Depois escolhe uma decisão recente e identifica qual delas mais a influenciou. As palavras em que hesitaste são as que deves rever primeiro.",
+   "extra": "O enigma é antigo. O navio de Teseu foi tendo todas as tábuas substituídas, uma a uma. É o mesmo navio? E se alguém guardasse as tábuas velhas e com elas construísse outro?",
+   "sources": [
+    {
+     "title": "Split-Brain: What We Know Now and Why This is Important for Understanding Consciousness",
+     "author": "Edward H. F. de Haan e colegas",
+     "year": 2020,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7305066"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que facto deste mês mais dificulta a proposta de Locke, segundo a qual a identidade depende da memória?",
+     "options": [
+      "O cérebro gasta 20% da energia do corpo",
+      "A dopamina assinala erros de previsão",
+      "Os hábitos demoram muitas vezes cerca de dois meses a formar-se",
+      "H. M. perdeu a capacidade de formar recordações e continuou a ser reconhecido como a mesma pessoa"
+     ],
+     "answer": 3,
+     "explanation": "Se a memória fosse a condição, a perda de H. M. poria em causa a sua identidade, o que parece errado a quase toda a gente."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que quer dizer Parfit quando afirma que a identidade não é tudo ou nada?",
+     "answer": "Que o que existe são graus de continuidade entre memórias, intenções e carácter ao longo do tempo. Pode não haver uma resposta exata sobre se duas fases são a mesma pessoa, tal como não há um grão que faça o monte.",
+     "explanation": "A comparação com o monte de areia mostra que percebeste."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 25: o que mostrou a repetição de 100 estudos de psicologia?",
+     "answer": "Que apenas 36% das repetições deram resultados significativos, contra 97% dos originais, e que os efeitos eram em média cerca de metade.",
+     "explanation": "Os números interessam menos do que a ideia: muitos resultados eram mais frágeis do que pareciam."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 27: o que é estar bem calibrado?",
+     "answer": "É a confiança corresponder aos resultados: acertar cerca de 80% das vezes em que se diz 80%.",
+     "explanation": "Não é o mesmo que acertar sempre."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Identidade segundo Locke e segundo Parfit",
+     "back": "Para Locke, depende da memória. Para Parfit, é uma continuidade com graus."
+    },
+    {
+     "id": "f2",
+     "front": "Que quatro coisas faz o cérebro sem avisar?",
+     "back": "Poupa, preenche, prevê e justifica."
+    }
+   ]
+  }
+ ]
+}

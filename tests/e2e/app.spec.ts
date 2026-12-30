@@ -54,11 +54,12 @@ test('regresso após ausência: uma sugestão, sem pilha de tarefas', async ({ p
   await page.getByText(/Recuperar:/).click(); await page.getByRole('button', { name: /Responder a/ }).click(); await answer(page)
   await expect(page.locator('.celebrate')).toContainText('The Comeback')
 })
+// Dezembro é o último mês a receber aulas: o dia tem de estar vazio para se poder colar uma.
 test('importa uma aula do ChatGPT, recusa erros e não duplica', async ({ page }) => {
-  await open(page, '2027-02-10T12:00:00Z'); await page.getByRole('button', { name: 'Colar aula de hoje' }).click()
+  await open(page, '2027-12-10T12:00:00Z'); await page.getByRole('button', { name: 'Colar aula de hoje' }).click()
   const paste = async (t: string) => { await page.getByLabel('Texto da aula').fill(t); await page.getByRole('button', { name: 'Verificar' }).click() }
   await paste('{"format":"level31-content","version":1,"lessons":[{"title":"Sem data"}]}'); await expect(page.getByRole('alert')).toContainText('data válida'); await page.getByRole('button', { name: 'Voltar ao texto' }).click()
-  const json = '```json\n' + JSON.stringify({ format: 'level31-content', version: 1, lessons: [{ id: 'l31-2027-02-10', date: '2027-02-10', title: 'Aula importada <b>x</b>', category: 'historia', concept: 'C', explanation: 'Texto', questions: [{ type: 'choice', prompt: 'P?', options: ['a', 'b'], answer: 0 }] }] }) + '\n```'
+  const json = '```json\n' + JSON.stringify({ format: 'level31-content', version: 1, lessons: [{ id: 'l31-2027-12-10', date: '2027-12-10', title: 'Aula importada <b>x</b>', category: 'historia', concept: 'C', explanation: 'Texto', questions: [{ type: 'choice', prompt: 'P?', options: ['a', 'b'], answer: 0 }] }] }) + '\n```'
   await paste(json); await page.getByRole('button', { name: 'Importar', exact: true }).last().click()
   await expect(page.getByRole('heading', { name: 'Aula importada <b>x</b>' })).toBeVisible()
   await page.getByRole('button', { name: /Responder a/ }).click(); await answer(page); await expect(page.getByRole('heading', { name: '+10 XP' })).toBeVisible()
@@ -69,7 +70,7 @@ test('funciona sem rede: abre, estuda e grava', async ({ page, context }) => {
   await page.evaluate(() => navigator.serviceWorker.ready); await expect.poll(() => page.evaluate(async () => (await (await caches.open((await caches.keys())[0])).keys()).length)).toBeGreaterThan(10)
   await context.setOffline(true); await page.reload(); await doLesson(page); await expect(page.getByRole('heading', { name: '+10 XP' })).toBeVisible()
   await page.reload(); await page.goto('./#/today'); await expect(page.locator('.hero-xp')).toHaveText('10 de 250 XP')
-  expect(await page.evaluate(() => document.fonts.check('700 20px Alegreya'))).toBe(true)
+  await expect.poll(() => page.evaluate(() => document.fonts.check('700 20px Alegreya'))).toBe(true)
 })
 test('recebe texto partilhado por outra app', async ({ page }) => {
   await open(page, '2027-02-10T12:00:00Z'); await page.evaluate(() => navigator.serviceWorker.ready); await page.reload()
