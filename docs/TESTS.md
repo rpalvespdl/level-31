@@ -29,8 +29,10 @@
 
 Verificado à parte, com scripts e não na suite: atualização da 1.0.0 com a página antiga ainda no servidor, e recuperação depois de uma versão partida.
 
+Confirmado num telemóvel Android real, a 2026-12-30: prólogo feito, app fechada e reaberta, progresso mantido.
+
 ## Por testar
 
-- Instalação e partilha a partir do ChatGPT num telemóvel Android real.
+- Partilha a partir do ChatGPT num telemóvel Android real.
 - iPhone.
 - Leitor de ecrã real. Há nomes, estados e foco visível, mas não houve teste com TalkBack.
