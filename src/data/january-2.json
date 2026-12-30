@@ -1,0 +1,1149 @@
+{
+ "format": "level31-content",
+ "version": 1,
+ "lessons": [
+  {
+   "id": "l31-2027-01-15",
+   "date": "2027-01-15",
+   "day": 15,
+   "title": "Porque é que o software engole mercados",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir custo fixo de custo marginal",
+    "Separar economias de escala de efeitos de rede"
+   ],
+   "concept": "Quando servir mais um cliente custa quase nada, ganha quem distribui o custo inicial por mais gente. Se cada utilizador ainda tornar o produto melhor para os outros, a vantagem cresce sozinha.",
+   "explanation": "Fabricar uma cadeira tem dois tipos de custo. O **custo fixo** paga-se uma vez, faças uma cadeira ou mil: o projeto, as máquinas, o espaço. O **custo marginal** é o de fazer mais uma: madeira, parafusos, trabalho. Por mais cadeiras que vendas, cada uma continua a precisar de madeira. O custo médio desce, mas há um chão que não atravessa.\n\nNo software, o chão quase desaparece. Escrever a primeira versão pode custar uma fortuna. Entregar a cópia seguinte custa frações de cêntimo. Por isso o custo por utilizador desce quase até zero, e quem tem dez vezes mais clientes consegue cobrar menos ou investir mais. É uma economia de escala levada ao extremo.\n\nHá um segundo mecanismo, muitas vezes confundido com o primeiro. Um telefone sozinho não serve para nada. Com dois, há uma ligação possível. Com dez, há 45. Com cem, 4950. O produto ficou melhor sem ninguém lhe mexer, só porque chegaram mais pessoas. É um **efeito de rede**.\n\nA diferença é importante. As economias de escala baixam o custo de quem vende. Os efeitos de rede aumentam o valor para quem usa. Uma fábrica de cimento tem as primeiras e não tem os segundos. Uma aplicação de mensagens tem ambos, e por isso é tão difícil sair dela: o que te prende são os teus contactos, e não o programa.\n\nO outro lado da moeda é o arranque. Uma rede vazia não vale nada, e ninguém quer ser o primeiro. Muitos produtos morrem antes de chegar à **massa crítica**, o ponto em que já há gente suficiente para atrair a seguinte.\n\nE a rede não cresce em valor para sempre. Contar ligações possíveis exagera, porque a maioria nunca será usada. A partir de certo tamanho, mais pessoas podem trazer ruído em vez de utilidade.",
+   "example": "Uma aplicação custa 100 000 euros a desenvolver e 10 cêntimos por cliente a manter. Com 1000 clientes, cada um custa 100,10 euros. Com um milhão, custa 20 cêntimos. Um objeto físico com o mesmo custo inicial e 20 euros de material nunca desce abaixo dos 20 euros, venda-se quanto se vender.",
+   "application": "Escolhe um serviço digital que pagas ou que gostavas de criar e responde a duas perguntas. Quanto custa servir mais um cliente? O cliente número mil fica mais bem servido por existirem os outros 999? Se a segunda resposta for não, não há efeito de rede, por mais que a apresentação o prometa.",
+   "extra": "O engenheiro Robert Metcalfe popularizou a ideia de que o valor de uma rede cresce com o quadrado do número de utilizadores. É uma boa intuição, mas os números por trás dela nunca foram sólidos.",
+   "sources": [
+    {
+     "title": "Network effect",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Network_effect"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual destes casos é um efeito de rede, e não uma economia de escala?",
+     "options": [
+      "Uma padaria compra farinha mais barata porque compra mais",
+      "Uma editora reparte o custo de um livro por mais exemplares",
+      "Uma plataforma de jogos online tem partidas mais depressa porque há mais jogadores",
+      "Uma fábrica paga a mesma renda e produz o dobro"
+     ],
+     "answer": 2,
+     "explanation": "Só na plataforma o produto fica melhor para cada utilizador por haver mais utilizadores. Nos outros casos, o que muda é o custo de quem produz."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que um concorrente tecnicamente melhor pode não conseguir tirar utilizadores a uma aplicação de mensagens?",
+     "answer": "Porque o valor da aplicação vem das pessoas que já lá estão. Quem muda sozinho perde os contactos, e o concorrente vazio vale pouco mesmo sendo melhor. Só compensa mudar se muita gente mudar ao mesmo tempo.",
+     "explanation": "Procura na tua resposta a ideia de que o valor está nos outros utilizadores e a dificuldade de atingir massa crítica."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Custo marginal",
+     "back": "O custo de produzir mais uma unidade."
+    },
+    {
+     "id": "f2",
+     "front": "Economia de escala ou efeito de rede?",
+     "back": "A primeira baixa o custo de quem vende. O segundo aumenta o valor para quem usa."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-16",
+   "date": "2027-01-16",
+   "day": 16,
+   "title": "Como ler uma notícia económica sem ser enganado",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir percentagem de ponto percentual",
+    "Identificar com que período se está a comparar"
+   ],
+   "concept": "Uma percentagem só tem significado quando sabes de quê, em relação a quando e a partir de que base.",
+   "explanation": "Três jornais publicam no mesmo dia: os preços subiram 3,4%, os preços desceram 0,7%, a inflação está em 3,0%. Parecem contradizer-se. Podem estar todos certos, porque respondem a perguntas diferentes.\n\nA **variação homóloga** compara um mês com o mesmo mês do ano anterior. É a que aparece mais nos títulos. A **variação mensal** compara com o mês anterior. Apanha mudanças recentes, mas mexe com os saldos, as férias e as colheitas. A **variação média dos últimos 12 meses** compara um ano inteiro com o ano inteiro anterior. É mais lenta e mais estável, e em dezembro coincide com a inflação anual.\n\nA segunda armadilha são as unidades. Se uma taxa passa de 2% para 3%, subiu um **ponto percentual** e subiu 50%. As duas frases são verdadeiras e causam impressões muito diferentes. Quem quer assustar escolhe a segunda. Quem quer acalmar escolhe a primeira.\n\nA terceira é a base. Imagina um preço que cai de 100 para 80 e depois volta a 100. Desceu 20% e subiu 25%, e ficou onde estava. Um crescimento espetacular pode ser apenas a recuperação de um ano péssimo. Chama-se **efeito de base**.\n\nA quarta é a mais comum: inflação a descer não significa preços a descer. A inflação é uma velocidade. Se um carro abranda de 80 para 40 quilómetros por hora, continua a avançar. Os preços só ficam abaixo dos do ano anterior quando a inflação homóloga é negativa.\n\nCom isto, bastam cinco perguntas para qualquer número. O que mede exatamente? Compara com quando? É percentagem ou ponto percentual? Está corrigido da inflação? Quem o calculou, e onde está o original? Se a notícia não responder a duas delas, ainda não te deu informação. Deu-te uma impressão.",
+   "example": "Os números do início são reais. Em novembro de 2026, segundo o INE, os preços em Portugal estavam 3,4% acima dos de novembro de 2025, 0,7% abaixo dos de outubro, e a média de 12 meses estava em 3,0%. Um título honesto podia usar qualquer um dos três, desde que dissesse qual.",
+   "application": "Escolhe hoje uma notícia com uma percentagem e passa-a pelas cinco perguntas. Depois reescreve o título numa frase que inclua o período de comparação. Se não conseguires, procura o comunicado original do INE ou do Eurostat: costuma ter a resposta logo na primeira página.",
+   "extra": "A inflação subjacente retira a energia e os alimentos não transformados, que oscilam muito. Não quer dizer que esses preços não contem para a tua carteira. Serve para perceber se a subida está espalhada pelo resto da economia.",
+   "sources": [
+    {
+     "title": "Inflação desacelera para 3,4% impulsionada pela queda dos combustíveis",
+     "author": "idealista/news, com dados do INE",
+     "year": 2026,
+     "url": "https://www.idealista.pt/news/financas/economia/2026/12/14/79516-inflacao-desacelera-para-3-4-impulsionada-pela-queda-dos-combustiveis"
+    },
+    {
+     "title": "Índice de Preços no Consumidor, dezembro de 2025: notas explicativas",
+     "author": "Serviço Regional de Estatística dos Açores",
+     "year": 2026,
+     "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/01/122025Pub_IPC.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "A taxa de desemprego passa de 5% para 6%. Qual destas frases está correta?",
+     "options": [
+      "Subiu 1 ponto percentual, ou seja, 20%",
+      "Subiu 1%, ou seja, 20 pontos percentuais",
+      "Subiu 1%, porque 6 menos 5 é 1",
+      "Subiu 20 pontos percentuais"
+     ],
+     "answer": 0,
+     "explanation": "A diferença entre duas taxas mede-se em pontos percentuais: 6 − 5 = 1. A variação relativa é 1 ÷ 5 = 20%."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "A inflação média foi de 7,8% num ano e de 4,3% no seguinte. Um amigo conclui que os preços desceram. O que lhe respondes?",
+     "answer": "Que os preços continuaram a subir, só que mais devagar. A inflação é a velocidade da subida. Para os preços descerem em média, a inflação teria de ser negativa.",
+     "explanation": "Os valores são os de Portugal em 2022 e 2023. Uma boa resposta separa nível de preços e ritmo de subida."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Passar de 2% para 3%",
+     "back": "Sobe 1 ponto percentual, ou 50%."
+    },
+    {
+     "id": "f2",
+     "front": "Variação homóloga",
+     "back": "Comparação com o mesmo período do ano anterior."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-17",
+   "date": "2027-01-17",
+   "day": 17,
+   "title": "O que o PIB vê e o que não vê",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que o PIB soma",
+    "Dar exemplos do que fica de fora e porquê"
+   ],
+   "concept": "O PIB mede o valor do que se produz num país durante um período. Não mede riqueza acumulada, bem-estar nem justiça.",
+   "explanation": "Um agricultor vende trigo por 20 cêntimos. O moleiro transforma-o em farinha e vende-a por 50. O padeiro faz um pão e vende-o por 1,20 euros. Quanto entrou no PIB? Não são 1,90 euros, porque isso contaria o mesmo trigo três vezes. É 1,20 euros, o valor do bem final. Ou, o que dá no mesmo, a soma do que cada um acrescentou: 20, mais 30, mais 70.\n\nEste é o truque do **Produto Interno Bruto**: juntar numa unidade comum, o dinheiro, coisas tão diferentes como pão, consultas e pontes. Também se pode calcular pelo que se gasta ou pelo que se recebe. Em teoria, os três caminhos dão o mesmo número, porque a despesa de uns é o rendimento de outros.\n\nO truque tem um preço. Só entra bem o que se vende. O trabalho feito em casa sem salário fica de fora, embora muita gente dependa dele. O desgaste do ambiente não é descontado. E uma média não diz nada sobre a forma como o total se reparte.\n\nRepara também que o PIB é um fluxo, como a água que passa numa torneira durante um ano. A riqueza é o depósito. Um temporal que destrói casas esvazia o depósito, mas a reconstrução abre a torneira, e o PIB pode subir. O país trabalhou mais para voltar ao ponto onde estava.\n\nQuer isto dizer que o PIB é inútil? Não. Países com mais produção por pessoa tendem a conseguir pagar mais saúde, mais escolas e mais escolhas. O erro é pedir-lhe que responda a uma pergunta que não é a dele.\n\nFica a questão filosófica: se tivesses de escolher só três números para saber se um país está a melhorar, quais seriam? Qualquer lista traz escondida uma ideia do que é viver bem.",
+   "example": "Dois vizinhos cuidam cada um dos próprios filhos. Decidem trocar: cada um paga 500 euros por mês ao outro para cuidar dos filhos do outro. Se declararem tudo, o PIB sobe 1000 euros por mês. As crianças, o trabalho e o dinheiro de cada um ficam na mesma.",
+   "application": "Revisão da semana: volta à lei de Goodhart, do dia 14, e imagina um governo premiado apenas pela subida do PIB. Qual seria a maneira mais preguiçosa de a conseguir? Depois junta uma segunda medida que denunciasse o truque.",
+   "extra": "Para comparar anos diferentes usa-se o PIB real, que desconta a inflação. É a mesma correção que fizeste ao salário no dia 9.",
+   "sources": [
+    {
+     "title": "Gross Domestic Product: An Economy’s All",
+     "author": "Tim Callen, Fundo Monetário Internacional",
+     "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/gross-domestic-product-gdp"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Uma pessoa deixa de pagar a um cozinheiro e passa a cozinhar em casa as mesmas refeições. Mantendo tudo o resto igual, o que acontece ao PIB?",
+     "options": [
+      "Sobe, porque a pessoa trabalha mais",
+      "Fica igual, porque as refeições são as mesmas",
+      "Fica igual, porque a comida continua a ser comprada",
+      "Desce, embora se comam as mesmas refeições"
+     ],
+     "answer": 3,
+     "explanation": "O serviço do cozinheiro era pago e contava. O trabalho não pago em casa não conta. A produção real de refeições não mudou, mas a medida sim."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que o PIB pode subir depois de uma catástrofe natural sem que o país fique mais rico?",
+     "answer": "Porque o PIB conta a produção do período, incluindo a reconstrução, mas não desconta as casas e os bens destruídos. Mede o fluxo e não o stock.",
+     "explanation": "A distinção entre fluxo e riqueza acumulada é o ponto essencial."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 15: dá um exemplo de uma empresa com economias de escala e sem efeitos de rede, e explica porquê.",
+     "answer": "Por exemplo, uma cimenteira: produzir mais dilui o custo do forno, mas o cimento não fica melhor para um cliente por haver outros clientes.",
+     "explanation": "Aceita qualquer empresa em que o tamanho baixe o custo sem melhorar o produto para quem usa."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O que soma o PIB?",
+     "back": "O valor dos bens e serviços finais produzidos num país durante um período."
+    },
+    {
+     "id": "f2",
+     "front": "PIB ou riqueza?",
+     "back": "O PIB é um fluxo, por ano. A riqueza é o que está acumulado num momento."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-18",
+   "date": "2027-01-18",
+   "day": 18,
+   "title": "Os bancos criam dinheiro quando emprestam",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever o que acontece no balanço quando um banco concede crédito",
+    "Indicar o que limita essa criação"
+   ],
+   "concept": "Um banco não empresta as poupanças de outra pessoa. Ao conceder um crédito, cria um depósito novo, e esse depósito é dinheiro.",
+   "explanation": "A imagem habitual é a de um armazém: umas pessoas guardam dinheiro no banco e o banco entrega-o a outras. É intuitiva e está errada. Em 2014, o Banco de Inglaterra publicou um artigo só para a corrigir.\n\nQuando um banco aprova um empréstimo de 150 000 euros, não vai buscar notas a um cofre nem retira nada da conta de ninguém. Faz dois registos ao mesmo tempo. De um lado, passa a ter um crédito: alguém deve-lhe 150 000. Do outro, passa a dever: a conta do cliente mostra mais 150 000. Esse saldo serve para pagar uma casa. É dinheiro, e não existia um minuto antes.\n\nNão é um detalhe técnico. No Reino Unido, no final de 2013, os depósitos bancários eram cerca de 97% do dinheiro em circulação na economia. As notas e moedas eram o resto.\n\nO caminho inverso também existe. Quando o cliente paga uma prestação, a parte que abate a dívida desaparece dos dois lados do balanço. Pagar um empréstimo destrói dinheiro.\n\nEntão porque é que os bancos não criam uma quantidade infinita? Há três travões. O primeiro é o próprio negócio: se o cliente não pagar, a perda é do banco, e a regulação obriga-o a ter capital para a absorver. O segundo somos nós: só há empréstimo se alguém o quiser, e quem recebe dinheiro novo pode usá-lo para pagar dívidas antigas, anulando-o. O terceiro, e o mais forte, é o banco central, que ao mudar a taxa de juro torna o crédito mais caro ou mais barato.\n\nRepara no que o banco cria e no que não cria. Cria meios de pagamento, mas não cria casas, tijolos ou eletricistas. Se o crédito cresce muito mais depressa do que aquilo que se pode comprar com ele, os preços fazem o ajuste.",
+   "example": "A Marta pede 10 000 euros para um carro. O banco regista um crédito de 10 000 e um depósito de 10 000. A Marta paga ao stand, e o depósito muda de dono, talvez para outro banco. O dinheiro continua a existir na economia. Cinco anos depois, com o capital todo pago, esses 10 000 euros já não existem em lado nenhum.",
+   "application": "Quando ouvires que o crédito à habitação está a crescer muito, lê a frase de duas maneiras: há mais dívida e há mais dinheiro. Depois pergunta se há também mais casas. Se não houver, já tens uma pista sobre o que vai acontecer aos preços.",
+   "extra": "O dinheiro que circula entre os bancos é outro. Chama-se reservas e é criado pelo banco central. Quando o teu pagamento vai de um banco para outro, são reservas que passam de mãos nos bastidores.",
+   "sources": [
+    {
+     "title": "Money creation in the modern economy",
+     "author": "Michael McLeay, Amar Radia e Ryland Thomas, Banco de Inglaterra",
+     "year": 2014,
+     "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Um cliente acaba de pagar 5000 euros de capital de um empréstimo, usando o saldo da sua conta. O que aconteceu à quantidade de dinheiro na economia?",
+     "options": [
+      "Ficou igual, porque os 5000 passaram para o banco",
+      "Diminuiu 5000 euros",
+      "Aumentou 5000 euros, porque o banco já os pode emprestar",
+      "Diminuiu apenas o valor dos juros"
+     ],
+     "answer": 1,
+     "explanation": "O depósito do cliente e a dívida desapareceram em simultâneo. Um novo empréstimo criaria dinheiro novo, mas seria outra decisão."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Se os bancos criam dinheiro ao emprestar, o que os impede de o fazerem sem limite?",
+     "answer": "O risco de não serem pagos e as regras de capital, a procura de crédito por famílias e empresas, e a taxa de juro definida pelo banco central.",
+     "explanation": "Dois dos três travões já mostram que percebeste. O essencial é que emprestar tem custos e precisa de quem peça."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O que acontece quando um banco concede um crédito?",
+     "back": "Regista uma dívida do cliente e cria um depósito novo do mesmo valor."
+    },
+    {
+     "id": "f2",
+     "front": "O que faz ao dinheiro o pagamento de um empréstimo?",
+     "back": "Destrói-o: o depósito e a dívida desaparecem juntos."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-19",
+   "date": "2027-01-19",
+   "day": 19,
+   "title": "A economia também obedece à termodinâmica",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir energia primária, final e útil",
+    "Explicar porque gastar menos energia pode dar o mesmo serviço"
+   ],
+   "concept": "Ninguém quer energia. Queremos movimento, calor e luz. O que interessa é a energia útil, e pelo caminho perde-se mais de metade.",
+   "explanation": "Tudo o que a economia produz implica mover, aquecer, arrefecer, cortar ou calcular. Nenhuma dessas coisas se faz sem energia. Por isso, ao longo da história, mais energia disponível por pessoa andou de mãos dadas com mais produção.\n\nMas a palavra energia esconde três medidas. A **energia primária** é a que está no recurso em bruto: o carvão antes de arder, o petróleo no barril. A **energia final** é a que chega até ti: a eletricidade na tomada, a gasolina na bomba. A **energia útil** é a que faz o serviço: a roda a girar, a divisão quente, a luz.\n\nEntre a primeira e a última há perdas, e não são só desleixo. Transformar calor em movimento tem um limite físico, que Sadi Carnot descreveu em 1824. Uma central térmica pode desperdiçar cerca de dois terços da energia do combustível. Num carro a gasolina, só cerca de 25% chega ao movimento.\n\nEm escala mundial, a Agência Internacional de Energia estima para 2025 cerca de 670 exajoules de energia primária, 470 de energia final e 275 de energia útil. Aproveitamos à volta de 41%.\n\nIsto muda a forma de ler a transição energética. Substituir um motor a gasolina por um elétrico não exige repor toda a energia que a gasolina continha, porque a maior parte saía pelo radiador e pelo escape. Uma bomba de calor vai mais longe: como transporta calor em vez de o produzir, entrega várias unidades de calor por cada unidade de eletricidade.\n\nE ajuda a perceber outra surpresa. Em países como a Suécia, o Reino Unido ou a Alemanha, a economia cresceu enquanto o consumo de energia por pessoa estabilizou ou caiu, mesmo contando a energia escondida nos produtos importados. Não foi assim em todo o lado, e nos países pobres mais rendimento continua a exigir mais energia. Mas mostra que a relação não é uma lei fixa.",
+   "example": "Um litro de gasolina contém cerca de 9 quilowatts-hora. Num carro com 25% de eficiência, dão 2,25 de movimento. Uma pessoa a pedalar com esforço moderado mantém uns 100 watts. Precisaria de mais de 22 horas para fazer o mesmo trabalho mecânico. É esta a escala do que está num litro de combustível, mesmo depois de desperdiçar três quartos.",
+   "application": "Escolhe um aparelho da tua casa e segue a energia ao contrário: que serviço queres, que máquina o faz, que energia entra? Muitas vezes a poupança maior não está em usar menos o serviço, está em mudar a máquina ou evitar a perda. Uma janela mal vedada desperdiça o calor que já pagaste.",
+   "extra": "Eficiência não garante menor consumo total. Se um serviço fica mais barato, podemos usá-lo mais. Chama-se efeito de ricochete, e o seu tamanho varia muito de caso para caso.",
+   "sources": [
+    {
+     "title": "Why useful energy is key to understanding global energy trends",
+     "author": "Agência Internacional de Energia",
+     "year": 2026,
+     "url": "https://www.iea.org/commentaries/why-useful-energy-is-key-to-understanding-global-energy-trends"
+    },
+    {
+     "title": "Primary, secondary, final, and useful energy",
+     "author": "Hannah Ritchie, Our World in Data",
+     "url": "https://ourworldindata.org/energy-definitions"
+    },
+    {
+     "title": "A number of countries have decoupled economic growth from energy use",
+     "author": "Hannah Ritchie, Our World in Data",
+     "url": "https://ourworldindata.org/energy-gdp-decoupling"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Um país troca carros a gasolina por elétricos, com eletricidade eólica, e as pessoas percorrem os mesmos quilómetros. O que é mais provável?",
+     "options": [
+      "A energia útil cai muito",
+      "A energia primária fica igual",
+      "A energia final sobe, porque é preciso carregar baterias",
+      "A energia útil fica parecida e a energia final cai"
+     ],
+     "answer": 3,
+     "explanation": "O serviço, movimento, é o mesmo. O motor elétrico perde muito menos, por isso precisa de menos energia final para o fornecer."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Explica porque é que comparar países só pela energia primária que consomem pode enganar.",
+     "answer": "Porque a energia primária inclui o que se perde na conversão. Dois países podem ter a mesma energia útil, os mesmos serviços, e consumos primários muito diferentes consoante as tecnologias que usam.",
+     "explanation": "A ideia central é que o serviço depende da energia útil e não da que entra no sistema."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Primária, final e útil",
+     "back": "No recurso em bruto, entregue ao consumidor, e a que faz o serviço."
+    },
+    {
+     "id": "f2",
+     "front": "Quanta energia da gasolina chega ao movimento do carro?",
+     "back": "Cerca de 25%. O resto perde-se sobretudo em calor."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-20",
+   "date": "2027-01-20",
+   "day": 20,
+   "title": "1930: a corrida que os bancos não podiam ganhar",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque um banco solvente pode cair",
+    "Relacionar pânicos bancários, crédito e depressão"
+   ],
+   "concept": "Um banco promete dinheiro à vista e empresta a longo prazo. Se todos pedirem ao mesmo tempo, o medo torna-se verdadeiro.",
+   "explanation": "A 7 de novembro de 1930 fechou um banco em Nashville, no Tennessee. Pertencia ao grupo Caldwell, que se tinha metido em negócios arriscados. Podia ter ficado por ali. Mas centenas de pequenos bancos do Sul tinham dinheiro depositado uns nos outros, numa cadeia de reservas. Quando um elo cedeu, os vizinhos ficaram sem acesso ao seu dinheiro. Em poucas semanas, centenas suspenderam pagamentos.\n\nA 11 de dezembro foi a vez do Bank of United States, em Nova Iorque, o quarto maior banco da cidade. O nome soava a oficial, e a queda fez manchetes por todo o país.\n\nPara perceber o mecanismo, lembra-te do que um banco faz. Deve aos depositantes, que podem levantar quando quiserem, e tem a haver de quem pediu crédito, que paga ao longo de anos. Em dias normais isto funciona, porque poucos levantam ao mesmo tempo. Num pânico, o banco tem de vender ativos à pressa e com desconto. Um banco **solvente**, que tinha mais do que devia, pode ficar insolvente só por causa da pressa.\n\nE aqui está o lado cruel. Se achas que os outros vão a correr, o sensato é correres também, mesmo sabendo que o banco estava bem. Dez mil decisões sensatas criam o desastre que todos queriam evitar.\n\nOs pânicos voltaram em 1931 e 1933. Cada pessoa que trocava depósitos por notas debaixo do colchão encolhia o crédito, e com menos crédito houve menos investimento, menos emprego e preços a cair. A crise de 1929 tornou-se a Grande Depressão também por esta via. A 6 de março de 1933, Roosevelt encerrou todos os bancos do país durante uns dias para parar a corrida.\n\nA solução duradoura foi mudar o jogo: garantir os depósitos. Se sabes que recebes de qualquer forma, não precisas de correr. E se ninguém corre, a garantia quase nunca é usada.",
+   "example": "Um banco tem 100 de depósitos e 5 de capital. Do outro lado, tem 15 em dinheiro e 90 em empréstimos: vale 105 e deve 100. Num pânico pedem-lhe 60. Usa os 15 e tem de arranjar 45, vendendo empréstimos com 25% de desconto. Para obter 45, entrega 60. Restam-lhe 30 em empréstimos e deve ainda 40. Ontem era solvente. Hoje não é.",
+   "application": "Na União Europeia, os depósitos estão garantidos até 100 000 euros por depositante e por banco. Se tiveres mais do que isso, dividir por dois bancos aumenta a proteção. Repara no que ela não cobre: ações, fundos e criptoativos não são depósitos.",
+   "extra": "Nem todos os bancos centrais regionais reagiram da mesma forma em 1930. O de Atlanta emprestou depressa aos bancos em dificuldade e a região recuperou. O de St. Louis limitou os empréstimos e viu cair centenas.",
+   "sources": [
+    {
+     "title": "Banking Panics of 1930-31",
+     "author": "Federal Reserve History",
+     "url": "https://www.federalreservehistory.org/essays/banking-panics-1930-31"
+    },
+    {
+     "title": "Banking Panics of 1931-33",
+     "author": "Federal Reserve History",
+     "url": "https://www.federalreservehistory.org/essays/banking-panics-1931-33"
+    },
+    {
+     "title": "Garantia de depósitos",
+     "author": "Banco Central Europeu",
+     "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/deposit_guarantee.pt.html"
+    },
+    {
+     "title": "Garantia de depósitos: poupanças seguras",
+     "author": "Caixa Geral de Depósitos, Saldo Positivo",
+     "url": "https://www.cgd.pt/Site/Saldo-Positivo/o-banco-e-eu/Pages/garantia-de-depositos-poupancas-seguras.aspx"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é que a garantia de depósitos evita corridas, mesmo que raramente pague alguma coisa?",
+     "options": [
+      "Porque obriga os bancos a guardar todo o dinheiro em caixa",
+      "Porque tira aos depositantes a razão para correrem",
+      "Porque impede os bancos de conceder maus créditos",
+      "Porque proíbe levantamentos grandes"
+     ],
+     "answer": 1,
+     "explanation": "A corrida nasce do medo de chegar tarde. Se a ordem de chegada deixa de interessar, o melhor é ficar quieto. A garantia não impede maus créditos, e é por isso que também há supervisão."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Qual é a diferença entre um banco sem liquidez e um banco insolvente? Como é que o primeiro pode transformar-se no segundo?",
+     "answer": "Sem liquidez, o banco tem ativos suficientes mas não os consegue converter já em dinheiro. Insolvente, os ativos valem menos do que as dívidas. A passagem dá-se quando tem de vender à pressa e com desconto.",
+     "explanation": "A venda forçada é a ponte entre os dois conceitos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Solvente ou líquido?",
+     "back": "Solvente: os ativos valem mais do que as dívidas. Líquido: tem dinheiro disponível agora."
+    },
+    {
+     "id": "f2",
+     "front": "Porque é que uma corrida ao banco se confirma a si própria?",
+     "back": "O medo leva a levantamentos, que obrigam a vender com perda, o que cria a falência temida."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-21",
+   "date": "2027-01-21",
+   "day": 21,
+   "title": "A multa que fez os pais chegarem mais tarde",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como um incentivo pode mudar o significado de uma ação",
+    "Reconhecer quando um preço substitui uma obrigação"
+   ],
+   "concept": "Um incentivo não acrescenta só uma recompensa ou um custo. Também diz às pessoas que tipo de situação é aquela.",
+   "explanation": "Em Haifa, em Israel, alguns pais chegavam atrasados para buscar os filhos ao infantário, e uma educadora tinha de ficar à espera. Dois economistas, Uri Gneezy e Aldo Rustichini, fizeram uma experiência em 1998. Acompanharam dez infantários durante cerca de vinte semanas. Em seis, sorteados, passou a haver uma multa pequena por cada atraso de dez minutos ou mais. Nos outros quatro nada mudou.\n\nA teoria mais simples diz que, se algo fica mais caro, se faz menos. Aconteceu o contrário. Nos infantários com multa, os atrasos aumentaram até quase ao dobro. Nos outros ficaram na mesma. E, quando a multa foi retirada, os atrasos não voltaram ao nível inicial.\n\nOs autores propuseram uma explicação no título do artigo: uma multa é um preço. Antes, chegar tarde era abusar da boa vontade de alguém. Havia um custo que não estava escrito em lado nenhum, feito de vergonha e de respeito. Com a multa, o atraso passou a parecer um serviço com tabela. Quem paga não deve nada a ninguém. E, quando a tabela desapareceu, a ideia de que era um serviço ficou.\n\nIsto não prova que os incentivos falham. Uma multa muito alta teria provavelmente reduzido os atrasos, e na maior parte dos mercados os preços fazem bem o seu trabalho. O que mostra é que as pessoas já têm razões antes de lhes pagarmos ou as castigarmos. Um incentivo pequeno pode **expulsar** essas razões sem ser forte o suficiente para as substituir.\n\nÉ também um só estudo, num só sítio. A lição a guardar não é que as multas aumentam os atrasos. É uma pergunta a fazer antes de criar uma regra: o que é que leva as pessoas a portar-se bem agora, e será que a minha regra o vai estragar?",
+   "example": "Pedes a um amigo que te ajude a mudar de casa e ele aceita. Se lhe ofereceres 5 euros pela tarde, é provável que se sinta pior do que se não oferecesses nada. O pagamento transformou um favor num trabalho mal pago. Um jantar no fim não tem esse efeito, porque continua a pertencer à linguagem dos favores.",
+   "application": "Procura à tua volta uma regra com penalização pequena: no trabalho, em casa ou num grupo. As pessoas tratam-na como uma obrigação ou como uma tarifa? Se for uma tarifa, há duas saídas: subir o preço até doer ou voltar a apelar à razão original. Ficar a meio costuma ser o pior dos dois mundos.",
+   "extra": "No dia 14 viste que uma medida premiada se afasta do objetivo. Aqui o problema é outro: a medida continua certa, os atrasos eram bem contados, mas a regra mudou o que as pessoas sentiam que deviam umas às outras.",
+   "sources": [
+    {
+     "title": "A Fine is a Price",
+     "author": "Uri Gneezy e Aldo Rustichini",
+     "year": 2000,
+     "url": "https://ius.uzh.ch/dam/jcr:b7ac977e-aa63-4bd0-bdc1-de508325fb8e/Gneezy_%20Uri%20and%20Aldo%20Rustichini_%20A%20Fine%20is%20a%20Price.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que resultado do estudo apoia melhor a ideia de que a multa mudou o significado do atraso?",
+     "options": [
+      "Os atrasos mantiveram-se altos mesmo depois de a multa acabar",
+      "Os infantários foram sorteados",
+      "A multa era pequena",
+      "Nos infantários sem multa nada mudou"
+     ],
+     "answer": 0,
+     "explanation": "Se fosse só uma questão de custo, retirar a multa devia repor o comportamento inicial. O grupo sem multa mostra que a multa teve um efeito, mas não diz porquê."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Uma empresa começa a pagar 1 euro por cada ideia de melhoria entregue. Antes, as pessoas davam ideias de graça. Que risco corre e como o reduzirias?",
+     "answer": "Dar ideias pode deixar de ser orgulho e colaboração e passar a ser uma tarefa mal paga, ou gerar muitas ideias fracas. Reduz-se com reconhecimento, com resposta às ideias, com partilha do ganho real, ou testando num grupo antes de alargar.",
+     "explanation": "Uma resposta forte identifica a motivação que já existia antes do pagamento."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Porque é que uma multa pequena pode aumentar o comportamento?",
+     "back": "Porque o transforma num serviço com preço e apaga a obrigação moral."
+    },
+    {
+     "id": "f2",
+     "front": "Pergunta a fazer antes de criar um incentivo",
+     "back": "O que leva as pessoas a portar-se bem agora, e será que a regra o estraga?"
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-22",
+   "date": "2027-01-22",
+   "day": 22,
+   "title": "Aprender fazendo: porque o solar ficou barato",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Usar a lei de Wright para estimar custos",
+    "Distinguir descida por tempo e descida por experiência"
+   ],
+   "concept": "Em algumas tecnologias, cada duplicação da produção acumulada baixa o custo numa percentagem quase constante.",
+   "explanation": "Em 1976, um painel solar custava cerca de 106 dólares por watt, em valores corrigidos da inflação. Em 2019 custava 38 cêntimos. Uma descida de 99,6% parece obra de uma invenção genial. Não houve uma. Houve milhares de pequenas melhorias: células mais finas, menos desperdício, máquinas maiores, fornecedores especializados, menos defeitos.\n\nO curioso é a regularidade. Se contares anos, a curva é irregular. Se contares **experiência**, ou seja, a potência total instalada até essa data, aparece um padrão: de cada vez que o total duplica, o preço desce cerca de 20%. Chama-se **lei de Wright**, ou curva de aprendizagem, porque Theodore Wright a descreveu na construção de aviões nos anos 1930.\n\nRepara na consequência. As primeiras duplicações são fáceis: passar de 1 para 2 megawatts exige fabricar mais um. As últimas são gigantes: passar de 500 000 para um milhão exige repetir tudo o que já se fez na história. Por isso a descida é vertiginosa quando a tecnologia é pequena e abranda quando se torna enorme.\n\nHá também um círculo que se reforça. Mais produção baixa o custo, o custo baixo abre novos usos, e os novos usos trazem mais produção. O problema é o início, quando ninguém compra porque é caro e é caro porque ninguém compra. O solar passou essa fase em nichos que pagavam qualquer preço, como os satélites, e depois com apoios públicos.\n\nNem tudo aprende assim. O custo do carvão depende muito do combustível, que é preciso extrair todos os dias e não fica mais barato por se queimar mais. Coisas pequenas, repetidas e fabricadas em série tendem a aprender depressa. Obras únicas e enormes, muito menos.\n\nE é uma regularidade observada, não uma lei da física. Diz o que tem acontecido, não o que tem de acontecer.",
+   "example": "Uma peça custa 100 euros quando já se fabricaram 1000. A taxa de aprendizagem é de 20%. Às 2000 custa 80. Às 4000, 64. Às 8000, 51,20. Foram três duplicações, e o custo caiu para cerca de metade. Repara que a segunda redução de 20% se aplica aos 80 e não aos 100.",
+   "application": "Ao escolher uma tecnologia para um projeto, pergunta duas coisas: quantas unidades já se fizeram no mundo e com que rapidez esse total duplica? Uma tecnologia cara que duplica todos os anos pode ultrapassar uma barata que está parada. Serve para baterias e sensores, por exemplo.",
+   "extra": "Se calculares a taxa só com o primeiro e o último ponto, de 0,3 para 578 553 megawatts, há quase 21 duplicações e dá cerca de 24% por duplicação. Os 20% vêm de ajustar uma reta a todos os pontos. A mesma série dá números diferentes consoante o método, e é por isso que convém dizer qual se usou.",
+   "sources": [
+    {
+     "title": "What are learning curves?",
+     "author": "Our World in Data",
+     "url": "https://ourworldindata.org/learning-curve"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Uma tecnologia tem uma taxa de aprendizagem de 20%. O custo é 50 euros com 10 000 unidades acumuladas. Qual é o custo esperado com 40 000?",
+     "options": [
+      "40 euros",
+      "12,50 euros",
+      "32 euros",
+      "30 euros"
+     ],
+     "answer": 2,
+     "explanation": "De 10 000 para 40 000 há duas duplicações: 50 × 0,8 × 0,8 = 32. Subtrair 40% de uma vez dá 30 e ignora que a segunda descida parte de 40."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que uma tecnologia já muito difundida tende a baixar de preço mais devagar, mesmo com a mesma taxa de aprendizagem?",
+     "answer": "Porque cada duplicação exige tanto como tudo o que já foi produzido. Quando o total é enorme, a próxima duplicação demora mais, e a descida de 20% chega mais tarde.",
+     "explanation": "A taxa é por duplicação e não por ano. É essa a chave."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Lei de Wright",
+     "back": "O custo cai uma percentagem quase constante de cada vez que a produção acumulada duplica."
+    },
+    {
+     "id": "f2",
+     "front": "Três duplicações com aprendizagem de 20%",
+     "back": "0,8 × 0,8 × 0,8 = 0,512. O custo cai para cerca de metade."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-23",
+   "date": "2027-01-23",
+   "day": 23,
+   "title": "Diversificar: o que elimina e o que não elimina",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque juntar ativos diferentes reduz a oscilação",
+    "Calcular o efeito de uma comissão ao longo de décadas"
+   ],
+   "concept": "Juntar investimentos que não falham ao mesmo tempo reduz o risco de cada um. Não elimina o risco que é comum a todos.",
+   "explanation": "Imagina uma aposta simples: metade das vezes ganhas 30%, metade das vezes perdes 10%. Em média ganhas 10%, mas nunca recebes 10%. Oscilas 20 pontos para cima ou para baixo.\n\nAgora divides o dinheiro por duas apostas iguais e independentes. O ganho médio continua a ser 10%. Mas para perderes 10% no total, ambas têm de correr mal, e isso acontece uma vez em quatro. A oscilação típica desce de 20 para cerca de 14. Com quatro apostas, para 10. Com dezasseis, para 5. O retorno esperado não mudou. Desapareceu parte da incerteza.\n\nA palavra decisiva é **independentes**. Dez ações de bancos do mesmo país não são dez apostas. São quase a mesma, dez vezes. Quando os juros mudam ou a economia trava, movem-se juntas. O que a diversificação elimina é o risco próprio de cada empresa: o gestor incompetente, o produto que falha. O que não elimina é o risco comum: uma recessão, uma guerra, um pânico. Por muito que dividas, há um chão.\n\nÉ por isso que um fundo que segue centenas de empresas de vários países e setores é, em geral, menos arriscado do que uma ação escolhida a dedo. Pode, ainda assim, perder muito num ano mau.\n\nA segunda parte do problema está nas letras pequenas. O retorno é incerto, mas a comissão é certa e cobra-se todos os anos, quer o ano corra bem quer corra mal. Uma diferença de 1% parece irrelevante. Aplicada durante décadas, segue a curva do juro composto, só que contra ti.\n\nFica uma regra de bolso com duas perguntas, antes de qualquer investimento. O que teria de acontecer para tudo o que tenho cair ao mesmo tempo? E quanto pago por ano, aconteça o que acontecer?",
+   "example": "Dois investimentos hipotéticos de 10 000 euros rendem 5% ao ano antes de custos, durante 30 anos. O primeiro não tem custos e chega a cerca de 43 200 euros. O segundo cobra perto de 1 ponto por ano, rende 4% e chega a cerca de 32 400. A comissão levou quase 10 800 euros, mais do que o capital inicial.",
+   "application": "Faz uma lista do que tens e do que ganhas: emprego, casa, poupanças. Assinala o que depende da mesma empresa, do mesmo setor ou da mesma região. Quem investe em ações da própria entidade patronal arrisca perder o salário e a poupança no mesmo dia. Isto é uma aula, não um conselho de investimento: as decisões dependem da tua situação.",
+   "extra": "Para apostas independentes e iguais, a oscilação divide-se pela raiz quadrada do número de apostas: 20 ÷ √16 = 5. É a mesma regra que faz a média de muitas medições ser mais precisa do que uma só.",
+   "sources": [
+    {
+     "title": "Fundos de investimento (brochura para investidores)",
+     "author": "CMVM, no portal Todos Contam",
+     "url": "https://www.todoscontam.pt/sites/default/files/taxonomy_file/brochuracmvmfundosdeinvestimento.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Uma pessoa tem ações de quinze empresas, todas de construção e do mesmo país. Que risco reduziu a sério?",
+     "options": [
+      "O risco de uma crise na construção",
+      "O risco de uma dessas empresas ser mal gerida",
+      "O risco de subida dos juros",
+      "O risco de recessão no país"
+     ],
+     "answer": 1,
+     "explanation": "Ter quinze empresas dilui o azar de uma. Os outros três riscos atingem todas ao mesmo tempo."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Alguém diz: \"Estou diversificado, por isso não posso perder dinheiro.\" Corrige a frase.",
+     "answer": "A diversificação reduz o risco específico de cada investimento, mas mantém o risco comum. Numa crise geral, quase tudo pode cair ao mesmo tempo. Reduz a oscilação, não garante ganhos.",
+     "explanation": "Procura a distinção entre risco específico e risco comum."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Que risco não desaparece com a diversificação?",
+     "back": "O risco comum a todos os ativos, como uma recessão."
+    },
+    {
+     "id": "f2",
+     "front": "Porque é que uma comissão de 1% pesa tanto?",
+     "back": "Porque se repete todos os anos e o seu efeito é composto."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-24",
+   "date": "2027-01-24",
+   "day": 24,
+   "title": "Quanta desigualdade é demasiada?",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Interpretar o coeficiente de Gini",
+    "Separar a medição da desigualdade do juízo sobre ela"
+   ],
+   "concept": "Um número pode dizer quão desiguais são os rendimentos. Não pode dizer quão desiguais deviam ser.",
+   "explanation": "Escolhe ao acaso duas pessoas de um país e pergunta quanto ganham. A diferença entre elas é pequena ou enorme? Repete muitas vezes e faz a média. É essa a intuição por trás do **coeficiente de Gini**, a medida de desigualdade mais usada no mundo.\n\nO Gini vai de 0 a 100. Zero significa que todos recebem o mesmo. Cem significa que uma pessoa recebe tudo. Há uma forma prática de o ler: duplica o número. Com um Gini de 30, a diferença média entre duas pessoas é 60% do rendimento médio.\n\nComo qualquer resumo, esconde coisas. Países com o mesmo Gini podem ser muito diferentes: num, a distância está entre a classe média e os pobres; noutro, entre os muito ricos e todos os outros. O Gini é mais sensível ao meio do que às pontas. Também não diz se as pessoas mudam de posição ao longo da vida, nem se os mais pobres têm o suficiente.\n\nE há perguntas que nenhum número resolve. A desigualdade é injusta por si mesma, ou só quando nasce de regras viciadas? Interessa a distância entre ricos e pobres, ou apenas que ninguém fique abaixo de um mínimo?\n\nO filósofo John Rawls propôs, em 1971, uma experiência mental. Imagina que escolhes as regras da sociedade antes de saberes quem vais ser: rico ou pobre, saudável ou doente, talentoso ou não. Atrás desse **véu de ignorância**, que desigualdades aceitarias? Rawls respondeu que só as que melhorassem a vida dos que ficam pior. Robert Nozick discordou, três anos depois: o que interessa não é o padrão final, é se cada um obteve o que tem por meios justos.\n\nNão tens de escolher um lado hoje. Repara apenas que duas pessoas podem concordar em todos os números e discordar na conclusão. Saber em que ponto se separam já é metade de uma boa discussão.",
+   "example": "Segundo os dados divulgados em dezembro de 2026, o Gini de Portugal foi de 31,7% em 2025, acima dos 30,9% do ano anterior. Entre as nove regiões, os Açores tinham o valor mais alto, 34,9%. Lê-se assim: em Portugal, a diferença média entre dois rendimentos tirados à sorte ronda 63% do rendimento médio.",
+   "application": "Revisão da semana: escolhe uma discussão política recente e separa em duas colunas o que se pode medir e o que é um juízo de valor. Depois pergunta se as pessoas discordam na primeira coluna ou na segunda. A maior parte das discussões mistura as duas.",
+   "extra": "O Gini do rendimento e o da riqueza são coisas distintas. A riqueza acumula-se ao longo da vida e entre gerações, e costuma estar muito mais concentrada.",
+   "sources": [
+    {
+     "title": "Measuring inequality: What is the Gini coefficient?",
+     "author": "Our World in Data",
+     "url": "https://ourworldindata.org/what-is-the-gini-coefficient"
+    },
+    {
+     "title": "Desigualdade de rendimentos aumenta na Madeira",
+     "author": "Diário de Notícias da Madeira",
+     "year": 2026,
+     "url": "https://www.dnoticias.pt/2026/12/10/515828-desigualdade-de-rendimentos-aumenta-na-madeira/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Num país, todos os rendimentos duplicam ao mesmo tempo, com preços estáveis. O que acontece ao Gini?",
+     "options": [
+      "Fica igual",
+      "Duplica",
+      "Desce para metade",
+      "Depende do rendimento médio inicial"
+     ],
+     "answer": 0,
+     "explanation": "O Gini compara diferenças com a média. Se tudo duplica, a diferença e a média duplicam juntas. A distância em euros aumentou, mas a desigualdade relativa não."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que é o véu de ignorância e para que serve?",
+     "answer": "É imaginar que se escolhem as regras da sociedade sem saber que lugar se vai ocupar nela. Serve para julgar se uma regra é justa sem favorecer a própria posição.",
+     "explanation": "Bónus se referires uma crítica, como a de que ignora a forma como cada um chegou ao que tem."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 18: de onde vem o dinheiro que um banco empresta?",
+     "answer": "O banco cria-o no momento do empréstimo, registando um depósito novo na conta do cliente e uma dívida do mesmo valor. Não retira as poupanças de outra pessoa.",
+     "explanation": "Se respondeste que vem dos depósitos de outros clientes, volta ao dia 18."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 21: porque é que a multa dos infantários aumentou os atrasos?",
+     "answer": "Porque transformou uma obrigação moral num serviço pago. Quem pagava deixou de sentir que estava a abusar.",
+     "explanation": "A ideia essencial é a mudança de significado e não apenas o valor da multa."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Leitura rápida de um Gini de 30",
+     "back": "A diferença média entre dois rendimentos ao acaso é 60% do rendimento médio."
+    },
+    {
+     "id": "f2",
+     "front": "Véu de ignorância",
+     "back": "Escolher regras sem saber que lugar se vai ocupar na sociedade."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-25",
+   "date": "2027-01-25",
+   "day": 25,
+   "title": "Da decisão em Frankfurt à prestação da casa",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Seguir a cadeia que liga a taxa do BCE à economia",
+    "Explicar porque subir juros trava a inflação"
+   ],
+   "concept": "O banco central não fixa preços. Muda o custo do dinheiro e deixa que milhões de decisões façam o resto.",
+   "explanation": "A 17 de dezembro de 2026, o Banco Central Europeu subiu as suas taxas em 25 pontos base, ou seja, 0,25 pontos percentuais. A taxa que paga aos bancos pelos depósitos que estes lá deixam passou para 2,75%. O que é que isso tem a ver com uma casa em Portugal?\n\nComeça pelos bancos. Se um banco recebe 2,75% sem risco no BCE, não vai emprestar a outro banco por muito menos. A taxa a que os bancos da zona euro emprestam entre si chama-se **Euribor**, e por isso anda perto da taxa do BCE. Muitas vezes mexe-se antes, porque os bancos antecipam a decisão.\n\nSegue para o crédito. Num empréstimo de taxa variável, o juro é a Euribor mais uma margem fixa do banco, o **spread**. A cada 3, 6 ou 12 meses, conforme o contrato, a Euribor é atualizada e a prestação muda.\n\nAgora multiplica por milhões. Quem paga mais pela casa gasta menos no resto. Uma empresa que ia comprar uma máquina a crédito adia. Quem tem poupanças sente mais vontade de as manter. Há menos procura, e quem vende tem mais dificuldade em subir preços. É assim, por vias indiretas e com meses de atraso, que uma taxa trava a inflação.\n\nO objetivo é uma inflação de 2% a médio prazo. Porquê 2 e não 0? Porque é uma margem de segurança contra a descida geral de preços, que também faz mal: quando se espera que tudo fique mais barato, adia-se a compra.\n\nO instrumento tem um limite sério. Se os preços sobem porque a energia ficou mais cara, subir juros não produz petróleo nem gás. Só impede que esse choque passe para todos os outros preços. O custo recai mais sobre quem tem dívidas, e a dose certa só se conhece depois. É como regular o aquecimento de uma casa grande com um termómetro que mostra a temperatura de há meses.",
+   "example": "Um crédito de 150 000 euros a 30 anos, com juro total de 3%, tem uma prestação de cerca de 632 euros. A 3,25%, sobe para cerca de 653. São mais 20 euros por mês. Com dívidas maiores ou várias subidas seguidas, a soma já muda o orçamento de uma família.",
+   "application": "Se tens ou vais ter um crédito, descobre quatro coisas no contrato: taxa fixa, variável ou mista, qual o spread, qual o prazo da Euribor e quando é a próxima revisão. Depois simula a prestação com mais 1 ponto percentual. Se esse número te assustar, é melhor sabê-lo agora.",
+   "extra": "Portugal não decide sozinho a sua taxa de juro. Um país não pode ter ao mesmo tempo câmbio fixo, livre circulação de capitais e política monetária própria: tem de escolher duas. Chama-se **trilema monetário**. Ao entrar no euro, escolhemos as duas primeiras.",
+   "sources": [
+    {
+     "title": "Decisões de política monetária",
+     "author": "Banco Central Europeu",
+     "year": 2026,
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.pt.html"
+    },
+    {
+     "title": "Reduzimos as taxas de juro. Porque o fizemos e o que significa para si?",
+     "author": "Banco Central Europeu",
+     "year": 2024,
+     "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/html/interest-rates-changes.pt.html"
+    },
+    {
+     "title": "10 questões sobre a Euribor, a taxa que mexe com o crédito à habitação",
+     "author": "DECO PROteste",
+     "year": 2025,
+     "url": "https://www.deco.proteste.pt/dinheiro/comprar-vender-casa/dicas/10-questoes-euribor-taxa-mexe-credito-habitacao"
+    },
+    {
+     "title": "How to understand policy trilemmas",
+     "author": "Harold James, Fórum Económico Mundial",
+     "year": 2015,
+     "url": "https://www.weforum.org/stories/2015/04/how-to-understand-policy-trilemmas/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "A inflação sobe porque o gás importado ficou muito mais caro. O que consegue fazer uma subida de juros?",
+     "options": [
+      "Aumentar a oferta de gás",
+      "Baixar logo o preço do gás",
+      "Nada, porque o choque veio de fora",
+      "Limitar a passagem do choque aos restantes preços"
+     ],
+     "answer": 3,
+     "explanation": "Os juros atuam sobre a procura e as expectativas. Não criam gás, mas ajudam a evitar que a subida se generalize."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Explica, passo a passo, como é que uma subida da taxa do BCE pode levar um café a não aumentar os preços.",
+     "answer": "A taxa do BCE sobe, a Euribor acompanha, as prestações e o crédito ficam mais caros, as famílias gastam menos fora de casa, o café tem menos procura e perde margem para subir preços.",
+     "explanation": "O que conta é a cadeia completa. Se saltaste da taxa para o preço, falta-te o mecanismo."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Juro de um crédito de taxa variável",
+     "back": "Euribor mais spread."
+    },
+    {
+     "id": "f2",
+     "front": "Trilema monetário",
+     "back": "Câmbio fixo, capitais livres e política monetária própria: só se podem ter dois."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-26",
+   "date": "2027-01-26",
+   "day": 26,
+   "title": "O chicote: como uma pequena mudança vira uma crise",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "ciencia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o efeito chicote numa cadeia de abastecimento",
+    "Identificar atrasos e falta de informação como causa"
+   ],
+   "concept": "Num sistema com atrasos, onde cada um só vê o vizinho, decisões prudentes amplificam pequenas variações.",
+   "explanation": "Os bebés usam fraldas a um ritmo quase constante. Mesmo assim, a Procter & Gamble reparou que as encomendas das lojas oscilavam bastante, as dos grossistas ainda mais, e os seus próprios pedidos aos fornecedores mais do que todos. Ninguém na cadeia estava louco. O que estava a acontecer?\n\nChama-se **efeito chicote**, porque um pequeno movimento do pulso se transforma numa grande curva na ponta. Para o ver, basta fazer contas. Uma loja vende 10 caixas por semana e quer ter sempre em armazém o dobro do que vende. Uma semana vende 11. Agora quer 22 em armazém em vez de 20. Encomenda as 11 que vendeu mais 2 para reforçar: 13.\n\nO grossista não sabe que a loja vendeu só mais uma caixa. Vê uma encomenda que saltou de 10 para 13 e aplica a mesma regra. Encomenda 19. A fábrica vê 19, aplica a regra e produz 37. A procura real subiu 10%. A produção subiu 270%.\n\nNa semana seguinte, a loja volta a vender 11 e encomenda 11. O grossista, com armazém a mais, pede 7. A fábrica, com um monte de caixas, para as máquinas. Quem olhar de fora vê uma escassez seguida de um excesso e inventa uma história. A causa estava na estrutura.\n\nHá outros ingredientes que pioram tudo. Encomendar em grandes lotes para poupar transporte. Promoções que levam a comprar para três meses. E pedir o dobro quando há falta, à espera de receber metade.\n\nA cura não é prever melhor. É **ver** melhor: partilhar com toda a cadeia as vendas verdadeiras na caixa da loja, encurtar os atrasos e encomendar menos de cada vez.\n\nO padrão existe fora dos armazéns. Aparece quando rodas a torneira do duche, a água demora a aquecer e tu rodas mais. Qualquer sistema com retroação e atraso pode oscilar sozinho.",
+   "example": "Falta um componente eletrónico no mercado. Uma empresa que precisa de 100 peças pede 100 a cada um de três fornecedores, para garantir. No conjunto, parece haver procura para 300, e os três investem em capacidade. Quando as peças chegam, a empresa cancela 200. A procura nunca existiu, mas as fábricas novas sim.",
+   "application": "Procura um atraso num processo teu: contratar, comprar material, treinar. Antes de corrigires mais, pergunta se a correção anterior já teve tempo de fazer efeito. Se gostas de Python, simula a cadeia do texto durante 20 semanas e experimenta o que acontece quando todos veem as vendas da loja.",
+   "extra": "No MIT, o tema ensina-se com o jogo da cerveja: quatro equipas gerem uma cadeia sem falar entre si. Quase sempre acabam com faltas seguidas de montanhas de stock, e cada equipa culpa as outras.",
+   "sources": [
+    {
+     "title": "Eliminating the Bullwhip Effect in Supply Chains",
+     "author": "Stanford Graduate School of Business, sobre o trabalho de Hau Lee e Seungjin Whang",
+     "year": 1995,
+     "url": "https://www.gsb.stanford.edu/insights/whang-lee-eliminating-bullwhip-effect-supply-chains"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual destas medidas ataca a causa principal do efeito chicote?",
+     "options": [
+      "Dar a toda a cadeia acesso às vendas reais ao consumidor",
+      "Aumentar o armazém de todos os participantes",
+      "Fazer promoções maiores nas semanas fracas",
+      "Juntar encomendas pequenas numa só, trimestral"
+     ],
+     "answer": 0,
+     "explanation": "Cada elo reage às encomendas do vizinho porque não vê a procura real. As promoções e os grandes lotes criam ainda mais oscilação, e armazéns maiores amplificam a regra de reposição."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que o efeito aparece mesmo que todos decidam com cuidado?",
+     "answer": "Porque cada um vê apenas a encomenda do elo seguinte e com atraso. Ao ajustar também o armazém, amplifica a variação que recebeu, e o elo anterior toma-a por procura verdadeira.",
+     "explanation": "Uma boa resposta culpa a estrutura, informação e atraso, e não as pessoas."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Efeito chicote",
+     "back": "Pequenas variações da procura amplificam-se ao subir a cadeia de abastecimento."
+    },
+    {
+     "id": "f2",
+     "front": "Que dois ingredientes fazem um sistema oscilar sozinho?",
+     "back": "Retroação e atraso."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-27",
+   "date": "2027-01-27",
+   "day": 27,
+   "title": "Vinho por tecido: a ideia menos óbvia da economia",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "historia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Calcular uma vantagem comparativa",
+    "Separar o ganho do país do ganho de cada pessoa"
+   ],
+   "concept": "Compensa trocar mesmo com quem é pior em tudo, porque o que conta é o custo de oportunidade e não o custo absoluto.",
+   "explanation": "Em 1817, David Ricardo escolheu dois países para explicar o comércio: Portugal e Inglaterra. Os números eram inventados, mas a escolha não era inocente. Os dois países trocavam vinho por tecidos há mais de um século, ao abrigo do Tratado de Methuen, de 1703.\n\nNo exemplo, produzir uma certa quantidade de tecido exige um ano de trabalho de 100 homens em Inglaterra e de 90 em Portugal. O vinho exige 120 em Inglaterra e 80 em Portugal. Portugal é melhor nas duas coisas. Porque haveria de comprar tecido a quem o faz pior?\n\nA resposta está no dia 4: o custo verdadeiro é aquilo de que se abdica. Para fazer uma unidade de tecido, Portugal desvia 90 homens, que fariam 90 ÷ 80 = 1,125 unidades de vinho. Inglaterra desvia 100, que fariam 100 ÷ 120 = 0,83. O tecido inglês custa menos vinho. É essa a **vantagem comparativa**: não quem faz melhor, mas quem abdica de menos.\n\nFaz as contas ao total. Se cada país produzir uma unidade de cada bem, gastam-se 170 homens em Portugal e 220 em Inglaterra. Se Portugal fizer só vinho e Inglaterra só tecido, duas unidades cada, gastam-se 160 e 200. O mundo tem o mesmo vinho e o mesmo tecido com 30 homens a menos, e os dois países pouparam.\n\nÉ um dos resultados mais sólidos da economia e um dos mais mal usados. O modelo supõe que o tecelão português se torna viticultor sem custo, e as pessoas não são assim. O país pode ganhar e uma vila inteira perder. O ganho total permite compensar os que perdem, mas não garante que alguém o faça.\n\nHá ainda uma pergunta que o modelo não faz: o que aprende quem se especializa em cada coisa? Um país que fica com o vinho tem vinho. Um país que fica com a indústria aprende a fazer máquinas. A vantagem de hoje também se constrói.",
+   "example": "Uma advogada escreve à máquina duas vezes mais depressa do que o assistente. Deve escrever ela? Uma hora dela a escrever custa uma hora de advocacia, que vale 100 euros. Duas horas do assistente custam 30. Ela é melhor nas duas tarefas e, ainda assim, ambos ganham se cada um ficar com a sua.",
+   "application": "Numa equipa ou em casa, não perguntes quem faz melhor cada tarefa. Pergunta do que é que cada pessoa abdica quando a faz. Muda muitas vezes a distribuição, e dá um lugar útil a quem ainda está a aprender. Mas roda as tarefas de vez em quando, porque quem só faz uma deixa de aprender as outras.",
+   "extra": "Um país pode ser o pior em tudo e ter à mesma uma vantagem comparativa em alguma coisa. O que não pode é ter vantagem comparativa em tudo: se abdica de menos num lado, abdica de mais no outro.",
+   "sources": [
+    {
+     "title": "On the Principles of Political Economy and Taxation (excerto do capítulo sobre comércio externo)",
+     "author": "David Ricardo",
+     "year": 1817,
+     "url": "https://ivr.uzh.ch/dam/jcr:1eed2023-77c9-4934-8d5d-321558c995e0/Text_2_Ricardo.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "A Ana faz 6 relatórios ou 3 apresentações por dia. O Bruno faz 2 relatórios ou 2 apresentações. Quem tem vantagem comparativa nas apresentações?",
+     "options": [
+      "A Ana, porque faz mais por dia",
+      "Nenhum, porque a Ana é melhor nas duas",
+      "O Bruno, porque cada apresentação lhe custa menos relatórios",
+      "Os dois, porque depende do prazo"
+     ],
+     "answer": 2,
+     "explanation": "Uma apresentação custa à Ana 2 relatórios e ao Bruno apenas 1. A Ana tem vantagem absoluta em ambas, mas comparativa só nos relatórios."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O comércio livre aumentou o rendimento total de um país. Porque é que isso não prova que todos ganharam?",
+     "answer": "Porque o ganho é a soma. Setores que concorrem com as importações podem perder empregos e regiões inteiras podem empobrecer. O total permite compensar quem perde, mas a compensação não é automática.",
+     "explanation": "Distingue o tamanho do ganho da sua distribuição."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Vantagem comparativa",
+     "back": "Produzir algo com menor custo de oportunidade do que o outro, mesmo sendo pior em termos absolutos."
+    },
+    {
+     "id": "f2",
+     "front": "Pode alguém ter vantagem comparativa em tudo?",
+     "back": "Não. Abdicar de menos num bem implica abdicar de mais no outro."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-28",
+   "date": "2027-01-28",
+   "day": 28,
+   "title": "Bolhas: porque se paga demais sabendo o valor",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir valor fundamental e preço",
+    "Explicar como se forma uma bolha entre pessoas informadas"
+   ],
+   "concept": "Numa bolha, compra-se porque se espera vender mais caro a outra pessoa, e não por causa do que a coisa rende.",
+   "explanation": "É fácil dizer que quem compra numa bolha é ignorante. Em 1988, Vernon Smith, Gerry Suchanek e Arlington Williams publicaram uma experiência que torna essa explicação difícil de manter.\n\nPuseram pessoas a negociar um ativo fictício durante quinze rondas, com dinheiro real no fim. Em cada ronda, o ativo pagava um dividendo sorteado, cujo valor médio todos conheciam. Dava para calcular o **valor fundamental**: o que ainda falta receber. Na primeira ronda faltavam quinze dividendos, na última faltava um. O valor descia em escada, e não havia segredos.\n\nMesmo assim, em 14 de 22 sessões formou-se uma bolha. O preço afastava-se muito do valor e, perto do fim, caía a pique.\n\nO que se passou? Saber o valor não chega. É preciso acreditar que os outros também se vão guiar por ele. Se achas que alguém te comprará mais caro na próxima ronda, pagar demais hoje parece sensato. O ganho esperado deixa de vir do ativo e passa a vir do **próximo comprador**. Cada subida confirma a aposta e atrai mais gente. Até que alguns param, e deixa de haver a quem vender.\n\nO resultado mais interessante vem a seguir. Quando o mesmo grupo repetia a experiência, a bolha encolhia. À terceira vez, o preço andava perto do valor. Aprenderam por ter passado por aquilo juntos, e não por lerem um aviso.\n\nIsto ajuda a perceber porque é que as bolhas voltam nos mercados reais. Há sempre gente nova, um ativo novo e uma história nova que explica porque desta vez é diferente. Muitas vezes a história até é verdadeira: o caminho de ferro e a internet mudaram mesmo o mundo. O erro não estava na tecnologia. Estava no preço que se pagou por ela.\n\nCuidado, porém, com a conclusão fácil. Uma subida rápida não prova que há bolha, e quem as anuncia todos os anos também erra.",
+   "example": "Um papel paga em média 10 cêntimos por ronda e faltam quinze rondas. Vale 1,50 euros. Está a 3 euros. Compras? Pelo que rende, não. Mas ontem estava a 2,50 e toda a gente fala dele. Se comprares, a tua aposta já não é sobre o papel. É sobre a paciência dos outros.",
+   "application": "Antes de comprar qualquer coisa como investimento, completa a frase: vou ganhar dinheiro porque isto ___. Se a resposta for um rendimento, como rendas, lucros ou juros, podes fazer contas. Se for só porque vai subir, estás a apostar no próximo comprador. Pode correr bem, mas convém saber que é essa a aposta.",
+   "extra": "Vernon Smith recebeu em 2002 o prémio de Ciências Económicas em memória de Alfred Nobel, por ter feito do laboratório uma ferramenta da economia. Partilhou-o com Daniel Kahneman, que conheceste no dia 7.",
+   "sources": [
+    {
+     "title": "Bubbles, Crashes, and Endogenous Expectations in Experimental Spot Asset Markets",
+     "author": "Vernon L. Smith, Gerry L. Suchanek e Arlington W. Williams",
+     "year": 1988,
+     "url": "https://ideas.repec.org/a/ecm/emetrp/v56y1988i5p1119-51.html"
+    },
+    {
+     "title": "Stock Market Bubbles in the Laboratory",
+     "author": "David P. Porter e Vernon L. Smith",
+     "year": 2003,
+     "url": "https://www.cs.princeton.edu/courses/archive/spr08/cos444/papers/porter-smith03.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que torna o resultado da experiência tão surpreendente?",
+     "options": [
+      "Os participantes perderam dinheiro verdadeiro",
+      "Todos podiam calcular o valor do ativo e o preço afastou-se na mesma",
+      "O preço caiu no fim",
+      "Os dividendos eram sorteados"
+     ],
+     "answer": 1,
+     "explanation": "As bolhas costumam ser explicadas por falta de informação. Aqui a informação era pública. O que faltava era confiança em que os outros a usassem."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que comprar acima do valor pode parecer racional a quem está dentro de uma bolha?",
+     "answer": "Porque espera vender mais caro a outra pessoa antes da queda. O ganho depende do comportamento dos outros e não do que o ativo rende.",
+     "explanation": "A expressão que interessa é próximo comprador, ou uma equivalente."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Valor fundamental",
+     "back": "O valor atual do que um ativo ainda vai render, como dividendos ou rendas."
+    },
+    {
+     "id": "f2",
+     "front": "O que fez encolher as bolhas no laboratório?",
+     "back": "A experiência repetida do mesmo grupo."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-29",
+   "date": "2027-01-29",
+   "day": 29,
+   "title": "O multibanco e os empregos que não desapareceram",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir automatizar tarefas de eliminar empregos",
+    "Identificar o papel da procura no efeito da automação"
+   ],
+   "concept": "As máquinas substituem tarefas. O que acontece ao emprego depende de quanto cresce a procura e do valor das tarefas que sobram.",
+   "explanation": "Se inventasses uma máquina que entrega dinheiro sozinha, o que esperarias dos caixas dos bancos? Que desaparecessem. O economista James Bessen foi ver o que aconteceu nos Estados Unidos, onde se instalaram mais de 400 mil destas máquinas.\n\nA primeira parte da previsão cumpriu-se. Entre 1988 e 2004, uma agência urbana média passou de 20 caixas para 13. Mas o emprego total não desabou, por duas razões.\n\nA primeira é a procura. Com menos pessoas por agência, abrir uma agência ficou mais barato. Os bancos abriram mais 43% nas cidades, para disputar clientes. Menos caixas em cada uma, mas mais agências.\n\nA segunda é o que sobrou do trabalho. Um emprego é um **conjunto de tarefas**. A máquina ficou com a de contar notas. As outras, como resolver problemas, aconselhar e vender serviços, passaram a valer mais, porque eram agora a razão para ter ali uma pessoa. A profissão manteve o nome e mudou por dentro.\n\nDaqui sai uma forma melhor de fazer a pergunta. Em vez de \"esta profissão vai acabar?\", pergunta três coisas. Que tarefas consegue a máquina fazer? As que sobram precisam da pessoa, ou também vão a seguir? E se o serviço ficar mais barato, as pessoas vão querer muito mais?\n\nSe a procura cresce muito, a automação pode até criar emprego nesse setor. Se já está saturada, como na agricultura dos países ricos, a mesma melhoria reduz o número de trabalhadores: ninguém janta três vezes por a comida estar mais barata.\n\nO exemplo tem um limite, e convém dizê-lo. Descreve uma máquina, num país e num período. Não garante que a tecnologia seguinte se comporte da mesma forma. E mesmo quando o total se mantém, a transição custa a quem tinha exatamente a competência que ficou barata.",
+   "example": "Faz a conta aos números de Bessen. Se havia 100 agências com 20 caixas, eram 2000 pessoas. Com 143 agências e 13 caixas em cada, são 1859. Uma descida de 7%, quando olhar só para uma agência sugeria menos 35%.",
+   "application": "Divide o teu trabalho em dez tarefas. Marca as que uma máquina ou um modelo de IA já faz razoavelmente, e as que ficam mais valiosas se as primeiras forem quase grátis. O tempo de estudo rende mais no segundo grupo. Para quem coordena, verificar resultados costuma lá estar.",
+   "extra": "A distinção entre tarefa e emprego explica porque é que as previsões sobre profissões ameaçadas divergem tanto. Contar profissões com alguma tarefa automatizável dá números enormes. Contar as que têm quase todas dá números muito menores.",
+   "sources": [
+    {
+     "title": "Toil and Technology",
+     "author": "James Bessen, Finance & Development, Fundo Monetário Internacional",
+     "year": 2015,
+     "url": "https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Uma nova ferramenta reduz para metade o tempo de criar um site. Em que situação aumentaria o emprego de quem faz sites?",
+     "options": [
+      "Se o preço descer e a procura de sites mais do que duplicar",
+      "Se todos os sites passarem a ser iguais",
+      "Se os clientes já tiverem todos os sites de que precisam",
+      "Se a ferramenta for gratuita, seja qual for a procura"
+     ],
+     "answer": 0,
+     "explanation": "Cada site precisa de metade do trabalho. O emprego só cresce se o número de sites mais do que duplicar. Ser gratuita não chega se ninguém quiser mais sites."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que perguntar se uma máquina vai substituir uma profissão é uma pergunta mal feita?",
+     "answer": "Porque as máquinas substituem tarefas e uma profissão junta várias. O efeito depende das tarefas que sobram e se passam a valer mais, e de quanto cresce a procura quando o serviço fica mais barato.",
+     "explanation": "Procura os dois elementos: tarefas que sobram e procura."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O que automatiza uma máquina?",
+     "back": "Tarefas, não profissões inteiras."
+    },
+    {
+     "id": "f2",
+     "front": "Quando pode a automação aumentar o emprego num setor?",
+     "back": "Quando o serviço fica mais barato e a procura cresce mais do que a produtividade."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-30",
+   "date": "2027-01-30",
+   "day": 30,
+   "title": "Subir de escalão não te faz perder dinheiro",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Calcular um imposto progressivo por escalões",
+    "Distinguir taxa marginal de taxa média"
+   ],
+   "concept": "Num imposto por escalões, a taxa mais alta aplica-se só à parte do rendimento que está dentro desse escalão.",
+   "explanation": "Uma frase que se ouve muito: não quero o aumento porque subo de escalão e fico a perder. Por causa dela há quem recuse horas extra, promoções e trabalhos. Quase sempre está errada, e o erro está em imaginar que a taxa nova se aplica a tudo.\n\nPensa numa escada de baldes. O primeiro balde leva os primeiros euros que ganhas e é taxado pouco. Quando enche, o rendimento seguinte cai no segundo, com uma taxa maior, e assim por diante. Encher o segundo balde não altera nada do que já está no primeiro.\n\nDaqui saem duas taxas diferentes. A **taxa marginal** é a do último balde: o que pagas sobre o próximo euro. A **taxa média** é o imposto total a dividir pelo rendimento total. A média é inferior à marginal sempre que tens rendimento em mais do que um escalão com taxas crescentes.\n\nCada uma serve para uma pergunta. Para saber quanto do teu rendimento vai para imposto, usa a média. Para decidir se vale a pena uma hora extra, usa a marginal. Trocá-las leva a más decisões nos dois sentidos.\n\nHá duas fontes honestas de confusão. A primeira é a retenção na fonte. O que te descontam todos os meses é um adiantamento, calculado por tabelas, e o acerto faz-se quando entregas a declaração. Um mês com mais desconto não é um imposto final maior.\n\nA segunda é real. Alguns apoios e isenções têm limites de rendimento e desaparecem de repente quando se ultrapassam. Aí sim, ganhar um pouco mais pode deixar-te com menos. Mas a culpa é desse limite e não dos escalões. Se recebes algum apoio, é esse o número a verificar antes de decidir.\n\nOs valores concretos mudam todos os anos, e as regiões autónomas têm taxas próprias. O mecanismo, esse, mantém-se.",
+   "example": "Com escalões inventados: 10% até 10 000 euros, 20% daí até 20 000 e 30% acima. Quem ganha 20 000 paga 1000 + 2000 = 3000. Com um aumento de 1000 euros entra no terceiro escalão e paga mais 300. Fica com 700 euros a mais. A taxa marginal passou para 30%, mas a média é 3300 ÷ 21 000 = 15,7%.",
+   "application": "Pega na tua última nota de liquidação do IRS. Divide a coleta pelo rendimento coletável e obténs a taxa média antes das deduções. Depois procura na tabela do ano a taxa do teu último escalão. Com esse segundo número, calcula quanto te sobra, em IRS, de cada 100 euros extra. Falta depois contar a Segurança Social.",
+   "extra": "Um caso real, com os escalões do continente para os rendimentos de 2025: 18 000 euros de rendimento coletável davam uma coleta de cerca de 2941 euros, ou seja, uma taxa média de 16,3%, apesar de o último escalão tocado ser de 24,4%.",
+   "sources": [
+    {
+     "title": "Escalões de IRS",
+     "author": "Banco Santander Portugal, blogue Salto",
+     "url": "https://www.santander.pt/salto/escaloes-irs"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Usa os escalões inventados do exemplo: 10% até 10 000, 20% até 20 000 e 30% acima. Quanto paga quem ganha 30 000 euros?",
+     "options": [
+      "9000 euros",
+      "4500 euros",
+      "3000 euros",
+      "6000 euros"
+     ],
+     "answer": 3,
+     "explanation": "1000 no primeiro escalão, 2000 no segundo e 3000 no terceiro: 6000 euros. Os 9000 saem de aplicar 30% a tudo, que é o erro habitual."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Um colega recusa um aumento por medo de subir de escalão. O que lhe explicas, e que exceção deves mencionar?",
+     "answer": "Só a parte acima do limite paga a taxa mais alta, por isso o rendimento líquido sobe. A exceção são apoios ou isenções que se perdem ao ultrapassar um limite de rendimento.",
+     "explanation": "Se só explicaste os escalões, faltou a exceção que pode dar razão ao colega."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Taxa marginal",
+     "back": "A taxa que incide sobre o próximo euro de rendimento."
+    },
+    {
+     "id": "f2",
+     "front": "Taxa média",
+     "back": "Imposto total a dividir pelo rendimento total."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-01-31",
+   "date": "2027-01-31",
+   "day": 31,
+   "title": "Uma cidade, duas histórias: o papel das regras",
+   "theme": "Economia e funcionamento do mundo",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a diferença entre instituições inclusivas e extrativas",
+    "Ligar as principais ideias do mês"
+   ],
+   "concept": "As regras de uma sociedade decidem se compensa criar riqueza ou apropriar-se da que os outros criam.",
+   "explanation": "Nogales é uma cidade cortada por uma vedação. O lado norte fica no Arizona, nos Estados Unidos. O lado sul fica em Sonora, no México. O clima é o mesmo e muitas famílias têm a mesma origem. No entanto, no norte vive-se em média com mais rendimento, mais anos de escola e mais segurança.\n\nDaron Acemoglu, Simon Johnson e James Robinson usam este caso para afastar explicações fáceis. Argumentam que a geografia e a cultura são semelhantes dos dois lados. O que muda na vedação são as **instituições**: as regras sobre quem pode ter o quê, quem pode mandar e o que acontece a quem abusa. Receberam por este trabalho o prémio de Ciências Económicas de 2024.\n\nChamam **inclusivas** às instituições que protegem os direitos da maioria e deixam muita gente participar. Chamam **extrativas** às que foram feitas para poucos tirarem de muitos. Lembra-te da rede de pesca do dia 1: ninguém a faz se souber que lha vão tirar.\n\nSe as boas regras tornam um país mais rico, porque não as adotam todos? Porque quem manda pode perder com a mudança, e porque ninguém acredita nas suas promessas. Uma elite que promete reformas pode voltar atrás quando passar o perigo. Os autores chamam-lhe **problema de compromisso**, e é uma das razões para um país ficar preso.\n\nHá críticas que merecem ser levadas a sério. É difícil provar causa e efeito com séculos de história, e outros investigadores contestam a qualidade dos dados sobre as colónias. A riqueza também pode criar boas instituições, e não só o contrário. Trata a tese como uma explicação forte, não como a única.\n\nO mês inteiro cabe nesta ideia. Preços, moeda, bancos, impostos e comércio são tudo regras inventadas por pessoas para cooperar com desconhecidos. Funcionam enquanto se acredita nelas, e podem ser refeitas. A economia parece-se menos com a meteorologia e mais com a arquitetura.",
+   "example": "Os 20% de países mais ricos têm hoje um rendimento cerca de 30 vezes superior ao dos 20% mais pobres. E muitos dos lugares que eram mais ricos quando foram colonizados estão hoje entre os mais pobres. Se a explicação fosse só o clima ou o solo, que não mudaram, essa inversão seria difícil de compreender.",
+   "application": "Revisão do mês: numa folha, sem consultar nada, liga com setas estas seis palavras: produtividade, preço, crédito, juro, inflação, regras. Escreve em cada seta o verbo que a explica. Onde hesitares, tens a tua lista de revisões. Depois escolhe uma decisão tua de janeiro que tomarias agora de outra forma.",
+   "extra": "Repara no método. Uma cidade dividida por uma fronteira é uma comparação natural, como a de Nova Jérsia e Pensilvânia no dia 5. Continua a exigir a mesma pergunta: havia outras diferenças entre os dois lados?",
+   "sources": [
+    {
+     "title": "They provided an explanation for why some countries are rich and others poor (informação de divulgação do prémio de 2024)",
+     "author": "Real Academia Sueca das Ciências",
+     "year": 2024,
+     "url": "https://kva.se/app/uploads/2024/10/pop_ek_en_24_v8u4tgnjorv.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é que um governo autoritário pode não conseguir reformar um país, mesmo quando a reforma beneficiaria quase todos?",
+     "options": [
+      "Porque as reformas são sempre caras",
+      "Porque o povo prefere que nada mude",
+      "Porque a promessa não é credível e quem manda teme perder o poder",
+      "Porque a geografia limita o crescimento"
+     ],
+     "answer": 2,
+     "explanation": "É o problema de compromisso: nada obriga quem tem o poder a cumprir depois. Do outro lado, a elite também não confia em que será compensada se o largar."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Como explicarias a alguém que a tese das instituições é forte mas não está provada para além de qualquer dúvida?",
+     "answer": "Casos como Nogales sugerem que as regras contam mais do que o clima ou a cultura. Mas há poucos casos comparáveis, os dados históricos são frágeis e a causalidade pode também ir da riqueza para as instituições.",
+     "explanation": "Uma boa resposta dá uma prova a favor e uma razão para cautela."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 27: porque pode Portugal ganhar em comprar tecido a um país que o produz com mais trabalho?",
+     "answer": "Porque ao fazer tecido abdica de mais vinho do que o outro país. Especializando-se onde o custo de oportunidade é menor e trocando, os dois ficam com mais.",
+     "explanation": "A palavra-chave é custo de oportunidade."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 30: qual é a taxa que interessa para decidir se fazes horas extra, a média ou a marginal?",
+     "answer": "A marginal, porque é a que incide sobre o rendimento adicional. A média descreve o conjunto do que já pagas.",
+     "explanation": "Confirma também se há algum apoio que se perca com mais rendimento."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Instituições inclusivas e extrativas",
+     "back": "As primeiras protegem direitos e participação da maioria. As segundas servem para poucos tirarem de muitos."
+    },
+    {
+     "id": "f2",
+     "front": "Problema de compromisso",
+     "back": "Uma promessa de reforma não convence se quem a faz puder voltar atrás."
+    }
+   ]
+  }
+ ]
+}
