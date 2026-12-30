@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "level31-content v1",
+  "type": "object",
+  "required": ["format", "version"],
+  "properties": {
+    "format": { "const": "level31-content" },
+    "version": { "const": 1 },
+    "lessons": { "type": "array", "items": { "$ref": "#/$defs/lesson" } },
+    "assessments": { "type": "array", "items": { "type": "object", "required": ["month", "questions"], "properties": { "month": { "type": "string", "pattern": "^2027-(0[1-9]|1[0-2])$" }, "questions": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/question" } } } } }
+  },
+  "$defs": {
+    "text": { "type": "string", "minLength": 1 },
+    "lesson": {
+      "type": "object", "required": ["title", "explanation"], "anyOf": [{ "required": ["date"] }, { "required": ["day"] }],
+      "properties": {
+        "id": { "$ref": "#/$defs/text" }, "date": { "type": "string", "pattern": "^2027-\\d{2}-\\d{2}$" }, "day": { "type": "integer", "minimum": 1, "maximum": 365 }, "title": { "$ref": "#/$defs/text" }, "theme": { "type": "string" },
+        "category": { "enum": ["historia", "ciencia", "tecnologia", "economia", "filosofia", "psicologia", "pratica"] }, "difficulty": { "type": "integer", "minimum": 1, "maximum": 3 }, "minutes": { "type": "integer", "minimum": 1, "maximum": 120 },
+        "objectives": { "type": "array", "items": { "type": "string" } }, "concept": { "type": "string" }, "explanation": { "$ref": "#/$defs/text" }, "example": { "type": "string" }, "application": { "type": "string" }, "extra": { "type": "string" },
+        "sources": { "type": "array", "items": { "type": "object", "required": ["title"], "properties": { "title": { "$ref": "#/$defs/text" }, "author": { "type": "string" }, "year": { "type": "integer" }, "url": { "type": "string", "pattern": "^https?://" } } } },
+        "skills": { "type": "array", "items": { "type": "string" } }, "questions": { "type": "array", "items": { "$ref": "#/$defs/question" } },
+        "flashcards": { "type": "array", "items": { "type": "object", "required": ["front", "back"], "properties": { "id": { "type": "string" }, "front": { "$ref": "#/$defs/text" }, "back": { "$ref": "#/$defs/text" } } } }
+      }
+    },
+    "question": {
+      "type": "object", "required": ["type", "prompt", "answer"], "properties": { "id": { "type": "string" }, "prompt": { "$ref": "#/$defs/text" }, "explanation": { "type": "string" } },
+      "oneOf": [
+        { "required": ["options"], "properties": { "type": { "const": "choice" }, "options": { "type": "array", "minItems": 2, "maxItems": 6, "uniqueItems": true, "items": { "type": "string" } }, "answer": { "type": "integer", "minimum": 0 } } },
+        { "properties": { "type": { "const": "open" }, "answer": { "$ref": "#/$defs/text" } } }
+      ]
+    }
+  }
+}
