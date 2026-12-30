@@ -30,7 +30,10 @@ export function isDay(s: unknown): s is Day {
   return typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(ms(s)) && addDays(s, 0) === s
 }
 export function formatDay(d: Day, opts: Intl.DateTimeFormatOptions = { weekday: 'long', day: 'numeric', month: 'long' }) {
-  return new Intl.DateTimeFormat('pt-PT', { timeZone: 'UTC', ...opts }).format(new Date(ms(d)))
+  const f = (o: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat('pt-PT', { timeZone: 'UTC', ...o }).format(new Date(ms(d)))
+  // O pt-PT abrevia "14 de maio" para "14/05"; preferimos "14 mai".
+  if (opts.month === 'short') return [opts.day && +d.slice(8), f({ month: 'short' }).replace('.', '')].filter(Boolean).join(' ')
+  return f(opts).replace('-feira', '')
 }
 /** Milissegundos até à próxima meia-noite dos Açores (procura binária: imune à mudança de hora). */
 export function msToNextDay(now: Date): number {

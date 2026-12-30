@@ -1,4 +1,3 @@
-import raw from './starter.json'
 import { parseContent } from '../core/content.ts'
 import { SEASON_START } from '../core/config.ts'
 import type { Lesson } from '../core/types.ts'
@@ -25,6 +24,13 @@ A segunda peça é o tempo. Rever quando ainda te lembras de tudo acrescenta pou
     { id: 'q2', type: 'open', prompt: 'Porque é que rever imediatamente a seguir a aprender ajuda menos do que rever uns dias depois?', answer: 'Porque ainda está tudo fresco e quase não há esforço de recuperação. É esse esforço, quando já começaste a esquecer, que fortalece a memória.', explanation: 'Procura na tua resposta a ideia de esforço de recuperação.' },
   ],
 }
-const parsed = parseContent(JSON.stringify(raw), SEASON_START)
-if (parsed.errors.length) throw new Error(`Aulas iniciais inválidas: ${parsed.errors[0].where}: ${parsed.errors[0].message}`)
-export const STARTER: Lesson[] = [PROLOGUE, ...parsed.lessons.map(l => ({ ...l, origin: 'starter' as const }))]
+/**
+ * Aulas que vêm com a app. Para acrescentar um mês, basta pôr mais um ficheiro em ./lessons no
+ * formato de importação: chega ao telemóvel com a atualização e nunca toca no progresso.
+ */
+const packs = import.meta.glob<unknown>('./lessons/*.json', { eager: true, import: 'default' })
+export const STARTER: Lesson[] = [PROLOGUE, ...Object.entries(packs).sort(([a], [b]) => a.localeCompare(b)).flatMap(([file, raw]) => {
+  const parsed = parseContent(JSON.stringify(raw), SEASON_START)
+  if (parsed.errors.length) throw new Error(`${file}: ${parsed.errors[0].where}: ${parsed.errors[0].message}`)
+  return parsed.lessons.map(l => ({ ...l, origin: 'starter' as const }))
+})]

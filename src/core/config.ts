@@ -58,6 +58,7 @@ export const BLOCKS = [
 export const WEEKS = 52
 /** Semanas da época: blocos de 7 dias desde 1 de janeiro, independentes de segunda ou domingo. A 52 tem 8 dias. */
 export const weekOf = (d: Day) => Math.min(WEEKS, Math.floor((dayOfYear(d) - 1) / 7) + 1)
+export const isWeek = (w?: number): w is number => !!w && w >= 1 && w <= WEEKS
 export const weekStart = (w: number): Day => addDays(SEASON_START, (w - 1) * 7)
 export const weekEnd = (w: number): Day => w === WEEKS ? SEASON_END : addDays(weekStart(w), 6)
 export const blockOfWeek = (w: number) => BLOCKS.find(b => w >= b.from && w <= b.to)!

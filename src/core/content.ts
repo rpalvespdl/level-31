@@ -232,9 +232,16 @@ export function applyImport(c: Content, items: ImportItem[], packs: AssessmentPa
   for (const k of packs) assessments[k.month] = k.questions
   return { lessons, assessments }
 }
-/** Junta as aulas iniciais sem nunca ocupar um dia que já tenha aula. */
-export function withStarter(c: Content, starter: Lesson[]): Content {
+/**
+ * Junta as aulas que vêm com a app. Nunca ocupa um dia que já tenha outra aula, e só corrige
+ * o texto de uma aula da app se ainda não estiver concluída.
+ */
+export function withStarter(c: Content, starter: Lesson[], completed: Record<string, unknown> = {}): Content {
   const lessons = { ...c.lessons }, taken = new Set(Object.values(lessons).map(l => l.date))
-  for (const l of starter) if (!taken.has(l.date) && !lessons[l.id]) lessons[l.id] = l
-  return { ...c, lessons }
+  let changed = false
+  for (const l of starter) {
+    const old = lessons[l.id]
+    if (old ? old.origin === 'starter' && !completed[l.id] && JSON.stringify(old) !== JSON.stringify(l) : !taken.has(l.date)) { lessons[l.id] = l; changed = true }
+  }
+  return changed ? { ...c, lessons } : c
 }
