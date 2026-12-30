@@ -1,0 +1,58 @@
+{
+  "format": "level31-content",
+  "version": 1,
+  "lessons": [
+    {
+      "id": "l31-2027-01-04",
+      "date": "2027-01-04",
+      "day": 4,
+      "title": "O custo que não vem na fatura",
+      "theme": "Economia e funcionamento do mundo",
+      "category": "economia",
+      "difficulty": 1,
+      "minutes": 10,
+      "objectives": [
+        "Calcular um custo de oportunidade",
+        "Separar custos passados de decisões futuras"
+      ],
+      "concept": "O custo real de uma escolha é a melhor alternativa de que abdicas.",
+      "explanation": "Um concerto gratuito na sexta à noite custa quanto? Zero euros, diz o bilhete. Mas se nessa noite podias ter feito um trabalho extra por 80 euros, ou descansado antes de um turno difícil, foi disso que abdicaste. Esse é o custo de oportunidade: o valor da melhor alternativa que ficou por escolher.\n\nRepara na palavra melhor. Não se somam todas as alternativas, porque só podias ter feito uma delas. Conta a que terias escolhido em segundo lugar.\n\nO custo de oportunidade explica escolhas que parecem estranhas. Uma pessoa muito bem paga à hora pode ter boas razões para contratar alguém para uma tarefa que ela própria faria mais depressa. Um terreno herdado não é grátis para quem lá constrói, porque podia ser vendido. Dinheiro parado numa gaveta também tem um custo, mesmo que o número não mude.\n\nO irmão gémeo desta ideia é o custo afundado: aquilo que já gastaste e não recuperas, escolhas o que escolheres. Pagaste o bilhete de cinema e o filme é mau. O dinheiro foi-se nos dois casos. A única questão que resta é o que fazer com as próximas duas horas. Ficar para não desperdiçar o bilhete é pagar duas vezes.\n\nJuntas, as duas ideias dão uma regra de decisão: ignora o que já não podes mudar e compara o que ainda podes escolher.",
+      "example": "Tens 5000 euros e pensas em usá-los num curso. O preço é 5000, mas se o curso te ocupar 100 horas que renderiam 15 euros cada, o custo económico é 6500. O curso pode valer a pena à mesma. A diferença é que agora estás a comparar com o número certo.",
+      "application": "Antes de aceitares um compromisso novo, completa a frase: \"se fizer isto, não vou fazer ___\". Se a lacuna for mais valiosa, já tens a resposta.",
+      "extra": "Um projeto que já custou muito dinheiro continua muitas vezes só por causa do que já custou. Conhece-se por falácia do custo afundado, e aparece em empresas, governos e relações.",
+      "sources": [],
+      "skills": [
+        "ent.modelo"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "choice",
+          "prompt": "Já gastaste 300 euros a reparar um carro que vale 1000. Falta uma reparação de 400 para funcionar. O que interessa para decidir?",
+          "options": [
+            "Os 700 euros totais comparados com os 1000",
+            "Os 400 euros que faltam, comparados com o valor do carro a funcionar e com as alternativas",
+            "Recuperar os 300 já gastos",
+            "O preço original do carro"
+          ],
+          "answer": 1,
+          "explanation": "Os 300 estão gastos em qualquer cenário. Só os 400 dependem da decisão."
+        },
+        {
+          "id": "q2",
+          "type": "open",
+          "prompt": "Dá um exemplo teu desta semana em que o custo de oportunidade foi maior do que o custo em dinheiro.",
+          "answer": "Uma boa resposta identifica a escolha, a melhor alternativa abandonada e porque valia mais do que o que pagaste.",
+          "explanation": "Conta só a melhor alternativa, não a soma de todas."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "f1",
+          "front": "Custo afundado",
+          "back": "Custo já feito e irrecuperável. Não deve influenciar a decisão seguinte."
+        }
+      ]
+    }
+  ]
+}
