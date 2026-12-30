@@ -3,8 +3,8 @@ import * as P from '../core/progress.ts'
 import { CATEGORIES } from '../core/config.ts'
 import { formatDay } from '../core/time.ts'
 import { TREES, NODES } from '../data/skills.ts'
-import type { CategoryId, Note } from '../core/types.ts'
-import { go, notify, progress, useApp } from '../app.ts'
+import type { CategoryId, Lesson, Note } from '../core/types.ts'
+import { drafts, go, notify, progress, useApp, useDraft, useOnce } from '../app.ts'
 import { Icon } from './icons.tsx'
 import { Cat, Confirm, Empty, Prose, Tabs, Top } from './kit.tsx'
 
@@ -29,21 +29,24 @@ export function Journal() {
     <button class="fab" onClick={() => go('note/new')} aria-label="Nova nota"><Icon name="plus" /></button>
   </main>
 }
+export type NoteForm = Partial<Note> & { title: string; body: string; kind: Note['kind'] }
+export const noteDraft = (lessonId = '') => `nota-new/${lessonId}`
+export const blankNote = (l?: Lesson, lessonId = l?.id): NoteForm => ({ kind: 'nota', title: '', body: '', lessonId, category: l?.category })
 export function NoteEditor({ arg }: { arg: string }) {
   const { p, c } = useApp(), isNew = arg.startsWith('new'), lessonId = isNew ? arg.slice(4) : undefined, old = p.notes.find(n => n.id === arg)
-  const [edit, setEdit] = useState(isNew), [ask, setAsk] = useState(false)
-  const [n, set] = useState<Partial<Note> & { title: string; body: string; kind: Note['kind'] }>(() => old ?? { kind: 'nota', title: '', body: '', lessonId, category: lessonId ? c.lessons[lessonId]?.category : undefined, skillId: undefined })
+  const draft = useDraft<NoteForm>(isNew ? noteDraft(lessonId) : `nota-${arg}`, old ?? blankNote(lessonId ? c.lessons[lessonId] : undefined, lessonId)), n = draft.v, set = draft.set
+  const [edit, setEdit] = useState(isNew || draft.kept), [ask, setAsk] = useState(false), once = useOnce()
   if (!isNew && !old) return <main><Top title="Nota" to="journal" /><Empty title="Esta nota foi apagada" /></main>
   const linked = n.lessonId ? c.lessons[n.lessonId] : undefined
   if (!edit) return <main><Top title={KINDS[old!.kind]} to="journal"><button class="round" aria-label="Editar" onClick={() => old!.month ? go(`reflect/${old!.month}`) : setEdit(true)}><Icon name="edit" /></button><button class="round" aria-label="Apagar" onClick={() => setAsk(true)}><Icon name="trash" /></button></Top>
     <h1 class="lesson-title">{old!.title}</h1><p class="note">{formatDay(old!.day)}</p><div class="prose"><Prose text={old!.body} /></div>{linked && <p class="note">Da aula <a href={`#/lesson/${linked.id}`}>{linked.title}</a></p>}{old!.skillId && NODES[old!.skillId] && <p class="note">Competência: <a href={`#/tree/${NODES[old!.skillId].tree}/${old!.skillId}`}>{NODES[old!.skillId].name}</a></p>}
     {ask && <Confirm title="Apagar esta nota?" text="Não é possível desfazer." action="Apagar nota" onClose={() => setAsk(false)} onYes={() => { void progress(x => P.deleteNote(x, old!.id)); go('journal') }} />}</main>
-  const save = async () => { if (await progress((x, t) => P.saveNote(x, { ...n, title: n.title.trim() || n.body.trim().split('\n')[0].slice(0, 60), body: n.body.trim() }, t))) { notify('Nota guardada'); if (isNew) location.replace(lessonId ? `#/lesson/${lessonId}` : '#/journal'); else setEdit(false) } }
+  const save = () => once(async () => { if (await progress((x, t) => P.saveNote(x, { ...n, title: n.title.trim() || n.body.trim().split('\n')[0].slice(0, 60), body: n.body.trim() }, t))) { drafts.set(isNew ? noteDraft(lessonId) : `nota-${arg}`, undefined); notify('Nota guardada'); if (isNew) location.replace(lessonId ? `#/lesson/${lessonId}` : '#/journal'); else setEdit(false) } })
   return <main><Top title={isNew ? 'Nova nota' : 'Editar nota'} to="journal" />{linked && <p class="note">Ligada a {linked.title}</p>}
     <div class="filter" role="group" aria-label="Tipo">{(['nota', 'ideia', 'conceito', 'exemplo'] as const).map(k => <button key={k} aria-pressed={n.kind === k} onClick={() => set({ ...n, kind: k })}>{KINDS[k]}</button>)}</div>
     <label class="field"><span>Título</span><input value={n.title} onInput={e => set({ ...n, title: e.currentTarget.value })} /></label>
     <label class="field"><span>Texto</span><textarea rows={9} value={n.body} onInput={e => set({ ...n, body: e.currentTarget.value })} /></label>
     <label class="field"><span>Categoria</span><select value={n.category ?? ''} onChange={e => set({ ...n, category: (e.currentTarget.value || undefined) as CategoryId })}><option value="">Sem categoria</option>{CATEGORIES.map(k => <option key={k.id} value={k.id}>{k.name}</option>)}</select></label>
     <label class="field"><span>Competência</span><select value={n.skillId ?? ''} onChange={e => set({ ...n, skillId: e.currentTarget.value || undefined })}><option value="">Nenhuma</option>{TREES.map(t => <optgroup key={t.id} label={t.name}>{t.nodes.map(k => <option key={k.id} value={k.id}>{k.name}</option>)}</optgroup>)}</select></label>
-    <button class="btn" disabled={!n.body.trim()} onClick={save}>Guardar nota</button></main>
+    <button class="btn" disabled={!n.body.trim()} onClick={save}>Guardar nota</button>{draft.kept && <button class="btn quiet" onClick={() => { draft.clear(); if (!isNew) setEdit(false) }}>{isNew ? 'Descartar rascunho' : 'Descartar alterações'}</button>}</main>
 }

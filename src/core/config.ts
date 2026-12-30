@@ -71,8 +71,13 @@ export const SEASON_DAYS = daysInYear(SEASON)
 
 export const PRACTICE = { T2: { target: 120, min: 60 }, T3: { target: 150, min: 75 } } as const
 export const ASSESSMENT = { questions: 10, min: 5, pass: 0.6, strong: 0.8, opensOnDay: 25 }
-export const REVIEW_CAP = { trabalho: 5, folga: 12, descanso: 3 } as const
-/** Caixas de Leitner: dias até à próxima revisão. */
-export const INTERVALS = [1, 3, 7, 16, 35, 75, 150]
-/** Caixa a partir da qual consideramos o conhecimento retido (sobreviveu a 16 dias). */
-export const RETAINED_BOX = 4
+export const REVIEW_CAP = { trabalho: 8, folga: 16, descanso: 3 } as const
+/**
+ * Caixas de Leitner: dias até à próxima revisão. Com o que entra por aula (ver completeLesson) e os limites
+ * diários acima, a fila aguenta o ano: há um teste que simula os 365 dias. Mudar um obriga a rever os outros.
+ */
+export const INTERVALS = [2, 7, 21, 60, 150]
+/** Caixa a partir da qual consideramos o conhecimento retido (sobreviveu a 21 dias). */
+export const RETAINED_BOX = 3
+/** Lembrar o backup quando há atividade e passaram estes dias sem exportar. */
+export const BACKUP_DAYS = 14

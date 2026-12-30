@@ -11,9 +11,9 @@ export const PROLOGUE: Lesson = {
 
 Agora experimenta o contrário: lês uma vez, fechas o livro e tentas explicar. É desconfortável e falham-te partes. É precisamente esse esforço de ir buscar a informação que a torna mais fácil de encontrar da próxima vez. Em experiências com estudantes, quem se testou recordou mais passados alguns dias do que quem passou o mesmo tempo a reler.
 
-A segunda peça é o tempo. Rever quando ainda te lembras de tudo acrescenta pouco. Rever quando já esqueceste tudo é começar de novo. O melhor momento fica entre os dois, e afasta-se a cada vez que acertas: um dia, três, sete, dezasseis.
+A segunda peça é o tempo. Rever quando ainda te lembras de tudo acrescenta pouco. Rever quando já esqueceste tudo é começar de novo. O melhor momento fica entre os dois, e afasta-se a cada vez que acertas: uma semana, três semanas, dois meses, cinco meses.
 
-É assim que esta app funciona. Cada aula acaba com perguntas. As que falhares voltam amanhã. As que souberes voltam cada vez mais tarde. Nunca verás uma pilha de revisões em atraso: em cada dia mostro só algumas, e as outras esperam.`,
+É assim que esta app funciona. Cada aula acaba com perguntas. As que falhares voltam dois dias depois. Das que souberes, uma volta para confirmar, cada vez mais tarde. Nunca verás uma pilha de revisões em atraso: em cada dia mostro só algumas, e as outras esperam.`,
   example: 'Pensa no teu primeiro número de telefone. Provavelmente ainda o sabes. Não foi por o teres lido muitas vezes, foi por o teres marcado muitas vezes ao longo de anos.',
   application: 'Quando leres algo que queiras guardar, fecha a página e diz em voz alta três frases sobre o assunto. O que faltar é o que tens de voltar a ver.',
   extra: 'Responde com honestidade. "Sabia parcialmente" é a resposta mais útil que podes dar, porque decide quando a pergunta volta.',

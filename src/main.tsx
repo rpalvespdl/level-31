@@ -10,7 +10,7 @@ import '@fontsource/alegreya/latin-700.css'
 import '@fontsource/alegreya/latin-800.css'
 import './styles.css'
 import * as P from './core/progress.ts'
-import { boot, dismissToast, isDemo, nextCelebration, notify, progress, setDemo, useApp, useRoute, type Celebration } from './app.ts'
+import { boot, dismissToast, getStore, isDemo, nextCelebration, offerUpdate, progress, setDemo, useApp, useRoute, type Celebration } from './app.ts'
 import { Icon, type IconName } from './ui/icons.tsx'
 import { Roadmap, Today } from './ui/today.tsx'
 import { LessonScreen, Review } from './ui/lesson.tsx'
@@ -19,7 +19,7 @@ import { Assessment, Challenge, MajorQuest, Mission, Quests, Reflect } from './u
 import { Journal, NoteEditor } from './ui/journal.tsx'
 import { Achievements, Calendar, Medal, Profile, RARITY, Stats, XpHistory } from './ui/profile.tsx'
 import { ContentScreen } from './ui/content.tsx'
-import { Settings, ShiftForm } from './ui/settings.tsx'
+import { RestoreButton, Settings, ShiftForm } from './ui/settings.tsx'
 import { Island } from './ui/island.tsx'
 import './ui/install.ts'
 
@@ -56,7 +56,7 @@ function Welcome() {
   const { p, today } = useApp(), [step, next] = useState(0), [name, setName] = useState('')
   const end = () => progress(x => P.patch(x, d => { d.onboarded = true; if (name.trim()) d.name = name.trim() }))
   return <main class="welcome">
-    {step === 0 ? <><Island p={p} today={today} label="1" /><h1>365 dias até ao cume</h1><p>Cada traço desta ilha é um dia de 2027. Aprendes dez minutos, respondes de memória e o traço acende.</p><label class="field"><span>Como te chamas?</span><input value={name} autoComplete="given-name" onInput={e => setName(e.currentTarget.value)} /></label><button class="btn" onClick={() => next(1)}>Continuar</button></>
+    {step === 0 ? <><Island p={p} today={today} label="1" /><h1>365 dias até ao cume</h1><p>Cada traço desta ilha é um dia de 2027. Aprendes dez minutos, respondes de memória e o traço acende.</p><label class="field"><span>Como te chamas?</span><input value={name} autoComplete="given-name" onInput={e => setName(e.currentTarget.value)} /></label><button class="btn" onClick={() => next(1)}>Continuar</button><RestoreButton /></>
       : <><h1>Os teus dias não são todos iguais</h1><p>Em dias de trabalho sugiro menos. Nas folgas, há espaço para praticar. Podes mudar qualquer dia.</p><ShiftForm /><button class="btn" onClick={end}>Entrar no Level 31</button></>}
     <p class="note">Tudo fica guardado neste dispositivo. Sem contas.</p></main>
 }
@@ -78,10 +78,11 @@ function App() {
     {celebrations[0] && <Celebrate c={celebrations[0]} key={celebrations.length} />}
   </>
 }
-async function registerWorker() {
+/** `force`: a app não arrancou, por isso a versão nova entra sem perguntar. */
+async function registerWorker(force = false) {
   if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return
   const reg = await navigator.serviceWorker.register('./sw.js')
-  const offer = (w: ServiceWorker) => { if (navigator.serviceWorker.controller) notify('Há uma versão nova.', { label: 'Atualizar', run: () => w.postMessage('update') }) }
+  const offer = (w: ServiceWorker) => { if (force) w.postMessage('update'); else if (navigator.serviceWorker.controller) offerUpdate(w) }
   if (reg.waiting) offer(reg.waiting)
   reg.addEventListener('updatefound', () => { const w = reg.installing; w?.addEventListener('statechange', () => { if (w.state === 'installed') offer(w) }) })
   let had = !!navigator.serviceWorker.controller
@@ -90,4 +91,10 @@ async function registerWorker() {
 }
 const root = document.getElementById('app')!
 boot().then(() => { render(<App />, root); void registerWorker().catch(console.error) })
-  .catch(e => { console.error(e); root.innerHTML = '<main class="empty"><h1>Não consegui abrir os teus dados</h1><p>O browser está a bloquear o armazenamento local, talvez por estares em modo privado. Abre a app numa janela normal.</p></main>' })
+  .catch(e => {
+    console.error(e)
+    // Se a base de dados abriu, o problema está nos dados ou na versão, não no browser.
+    const why = getStore() ? `${(e as Error).message} O teu progresso continua guardado neste dispositivo.` : 'O browser está a bloquear o armazenamento local, talvez por estares em modo privado. Abre a app numa janela normal.'
+    render(<main class="empty"><h1>Não consegui abrir os teus dados</h1><p>{why}</p><button class="btn" onClick={() => location.reload()}>Tentar outra vez</button></main>, root)
+    void registerWorker(true).catch(console.error)
+  })

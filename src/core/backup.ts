@@ -2,7 +2,8 @@
 import { categoryName } from './config.ts'
 import { DATA_VERSION, newProgress } from './progress.ts'
 import { isDay } from './time.ts'
-import type { Content, Progress } from './types.ts'
+import { withStarter } from './content.ts'
+import type { Content, Lesson, Progress } from './types.ts'
 
 export const BACKUP_FORMAT = 'level31-backup'
 export interface Backup { format: string; version: number; exportedAt: string; progress: Progress; content: Content; checksum: string }
@@ -48,6 +49,11 @@ export function validateProgress(raw: unknown): Progress {
     ids.add(t.id)
   }
   return p
+}
+/** Única entrada para dados guardados noutra altura (backup, cópia automática, versão anterior): valida, migra e junta as aulas da app. */
+export function reopen(d: { progress: unknown; content: Content }, starter: Lesson[]): { progress: Progress; content: Content } {
+  const progress = validateProgress(d.progress)
+  return { progress, content: withStarter(d.content, starter, progress.completions) }
 }
 export function readBackup(text: string): Backup {
   let b: unknown

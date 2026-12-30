@@ -2,12 +2,12 @@ import { describe, expect, it } from 'vitest'
 import * as P from '../../src/core/progress.ts'
 import { ACHIEVEMENTS, achievementProgress, nextAchievement, unlockAchievements } from '../../src/core/achievements.ts'
 import { plannedXp, strengths, minutes, xpSeries } from '../../src/core/analytics.ts'
-import { INTERVALS, RANKS } from '../../src/core/config.ts'
+import { INTERVALS, RANKS, RETAINED_BOX } from '../../src/core/config.ts'
 import { MISSIONS, MAJORS } from '../../src/data/missions.ts'
 import { NODES, TREES } from '../../src/data/skills.ts'
 import { DETAILS } from '../../src/data/details.ts'
 import { STARTER, PROLOGUE } from '../../src/data/starter.ts'
-import { addDays } from '../../src/core/time.ts'
+import { addDays, diffDays } from '../../src/core/time.ts'
 import { at, content, doDays, finish, lesson, start } from './helpers.ts'
 
 const LONG = 'Fiz o exercício completo, registei os resultados e percebi onde falhei e o que vou mudar na próxima vez que repetir.'
@@ -53,6 +53,12 @@ describe('práticas, avaliações e desafios', () => {
     expect(P.logPractice(start(), 'T2:W05', 60, LONG, at('2027-01-02')).practices).toEqual({})
     const p = P.finishPractice(P.logPractice(start(), 'T2:W01', 60, LONG, at('2027-02-20')), 'T2:W01', at('2027-02-20')); expect(P.totalXp(p)).toBe(30)
   })
+  it('uma sessão enganada pode ser apagada até a prática estar concluída', () => {
+    let p = P.logPractice(P.logPractice(start(), 'T2:W01', 30, LONG, at('2027-01-02')), 'T2:W01', 30, '', at('2027-01-03')); const s = p.practices['T2:W01'].sessions
+    expect(P.removeSession(p, 'T2:W01', 1, s[0].at)).toBe(p); expect(P.practiceMinutes(P.removeSession(p, 'T2:W01', 1, s[1].at), 'T2:W01')).toBe(30)
+    expect(P.removeSession(P.removeSession(p, 'T2:W01', 1, s[1].at), 'T2:W01', 0, s[0].at).practices).toEqual({})
+    p = P.finishPractice(p, 'T2:W01', at('2027-01-03')); expect(P.removeSession(p, 'T2:W01', 0, s[0].at)).toBe(p)
+  })
   const month = () => { let p = start(); const ls = Array.from({ length: 8 }, (_, i) => lesson(addDays('2027-01-01', i))); ls.forEach(l => { p = finish(p, l) }); return { p, c: content(...ls) } }
   it('a avaliação abre no dia 25, pede matéria suficiente e permite repetir no dia seguinte', () => {
     const { p, c } = month()
@@ -75,21 +81,49 @@ describe('práticas, avaliações e desafios', () => {
 
 describe('revisão espaçada', () => {
   it('move entre caixas de forma previsível', () => {
-    expect([0, 1, 2, 3].map(g => P.nextBox(1, g as 0))).toEqual([0, 1, 2, 3]); expect(P.nextBox(2, 3)).toBe(3); expect(P.nextBox(3, 3)).toBe(5); expect(P.nextBox(6, 3)).toBe(INTERVALS.length - 1)
+    expect([0, 1, 2, 3].map(g => P.nextBox(1, g as 0))).toEqual([0, 1, 2, 2]); expect(P.nextBox(0, 3)).toBe(2); expect(P.nextBox(2, 3)).toBe(4); expect(P.nextBox(6, 3)).toBe(INTERVALS.length - 1)
   })
   it('um erro objetivo vale mais do que a confiança', () => { expect(P.effectiveGrade(3, false)).toBe(0); expect(P.effectiveGrade(1, true)).toBe(1) })
   it('agenda, respeita a data e não deixa rever antes do tempo', () => {
     const l = lesson('2027-01-01'); let p = finish(start(), l); const id = P.cardId(l.id, 'recall')
-    expect(p.cards[id]).toMatchObject({ box: 1, due: '2027-01-04' })
+    expect(p.cards[id]).toMatchObject({ box: 1, due: '2027-01-08' })
     expect(P.reviewCard(p, id, l, { q: 'recall', grade: 3, correct: null }, at('2027-01-02'))).toBe(p)
-    p = P.reviewCard(p, id, l, { q: 'recall', grade: 0, correct: null }, at('2027-01-04')); expect(p.cards[id]).toMatchObject({ box: 0, due: '2027-01-05', lapses: 1 }); expect(P.totalXp(p)).toBe(10)
+    p = P.reviewCard(p, id, l, { q: 'recall', grade: 0, correct: null }, at('2027-01-08')); expect(p.cards[id]).toMatchObject({ box: 0, due: '2027-01-10', lapses: 1 }); expect(P.totalXp(p)).toBe(10)
   })
   it('depois de uma ausência mostra só algumas revisões', () => {
     let p = start(); const ls = Array.from({ length: 30 }, (_, i) => lesson(addDays('2027-01-01', i))); ls.forEach(l => { p = finish(p, l) })
     p = P.patch(p, d => { d.settings.shift.on = true })
     expect(P.dueCards(p, '2027-04-01', content(...ls))).toHaveLength(30)
-    expect(P.reviewsToday(P.setMode(p, '2027-04-01', 'trabalho'), '2027-04-01', content(...ls))).toHaveLength(5)
-    expect(P.reviewsToday(P.setMode(p, '2027-04-01', 'folga'), '2027-04-01', content(...ls))).toHaveLength(12)
+    expect(P.reviewsToday(P.setMode(p, '2027-04-01', 'trabalho'), '2027-04-01', content(...ls))).toHaveLength(8)
+    expect(P.reviewsToday(P.setMode(p, '2027-04-01', 'folga'), '2027-04-01', content(...ls))).toHaveLength(16)
+  })
+  it('de cada aula entra uma pergunta sabida e todas as falhadas; as flashcards ficam na aula', () => {
+    const q = (id: string) => ({ id, type: 'open' as const, prompt: id, answer: 'r' }), l = lesson('2027-01-01', { questions: ['a', 'b', 'c', 'd'].map(q), flashcards: [{ id: 'f', front: 'x', back: 'y' }] })
+    const p = P.completeLesson(start(), l, [['a', 2], ['b', 3], ['c', 0], ['d', 1]].map(([q, grade]) => ({ q: q as string, grade: grade as 0, correct: null })), 10, at('2027-01-01'))
+    expect(Object.keys(p.cards).map(k => k.split('#')[1]).sort()).toEqual(['a', 'c', 'd']); expect(p.attempts).toHaveLength(4)
+  })
+  it.each([['bom', .1, 0, 7], ['difícil', .2, .15, 14]])('a fila aguenta o ano: %s', (_, fail, skip, worst) => {
+    let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647
+    const grade = () => { const r = rnd(); return (r < fail ? 0 : r < fail + .1 ? 1 : r < .8 ? 2 : 3) as 0 }
+    const q = (id: string) => ({ id, type: 'open' as const, prompt: id, answer: 'r' })
+    let p = P.patch(start(), d => { d.settings.shift = { on: true, anchor: '2027-01-02', work: 4, off: 2 } })
+    let late = 0
+    for (let i = 0; i < 365; i++) {
+      const day = addDays('2027-01-01', i); if (rnd() < skip) continue
+      const l = lesson(day, { questions: (i % 7 ? ['a', 'b'] : ['a', 'b', 'c', 'd']).map(q) })
+      late = Math.max(late, ...P.dueCards(p, day).slice(P.reviewsToday(p, day).length).map(c => diffDays(c.due, day)))
+      for (const c of P.reviewsToday(p, day)) p = P.reviewCard(p, c.id, lesson(c.lessonId.slice(2)), { q: '', grade: grade(), correct: null }, at(day))
+      p = P.completeLesson(p, l, l.questions.map(x => ({ q: x.id, grade: grade(), correct: null })), 10, at(day))
+      // Só as cartas importam aqui; limpar o resto mantém a simulação rápida.
+      p = { ...p, attempts: p.attempts.filter(a => a.day === day), completions: {}, ledger: [] }
+    }
+    const old = Object.values(p.cards).filter(c => c.lessonId < 'l-2027-10-01')
+    expect(late).toBeLessThanOrEqual(worst); expect(old.filter(c => c.box >= RETAINED_BOX).length / old.length).toBeGreaterThan(.75)
+  })
+  it('uma falha na avaliação entra nas revisões, mesmo que a pergunta não estivesse lá', () => {
+    let p = start(); const ls = Array.from({ length: 6 }, (_, i) => lesson(addDays('2027-01-01', i))); ls.forEach(l => { p = finish(p, l) }); p = P.patch(p, d => { d.cards = {} })
+    p = P.submitAssessment(p, content(...ls), '2027-01', ls.map(l => ({ id: P.cardId(l.id, 'recall'), q: 'recall', grade: 0 as const, correct: null })), at('2027-01-25'))
+    expect(Object.values(p.cards)).toHaveLength(6); expect(Object.values(p.cards)[0]).toMatchObject({ box: 0, due: '2027-01-27' })
   })
 })
 
@@ -97,6 +131,16 @@ describe('streaks, turnos e ausência', () => {
   it('conta dias seguidos e não quebra hoje', () => {
     const p = doDays(start(), '2027-01-01', 5)
     expect(P.streaks(p, '2027-01-05')).toEqual({ current: 5, best: 5 }); expect(P.streaks(p, '2027-01-06').current).toBe(5); expect(P.streaks(p, '2027-01-07')).toEqual({ current: 0, best: 5 })
+  })
+  it('uma aula começada antes da meia-noite conta para esse dia, mas não dias depois', () => {
+    const l = lesson('2027-01-02'), a = l.questions.map(q => ({ q: q.id, grade: 2 as const, correct: null })), go = (end: Date, begin: Date) => P.completeLesson(start(), l, a, 10, end, begin).completions[l.id]?.day
+    expect(go(at('2027-01-03', '01:05'), at('2027-01-03', '00:50'))).toBe('2027-01-02'); expect(go(at('2027-01-05'), at('2027-01-02'))).toBe('2027-01-05')
+    expect(go(at('2027-01-02', '01:05'), at('2027-01-02', '00:50'))).toBe('2027-01-02')
+  })
+  it('a consistência conta desde o início da época e o backup é lembrado ao fim de duas semanas', () => {
+    let p = finish(start('2026-12-30'), lesson('2027-01-01')); expect(P.consistency(p, '2027-01-01')).toMatchObject({ days: 1, pct: 1 })
+    expect(P.needsBackup(start(), '2027-06-01')).toBe(false); expect(P.needsBackup(p, '2027-01-15')).toBe(false); expect(P.needsBackup(p, '2027-01-16')).toBe(true)
+    p = P.patch(p, d => { d.settings.lastExport = '2027-01-16' }); expect(P.needsBackup(p, '2027-01-17')).toBe(false)
   })
   it('o descanso é neutro', () => {
     let p = P.setMode(P.setMode(doDays(start(), '2027-01-01', 3), '2027-01-04', 'descanso'), '2027-01-05', 'descanso'); p = finish(p, lesson('2027-01-06'))
@@ -125,7 +169,7 @@ describe('achievements', () => {
   })
   it('o prólogo não conta', () => { expect(unlockAchievements(finish(start('2026-12-30'), PROLOGUE, '2026-12-30'), at('2026-12-30')).fresh).toEqual([]) })
   it('tem ids únicos, começa a zero e sugere o próximo', () => {
-    expect(new Set(ACHIEVEMENTS.map(a => a.id)).size).toBe(ACHIEVEMENTS.length); expect(achievementProgress(start()).filter(x => x.reached)).toEqual([]); expect(nextAchievement(start(), '2027-01-01').a.id).toBe('level-31')
+    expect(new Set(ACHIEVEMENTS.map(a => a.id)).size).toBe(ACHIEVEMENTS.length); expect(achievementProgress(start()).filter(x => x.reached)).toEqual([]); expect(nextAchievement(start(), '2027-01-01').a.id).toBe('first-steps')
   })
 })
 

@@ -2,7 +2,15 @@
 const VERSION = '__VERSION__', FILES = __FILES__
 const CACHE = `l31-${VERSION}`
 
-self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' }))))))
+self.addEventListener('install', e => e.waitUntil((async () => {
+  // Durante uma publicação, o servidor pode ainda dar a página antiga. Guardá-la com os ficheiros novos deixava
+  // a app em branco, por isso a instalação falha, a versão atual continua e o browser tenta mais tarde.
+  const page = await fetch(`./index.html?v=${VERSION}`, { cache: 'reload' })
+  if (!page.ok || !(await page.clone().text()).includes(`content="${VERSION}"`)) throw new Error('A página e o service worker são de versões diferentes.')
+  const cache = await caches.open(CACHE)
+  await cache.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))
+  await cache.put('./index.html', page)
+})()))
 self.addEventListener('activate', e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k.startsWith('l31-') && k !== CACHE && k !== 'l31-shared') await caches.delete(k)
   await self.clients.claim()

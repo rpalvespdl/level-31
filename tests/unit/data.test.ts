@@ -1,9 +1,9 @@
 import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
-import { applyImport, parseContent, planImport, withStarter } from '../../src/core/content.ts'
+import { applyImport, parseContent, planImport, toDay, withStarter } from '../../src/core/content.ts'
 import { buildPrompt } from '../../src/core/prompt.ts'
-import { checksum, knowledgeMarkdown, ledgerCsv, makeBackup, migrate, readBackup, reminderIcs, validateProgress } from '../../src/core/backup.ts'
-import { Store, KEEP_SNAPSHOTS } from '../../src/core/db.ts'
+import { checksum, knowledgeMarkdown, ledgerCsv, makeBackup, migrate, readBackup, reminderIcs, reopen, validateProgress } from '../../src/core/backup.ts'
+import { Store, KEEP_DAILY, KEEP_OTHER } from '../../src/core/db.ts'
 import { STARTER } from '../../src/data/starter.ts'
 import { totalXp } from '../../src/core/progress.ts'
 import { perspectiveOf } from '../../src/core/config.ts'
@@ -31,6 +31,14 @@ describe('importação', () => {
     const r = parseContent(md, D); expect(r.errors).toEqual([]); expect(r.lessons).toHaveLength(2)
     expect(r.lessons[0]).toMatchObject({ title: 'Um', date: '2027-02-03', category: 'historia', concept: 'Ideia', example: 'Ex', sources: [{ title: 'Livro A' }], questions: [{ prompt: 'Porquê?', answer: 'Porque sim' }] })
     expect(r.lessons[1]).toMatchObject({ title: 'Dois', date: '2027-02-04', explanation: 'Outro' })
+  })
+  it.each([['1 de fevereiro de 2027', '2027-02-01'], ['segunda-feira, 1 fev 2027', '2027-02-01'], ['01/02/2027', '2027-02-01'], ['3 de março', '2027-03-03'], ['2027-02-01', '2027-02-01'], ['ontem', 'ontem'], ['31/02/2027', '2027-02-31']])('entende a data %s', (a, b) => { expect(toDay(a)).toBe(b) })
+  it('aceita cabeçalhos com emojis, títulos em ## e código com #', () => {
+    const emoji = parseContent('## 🧠 Dia 32\n\n**📅 Data:** 1 de fevereiro de 2027\n**🏷️ Categoria:** Ciência\n**Tempo estimado:** 12 minutos\n\n### 💡 Conceito\nC\n\n### Explicação\nE\n\n### Pergunta\nQ?\n\n### Resposta\nR', '2027-05-01')
+    expect(emoji.errors).toEqual([]); expect(emoji.lessons).toHaveLength(1)
+    expect(emoji.lessons[0]).toMatchObject({ title: 'Dia 32', date: D, category: 'ciencia', minutes: 12, concept: 'C', explanation: 'E', questions: [{ prompt: 'Q?', answer: 'R' }] })
+    const plain = parseContent('O esquecimento\nData: 01/02/2027\n\n## Conceito\nC\n\n## Explicação\nE', '2027-05-01'); expect(plain.lessons[0]).toMatchObject({ title: 'O esquecimento', date: D, concept: 'C', explanation: 'E' })
+    const code = parseContent('# Git\n\n## Explicação\nCorre:\n\n```bash\n# instala\nnpm i\n```\n\nFim.', D); expect(code.lessons).toHaveLength(1); expect(code.lessons[0].explanation).toContain('\n# instala\nnpm i')
   })
   it('texto simples vira aula com uma pergunta de recordação', () => { const r = parseContent('Título\n\nCorpo do texto', D); expect(r.lessons[0]).toMatchObject({ title: 'Título', date: D, explanation: 'Corpo do texto', questions: [{ id: 'recall' }] }) })
   it('ignora endereços perigosos nas fontes', () => { expect(parseContent(env(one({ sources: [{ title: 'x', url: 'javascript:alert(1)' }] })), D).lessons[0].sources[0].url).toBeUndefined() })
@@ -68,6 +76,11 @@ describe('backup', () => {
   it('recusa XP duplicado e versões futuras', () => {
     expect(() => validateProgress({ ...p, ledger: [...p.ledger, ...p.ledger] })).toThrow(/duplicados/); expect(() => validateProgress({ ...p, version: 99 })).toThrow(/mais recente/)
   })
+  it('reabrir dados antigos junta as aulas que a app já traz e respeita as concluídas', () => {
+    const v1 = { ...l, origin: 'starter' as const }, extra = lesson('2027-02-01', { origin: 'starter' }), d = reopen({ progress: p, content: content(v1) }, [{ ...v1, title: 'Nova' }, extra])
+    expect(d.content.lessons[extra.id]).toBeTruthy(); expect(d.content.lessons[v1.id].title).toBe(v1.title); expect(d.progress).toEqual(p)
+    expect(() => reopen({ progress: { ...p, version: 99 }, content: c }, [])).toThrow(/mais recente/)
+  })
   it('migra passo a passo', () => { expect(migrate({ version: 1, a: 1 }, 3, { 1: x => ({ ...x, b: 2 }), 2: x => ({ ...x, c: 3 }) })).toEqual({ version: 3, a: 1, b: 2, c: 3 }); expect(() => migrate({ version: 1 }, 2, {})).toThrow() })
   it('exporta CSV, Markdown e calendário', () => {
     expect(ledgerCsv(p).split('\n')).toHaveLength(2); expect(knowledgeMarkdown(p, c)).toContain('Aula 1'); expect(reminderIcs('20:30', now)).toContain('TZID=Atlantic/Azores:20270101T203000'); expect(checksum('a')).not.toBe(checksum('b'))
@@ -92,6 +105,8 @@ describe('persistência', () => {
   it('guarda cópias automáticas e limita o número', async () => {
     const s = await Store.open('t4'); await s.update(init(), d => d)
     for (let i = 1; i <= 12; i++) await s.update(init(), d => d, { day: `2027-01-${String(i).padStart(2, '0')}`, at: `2027-01-${String(i).padStart(2, '0')}T12:00:00Z`, reason: 'diário' })
-    const l = await s.snapshots(); expect(l).toHaveLength(KEEP_SNAPSHOTS); expect(l[0].day).toBe('2027-01-12'); s.close()
+    const l = await s.snapshots(); expect(l).toHaveLength(KEEP_DAILY); expect(l[0].day).toBe('2027-01-12')
+    for (let i = 10; i < 20; i++) await s.update(init(), d => d, { day: '2027-01-12', at: `2027-01-12T13:${i}:00Z`, reason: 'antes de importar' })
+    const m = await s.snapshots(); expect(m.filter(x => x.reason === 'diário')).toHaveLength(KEEP_DAILY); expect(m.filter(x => x.reason !== 'diário')).toHaveLength(KEEP_OTHER); s.close()
   })
 })

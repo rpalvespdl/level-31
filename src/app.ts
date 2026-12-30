@@ -1,10 +1,11 @@
 /** Estado da app: liga o motor puro (src/core) ao armazenamento, ao relógio e ao ecrã. */
-import { useEffect, useState } from 'preact/hooks'
-import { Store, type Data } from './core/db.ts'
-import { validateProgress } from './core/backup.ts'
+import { useEffect, useRef, useState } from 'preact/hooks'
+import { DAILY, Store, type Data } from './core/db.ts'
+import { reopen } from './core/backup.ts'
 import { DATA_VERSION, newProgress, totalXp, levelInfo } from './core/progress.ts'
 import { unlockAchievements, type Achievement } from './core/achievements.ts'
 import { withStarter } from './core/content.ts'
+import type { Content } from './core/types.ts'
 import { STARTER } from './data/starter.ts'
 import { dayOf, msToNextDay, type Day } from './core/time.ts'
 import { demoData, DEMO_NOW } from './demo.ts'
@@ -78,8 +79,8 @@ function watchDay() {
   check()
 }
 async function dailySnapshot() {
-  const last = (await store.snapshots()).find(s => s.reason === 'diário')
-  if (last?.day !== today) await act(d => d, { snapshot: 'diário', quiet: true })
+  const last = (await store.snapshots()).find(s => s.reason === DAILY)
+  if (last?.day !== today) await act(d => d, { snapshot: DAILY, quiet: true })
 }
 export async function boot() {
   today = dayOf(now())
@@ -87,12 +88,58 @@ export async function boot() {
   const initial: Data = isDemo ? demoData() : { progress: newProgress(now()), content: withStarter({ lessons: {}, assessments: {} }, STARTER) }
   const saved = await store.load(), migrating = saved && saved.progress.version !== DATA_VERSION
   data = await store.update(initial, stored => {
-    const d = stored.progress.version === DATA_VERSION ? stored : { ...stored, progress: validateProgress(stored.progress) }
+    const d = stored.progress.version === DATA_VERSION ? stored : reopen(stored, STARTER)
     const c = withStarter(d.content, STARTER, d.progress.completions); return c === d.content ? d : { ...d, content: c }
   }, migrating ? { day: today, at: now().toISOString(), reason: 'antes de atualizar' } : undefined)
   channel?.addEventListener('message', async () => { const d = await store.load(); if (d) { data = d; emit() } })
   watchDay()
   if (!isDemo) { void dailySnapshot(); navigator.storage?.persist?.().catch(() => {}) }
+}
+
+/** Repõe um backup ou uma cópia automática. Guarda antes o estado atual e junta as aulas que a app já trazia. */
+export async function restoreData(from: { progress: unknown; content: Content }): Promise<boolean> {
+  let next: Data
+  try { next = reopen(from, STARTER) } catch (e) { notify((e as Error).message); return false }
+  if (!await act(() => next, { snapshot: 'antes de restaurar', quiet: true })) return false
+  applyTheme(next.progress.settings.theme)
+  return true
+}
+
+/* Rascunhos: o que escreves e ainda não guardaste sobrevive a fechar a app. A demonstração usa outro prefixo. */
+const DRAFT = isDemo ? 'l31-demo-draft-' : 'l31-draft-'
+export const drafts = {
+  get<T>(key: string): T | undefined { try { return JSON.parse(localStorage.getItem(DRAFT + key) ?? 'null') ?? undefined } catch { return undefined } },
+  set(key: string, v: unknown) { try { if (v === undefined) localStorage.removeItem(DRAFT + key); else localStorage.setItem(DRAFT + key, JSON.stringify(v)) } catch { /* o rascunho é só conforto */ } },
+  clear() { try { Object.keys(localStorage).filter(k => k.startsWith(DRAFT)).forEach(k => localStorage.removeItem(k)) } catch { /* idem */ } },
+}
+/** Como useState, mas guardado até `clear`. `kept` diz se há texto por gravar. */
+export function useDraft<T>(key: string, initial: T) {
+  const start = useRef(initial), [v, put] = useState<T>(() => drafts.get<T>(key) ?? initial)
+  const same = (x: T) => JSON.stringify(x) === JSON.stringify(start.current)
+  const set = (x: T) => { put(x); drafts.set(key, same(x) ? undefined : x) }
+  const clear = () => { drafts.set(key, undefined); put(start.current) }
+  return { v, set, clear, kept: !same(v) }
+}
+/** Ignora toques repetidos enquanto grava e durante um instante depois. `free` liberta logo, quando há texto novo. */
+export function useOnce() {
+  const busy = useRef(false)
+  const free = () => { busy.current = false }
+  const once = async (fn: () => Promise<unknown>) => {
+    if (busy.current) return
+    busy.current = true
+    try { await fn() } finally { setTimeout(free, 1000) }
+  }
+  return Object.assign(once, { free })
+}
+
+/* Atualizações */
+export function offerUpdate(w: ServiceWorker) { notify('Há uma versão nova.', { label: 'Atualizar', run: () => w.postMessage('update') }) }
+export async function checkUpdate() {
+  const reg = await navigator.serviceWorker?.getRegistration().catch(() => undefined)
+  if (!reg || !navigator.onLine) return notify('Não consigo procurar agora. Confirma que tens rede.')
+  try { await reg.update() } catch { return notify('Não consegui procurar. Tenta daqui a pouco.') }
+  if (reg.waiting) offerUpdate(reg.waiting)
+  else notify(reg.installing ? 'Há uma versão nova. A descarregar…' : 'Já tens a versão mais recente.')
 }
 
 /* Rotas: #/ecrã/argumento */

@@ -8,7 +8,9 @@ import type { Day } from './time.ts'
 
 export interface Data { progress: Progress; content: Content }
 export interface Snapshot { id: string; day: Day; at: string; reason: string; data: Data }
-export const KEEP_SNAPSHOTS = 7
+export const DAILY = 'diário'
+/** Limites separados: muitas importações seguidas não podem empurrar as cópias diárias para fora. */
+export const KEEP_DAILY = 7, KEEP_OTHER = 5
 
 const req = <T>(r: IDBRequest<T>) => new Promise<T>((ok, no) => { r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error) })
 
@@ -37,10 +39,13 @@ export class Store {
         try {
           const cur: Data = p.result && c.result ? { progress: p.result, content: c.result } : initial
           if (snapshot && p.result) {
-            const id = snapshot.reason === 'diário' ? snapshot.day : `${snapshot.at} ${snapshot.reason}`
+            const id = snapshot.reason === DAILY ? snapshot.day : `${snapshot.at} ${snapshot.reason}`
             snaps.put({ id, ...snapshot, data: cur })
             const keys = snaps.getAllKeys()
-            keys.onsuccess = () => (keys.result as string[]).sort().slice(0, -KEEP_SNAPSHOTS).forEach(k => snaps.delete(k))
+            keys.onsuccess = () => {
+              const all = (keys.result as string[]).sort(), daily = all.filter(k => k.length === 10), other = all.filter(k => k.length > 10)
+              for (const k of [...daily.slice(0, -KEEP_DAILY), ...other.slice(0, -KEEP_OTHER)]) snaps.delete(k)
+            }
           }
           const next = fn(cur)
           out = next === cur ? cur : { progress: { ...next.progress, rev: cur.progress.rev + 1 }, content: next.content }

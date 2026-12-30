@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Level 31</title>
     <meta name="description" content="Uma microaula por dia, prática semanal e progressão real. Season 2027." />
+    <meta name="build" content="__BUILD__" />
     <meta name="theme-color" content="#10252d" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Level 31" />
@@ -18,6 +19,32 @@
   </head>
   <body>
     <div id="app"></div>
+    <div id="falha" class="empty" role="alert" hidden>
+      <h1>A app não arrancou</h1>
+      <p>O teu progresso continua guardado neste dispositivo. Com rede, toca no botão. Se não resultar, fecha a app por completo e abre-a outra vez.</p>
+      <button class="btn" type="button">Procurar uma correção</button>
+    </div>
+    <script>
+      // Sem dependências: tem de funcionar mesmo quando o resto da app falha.
+      (function () {
+        var box = document.getElementById('falha'), app = document.getElementById('app')
+        function check() { box.hidden = app.childNodes.length > 0 }
+        addEventListener('error', function () { setTimeout(check, 500) }, true)
+        addEventListener('load', function () { setTimeout(check, 8000) })
+        new MutationObserver(function () { if (app.childNodes.length) box.hidden = true }).observe(app, { childList: true })
+        box.querySelector('button').onclick = function () {
+          var sw = navigator.serviceWorker, again = function () { location.reload() }
+          if (!sw) return again()
+          sw.addEventListener('controllerchange', again)
+          sw.getRegistration().then(function (r) { return r && r.update().then(function () {
+            var w = r.waiting || r.installing
+            if (!w) return again()
+            if (w.state === 'installed') return w.postMessage('update')
+            w.addEventListener('statechange', function () { if (w.state === 'installed') w.postMessage('update') })
+          }) }).catch(again)
+        }
+      })()
+    </script>
     <noscript>O Level 31 precisa de JavaScript.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>

@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks'
 import * as P from '../core/progress.ts'
 import * as A from '../core/analytics.ts'
 import { ACHIEVEMENTS, achievementProgress, type Achievement, type Rarity } from '../core/achievements.ts'
-import { CATEGORIES, MONTHS, RANKS, SEASON, SEASON_START, phaseOf } from '../core/config.ts'
+import { BACKUP_DAYS, CATEGORIES, MONTHS, RANKS, SEASON, SEASON_START, phaseOf } from '../core/config.ts'
 import { addDays, dayOfYear, daysInMonth, formatDay, monthKey, monthOf, weekday, type Day } from '../core/time.ts'
 import { useApp } from '../app.ts'
 import { Icon } from './icons.tsx'
@@ -27,7 +27,7 @@ export function Profile() {
     <h2>Ranks</h2><ol class="ranks">{RANKS.map((r, i) => <li key={r.name} class={info.level >= r.from ? 'on' : ''}><b>{r.name}</b><small>Nível {r.from}{RANKS[i + 1] ? ` a ${RANKS[i + 1].from - 1}` : ' ou mais'}</small></li>)}</ol>
   </main>
 }
-export const backupAge = (last: string | undefined, today: Day) => last ? `Último backup exportado a ${formatDay(last.slice(0, 10), { day: 'numeric', month: 'long' })}${addDays(last.slice(0, 10), 30) < today ? '. Convém fazer outro' : ''}` : 'Ainda não exportaste nenhum backup'
+export const backupAge = (last: string | undefined, today: Day) => last ? `Último backup exportado a ${formatDay(last.slice(0, 10), { day: 'numeric', month: 'long' })}${addDays(last.slice(0, 10), BACKUP_DAYS) < today ? '. Convém fazer outro' : ''}` : 'Ainda não exportaste nenhum backup'
 
 /** Medalha: um relevo cujo número de curvas cresce com a raridade. */
 const RINGS: Record<Rarity, number> = { bronze: 1, silver: 2, gold: 3, legendary: 4 }

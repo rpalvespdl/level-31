@@ -4,7 +4,7 @@ import { NODES, TREES, type SkillNode } from '../data/skills.ts'
 import { MISSIONS } from '../data/missions.ts'
 import { formatDay } from '../core/time.ts'
 import { weekOf } from '../core/config.ts'
-import { notify, progress, useApp } from '../app.ts'
+import { notify, progress, useApp, useDraft } from '../app.ts'
 import { Bar, Row, Sheet, Tabs, Top, plural } from './kit.tsx'
 
 const STATE: Record<P.NodeState, string> = { locked: 'Bloqueada', available: 'Disponível', learning: 'Em aprendizagem', completed: 'Concluída', mastered: 'Dominada' }
@@ -58,10 +58,10 @@ export function Tree({ arg }: { arg: string }) {
   </main>
 }
 function NodeSheet({ n, info, onClose }: { n: SkillNode; info: P.NodeInfo; onClose: () => void }) {
-  const { p, today } = useApp(), [text, write] = useState(''), week = today < '2027-01-01' ? 0 : weekOf(today)
+  const { p, today } = useApp(), draft = useDraft(`prova-${n.id}`, ''), text = draft.v, week = today < '2027-01-01' ? 0 : weekOf(today)
   const missions = MISSIONS.filter(m => m.skill === n.id), lessons = Object.values(p.completions).filter(x => n.month ? +x.date.slice(5, 7) === n.month && x.date >= '2027' : x.skills.includes(n.id))
   const demo = p.skills[n.id]?.demo, missing = n.requires.filter(r => !['completed', 'mastered'].includes(P.skillMap(p)[r].state))
-  const prove = async () => { if (await progress((x, t) => P.demonstrateSkill(x, n.id, text, t))) notify(`${n.name}: dominada`) }
+  const prove = async () => { if (await progress((x, t) => P.demonstrateSkill(x, n.id, text, t))) { draft.clear(); notify(`${n.name}: dominada`) } }
   return <Sheet title={n.name} onClose={onClose}>
     <p class={`state ${info.state}`}>{STATE[info.state]}{n.advanced ? ', nível avançado' : ', fundamentos'}</p><p>{n.desc}</p>
     {info.state === 'locked' && <><p class="note">Fica mais fácil depois de {missing.map(r => NODES[r].name).join(' e ')}. Se já tens bases, podes começar por aqui.</p><button class="btn quiet" onClick={() => progress((x, t) => P.startSkill(x, n.id, t))}>Já tenho bases, começar</button></>}
@@ -69,7 +69,7 @@ function NodeSheet({ n, info, onClose }: { n: SkillNode; info: P.NodeInfo; onClo
     <h3>Prova de domínio</h3><p>{n.mastery}</p>
     {n.month && n.advanced && <p class="note">{info.retained} {info.retained === 1 ? 'pergunta retida' : 'perguntas retidas'} de {info.cards} revistas.</p>}
     {demo ? <blockquote>{demo.text}<small>{formatDay(demo.day, { day: 'numeric', month: 'long', year: 'numeric' })}</small></blockquote>
-      : !n.month && (info.state === 'completed' ? <><label class="field"><span>Descreve a tua demonstração: o que fizeste, com quem e que resultado teve</span><textarea rows={4} value={text} onInput={e => write(e.currentTarget.value)} /></label><button class="btn" disabled={text.trim().length < 80} onClick={prove}>Registar demonstração</button>{text.trim().length < 80 && <p class="note">Faltam {80 - text.trim().length} caracteres.</p>}</> : <p class="note">Podes registar a prova quando concluíres as atividades.</p>)}
+      : !n.month && (info.state === 'completed' ? <><label class="field"><span>Descreve a tua demonstração: o que fizeste, com quem e que resultado teve</span><textarea rows={4} value={text} onInput={e => draft.set(e.currentTarget.value)} /></label><button class="btn" disabled={text.trim().length < 80} onClick={prove}>Registar demonstração</button>{text.trim().length < 80 && <p class="note">Faltam {80 - text.trim().length} caracteres.</p>}</> : <p class="note">Podes registar a prova quando concluíres as atividades.</p>)}
     {(missions.length > 0 || lessons.length > 0) && <><h3>Atividades</h3><div class="list">{missions.map(m => <Row key={m.key} href={m.week <= week ? `mission/${m.key}` : undefined} icon={p.practices[m.key]?.doneAt ? 'check' : 'quests'} title={m.title} sub={`Semana ${m.week}`} />)}{lessons.slice(-5).map(x => <Row key={x.lessonId} href={`lesson/${x.lessonId}`} icon="journal" title={x.title} sub={formatDay(x.date, { day: 'numeric', month: 'long' })} />)}</div></>}
   </Sheet>
 }

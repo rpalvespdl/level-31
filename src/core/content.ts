@@ -1,5 +1,5 @@
 /** Importação de conteúdos: JSON (level31-content v1), Markdown e texto simples. Ver docs/CONTENT_SCHEMA.md. */
-import { CATEGORIES, SEASON, SEASON_END, SEASON_START, perspectiveOf, themeOf } from './config.ts'
+import { CATEGORIES, MONTHS, SEASON, SEASON_END, SEASON_START, perspectiveOf, themeOf } from './config.ts'
 import { NODES } from '../data/skills.ts'
 import { addDays, dayOfYear, isDay, type Day } from './time.ts'
 import { fold } from './progress.ts'
@@ -37,6 +37,16 @@ export const fallbackQuestion = (concept: string): Question => ({
   id: 'recall', type: 'open', prompt: 'Sem voltar atrás: qual é a ideia principal desta aula e onde a podes aplicar?', answer: concept || 'Compara a tua resposta com o texto da aula.',
 })
 
+const MONTH_NAMES = MONTHS.map(m => fold(m.name))
+/** Aceita AAAA-MM-DD, "1 de fevereiro de 2027" e 01/02/2027 (dia primeiro). O que não reconhece segue igual, para dar erro. */
+export function toDay(v: unknown): unknown {
+  if (typeof v !== 'string') return v
+  const s = fold(v), iso = s.match(/\b\d{4}-\d{2}-\d{2}\b/)
+  if (iso) return iso[0]
+  const w = s.match(/(\d{1,2})[.ºo]?\s+(?:de\s+)?([a-z]{3,9})\.?(?:\s+(?:de\s+)?(\d{4}))?/), n = s.match(/\b(\d{1,2})[/.-](\d{1,2})(?:[/.-](\d{4}))?\b/)
+  const month = w ? MONTH_NAMES.findIndex(m => m === w[2] || m.slice(0, 3) === w[2]) + 1 : n ? +n[2] : 0, m = w && month ? w : n
+  return m && month ? `${m[3] ?? SEASON}-${String(month).padStart(2, '0')}-${m[1].padStart(2, '0')}` : v
+}
 function parseQuestion(v: unknown, i: number, where: string, errors: Issue[]): Question | undefined {
   const at = `${where}, pergunta ${i + 1}`
   if (!isObj(v)) { errors.push({ where: at, message: 'Tem de ser um objeto.' }); return }
@@ -66,7 +76,7 @@ function parseLesson(v: unknown, i: number, errors: Issue[], warnings: Issue[], 
   const before = errors.length
   const need = (k: string, val: string) => { if (!val) errors.push({ where, message: `Falta "${k}".` }) }
   need('title', title)
-  let date = v.date as Day
+  let date = toDay(v.date) as Day
   if (v.date === undefined && Number.isInteger(v.day) && (v.day as number) >= 1 && (v.day as number) <= 365) date = addDays(SEASON_START, (v.day as number) - 1)
   if (!isDay(date)) errors.push({ where, message: '"date" tem de ser uma data válida AAAA-MM-DD.' })
   else {
@@ -137,19 +147,35 @@ const SECTION: [RegExp, string][] = [
   [/^(pergunta|question|recupera|active recall|quiz|exercicio)/, 'question'], [/^(resposta|answer|solucao)/, 'answer'],
   [/^(fonte|source|referencia)/, 'sources'], [/^(extra|informacao adicional|para saber mais|aprofundar|sabias)/, 'extra'], [/^(objetivo|objective)/, 'objectives'],
 ]
-const META: Record<string, string> = { data: 'date', date: 'date', dia: 'day', day: 'day', categoria: 'category', category: 'category', tema: 'theme', theme: 'theme', id: 'id', dificuldade: 'difficulty', difficulty: 'difficulty', duracao: 'minutes', duration: 'minutes', minutos: 'minutes', competencias: 'skills', skills: 'skills' }
+const META: Record<string, string> = { data: 'date', date: 'date', dia: 'day', day: 'day', categoria: 'category', category: 'category', tema: 'theme', theme: 'theme', id: 'id', dificuldade: 'difficulty', difficulty: 'difficulty', duracao: 'minutes', duration: 'minutes', minutos: 'minutes', tempo: 'minutes', 'tempo estimado': 'minutes', 'duracao estimada': 'minutes', 'tempo de leitura': 'minutes', competencias: 'skills', skills: 'skills' }
 const bare = (s: string) => fold(s.replace(/[*_#:`]/g, '').replace(/^[^\p{L}\p{N}]+/u, '').trim())
 const bullets = (s: string) => s.split('\n').map(l => l.replace(/^\s*(?:[-*•]|\d+[.)])\s+/, '').trim()).filter(Boolean)
 
+const CODE = '\u0001'
+/** Marca as linhas "# …" dentro de blocos de código, para não parecerem títulos. */
+function maskCode(text: string) {
+  let on = false
+  return text.split('\n').map(l => { if (/^\s*```/.test(l)) on = !on; return on && /^\s*[#*]/.test(l) ? CODE + l : l }).join('\n')
+}
+/** Faz com que cada aula comece em "# ", mesmo que a resposta comece em "##" ou tenha o título em texto simples. */
+function liftHeadings(text: string): string | undefined {
+  const heads = [...text.matchAll(/^(#{1,6})\s+(.+)/gm)], top = Math.min(...heads.map(h => h[1].length))
+  if (!heads.length || top === 1) return heads.length ? text : undefined
+  const first = heads.find(h => h[1].length === top)!
+  if (!SECTION.some(([r]) => r.test(bare(first[2])))) return text.replace(/^#+(?=\s)/gm, h => h.slice(top - 1))
+  const before = text.slice(0, heads[0].index).split('\n'), i = before.findIndex(l => bare(l) && !META[bare(l.split(':')[0])])
+  const title = i < 0 ? 'Aula importada' : before.splice(i, 1)[0].replace(/[*_]/g, '').trim()
+  return `# ${title}\n${before.join('\n')}\n${text.slice(heads[0].index)}`
+}
 function parseMarkdown(text: string, fallbackDate: Day, out: Parsed) {
   const chunks = text.split(/^(?=#\s+\S)/m).filter(c => /^#\s+\S/.test(c))
   let next = fallbackDate
   out.lessons = chunks.map((chunk, i) => {
-    const lines = chunk.split('\n'), o: Record<string, unknown> = { title: lines[0].replace(/^#\s+/, '').replace(/[*_]/g, '').trim() }
+    const lines = chunk.split('\n'), o: Record<string, unknown> = { title: lines[0].replace(/^#\s+/, '').replace(/[*_]/g, '').replace(/^[^\p{L}\p{N}"“«(¿]+/u, '').trim() }
     const sec: Record<string, string> = {}, qa: { prompt: string; answer: string }[] = []
     let cur = 'intro', buf: string[] = []
     const flush = () => {
-      const body = buf.join('\n').replace(/^\s*---+\s*$/gm, '').trim(); buf = []
+      const body = buf.join('\n').replace(/^\s*---+\s*$/gm, '').replaceAll(CODE, '').trim(); buf = []
       if (!body) return
       if (cur === 'question') { const [q, ...a] = body.split(/^\**\s*(?:Resposta|Answer)\s*:?\**\s*:?/im); qa.push({ prompt: q.trim(), answer: a.join('').trim() }) }
       else if (cur === 'answer' && qa.length) qa[qa.length - 1].answer = body
@@ -163,7 +189,7 @@ function parseMarkdown(text: string, fallbackDate: Day, out: Parsed) {
         if (name) cur = name; else { cur = 'explanation'; buf.push(`## ${h[1].replace(/\*/g, '')}`) }
         continue
       }
-      const m = cur === 'intro' && line.match(/^\s*(?:[-*]\s+)?\**([\p{L}]+)\**\s*:\s*\**\s*(.+?)\**\s*$/u), key = m && META[fold(m[1])]
+      const m = cur === 'intro' && line.match(/^[^\p{L}\p{N}]*(\p{L}[\p{L} ]{0,24}?)\**\s*:\s*\**\s*(.+?)\**\s*$/u), key = m && META[fold(m[1])]
       if (m && key) { o[key] = key === 'skills' ? m[2].split(',').map(s => s.trim()) : ['day', 'difficulty', 'minutes'].includes(key) ? parseInt(m[2]) || undefined : m[2]; continue }
       buf.push(line)
     }
@@ -186,12 +212,13 @@ export function parseContent(raw: string, fallbackDate: Day): Parsed {
   const text = raw.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').trim()
   if (!text) { out.errors.push({ where: 'Texto', message: 'Não há nada para importar.' }); return out }
   if (text.length > MAX_IMPORT) { out.errors.push({ where: 'Ficheiro', message: 'Ficheiro demasiado grande (máximo 8 MB).' }); return out }
-  const fence = text.match(/```(?:json)?\s*\n([\s\S]*?)\n\s*```/), jsonish = fence && /^\s*[[{]/.test(fence[1]) ? fence[1] : text
+  const fence = text.match(/```(?:json)?\s*\n([\s\S]*?)\n\s*```/), jsonish = fence && /^\s*[[{]/.test(fence[1]) && /"(?:format|lessons|title|assessments)"/.test(fence[1]) ? fence[1] : text
+  const md = liftHeadings(maskCode(text))
   const first = jsonish.search(/[[{]/), last = Math.max(jsonish.lastIndexOf('}'), jsonish.lastIndexOf(']'))
   if (/^\s*[[{]/.test(jsonish) || jsonish.includes(`"${CONTENT_FORMAT}"`) || /"lessons"\s*:/.test(jsonish)) {
     try { parseJson(JSON.parse(jsonish.slice(first, last + 1)), out) }
     catch (e) { out.errors.push({ where: 'JSON', message: `Não consegui ler o JSON. Pede ao ChatGPT para o repetir completo. (${(e as Error).message.slice(0, 90)})` }) }
-  } else if (/^#\s+\S/m.test(text)) { out.kind = 'markdown'; parseMarkdown(text.slice(text.search(/^#\s+\S/m)), fallbackDate, out) }
+  } else if (md) { out.kind = 'markdown'; parseMarkdown(md.slice(md.search(/^#\s+\S/m)), fallbackDate, out) }
   else {
     out.kind = 'texto'
     const [title, ...rest] = text.split('\n')

@@ -4,7 +4,7 @@ import { buildAssessmentPrompt, buildPrompt } from '../core/prompt.ts'
 import { CATEGORIES, SEASON, SEASON_START, perspectiveOf } from '../core/config.ts'
 import { addDays, formatDay, isDay, monthKey, type Day } from '../core/time.ts'
 import type { CategoryId } from '../core/types.ts'
-import { act, copy, go, notify, useApp } from '../app.ts'
+import { act, copy, go, notify, useApp, useDraft } from '../app.ts'
 import { Icon } from './icons.tsx'
 import { Tabs, Top, plural } from './kit.tsx'
 import { nextFreeDay } from './quests.tsx'
@@ -60,14 +60,14 @@ function PromptMaker({ free }: { free: Day }) {
 }
 const FIELDS = [['title', 'Título', 0], ['concept', 'Conceito principal', 2], ['explanation', 'Explicação', 7], ['example', 'Exemplo', 3], ['application', 'Aplicação no mundo real', 3], ['question', 'Pergunta', 2], ['answer', 'Resposta', 2]] as const
 function Manual({ free }: { free: Day }) {
-  const { p, c } = useApp(), [date, setDate] = useState(free), [cat, setCat] = useState<CategoryId>(perspectiveOf(free)), [v, set] = useState<Record<string, string>>({})
+  const { p, c } = useApp(), [date, setDate] = useState(free), [cat, setCat] = useState<CategoryId>(perspectiveOf(free)), draft = useDraft<Record<string, string>>('aula', {}), v = draft.v, set = draft.set
   const save = async () => {
     const r = parseContent(JSON.stringify([{ ...v, date, category: cat, questions: v.question?.trim() ? [{ type: 'open', prompt: v.question, answer: v.answer }] : [] }]), date)
     if (r.errors.length) return notify(r.errors[0].message)
     const l = { ...r.lessons[0], origin: 'manual' as const }, plan = planImport({ ...r, lessons: [l] }, c, p)
     if (plan[0].action === 'done') return notify('Já concluíste a aula desse dia. Escolhe outra data.')
     if (plan[0].action === 'replace' && Object.values(c.lessons).find(x => x.date === date)?.origin !== 'starter') return notify('Já tens uma aula tua nesse dia. Escolhe outra data.')
-    if (await act(d => ({ ...d, content: applyImport(d.content, plan, [], true) }), { snapshot: 'antes de escrever aula' })) go(`lesson/${l.id}`)
+    if (await act(d => ({ ...d, content: applyImport(d.content, plan, [], true) }), { snapshot: 'antes de escrever aula' })) { draft.clear(); go(`lesson/${l.id}`) }
   }
   return <><label class="field"><span>Dia</span><input type="date" min={SEASON_START} max={`${SEASON}-12-31`} value={date} onInput={e => { const d = e.currentTarget.value; setDate(d); if (isDay(d)) setCat(perspectiveOf(d)) }} /></label>
     <label class="field"><span>Categoria</span><select value={cat} onChange={e => setCat(e.currentTarget.value as CategoryId)}>{CATEGORIES.map(k => <option key={k.id} value={k.id}>{k.name}</option>)}</select></label>

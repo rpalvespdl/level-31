@@ -1,11 +1,11 @@
-import { CATEGORIES, SEASON_START } from './config.ts'
+import { CATEGORIES, RETAINED_BOX, SEASON_START } from './config.ts'
 import { hadComeback, skillMap, streaks, totalXp, levelOf, activeDays } from './progress.ts'
 import { TREES } from '../data/skills.ts'
 import { dayOf } from './time.ts'
 import type { Progress } from './types.ts'
 
 export type Rarity = 'bronze' | 'silver' | 'gold' | 'legendary'
-export interface Achievement { id: string; name: string; desc: string; rarity: Rarity; measure: (p: Progress, ctx: Ctx) => [number, number] }
+export interface Achievement { id: string; name: string; desc: string; rarity: Rarity; measure: (p: Progress, ctx: Ctx) => [number, number]; base?: number }
 interface Ctx { lessons: number; skills: ReturnType<typeof skillMap>; best: number }
 
 const flag = (b: unknown): [number, number] => [b ? 1 : 0, 1]
@@ -23,7 +23,7 @@ export const ACHIEVEMENTS: Achievement[] = [
   { id: 'curious-mind', name: 'The Curious Mind', rarity: 'silver', desc: 'Conclui aulas em todas as categorias.', measure: p => [new Set(Object.values(p.completions).filter(x => x.date >= SEASON_START).map(x => x.category)).size, CATEGORIES.length] },
   { id: 'scholar', name: 'Scholar', rarity: 'silver', desc: 'Passa a primeira avaliação mensal.', measure: p => [passed(p), 1] },
   { id: 'recall', name: 'Total Recall', rarity: 'silver', desc: 'Responde a 100 revisões.', measure: p => [p.attempts.filter(a => a.source === 'review').length, 100] },
-  { id: 'long-memory', name: 'Long Memory', rarity: 'silver', desc: 'Retém 25 perguntas durante mais de 16 dias.', measure: p => [Object.values(p.cards).filter(c => c.box >= 4).length, 25] },
+  { id: 'long-memory', name: 'Long Memory', rarity: 'silver', desc: 'Retém 25 perguntas durante três semanas ou mais.', measure: p => [Object.values(p.cards).filter(c => c.box >= RETAINED_BOX).length, 25] },
   { id: 'journal', name: 'Field Notes', rarity: 'silver', desc: 'Guarda 30 notas no diário.', measure: p => [p.notes.length, 30] },
   { id: 'field-work', name: 'Field Work', rarity: 'silver', desc: 'Conclui 6 desafios práticos mensais.', measure: p => [Object.keys(p.challenges).length, 6] },
   { id: 'first-mastery', name: 'Proof of Skill', rarity: 'silver', desc: 'Domina a primeira competência, com prova.', measure: (_, c) => [mastered(c), 1] },
@@ -35,7 +35,7 @@ export const ACHIEVEMENTS: Achievement[] = [
   { id: 'reflective', name: 'The Reflective', rarity: 'gold', desc: 'Escreve a reflexão de 10 meses.', measure: p => [new Set(p.notes.filter(n => n.kind === 'reflexao' && n.month).map(n => n.month)).size, 10] },
   { id: 'founder', name: 'The Founder', rarity: 'legendary', desc: 'Publica o projeto anual e testa o interesse comercial.', measure: p => flag(p.major.founder?.doneAt) },
   { id: 'polymath', name: 'The Polymath', rarity: 'legendary', desc: 'Domina pelo menos uma competência em cinco árvores diferentes.', measure: (_, c) => [TREES.filter(t => t.nodes.some(n => c.skills[n.id].state === 'mastered')).length, 5] },
-  { id: 'level-31', name: 'Level 31', rarity: 'legendary', desc: 'Chega ao nível 31.', measure: p => [levelOf(totalXp(p)), 31] },
+  { id: 'level-31', name: 'Level 31', rarity: 'legendary', desc: 'Chega ao nível 31.', base: 1, measure: p => [levelOf(totalXp(p)), 31] },
   { id: 'year-of-growth', name: 'Year of Growth', rarity: 'legendary', desc: 'Conclui 300 aulas e está ativo em 200 dias da época.', measure: (p, c) => [Math.floor(Math.min(c.lessons / 300, activeDays(p).size / 200) * 100), 100] },
 ]
 
@@ -56,5 +56,7 @@ export function unlockAchievements(p: Progress, now: Date): { progress: Progress
 }
 /** O mais próximo de desbloquear, sem sugerir marcos a que ainda falta quase tudo. */
 export function nextAchievement(p: Progress, today: string) {
-  return achievementProgress(p, today).filter(x => !x.unlocked && x.a.id !== 'comeback').sort((a, b) => b.cur / b.max - a.cur / a.max || a.max - b.max)[0]
+  // O nível começa em 1, por isso desconta-se o ponto de partida.
+  const part = (x: { a: Achievement; cur: number; max: number }) => (x.cur - (x.a.base ?? 0)) / (x.max - (x.a.base ?? 0))
+  return achievementProgress(p, today).filter(x => !x.unlocked && x.a.id !== 'comeback').sort((a, b) => part(b) - part(a) || a.max - b.max)[0]
 }

@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'preact/hooks'
 import { categoryName } from '../core/config.ts'
 import type { CategoryId, Grade, Question } from '../core/types.ts'
 import type { Answer } from '../core/progress.ts'
-import { back } from '../app.ts'
+import { back, useDraft } from '../app.ts'
 import { Icon, type IconName } from './icons.tsx'
 
 export const Bar = ({ value, label, tone = '' }: { value: number; label: string; tone?: string }) =>
@@ -52,8 +52,9 @@ export function Prose({ text }: { text: string }) {
 const GRADES: [Grade, string][] = [[0, 'Não sabia'], [1, 'Sabia parcialmente'], [2, 'Sabia'], [3, 'Consigo explicar']]
 
 /** Uma pergunta: tentar primeiro, ver a resposta depois, e só então avaliar a confiança. */
-export function Ask({ q, onDone, last }: { q: Question; onDone: (a: Answer) => void; last?: string }) {
-  const [picked, pick] = useState<number | null>(null), [open, reveal] = useState(false), [text, write] = useState('')
+export function Ask({ q, id, onDone, last }: { q: Question; id: string; onDone: (a: Answer) => void; last?: string }) {
+  const [picked, pick] = useState<number | null>(null), [open, reveal] = useState(false), draft = useDraft(`resposta-${id}`, '')
+  const done = (a: Answer) => { draft.clear(); onDone(a) }
   const answered = useRef<HTMLDivElement>(null)
   useEffect(() => { if (picked !== null || open) answered.current?.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }) }, [picked, open])
   const right = q.type === 'choice' && picked === q.answer, shown = q.type === 'choice' ? picked !== null : open
@@ -62,13 +63,13 @@ export function Ask({ q, onDone, last }: { q: Question; onDone: (a: Answer) => v
       <h2 class="ask-q">{q.prompt}</h2>
       {q.type === 'choice'
         ? <div class="options">{q.options!.map((o, i) => <button key={i} disabled={picked !== null} class={picked === null ? '' : i === q.answer ? 'right' : i === picked ? 'wrong' : 'dim'} onClick={() => pick(i)}><span>{o}</span>{picked !== null && (i === q.answer ? <Icon name="check" size={20} /> : i === picked && <Icon name="close" size={20} />)}</button>)}</div>
-        : <><label class="field"><span>A tua resposta, escrita ou em voz alta</span><textarea rows={4} value={text} readOnly={open} onInput={e => write(e.currentTarget.value)} /></label>{!open && <button class="btn" onClick={() => reveal(true)}>Comparar com a resposta</button>}</>}
+        : <><label class="field"><span>A tua resposta, escrita ou em voz alta</span><textarea rows={4} value={draft.v} readOnly={open} onInput={e => draft.set(e.currentTarget.value)} /></label>{!open && <button class="btn" onClick={() => reveal(true)}>Comparar com a resposta</button>}</>}
       {shown && <div class="feedback" ref={answered} aria-live="polite">
         {q.type === 'choice' ? <b>{right ? 'Certo.' : 'Ainda não. Esta volta em breve.'}</b> : <><b>Resposta-modelo</b><p>{q.answer}</p></>}
         {q.explanation && <p>{q.explanation}</p>}
         {q.type === 'choice' && !right
-          ? <button class="btn" onClick={() => onDone({ q: q.id, grade: 0, correct: false })}>{last ?? 'Continuar'}</button>
-          : <fieldset class="grades"><legend>{right ? 'Com que confiança?' : 'Como te saíste, com honestidade?'}</legend>{GRADES.filter(([g]) => !(right && g === 0)).map(([g, n]) => <button key={g} onClick={() => onDone({ q: q.id, grade: g, correct: right ? true : null })}>{right && g === 1 ? 'Adivinhei em parte' : n}</button>)}</fieldset>}
+          ? <button class="btn" onClick={() => done({ q: q.id, grade: 0, correct: false })}>{last ?? 'Continuar'}</button>
+          : <fieldset class="grades"><legend>{right ? 'Com que confiança?' : 'Como te saíste, com honestidade?'}</legend>{GRADES.filter(([g]) => !(right && g === 0)).map(([g, n]) => <button key={g} onClick={() => done({ q: q.id, grade: g, correct: right ? true : null })}>{right && g === 1 ? 'Adivinhei em parte' : n}</button>)}</fieldset>}
       </div>}
     </div>
   )

@@ -38,7 +38,7 @@ const general: SkillTree = {
     { id: `gk.m${m}`, tree: 'gk', branch, row: row * 2, name: MONTHS[m - 1].short, desc: `Fundamentos de ${MONTHS[m - 1].theme.toLowerCase()}.`, requires: [], advanced: false, need: 8, month: m,
       mastery: 'Pelo menos 80% na avaliação mensal deste tema.' },
     { id: `gk.m${m}x`, tree: 'gk', branch, row: row * 2 + 1, name: `${MONTHS[m - 1].short} II`, desc: `Visão aprofundada de ${MONTHS[m - 1].theme.toLowerCase()}: quase todas as aulas do mês.`, requires: [], advanced: true, need: 20, month: m,
-      mastery: 'Pelo menos 8 perguntas deste tema retidas durante mais de 16 dias, em 80% ou mais das revistas.' },
+      mastery: 'Pelo menos 8 perguntas deste tema retidas durante três semanas ou mais, em 80% ou mais das revistas.' },
   ]),
 }
 

@@ -44,7 +44,7 @@ test('muda de dia à meia-noite dos Açores com a app aberta', async ({ page }) 
   await page.clock.runFor(150_000); await expect(page.getByText('Dia 2 de 365')).toBeVisible()
 })
 test('último dia do ano e fim da época', async ({ page }) => {
-  await open(page, '2028-01-01T00:30:00Z'); await expect(page.getByText('Dia 365 de 365')).toBeVisible(); await expect(page.getByText('Falta a aula de hoje')).toBeVisible()
+  await open(page, '2028-01-01T00:30:00Z'); await expect(page.getByText('Dia 365 de 365')).toBeVisible()
   await page.clock.runFor(3_600_000); await expect(page.getByText('Season 2027 terminada')).toBeVisible()
 })
 test('regresso após ausência: uma sugestão, sem pilha de tarefas', async ({ page }) => {
@@ -56,7 +56,7 @@ test('regresso após ausência: uma sugestão, sem pilha de tarefas', async ({ p
 })
 // Dezembro é o último mês a receber aulas: o dia tem de estar vazio para se poder colar uma.
 test('importa uma aula do ChatGPT, recusa erros e não duplica', async ({ page }) => {
-  await open(page, '2027-12-10T12:00:00Z'); await page.getByRole('button', { name: 'Colar aula de hoje' }).click()
+  await open(page, '2027-12-10T12:00:00Z'); await page.goto('./#/content')
   const paste = async (t: string) => { await page.getByLabel('Texto da aula').fill(t); await page.getByRole('button', { name: 'Verificar' }).click() }
   await paste('{"format":"level31-content","version":1,"lessons":[{"title":"Sem data"}]}'); await expect(page.getByRole('alert')).toContainText('data válida'); await page.getByRole('button', { name: 'Voltar ao texto' }).click()
   const json = '```json\n' + JSON.stringify({ format: 'level31-content', version: 1, lessons: [{ id: 'l31-2027-12-10', date: '2027-12-10', title: 'Aula importada <b>x</b>', category: 'historia', concept: 'C', explanation: 'Texto', questions: [{ type: 'choice', prompt: 'P?', options: ['a', 'b'], answer: 0 }] }] }) + '\n```'
@@ -101,4 +101,27 @@ test('navegação, largura e zonas de toque em todos os ecrãs, nos dois temas',
     expect(x, `${theme} ${r}`).toEqual({ over: 0, small: [] })
   }
   expect(errors).toEqual([])
+})
+
+test('texto por guardar sobrevive a fechar a app, e a nota do fim da aula fica no Journal', async ({ page }) => {
+  await open(page, '2027-01-05T12:00:00Z'); const T = 'Texto que demorou dez minutos a escrever.'
+  for (const r of ['note/new', 'mission/T2:W01', 'challenge/1', 'reflect/2027-01', 'major/negotiator']) {
+    await page.goto(`./#/${r}`); await page.locator('textarea').first().fill(T); await page.reload(); await expect(page.locator('textarea').first(), r).toHaveValue(T)
+  }
+  await page.goto('./#/today'); await doLesson(page); await page.locator('.celebrate .btn').click()
+  await page.locator('.finished textarea').fill('A minha nota'); await page.getByRole('button', { name: 'Guardar e voltar ao Today' }).click()
+  await expect(page.locator('.hero-xp')).toBeVisible(); while (await page.locator('.celebrate').count()) await page.locator('.celebrate .btn').click()
+  await page.getByRole('navigation').getByText('Journal').click(); await expect(page.locator('.entry', { hasText: 'A minha nota' })).toHaveCount(1)
+})
+test('um duplo toque regista uma sessão, e uma sessão pode ser apagada', async ({ page }) => {
+  await open(page, '2027-01-05T12:00:00Z'); await page.goto('./#/mission/T2:W01')
+  await page.getByRole('button', { name: 'Registar 30 min' }).dblclick(); await expect(page.getByText('30 min registados.')).toBeVisible()
+  await page.getByRole('button', { name: /Apagar a sessão/ }).click(); await page.getByRole('button', { name: 'Apagar sessão', exact: true }).click(); await expect(page.getByText('0 min registados.', { exact: false })).toBeVisible(); await expect(page.getByRole('button', { name: /Apagar a sessão/ })).toHaveCount(0)
+})
+test('a aula retoma na pergunta e na linha onde ficou', async ({ page }) => {
+  await open(page, '2027-01-17T12:00:00Z'); await page.goto('./#/lesson/l31-2027-01-17'); await expect(page.locator('.lesson-title')).toBeVisible(); await page.evaluate(() => scrollTo(0, 500)); await page.waitForTimeout(200); await page.reload()
+  await expect.poll(() => page.evaluate(() => scrollY)).toBe(500)
+  await page.getByRole('button', { name: /Responder a/ }).click()
+  if (await page.locator('.options').count()) { await page.locator('.options button').first().click(); await page.locator('.feedback button').last().click() } else { await page.getByRole('button', { name: 'Comparar com a resposta' }).click(); await page.getByRole('button', { name: 'Sabia', exact: true }).click() }
+  await expect(page.locator('.top h1')).toHaveText(/Pergunta 2/); await page.getByRole('button', { name: 'Voltar ao texto' }).click(); await page.getByRole('button', { name: 'Continuar as perguntas' }).click(); await expect(page.locator('.top h1')).toHaveText(/Pergunta 2/)
 })

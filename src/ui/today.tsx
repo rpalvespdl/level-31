@@ -1,5 +1,5 @@
 import { useState } from 'preact/hooks'
-import { BLOCKS, MONTHS, SEASON_DAYS, SEASON_START, XP, blockOfWeek, phaseOf, weekOf } from '../core/config.ts'
+import { BLOCKS, MONTHS, REVIEW_CAP, SEASON_DAYS, SEASON_START, XP, blockOfWeek, phaseOf, weekOf } from '../core/config.ts'
 import { achievementProgress, nextAchievement } from '../core/achievements.ts'
 import * as P from '../core/progress.ts'
 import { seasonLessons } from '../core/analytics.ts'
@@ -7,14 +7,14 @@ import { dayOfYear, diffDays, formatDay, monthOf } from '../core/time.ts'
 import type { DayMode, Lesson } from '../core/types.ts'
 import { missionsOfWeek } from '../data/missions.ts'
 import { PROLOGUE } from '../data/starter.ts'
-import { go, progress, useApp } from '../app.ts'
+import { checkUpdate, go, isDemo, progress, useApp } from '../app.ts'
 import { Icon } from './icons.tsx'
 import { Island } from './island.tsx'
 import { Bar, Cat, Row, Sheet, plural } from './kit.tsx'
 
 export const MODES: Record<DayMode, { name: string; short: string; hint: string; minutes: number }> = {
-  trabalho: { name: 'Dia de trabalho', short: 'Trabalho', hint: 'Aula curta e até 5 revisões.', minutes: 10 },
-  folga: { name: 'Folga', short: 'Folga', hint: 'Mais tempo para praticar, até 12 revisões.', minutes: 45 },
+  trabalho: { name: 'Dia de trabalho', short: 'Trabalho', hint: `Aula curta e até ${REVIEW_CAP.trabalho} revisões.`, minutes: 10 },
+  folga: { name: 'Folga', short: 'Folga', hint: `Mais tempo para praticar, até ${REVIEW_CAP.folga} revisões.`, minutes: 45 },
   descanso: { name: 'Descanso', short: 'Descanso', hint: 'Nada pedido. A sequência fica protegida.', minutes: 0 },
 }
 const TIMES = [5, 10, 25, 45]
@@ -69,6 +69,7 @@ export function Today() {
 
       <section><h2>A seguir</h2><div class="list">
         {next && <Row href="achievements" icon="medal" title={next.a.name} sub={next.a.desc}><Bar value={next.cur / next.max} label="Progresso do achievement" tone="xp" /><small>{next.cur} de {next.max}</small></Row>}
+        {!isDemo && P.needsBackup(p, today) && <Row href="settings" icon="download" title="Exportar um backup" sub="O teu progresso existe só neste dispositivo" />}
         {missed.length > 0 && <Row href={`lesson/${missed[0].id}`} icon="calendar" title={`Recuperar: ${missed[0].title}`} sub="Uma aula anterior, sem prazo e com o mesmo XP" />}
       </div></section>
       {mode && <ModeSheet day={today} onClose={() => showMode(false)} />}
@@ -77,12 +78,14 @@ export function Today() {
 }
 
 function Quest({ lesson, done, before, rest }: { lesson?: Lesson; done: boolean; before: number; rest: boolean }) {
-  const { p, today } = useApp()
+  const { p, c, today } = useApp(), old = lesson ? undefined : P.missedLessons(p, c, today)[0]
   if (!lesson) return (
     <section class="quest" aria-label="Today's Quest">
       <p class="quest-kind">Today's Quest</p><h2>Falta a aula de hoje</h2>
-      <p>Cola aqui a aula que o ChatGPT te enviou, ou copia o prompt para gerar uma no formato certo.</p>
-      <button class="btn" onClick={() => go('content')}>Colar aula de hoje</button><button class="btn quiet" onClick={() => go('content/prompt')}>Ver o prompt</button>
+      <p>As aulas chegam com as atualizações da app. {old ? 'Entretanto, podes recuperar uma anterior.' : 'Também podes trazer a tua.'}</p>
+      <button class="btn" onClick={checkUpdate}>Procurar atualização</button>
+      {old && <button class="btn quiet" onClick={() => go(`lesson/${old.id}`)}>Recuperar: {old.title}</button>}
+      <button class="btn quiet" onClick={() => go('content')}>Importar ou escrever uma aula</button>
     </section>)
   return (
     <section class="quest" aria-label="Today's Quest" style={{ '--q': `var(--c-${lesson.category})` }}>

@@ -2,7 +2,7 @@
  * Motor de progressão. Tudo aqui são funções puras sobre `Progress`:
  * recebem o estado e o instante, devolvem um estado novo. Sem DOM, sem armazenamento.
  */
-import { ASSESSMENT, INTERVALS, PRACTICE, RANKS, RETAINED_BOX, REVIEW_CAP, SEASON, SEASON_START, XP, XP_PER_LEVEL, weekEnd, weekStart } from './config.ts'
+import { ASSESSMENT, BACKUP_DAYS, INTERVALS, PRACTICE, RANKS, RETAINED_BOX, REVIEW_CAP, SEASON, SEASON_START, XP, XP_PER_LEVEL, weekEnd, weekStart } from './config.ts'
 import { addDays, dayOf, diffDays, monthKey, monthOf, type Day } from './time.ts'
 import type { Attempt, Card, Content, DayMode, Grade, Lesson, Note, Progress, Question, XpTx } from './types.ts'
 import { MAJORS, missionByKey, MISSIONS } from '../data/missions.ts'
@@ -47,16 +47,30 @@ export function canComplete(p: Progress, l: Lesson, today: Day): { ok: boolean; 
   if (l.date > today) return { ok: false, why: 'Podes ler já. A conclusão abre no dia da aula.' }
   return { ok: true }
 }
-export function completeLesson(p: Progress, l: Lesson, answers: Answer[], minutes: number, now: Date): Progress {
-  const day = dayOf(now)
+/** Quem começa antes da meia-noite e acaba pouco depois estudou no dia em que começou. */
+export const SITTING = 3 * 36e5
+export function studyDay(l: Lesson, now: Date, startedAt?: Date): Day {
+  const since = startedAt ? now.getTime() - startedAt.getTime() : -1, day = startedAt && dayOf(startedAt)
+  return day && since >= 0 && since < SITTING && day >= l.date ? day : dayOf(now)
+}
+/**
+ * Entram na fila as perguntas falhadas ou sabidas em parte e uma das que soubeste. As outras contam para as
+ * estatísticas e para a avaliação mensal: se entrassem todas, a fila crescia mais depressa do que se revê.
+ */
+export function completeLesson(p: Progress, l: Lesson, answers: Answer[], minutes: number, now: Date, startedAt?: Date): Progress {
+  const day = studyDay(l, now, startedAt)
   if (!canComplete(p, l, day).ok) return p
   if (l.questions.some(q => !answers.find(a => a.q === q.id))) return p
   return edit(p, d => {
     d.completions[l.id] = { lessonId: l.id, date: l.date, at: now.toISOString(), day, minutes: clampMin(minutes), category: l.category, skills: l.skills, title: l.title }
     // A chave é a data: várias aulas para o mesmo dia não multiplicam XP. O prólogo não dá XP.
     if (l.date >= SEASON_START) addXp(d, { id: `lesson:${l.date}`, kind: 'lesson', xp: XP.lesson, at: now.toISOString(), day, label: l.title })
-    for (const a of answers) gradeCard(d, cardId(l.id, a.q), l, a, day, 'lesson')
-    for (const f of l.flashcards) d.cards[cardId(l.id, f.id)] ??= { id: cardId(l.id, f.id), lessonId: l.id, box: 0, due: addDays(day, 1), reps: 0, lapses: 0, last: day }
+    let known = false
+    for (const q of l.questions) {
+      const a = answers.find(x => x.q === q.id)!, ok = effectiveGrade(a.grade, a.correct) >= 2
+      gradeCard(d, cardId(l.id, q.id), l, a, day, 'lesson', !ok || !known)
+      known ||= ok
+    }
   })
 }
 const clampMin = (m: number) => Math.max(1, Math.min(240, Math.round(m)))
@@ -70,18 +84,19 @@ export function toggleFavorite(p: Progress, id: string) {
 
 /** Um erro objetivo prevalece sempre sobre a autoavaliação. */
 export const effectiveGrade = (grade: Grade, correct: boolean | null): Grade => correct === false ? 0 : grade
-/** 0 volta ao início · 1 mantém · 2 sobe uma caixa · 3 sobe duas. Só fica "retido" quem passou pela espera de 16 dias. */
+/** 0 volta ao início · 1 mantém · 2 sobe uma caixa · 3 sobe duas. Só fica "retido" quem passou pela espera de 21 dias. */
 export function nextBox(box: number, grade: Grade): number {
   if (grade === 0) return 0
   const cap = box < RETAINED_BOX - 1 ? RETAINED_BOX - 1 : INTERVALS.length - 1
   return Math.min(cap, box + grade - 1)
 }
-function gradeCard(d: Progress, id: string, l: { id: string; category: Lesson['category'] }, a: Answer, day: Day, source: Attempt['source']) {
+function gradeCard(d: Progress, id: string, l: { id: string; category: Lesson['category'] }, a: Answer, day: Day, source: Attempt['source'], queue = true) {
   const g = effectiveGrade(a.grade, a.correct)
+  d.attempts.push({ card: id, day, grade: g, correct: a.correct, source, category: l.category })
+  if (!queue) return
   const prev: Card = d.cards[id] ?? { id, lessonId: l.id, box: 0, due: day, reps: 0, lapses: 0, last: day }
   const box = nextBox(prev.box, g)
   d.cards[id] = { ...prev, box, due: addDays(day, INTERVALS[box]), reps: prev.reps + 1, lapses: prev.lapses + (g === 0 ? 1 : 0), last: day }
-  d.attempts.push({ card: id, day, grade: g, correct: a.correct, source, category: l.category })
 }
 export function reviewCard(p: Progress, id: string, lesson: Lesson, a: Answer, now: Date): Progress {
   const day = dayOf(now), c = p.cards[id]
@@ -91,9 +106,10 @@ export function reviewCard(p: Progress, id: string, lesson: Lesson, a: Answer, n
 export function endReviewSession(p: Progress, minutes: number, count: number, now: Date): Progress {
   return count ? edit(p, d => { d.reviewSessions.push({ day: dayOf(now), minutes: clampMin(minutes), count }) }) : p
 }
+/** A que espera há mais tempo vem primeiro: assim nenhuma fica esquecida, mesmo quando o limite do dia não chega. */
 export function dueCards(p: Progress, today: Day, content?: Content): Card[] {
   return Object.values(p.cards).filter(c => c.due <= today && (!content || findPrompt(content, c.id)))
-    .sort((a, b) => a.box - b.box || a.due.localeCompare(b.due) || a.id.localeCompare(b.id))
+    .sort((a, b) => a.due.localeCompare(b.due) || a.box - b.box || a.id.localeCompare(b.id))
 }
 export type Prompt = { lesson: Lesson; question?: Question; flash?: { id: string; front: string; back: string } }
 export function findPrompt(c: Content, id: string): Prompt | undefined {
@@ -130,6 +146,12 @@ export function logPractice(p: Progress, key: string, minutes: number, note: str
     const pr = d.practices[key] ??= { key, sessions: [] }
     pr.sessions.push({ at: now.toISOString(), day, minutes: clampMin(minutes), note: note.trim() })
   })
+}
+/** Corrige um engano. Depois de concluída, a prática já deu XP e fica como está. */
+export function removeSession(p: Progress, key: string, index: number, at: string): Progress {
+  const pr = p.practices[key]
+  if (!pr || pr.doneAt || pr.sessions[index]?.at !== at) return p
+  return edit(p, d => { d.practices[key].sessions.splice(index, 1); if (!d.practices[key].sessions.length) delete d.practices[key] })
 }
 export const EVIDENCE_MIN = 40
 export function canFinishPractice(p: Progress, key: string): boolean {
@@ -180,8 +202,10 @@ export function submitAssessment(p: Progress, c: Content, month: string, answers
     for (const a of answers) {
       const f = findPrompt(c, a.id)
       if (f) d.attempts.push({ card: a.id, day, grade: effectiveGrade(a.grade, a.correct), correct: a.correct, source: 'assessment', category: f.lesson.category })
-      const card = d.cards[a.id]
-      if (card && scoreOf(a) === 0) { card.box = 0; card.due = addDays(day, 1); card.lapses++ }
+      if (f && scoreOf(a) === 0) {
+        const card = d.cards[a.id] ??= { id: a.id, lessonId: f.lesson.id, box: 0, due: day, reps: 1, lapses: 0, last: day }
+        Object.assign(card, { box: 0, due: addDays(day, INTERVALS[0]), last: day, lapses: card.lapses + 1 })
+      }
     }
     if (passed) addXp(d, { id: `assessment:${month}`, kind: 'assessment', xp: XP.assessment, at: now.toISOString(), day, label: 'Avaliação mensal' })
   })
@@ -235,7 +259,8 @@ export function streaks(p: Progress, today: Day): { current: number; best: numbe
   return { current: run, best }
 }
 export function consistency(p: Progress, today: Day, window = 30): { active: number; days: number; pct: number } {
-  const act = activeDays(p), start = [addDays(today, 1 - window), p.firstDay].sort()[1]
+  // Os dias entre instalar e o começo da época não contam contra ninguém.
+  const act = activeDays(p), start = [addDays(today, 1 - window), p.firstDay, today >= SEASON_START ? SEASON_START : p.firstDay].sort()[2]
   let active = 0, days = 0
   for (let d = start; d <= today; d = addDays(d, 1)) {
     if (act.has(d)) { active++; days++ } else if (d !== today && p.dayModes[d] !== 'descanso') days++
@@ -251,6 +276,12 @@ export function missedLessons(p: Progress, c: Content, today: Day): Lesson[] {
   return Object.values(c.lessons).filter(l => l.date < today && l.date >= SEASON_START && !p.completions[l.id]).sort((a, b) => b.date.localeCompare(a.date))
 }
 export const lessonOn = (c: Content, day: Day) => Object.values(c.lessons).find(l => l.date === day)
+
+/** Há trabalho para proteger e já passou tempo a mais desde o último backup exportado? */
+export function needsBackup(p: Progress, today: Day): boolean {
+  const first = [...activeDays(p)].sort()[0]
+  return !!first && addDays(p.settings.lastExport?.slice(0, 10) ?? first, BACKUP_DAYS) < today
+}
 
 /* ---------- Competências ---------- */
 
