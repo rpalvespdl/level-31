@@ -1,0 +1,2014 @@
+{
+ "format": "level31-content",
+ "version": 1,
+ "lessons": [
+  {
+   "id": "l31-2027-09-01",
+   "date": "2027-09-01",
+   "day": 244,
+   "title": "A companhia que não devolvia o dinheiro",
+   "theme": "Empresas e modelos de negócio",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que é uma ação",
+    "Ver porque o capital permanente mudou os negócios"
+   ],
+   "concept": "Para mandar navios à Ásia era preciso dinheiro durante muitos anos. A solução foi não o devolver, e deixar que cada um vendesse a sua parte a outro.",
+   "explanation": "Agosto de 1602, Amesterdão. Uma companhia nova abre um livro e convida qualquer pessoa a inscrever-se com a quantia que quiser. Mais de mil aceitam. Entre eles está uma criada, Neeltgen Cornelis, que mete cem florins.\n\nEra a **VOC**, a Companhia Holandesa das Índias Orientais. Até ali, o costume era juntar dinheiro para **uma viagem**: os navios iam, voltavam, vendia-se a carga, repartia-se tudo e acabava a sociedade. Funciona, mas ninguém constrói fortes, armazéns e estaleiros com dinheiro que tem de devolver daí a dois anos.\n\nA VOC prometia contas e devolução ao fim de **dez anos**. O prazo chegou em 1612, e o Estado acabou por a dispensar de cumprir. O dinheiro ficou lá dentro. Chama-se **capital permanente**.\n\nE se precisasses do teu? Não o pedias à companhia. **Vendias a tua parte** a outra pessoa. É essa a ideia genial da ação: a empresa tem dinheiro para sempre, e cada dono pode sair quando quiser. As duas coisas pareciam incompatíveis.\n\nFalta uma peça. Numa sociedade de comerciantes, se o negócio falisse, podiam ir buscar-te a casa. Com a **responsabilidade limitada**, perdes no máximo o que lá puseste. Só assim uma criada pode ser sócia de um negócio do outro lado do mundo.\n\nNada disto nasceu de um plano. Três historiadores que estudaram os primeiros vinte anos da companhia concluem que ela foi **remendando** problemas de dinheiro, e que a forma legal veio atrás da necessidade. Chamamos-lhe invenção porque sabemos como acabou.\n\nE convém não deixar a história limpa. A companhia tinha soldados e podia fazer guerra. Em 1621, para controlar a noz-moscada, conquistou as ilhas de Banda e matou ou expulsou quase toda a população. Os acionistas estavam a doze mil quilómetros. **A distância que protege quem investe também o impede de ver.**",
+   "example": "Dez pessoas dão mil euros cada uma para abrir uma padaria. Ao fim de um ano, uma quer sair. Se a padaria tiver de lhe devolver os mil, vende o forno. Se ela puder vender a sua décima parte a um vizinho, o forno fica e ela sai com dinheiro. O preço já não será mil: será o que o vizinho achar que vale um décimo da padaria.",
+   "application": "Quando comprares uma ação, ou um fundo que as tem, repara: quase sempre o dinheiro vai para quem ta vendeu, e não para a empresa. A empresa só recebe quando emite ações novas. Pergunta a seguir: a que negócio pertence isto, e o que faz longe dos meus olhos?",
+   "extra": "O primeiro dividendo demorou anos a chegar e foi pago em macis, a especiaria que envolve a noz-moscada. Houve acionistas zangados. Um antigo diretor, Isaac Le Maire, organizou em 1609 um grupo que apostava na descida das ações.",
+   "sources": [
+    {
+     "title": "The Formative Years of the Modern Corporation: The Dutch East India Company VOC, 1602–1623",
+     "author": "Oscar Gelderblom, Abe de Jong e Joost Jonker, Journal of Economic History",
+     "year": 2013,
+     "url": "https://cambridge.org/core/journals/journal-of-economic-history/article/formative-years-of-the-modern-corporation-the-dutch-east-india-company-voc-16021623/E16FF67D27465278E442A974954741BB"
+    },
+    {
+     "title": "Dutch East India Company",
+     "author": "Kim Martins, World History Encyclopedia",
+     "year": 2023,
+     "url": "https://www.worldhistory.org/Dutch%5FEast%5FIndia%5FCompany/"
+    },
+    {
+     "title": "How a Dutch trading company started the world's first stock exchange",
+     "author": "Farhan Rafid, Euronews",
+     "year": 2025,
+     "url": "https://www.euronews.com/business/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Como pode uma empresa ficar com o dinheiro para sempre sem prender os donos?",
+     "options": [
+      "Pagando juros todos os meses",
+      "Deixando que cada dono venda a sua parte a outra pessoa",
+      "Devolvendo metade ao fim de um ano",
+      "Obrigando o Estado a comprar as partes"
+     ],
+     "answer": 1,
+     "explanation": "A ação troca de mãos e o dinheiro fica dentro da empresa. É essa separação que torna possíveis projetos longos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que significa ter responsabilidade limitada?",
+     "answer": "Que, se a empresa falir, perdes no máximo o que investiste. Os credores não podem ir buscar a tua casa ou as tuas poupanças para pagar as dívidas dela.",
+     "explanation": "Torna possível investir em negócios que não se conhecem de perto. Também facilita não querer saber."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Ação",
+     "back": "Uma parte de uma empresa. Pode vender-se a outra pessoa sem a empresa devolver nada."
+    },
+    {
+     "id": "f2",
+     "front": "Capital permanente",
+     "back": "Dinheiro que os donos puseram e que a empresa não tem de devolver."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-02",
+   "date": "2027-09-02",
+   "day": 245,
+   "title": "Fui eu que fiz",
+   "theme": "Empresas e modelos de negócio",
+   "category": "psicologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Descrever o efeito IKEA",
+    "Separar o valor do esforço do valor da coisa"
+   ],
+   "concept": "Uma caixa montada por ti vale mais para ti do que a mesma caixa já montada. Há empresas que vivem disto, e projetos que não morrem por causa disto.",
+   "explanation": "Michael Norton, Daniel Mochon e Dan Ariely deram a algumas pessoas uma caixa de arrumação da IKEA, simples e sem graça, para **montarem**. A outras deram a mesma caixa **já montada**. Depois perguntaram quanto pagariam por ela. Quem a montou oferecia **63% mais**.\n\nNoutra experiência, principiantes fizeram figuras de papel dobrado. Avaliaram as suas quase tão alto como as de especialistas. Outras pessoas olharam para aqueles sapos tortos e davam cerca de um quinto. O criador não só gostava mais do seu: achava que os **outros também iam gostar**.\n\nChamaram-lhe **efeito IKEA**. O trabalho não aumenta só o valor da coisa. Aumenta o valor que **tu lhe vês**.\n\nPorquê? Uma explicação é a competência: acabar uma coisa com as mãos diz-te que és capaz. Nas experiências originais, quem ficava a meio ou desmanchava o que fez não a valorizava da mesma maneira. Uma repetição de 2017, com pulseiras de elásticos, confirmou o efeito principal e o de desmanchar. O de ficar a meio não saiu claro.\n\nPara uma empresa, a lição é tentadora. Se o cliente participar um pouco, gosta mais: escolhe a cor, monta, dá um nome, enche o perfil. Repara no duplo ganho: o cliente faz parte do trabalho **e** fica mais agarrado. Mas há um ponto certo. Se for difícil de mais, ele não acaba e fica com raiva.\n\nPara ti, a lição é um aviso. O relatório que escreveste, a folha de cálculo que só tu entendes, a ideia de negócio em que andas há um ano: vês nela o esforço, e os outros só veem o que lá está. Quando alguém não se entusiasma, não é obrigatoriamente falta de visão. Pode estar a ver o **sapo de papel**.\n\nNada disto quer dizer que fazer com as mãos é uma ilusão. O prazer é real. Só não o confundas com preço.",
+   "example": "Um casal vende a casa. Foi ele que assentou o chão da sala, em dois verões. Pede mais dez mil euros \"por causa do chão\". Os compradores veem um chão um pouco torto junto à porta e contam o preço de o trocar. Ninguém está a mentir. Estão a avaliar coisas diferentes: um, os dois verões; os outros, o chão.",
+   "application": "Pega numa coisa tua de que tenhas orgulho no trabalho e mostra-a a alguém sem dizer que é tua. Pergunta: \"O que mudavas aqui?\" Se só puderes mostrá-la dizendo que é tua, pede defeitos, e não opinião: \"Diz-me duas coisas que estão mal.\" A pergunta dá licença para não ser simpático.",
+   "extra": "O nome vem de uma empresa que poupa muito em transporte e montagem por entregar caixas planas. O efeito psicológico é um bónus. A razão principal do modelo está no camião: cabem muito mais móveis desmontados.",
+   "sources": [
+    {
+     "title": "The IKEA Effect: When Labor Leads to Love",
+     "author": "Michael Norton, Daniel Mochon e Dan Ariely, Harvard Business School",
+     "year": 2011,
+     "url": "https://dash.harvard.edu/handle/1/12136084"
+    },
+    {
+     "title": "IKEA effect",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/IKEA_effect"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que é o efeito IKEA?",
+     "options": [
+      "Comprar mais do que se precisa numa loja grande",
+      "Preferir móveis baratos",
+      "Dar mais valor a uma coisa por a termos feito nós",
+      "Desistir de montar um móvel difícil"
+     ],
+     "answer": 2,
+     "explanation": "O esforço bem-sucedido aumenta o valor que vemos na coisa. Os outros não veem esse esforço."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que este efeito é perigoso para quem está a criar um produto?",
+     "answer": "Porque o criador vê nele o trabalho que teve e pensa que os outros também lhe vão dar valor. Pode ignorar críticas certas e insistir numa coisa que ninguém quer comprar.",
+     "explanation": "Pedir defeitos a quem não esteve envolvido ajuda."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Efeito IKEA",
+     "back": "Damos mais valor ao que fizemos com as nossas mãos."
+    },
+    {
+     "id": "f2",
+     "front": "O sapo de papel",
+     "back": "Quem o dobrou avaliava-o cerca de cinco vezes mais do que os outros."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-03",
+   "date": "2027-09-03",
+   "day": 246,
+   "title": "A máquina que ninguém ia comprar",
+   "theme": "Empresas e modelos de negócio",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir um produto de um modelo de negócio",
+    "Analisar o preço por utilização"
+   ],
+   "concept": "A primeira fotocopiadora prática era enorme e caríssima. Os especialistas disseram que não tinha futuro. Tinham razão sobre a máquina e não sobre a maneira de a vender.",
+   "explanation": "Em 1958, uma empresa pequena de Rochester, a Haloid, tinha uma máquina que copiava folhas em papel vulgar. Pesava 300 quilos e às vezes aquecia tanto que trazia um pequeno extintor. Procurou um parceiro grande. A IBM pediu uma análise a uma consultora, a Arthur D. Little, e a resposta foi clara: não tinha **futuro** no mercado de cópias de escritório.\n\nEra uma conclusão razoável. A máquina, a **914**, custaria perto de 30 000 dólares. As concorrentes custavam umas centenas, embora pedissem papel especial e fizessem cópias fracas. Um escritório tirava quinze ou vinte cópias por dia. Quem ia pagar aquilo?\n\nA Haloid, que depois se chamou **Xerox**, não mudou a máquina. Mudou o **negócio**. Em vez de vender, alugava por **95 dólares por mês**, com 2000 cópias incluídas. Cada cópia a mais custava 4 cêntimos. E o cliente podia desistir com quinze dias de aviso.\n\nVê o que isto faz:\n\n- O cliente **não arrisca** nada. O risco passa para a Xerox.\n- A Xerox só ganha se a máquina for **usada**. Tem todo o interesse em que funcione.\n- Como copiar era fácil, as pessoas copiavam mais. Muito mais do que alguém previra.\n\nA consultora errou porque olhou para as cópias que **já se faziam**. Não podia ver as que se iam fazer quando copiar custasse um botão. Também perguntou às pessoas erradas: falou com os chefes da sala de correio, e não com as secretárias, que foram quem a usou. Em 1968, a Xerox vendia mais de mil milhões de dólares.\n\nUm **modelo de negócio** responde a quatro perguntas: que valor crias, para quem, como o entregas e **como cobras**. A mesma tecnologia, com outra resposta à última pergunta, passa de fracasso a império. É o tema deste mês.\n\nCuidado com a moral fácil. Muitos produtos recusados por especialistas eram mesmo maus. Só recordamos este porque correu bem.",
+   "example": "Um escritório tira 10 000 cópias num mês. Paga 95 dólares mais 8000 cópias a 4 cêntimos: 320. Total, 415. Se tirar 1500, paga 95. Para pagar o preço da máquina só com a renda mínima eram precisos cerca de 300 meses, uns 25 anos. A Xerox não apostava na renda. Apostava em que as pessoas descobrissem que gostavam de copiar.",
+   "application": "Escolhe um serviço que pagas todos os meses. Responde: pagas para o **ter** ou por o **usar**? Quem perde se deixares de o usar: tu ou a empresa? Um ginásio ganha com quem não aparece. A Xerox ganhava com quem copiava. O modo de cobrar diz-te o que a empresa quer de ti.",
+   "extra": "O extintor era pequeno e a empresa preferiu dar-lhe outro nome, qualquer coisa como \"eliminador de chamuscos\". Fogo não vende.",
+   "sources": [
+    {
+     "title": "The office copier turns 50!",
+     "author": "Stephanie N. Mehta, Fortune",
+     "year": 2010,
+     "url": "https://money.cnn.com/2010/01/21/technology/xerox_copiers.fortune/index.htm"
+    },
+    {
+     "title": "Xerox business model",
+     "author": "Strategyzer",
+     "url": "https://www.strategyzer.com/library/xerox-business-model"
+    },
+    {
+     "title": "Xerox 914",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Xerox_914"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que mudou a Xerox para a 914 ter sucesso?",
+     "options": [
+      "A forma de cobrar: alugar barato e cobrar pelas cópias a mais",
+      "O tamanho da máquina, que passou a caber numa secretária",
+      "O público, que passou a ser só o das grandes fábricas",
+      "A tecnologia, que comprou à IBM"
+     ],
+     "answer": 0,
+     "explanation": "A máquina era a mesma. O aluguer tirou o risco ao cliente e fez a empresa ganhar com o uso."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque errou a consultora ao calcular o mercado?",
+     "answer": "Porque mediu as cópias que já se tiravam com as máquinas antigas. Quando copiar ficou fácil, as pessoas passaram a tirar muitas mais. Também ouviu quem geria a sala de correio, e não quem ia usar a máquina.",
+     "explanation": "Um produto novo pode criar a sua própria procura. Também pode não criar."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Modelo de negócio",
+     "back": "Que valor crias, para quem, como o entregas e como cobras."
+    },
+    {
+     "id": "f2",
+     "front": "Xerox 914",
+     "back": "95 dólares por mês, 2000 cópias incluídas, 4 cêntimos por cada uma a mais."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-04",
+   "date": "2027-09-04",
+   "day": 247,
+   "title": "Quantos cafés pagam a renda?",
+   "theme": "Empresas e modelos de negócio",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Separar custos fixos e variáveis",
+    "Calcular um ponto crítico"
+   ],
+   "concept": "Antes de abrir seja o que for, há uma conta de uma linha que te diz quantas vendas precisas só para não perder. Muita gente faz essa conta depois.",
+   "explanation": "Uma amiga quer abrir um pequeno café. Diz que os cafés \"dão muito\": cada um custa-lhe 30 cêntimos e vende-o a 90, já sem IVA. Ganha 60 cêntimos. É bom negócio?\n\nAinda não sabes. Falta uma pergunta: **quanto custa ter a porta aberta?**\n\nHá dois tipos de custos.\n\n**Fixos**: pagas mesmo que não entre ninguém. Renda, ordenados, seguros, contabilidade.\n**Variáveis**: crescem com cada venda. Café, leite, copo, açúcar.\n\nDe cada venda, o que sobra depois dos variáveis chama-se **margem de contribuição**. Aqui são 60 cêntimos. Não é lucro. É o que cada café **contribui** para pagar os fixos. Só depois de os pagar todos começa o lucro.\n\nA conta é esta:\n\n**ponto crítico = custos fixos ÷ margem por unidade**\n\nSe os fixos forem 3000 euros por mês, são precisos 3000 ÷ 0,60 = **5000 cafés por mês**. Com 26 dias abertos, dá **192 por dia**. Num dia de 10 horas, um café a cada três minutos, sem parar. Só para ficar a zero.\n\nAgora a conversa é outra. Passam 192 pessoas naquela rua que querem café? Cabem? Consegues servi-las?\n\nA conta também mostra **onde mexer**. Baixar a renda para 2400 dá 154 por dia. Vender um bolo com cada dois cafés muda mais do que poupar no açúcar. E explica porque há negócios que preferem ter pouca gente a estar fechados: uma vez paga a renda, qualquer venda acima do custo variável ajuda.\n\nDuas ratoeiras. A primeira é esquecer **o teu ordenado**: se não o puseres nos fixos, o ponto crítico é uma mentira simpática. A segunda é tratar os custos fixos como eternos. Se venderes o triplo, precisas de outra pessoa e talvez de outra máquina. São fixos só **dentro de um certo intervalo**.",
+   "example": "Uma pessoa faz sabonetes em casa e vai a uma feira. A banca custa 60 euros, a gasolina 15. Vende cada sabonete a 5 e gasta 2 a fazê-lo. Margem: 3. Ponto crítico: 75 ÷ 3 = 25 sabonetes. Vendeu 40 e ficou com 15 × 3 = 45 euros. Trabalhou 9 horas na banca e 6 a preparar. São 3 euros por hora. A feira deu lucro. O trabalho, nem por isso.",
+   "application": "Escolhe um negócio por onde passes todos os dias e tenta: quanto pagarão de renda e ordenados? Quanto sobra em cada venda? Quantas vendas por dia dá? Depois fica cinco minutos a contar clientes. Vais errar muito os números. O exercício é aprender que perguntas fazer.",
+   "extra": "Os restaurantes ganham muitas vezes mais nas bebidas do que na comida. Não é por acaso que a pergunta \"e para beber?\" chega antes da ementa: a margem está no copo.",
+   "sources": [
+    {
+     "title": "Break-even point",
+     "author": "U.S. Small Business Administration",
+     "url": "https://legacy.sba.gov/es/node/56191"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Um negócio tem 2000 euros de custos fixos por mês. Vende a 10 euros uma coisa que lhe custa 6. Quantas tem de vender para não perder?",
+     "options": [
+      "200",
+      "334",
+      "1250",
+      "500"
+     ],
+     "answer": 3,
+     "explanation": "Cada venda contribui com 4 euros. 2000 ÷ 4 = 500. Dividir pelo preço, 10, é o erro mais comum."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que a margem de contribuição não é lucro?",
+     "answer": "Porque ainda tem de pagar os custos fixos, como a renda e os ordenados. Só o que sobra depois de todas as vendas cobrirem esses custos é lucro.",
+     "explanation": "Uma margem grande por unidade pode acabar em prejuízo se se vender pouco."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Ponto crítico",
+     "back": "Custos fixos ÷ (preço − custo variável). Vendas necessárias para ficar a zero."
+    },
+    {
+     "id": "f2",
+     "front": "Margem de contribuição",
+     "back": "O que cada venda deixa para pagar os custos fixos."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-05",
+   "date": "2027-09-05",
+   "day": 248,
+   "title": "Para que serve uma empresa?",
+   "theme": "Empresas e modelos de negócio",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Expor a posição de Friedman sem a deformar",
+    "Comparar com a teoria das partes interessadas"
+   ],
+   "concept": "Uma resposta diz: para dar lucro aos donos, cumprindo as regras. Outra diz: para servir todos os que ela afeta. As duas são mais fortes do que os seus adversários dizem.",
+   "explanation": "Em 1970, o economista Milton **Friedman** publicou no New York Times um texto que ainda irrita gente. Dizia que uma empresa tem **uma** responsabilidade social: aumentar os lucros.\n\nA parte que se esquece vem logo a seguir: **dentro das regras do jogo**, em concorrência aberta e livre, sem engano nem fraude. Friedman não defendia a vigarice. O argumento era este. Quem dirige uma empresa gere dinheiro **de outros**. Se o gasta numa causa de que gosta, está a gastar o dos acionistas, o dos clientes, em preços mais altos, ou o dos trabalhadores, em salários mais baixos. Ninguém o elegeu para isso. Quer ajudar uma causa? Que use o seu.\n\nDo outro lado está a teoria das **partes interessadas**, ligada ao filósofo Edward Freeman. Uma empresa só existe porque muita gente contribui: trabalhadores, fornecedores, clientes, vizinhos. Todos arriscam alguma coisa. Porque teriam os donos o único interesse que conta?\n\nOs dois lados têm um ponto difícil.\n\n**Para Friedman**: e se as regras forem más, ou forem as próprias empresas a escrevê-las? Quem poupa na segurança sem violar a lei cumpre a sua doutrina e pode matar gente. Muito depende do que cabe em \"engano\" e em \"regras\".\n\n**Para Freeman**: se um gestor responde a todos, responde a quem? Fechar uma fábrica é mau para uma cidade e bom para outra. Um diretor que pode invocar sempre alguém pode justificar **qualquer** decisão, incluindo a que lhe convém.\n\nNa prática, as duas teorias aconselham muitas vezes o mesmo, porque maltratar toda a gente costuma sair caro. A diferença aparece quando **não sai caro**: quando poluir é legal e ninguém vê. Aí, uma diz que mude a lei quem faz as leis. A outra diz que a empresa já tem uma obrigação, com ou sem lei.\n\nEste mês vais ver empresas por dentro. Leva esta pergunta contigo.",
+   "example": "Uma empresa de brinquedos descobre que uma tinta, legal, pode fazer mal a crianças. Os estudos ainda são poucos. Trocar custa 2 milhões. Um discípulo apressado de Friedman diria: é legal, fica. Um mais atento perguntaria se calar isso não é enganar os clientes. E o de Freeman trocava já, mas teria de explicar porque não gastou os 2 milhões em salários.",
+   "application": "Procura uma decisão recente de uma empresa que te tenha irritado. Escreve duas frases em defesa dela com as palavras de Friedman e duas contra com as de Freeman. Depois pergunta o que te irritou: a empresa ter cumprido uma má regra, ou haver aquela regra?",
+   "extra": "Em 2019, quase duzentos presidentes de grandes empresas americanas assinaram uma declaração a dizer que serviam todas as partes interessadas, e não só os acionistas. Ainda se discute se alguma coisa mudou além do texto.",
+   "sources": [
+    {
+     "title": "Friedman doctrine",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Friedman_doctrine"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que condição punha Friedman à procura do lucro?",
+     "options": [
+      "Que metade fosse para caridade",
+      "Que se cumprissem as regras do jogo, sem engano nem fraude",
+      "Que o Estado aprovasse cada decisão",
+      "Que os trabalhadores votassem"
+     ],
+     "answer": 1,
+     "explanation": "Sem essa condição, a posição dele fica deformada. A discussão séria é sobre o que as regras não cobrem."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Qual é a principal fraqueza de dizer que uma empresa responde a todas as partes interessadas?",
+     "answer": "Os interesses chocam, e a teoria não diz quem ganha. Um gestor que responde a todos pode justificar quase qualquer decisão, e fica difícil pedir-lhe contas.",
+     "explanation": "É uma dificuldade, e não uma refutação: os defensores propõem maneiras de pesar os interesses."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 1: como resolveu a ação o problema de ter dinheiro durante muitos anos?",
+     "answer": "O dinheiro fica na empresa para sempre, e quem quiser sair vende a sua parte a outra pessoa.",
+     "explanation": "A empresa ganha tempo e o dono ganha uma saída."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 4: como se calcula o ponto crítico?",
+     "answer": "Dividem-se os custos fixos pela margem de contribuição, que é o preço menos o custo variável de cada unidade.",
+     "explanation": "Conta o teu ordenado nos fixos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Friedman, 1970",
+     "back": "A empresa deve aumentar os lucros dentro das regras, sem engano nem fraude."
+    },
+    {
+     "id": "f2",
+     "front": "Partes interessadas",
+     "back": "Todos os que contribuem para a empresa ou são afetados por ela."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-06",
+   "date": "2027-09-06",
+   "day": 249,
+   "title": "Se o mercado é tão bom, porque há patrões?",
+   "theme": "Empresas e modelos de negócio",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar os custos de transação",
+    "Prever quando compensa contratar fora"
+   ],
+   "concept": "Lá fora, os preços coordenam desconhecidos. Dentro de uma empresa, ninguém negoceia o preço de abrir um e-mail. Um estudante perguntou porquê.",
+   "explanation": "Nos anos 1930, um estudante inglês chamado Ronald **Coase** reparou numa contradição. Os economistas ensinavam que o mercado coordena tudo: os preços dizem a cada um o que fazer. Mas dentro de uma fábrica não há preços. Há alguém que diz \"vai para aquela máquina\", e a pessoa vai. Se o mercado é tão eficiente, **porque existem empresas**?\n\nPodia não ser assim. Imagina que, em vez de empregar um contabilista, contratavas um novo cada manhã, por uma hora. Tinhas de o encontrar, ver se é bom, combinar o preço, escrever o que esperas e verificar se cumpriu. Amanhã, tudo outra vez.\n\nA resposta de Coase, publicada em 1937, é que **usar o mercado custa**. Chamamos-lhes hoje **custos de transação**: procurar, negociar, escrever contratos, vigiar. Uma empresa nasce quando é mais barato **combinar uma vez** (\"trabalhas para mim, dentro destes limites\") do que negociar mil.\n\nEntão porque não há **uma só** empresa gigante? Porque mandar também custa. Quanto maior, mais níveis, mais reuniões e mais decisões tomadas longe do problema. A empresa cresce até ao ponto em que fazer mais uma coisa dentro custa o mesmo que comprá-la fora.\n\nÉ uma ideia que se vê em toda a parte:\n\n- Uma peça vulgar, que muitos vendem, **compra-se fora**. É fácil comparar e trocar.\n- Uma peça feita só para ti, por um fornecedor de quem dependes, é perigosa. Ele sabe que não podes sair. Muitas empresas preferem **fazê-la em casa**.\n- Quando a internet tornou fácil procurar, avaliar e pagar, muito trabalho saiu das empresas para gente contratada à tarefa.\n\nNão penses que o tamanho certo se calcula. Coase deu uma **pergunta**, e não uma fórmula. Mas é a pergunta certa sempre que alguém diz \"devíamos subcontratar isto\": quanto custa a coisa **e** quanto custa combiná-la?\n\nRecebeu o Nobel em 1991, em parte por esse artigo de juventude.",
+   "example": "Uma escola paga 1400 euros por mês a uma pessoa para os arranjos. Uma empresa cobra 35 euros por visita, e são precisas 25 por mês: 875. Parece óbvio. Mas cada visita leva meia hora a pedir, a esperar e a verificar, e as torneiras não esperam pela terça-feira. Com 25 visitas, são mais de 12 horas de alguém. Pode continuar a compensar. A conta é que já é outra.",
+   "application": "Pensa numa tarefa que fazes e podias pagar a alguém, ou o contrário. Faz duas colunas: o preço da tarefa e o custo de a combinar, explicar e verificar. Se a segunda for maior do que a primeira, já sabes porque ainda a fazes tu.",
+   "extra": "Coase escreveu a ideia quase toda enquanto era aluno. Anos depois, disse que o artigo pouco mais era do que um ensaio de estudante. É um dos textos mais citados da economia.",
+   "sources": [
+    {
+     "title": "The Nature of the Firm",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Nature_of_the_Firm"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Segundo Coase, porque existem empresas?",
+     "options": [
+      "Porque os patrões são mais inteligentes do que o mercado",
+      "Porque a lei obriga",
+      "Porque as pessoas não gostam de trabalhar sozinhas",
+      "Porque usar o mercado para cada tarefa tem custos, como procurar, negociar e vigiar"
+     ],
+     "answer": 3,
+     "explanation": "Quando combinar uma vez sai mais barato do que negociar sempre, a tarefa vai para dentro da empresa."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que impede as empresas de crescerem sem limite?",
+     "answer": "Os custos de mandar. Com o tamanho aumentam os níveis, as reuniões e os erros de quem decide longe do problema. A certa altura, fazer dentro fica mais caro do que comprar fora.",
+     "explanation": "Os dois custos crescem por razões diferentes, e o equilíbrio muda com a tecnologia."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Custos de transação",
+     "back": "Procurar, negociar, contratar e vigiar. O preço de usar o mercado."
+    },
+    {
+     "id": "f2",
+     "front": "Fronteira da empresa",
+     "back": "Está onde fazer dentro custa o mesmo que comprar fora."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-07",
+   "date": "2027-09-07",
+   "day": 250,
+   "title": "Cem milhões num título",
+   "theme": "Empresas e modelos de negócio",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que é um teste A/B",
+    "Reconhecer um resultado bom de mais"
+   ],
+   "concept": "Um empregado propôs mudar uma linha de texto. A ideia ficou meses na gaveta. Quando alguém a testou, rendeu mais do que quase tudo o resto que lá se fez.",
+   "explanation": "Em 2012, alguém que trabalhava no Bing, o motor de busca da Microsoft, sugeriu mudar a forma como apareciam os títulos dos **anúncios**. Era pouco trabalho. A ideia foi considerada de baixa prioridade e esperou meses. Um dia, um engenheiro fez a mudança e **testou-a**.\n\nO teste chama-se **A/B**. Dividem-se os visitantes ao acaso. Metade vê a versão A, a de sempre. Metade vê a B. Como a divisão é ao acaso, os dois grupos são parecidos em tudo, e a diferença no fim só pode vir da mudança ou da sorte. É um ensaio clínico para páginas.\n\nA receita subiu **12%**. Só nos Estados Unidos, mais de **100 milhões de dólares por ano**. Ninguém o previu.\n\nO reverso também importa. Ron Kohavi, que dirigia estas experiências, conta que, em toda a Microsoft, cerca de **um terço** das ideias melhorava as coisas, um terço não fazia nada e um terço **piorava-as**. No Google e no Bing, já muito afinados, só 10 a 20% davam resultado positivo. Todas eram ideias de gente competente, que as achava boas.\n\nEntão basta testar? Não.\n\n**Desconfia do espantoso.** Há uma regra conhecida como lei de **Twyman**: um número muito interessante está, quase sempre, errado. Primeiro procura-se a avaria. Só depois se festeja. O próprio resultado dos 12% foi repetido várias vezes.\n\n**Escolhe bem o que medes.** Se a pesquisa ficar pior, as pessoas pesquisam mais vezes e clicam em mais anúncios. A receita sobe durante umas semanas. Depois vão-se embora.\n\n**Espera falsos positivos.** Quem testa centenas de coisas acha sempre algumas que \"resultaram\" por sorte.\n\nE há coisas que não se testam assim: decisões que não se podem dividir ao meio, efeitos que demoram anos, ou experiências que as pessoas teriam o direito de recusar.",
+   "example": "Uma empresa testa 100 ideias. Supõe que 10 são mesmo boas e o teste deteta 8. Das outras 90, inúteis, 5% parecem boas por acaso: umas 4 ou 5. No fim, há 12 ou 13 \"vencedoras\", e mais de um terço delas não vale nada. Ninguém fez batota. É por isso que se repete o teste antes de gastar dinheiro.",
+   "application": "Escolhe uma coisa que faças muitas vezes: o assunto dos teus e-mails, a ordem de um anúncio de venda, a mensagem com que pedes um favor. Escreve duas versões e decide **antes** o que conta como sucesso. Alterna ao acaso. Com dez tentativas não provas nada, mas já descobres que não sabias qual era melhor.",
+   "extra": "Uma empresa pode testar a sua própria máquina de testar: compara A com A. Se aparecerem diferenças \"significativas\" mais do que umas 5 vezes em 100, a avaria está no método. A Microsoft encontrou assim centenas de experiências inválidas.",
+   "sources": [
+    {
+     "title": "The Surprising Power of Online Experiments",
+     "author": "Ron Kohavi e Stefan Thomke, Harvard Business Review",
+     "year": 2017,
+     "url": "https://web-docs.stern.nyu.edu/executive/The%20Surprising%20Power%20of%20Online%20Experiments.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque se dividem os visitantes ao acaso num teste A/B?",
+     "options": [
+      "Para que os grupos sejam parecidos em tudo menos na mudança",
+      "Para acabar o teste mais depressa",
+      "Para que ninguém repare",
+      "Para cada grupo escolher a versão que prefere"
+     ],
+     "answer": 0,
+     "explanation": "Sem acaso, a diferença podia vir de quem escolheu cada versão, e não da versão."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode a receita de um motor de busca subir quando a pesquisa piora?",
+     "answer": "Porque as pessoas não encontram o que querem, pesquisam mais vezes e clicam em mais anúncios. É um ganho de curto prazo: com o tempo, mudam para outro.",
+     "explanation": "Mostra o perigo de medir só o que é fácil e rápido."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Teste A/B",
+     "back": "Dividir as pessoas ao acaso por duas versões e comparar um resultado escolhido antes."
+    },
+    {
+     "id": "f2",
+     "front": "Lei de Twyman",
+     "back": "Se um número parece muito interessante, provavelmente está errado. Verifica primeiro."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-08",
+   "date": "2027-09-08",
+   "day": 251,
+   "title": "O oleiro que vendia à rainha",
+   "theme": "Empresas e modelos de negócio",
+   "category": "historia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Reconhecer técnicas de marketing com 250 anos",
+    "Ver como o prestígio passa a produto"
+   ],
+   "concept": "Fazia loiça de barro. Percebeu antes de quase toda a gente que as pessoas não compravam só pratos.",
+   "explanation": "Josiah **Wedgwood** nasceu em 1730 numa família de oleiros ingleses. A varíola estragou-lhe um joelho em criança, e mais tarde perdeu a perna. Sem poder pedalar a roda com força, dedicou-se a experimentar **misturas e vidrados**. Fez milhares de ensaios, com registo de cada um. Chegou a uma loiça cor de creme, leve e barata.\n\nBarata não chegava. Nos anos 1760, a rainha Carlota encomendou-lhe um serviço de chá. Qualquer outro tinha contado aos amigos. Ele pediu para chamar àquela loiça **\"Queen's Ware\"**, a loiça da Rainha. O barro era o mesmo. O nome passou a dizer: **com estes pratos, comes como a corte**.\n\nO método repetiu-se. Primeiro os nobres, a preços altos. Depois, quando a moda descia e eles se cansavam, baixava-se o preço para uma classe média enorme que queria o que eles tinham tido. Uma sala de exposição em Londres, onde as peças se viam como numa galeria. Catálogos ilustrados. Entrega grátis e devolução do dinheiro a quem não gostasse. Costuma dizer-se que inventou tudo isto. É arriscado: foi dos primeiros a usá-lo em conjunto e em grande.\n\nE por trás da montra havia uma fábrica. Em **Etruria**, que abriu em 1769 junto a um canal que ajudou a promover, cada operário fazia **um passo** e passava a peça ao seguinte. Os canais serviam para outra coisa muito prática: nas estradas da época, a loiça chegava partida.\n\nRepara nas três camadas: um **produto** melhor, uma **história** à volta dele e uma **operação** capaz de cumprir a promessa. A história sozinha teria durado uma estação. O produto sozinho teria sido copiado.\n\nEm 1787 usou o mesmo talento para outra coisa. A sua fábrica fez um medalhão com um homem acorrentado e a pergunta \"Não sou eu um homem e um irmão?\". Foi usado em pulseiras e ganchos de cabelo, e tornou-se o emblema da campanha contra o tráfico de escravos.",
+   "example": "Dois pratos iguais saem do mesmo forno. Um diz \"prato creme, 23 cm\". O outro diz \"da coleção criada para a rainha\". Servem a mesma sopa. Se pagares mais pelo segundo, não foste obrigatoriamente enganado: compraste também uma história para contar à mesa. A pergunta honesta é se sabias que era isso que estavas a comprar.",
+   "application": "Pega em três coisas que tenhas em casa e que custaram mais do que uma versão simples. Para cada uma, escreve quanto do preço achas que é **produto** e quanto é **história**. Não há mal em pagar histórias. Há mal em não dar por isso.",
+   "extra": "Wedgwood era avô de Charles Darwin, pelo lado da mãe. Parte do dinheiro que deixou Darwin viver sem emprego veio da loiça.",
+   "sources": [
+    {
+     "title": "Josiah Wedgwood",
+     "author": "Mark Cartwright, World History Encyclopedia",
+     "year": 2023,
+     "url": "https://www.worldhistory.org/Josiah/"
+    },
+    {
+     "title": "The 18th-century potter who became the world's first tycoon",
+     "author": "Zachary Crockett, The Hustle",
+     "year": 2024,
+     "url": "https://thehustle.co/the-forgotten-father-of-modern-marketing"
+    },
+    {
+     "title": "Josiah Wedgwood",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Josiah_Wedgwood"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que ganhou Wedgwood com o nome \"Queen's Ware\"?",
+     "options": [
+      "Um barro mais resistente",
+      "Isenção de impostos",
+      "Ligar um produto vulgar ao prestígio da corte",
+      "O direito de ser o único oleiro inglês"
+     ],
+     "answer": 2,
+     "explanation": "O produto não mudou. Mudou o que ele dizia sobre quem o comprava."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque precisava a história de Wedgwood de uma fábrica bem organizada por trás?",
+     "answer": "Porque a promessa atrai muitos clientes e tem de ser cumprida em quantidade, com qualidade igual e sem chegar partida. Sem isso, a fama virava-se contra ele.",
+     "explanation": "Produto, história e operação sustentam-se uns aos outros."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Queen's Ware",
+     "back": "Loiça creme de Wedgwood, batizada depois de uma encomenda da rainha Carlota."
+    },
+    {
+     "id": "f2",
+     "front": "Três camadas",
+     "back": "Produto, história e operação capaz de cumprir a promessa."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-09",
+   "date": "2027-09-09",
+   "day": 252,
+   "title": "A fábrica que ficou famosa por engano",
+   "theme": "Empresas e modelos de negócio",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Contar o que mostram os dados de Hawthorne",
+    "Reconhecer uma boa história com má prova"
+   ],
+   "concept": "Subiram a luz e a produção subiu. Baixaram a luz e a produção subiu. É uma das histórias mais contadas da gestão. Os dados dizem outra coisa.",
+   "explanation": "A história é esta. Nos anos 1920, na fábrica de telefones **Hawthorne**, perto de Chicago, investigadores quiseram saber se mais luz fazia trabalhar melhor. Aumentaram a luz: a produção subiu. Diminuíram a luz: **também subiu**. Conclusão: o que contava não era a luz. Era sentirem-se **observadas** e importantes.\n\nChamou-se **efeito Hawthorne** e entrou em todos os manuais. Durante décadas, acreditou-se que os dados originais tinham sido destruídos.\n\nNão tinham. Os economistas Steven **Levitt** e John **List** encontraram-nos em arquivos e refizeram as contas. O que viram foi menos bonito:\n\n- A luz era mudada quase sempre à **segunda-feira**, depois do dia em que a fábrica fechava. E a produção já variava com os dias da semana, com ou sem experiências.\n- As salas que **não estavam** em experiência também subiram e desceram.\n- No verão, a produção caía em todas.\n\nDescontado isso, não há sinal de que cada mudança de luz fizesse subir o trabalho. Sobram indícios mais fracos de que a experiência, no geral, possa ter tido algum efeito. A lenda, tal como se conta, **não está nos dados**.\n\nEntão as pessoas não mudam quando são observadas? Mudam, muitas vezes. Noutros estudos, com melhores métodos, vê-se que alguns comportamentos melhoram quando se sabe que há alguém a contar. O tamanho varia muito, e costuma **passar** com o tempo. O que caiu foi esta prova, e não toda a ideia.\n\nA lição de gestão também precisa de cuidado. \"Dá atenção às pessoas e produzem mais\" soa bem, e tratar bem quem trabalha não precisa de rendimento para se justificar. Mas se a prova for uma história, há sempre um chefe que a usa ao contrário: em vez de arranjar a luz, faz uma visita simpática.\n\nPorque sobreviveu tanto tempo? Porque era **surpreendente**, fácil de contar e dizia o que muita gente queria ouvir.",
+   "example": "Um hospital põe cartazes sobre a lavagem das mãos e um observador no corredor. A taxa sobe de 40 para 70%. Foi o cartaz? Tira-se o observador e uma máquina conta o sabão gasto: a subida quase desapareceu. O cartaz custou dinheiro e parecia funcionar. Era o observador. É um exemplo inventado, mas a pergunta é a certa: o que muda quando ninguém está a ver?",
+   "application": "Da próxima vez que uma mudança tua resultar logo na primeira semana, em casa, no trabalho ou contigo, marca uma data daí a dois meses e volta a medir. Pergunta também o que mudou ao mesmo tempo. Era segunda-feira? Eram férias?",
+   "extra": "As experiências mais conhecidas de Hawthorne, com um pequeno grupo de operárias que montavam relés, vieram a seguir às da luz e duraram anos. Também foram reanalisadas várias vezes, com conclusões diferentes.",
+   "sources": [
+    {
+     "title": "Was There Really a Hawthorne Effect at the Hawthorne Plant? An Analysis of the Original Illumination Experiments",
+     "author": "Steven D. Levitt e John A. List, American Economic Journal: Applied Economics",
+     "year": 2011,
+     "url": "https://www.nber.org/papers/w15016"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que concluíram Levitt e List ao analisar os dados originais da luz?",
+     "options": [
+      "Que a produção subia sempre, mesmo às escuras",
+      "Que o padrão famoso não aparece nos dados",
+      "Que os dados tinham sido inventados",
+      "Que ninguém reage a ser observado"
+     ],
+     "answer": 1,
+     "explanation": "As subidas confundiam-se com o dia da semana, a época do ano e o que acontecia em salas sem experiência. Isso não prova que o efeito nunca exista."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque era um problema mudar a luz sempre à segunda-feira?",
+     "answer": "Porque a produção já mudava com o dia da semana. Uma subida depois da mudança podia ser só a semana a andar, e atribuía-se à luz ou à atenção.",
+     "explanation": "A causa e outra coisa mudavam ao mesmo tempo, e sem comparação não se separam."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Efeito Hawthorne",
+     "back": "Mudar de comportamento por se saber observado. Existe às vezes, mas a prova original não o mostra."
+    },
+    {
+     "id": "f2",
+     "front": "Lição de método",
+     "back": "Se duas coisas mudam juntas, não sabes qual delas fez efeito."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-10",
+   "date": "2027-09-10",
+   "day": 253,
+   "title": "A Kodak inventou o que a matou",
+   "theme": "Empresas e modelos de negócio",
+   "category": "tecnologia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o dilema do inovador",
+    "Desconfiar de falências explicadas numa frase"
+   ],
+   "concept": "Um engenheiro da Kodak fez uma câmara digital em 1975. Trinta e sete anos depois, a empresa pediu proteção contra credores. A explicação habitual é que dormiram. Não dormiram.",
+   "explanation": "Em 1975, Steve **Sasson**, engenheiro da Kodak, montou uma câmara sem rolo. Tinha 10 000 píxeis, umas mil vezes menos do que uma câmara vulgar de hoje. A empresa não a lançou. Em 2012, faliu. A moral parece escrever-se sozinha: a Kodak **não viu** o futuro.\n\nDois investigadores de Wharton foram aos arquivos e falaram com 23 pessoas que lá decidiam. Encontraram outra história. Em 1978, a Kodak já previa que o digital substituísse o filme, e apontava para os **anos 2000**. Acertou na década, mas não podia saber o ano. Lançou dezenas de produtos digitais. Em 2004 e 2005, era a marca que mais câmaras digitais vendia nos Estados Unidos.\n\nEntão porque caiu?\n\nPorque ganhava dinheiro de outra maneira. Vendia câmaras baratas e lucrava no **filme e nos químicos**, com cada fotografia. A câmara digital não gasta nada. Mesmo vencendo a corrida, a Kodak trocava um negócio de margens altas por um de margens magras, com dezenas de concorrentes. **Podias acertar na tecnologia e perder o modelo de negócio.**\n\nClayton **Christensen** deu nome a um problema aparentado: o **dilema do inovador**. Uma tecnologia nova começa pior e mais barata. Os melhores clientes não a querem. Uma empresa bem gerida ouve os clientes e investe onde ganha mais. Quando a novidade fica boa, já é tarde. O paradoxo é que falham por fazerem o que qualquer gestor aprende a fazer. A teoria é muito usada e também muito criticada: há quem mostre que vários dos casos não encaixam bem.\n\nPodia ter sido diferente? A japonesa **Fujifilm** aplicou o que sabia de química a ecrãs, medicina e cosmética, e aguentou-se. A Kodak também tentou diversificar, com medicamentos e impressoras, e correu mal. Nem tudo era previsível. Houve erros, houve um mercado a desaparecer e houve **azar**.\n\nQuando ouvires \"faliram porque não inovaram\", pergunta: inovar **em quê**, e quem pagava?",
+   "example": "Uma loja fotográfica, 1999. Uma família tira 10 rolos por ano. Entre rolo e revelação, 12 euros cada: 120 euros por ano, todos os anos. Em 2003, compra uma câmara digital por 300 euros, com 30 de lucro para a loja. E depois? Tira 2000 fotografias e imprime 15. A loja vendeu mais uma câmara e perdeu um cliente.",
+   "application": "Escolhe uma empresa que admires e pergunta: de onde vem **mesmo** o lucro dela? Muitas vezes não é do que anuncia. Impressoras vivem dos tinteiros, cinemas das pipocas. Depois imagina que coisa barata e pior podia tornar esse lucro desnecessário.",
+   "extra": "A primeira câmara de Sasson pesava perto de quatro quilos, levava 23 segundos a gravar uma imagem numa cassete e precisava de um televisor para a mostrar.",
+   "sources": [
+    {
+     "title": "Kodak's Surprisingly Long Journey Towards Strategic Renewal",
+     "author": "Natalya Vinokurova e Rahul Kapoor, Wharton School",
+     "year": 2022,
+     "url": "https://web-docs.stern.nyu.edu/management/strategyscience/Kodaks_Surprisingly_Long_Journey.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que problema de modelo de negócio trazia o digital à Kodak?",
+     "options": [
+      "Nunca ter ouvido falar da tecnologia",
+      "Não ter engenheiros",
+      "O governo ter proibido as câmaras digitais",
+      "O digital não ter filme, que era de onde vinha o lucro"
+     ],
+     "answer": 3,
+     "explanation": "A empresa previu e investiu. O que não encontrou foi outra forma de ganhar tanto dinheiro. Os autores do estudo juntam outras causas: não se sabia quando a mudança chegaria, adaptar-se era caro e houve azar."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que é o dilema do inovador?",
+     "answer": "Uma empresa bem gerida ouve os melhores clientes e investe onde ganha mais. Por isso despreza uma novidade que começa pior e mais barata. Quando essa novidade melhora, já perdeu o mercado.",
+     "explanation": "É uma teoria influente, mas não explica todas as falências."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Dilema do inovador",
+     "back": "Falhar por seguir bons conselhos: servir os melhores clientes e as melhores margens."
+    },
+    {
+     "id": "f2",
+     "front": "Kodak",
+     "back": "Vendia câmaras baratas e lucrava com o filme. O digital acabou com o filme."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-11",
+   "date": "2027-09-11",
+   "day": 254,
+   "title": "Falir a dar lucro",
+   "theme": "Empresas e modelos de negócio",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir lucro e dinheiro em caixa",
+    "Prever um buraco de tesouraria"
+   ],
+   "concept": "Uma empresa pode vender cada vez mais, ganhar em todas as vendas e não ter com que pagar os ordenados. Crescer depressa é uma das maneiras de lá chegar.",
+   "explanation": "Um marceneiro recebe uma encomenda de 10 000 euros. Gasta 7000 em madeira e ordenados. Lucro: 3000. Está feliz.\n\nMas a madeira paga-se à entrega e os ordenados no fim do mês. O cliente paga **a 60 dias**. Durante dois meses, o marceneiro tem um lucro de 3000 e um **buraco de 7000**.\n\nLucro e dinheiro são coisas diferentes. O **lucro** conta quando vendes. O **dinheiro** conta quando entra na conta. Pelo meio está tempo, e é no tempo que as empresas morrem.\n\nO pior é que **crescer agrava**. Cada encomenda maior pede mais madeira hoje, por conta de dinheiro que só chega depois. Uma empresa pode afogar-se em sucesso.\n\nTrês perguntas mostram o tamanho do problema:\n\n- Quantos dias espero para **receber**?\n- Quantos dias tenho o dinheiro parado em **material**?\n- Quantos dias me deixam para **pagar**?\n\nAs duas primeiras menos a terceira dizem quantos dias tens de aguentar do teu bolso. Um supermercado recebe já e paga aos fornecedores semanas depois: os fornecedores financiam-no. O marceneiro está do outro lado.\n\nO que se pode fazer? Pedir um **sinal** no início. Dividir o pagamento por fases. Dar um pequeno desconto a quem paga logo. Negociar prazo com o fornecedor. Faturar no próprio dia, em vez de no fim do mês. E ter uma almofada.\n\nA lei ajuda alguma coisa. Na União Europeia, se o contrato entre empresas nada disser, há **juros** a partir de 30 dias depois de recebida a fatura, e pode pedir-se pelo menos 40 euros por cada fatura em atraso. Muita gente não o faz, com medo de perder o cliente.\n\nE nas tuas contas é igual. Podes \"ganhar mais do que gastas\" ao longo do ano e ficar a zero no mês do seguro do carro. Não te falta rendimento. Falta-te **calendário**.",
+   "example": "O marceneiro começa com 12 000 na conta. Encomendas: 10 000 em janeiro, 15 000 em fevereiro, 20 000 em março, com custos de 70% pagos no próprio mês e recebimento dois meses depois.\n\nJaneiro: 12 000 − 7000 = 5000.\nFevereiro: 5000 − 10 500 = **−5500**.\nMarço: −5500 + 10 000 − 14 000 = **−9500**.\n\nLucro dos três meses: 13 500. Saldo: menos 9500.",
+   "application": "Faz uma tabela com os próximos seis meses. Em cada um, escreve o que entra e o que sai **nesse mês**, com os pagamentos anuais no mês certo: seguros, IMI, férias, Natal. Soma o saldo de mês para mês. Se algum ficar negativo, tens meses para resolver, em vez de dias.",
+   "extra": "É por isto que, em livros de gestão, aparece a frase \"o lucro é uma opinião, a caixa é um facto\". Tem algum exagero e muita razão: o lucro depende de regras contabilísticas, e o saldo do banco não.",
+   "sources": [
+    {
+     "title": "Atrasos de pagamento",
+     "author": "Your Europe, União Europeia",
+     "year": 2026,
+     "url": "https://europa.eu/youreurope/business/finance-funding/making-receiving-payments/late-payment/index_pt.htm"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Como pode uma empresa lucrativa ficar sem dinheiro?",
+     "options": [
+      "Só se alguém roubar",
+      "Paga os custos antes de receber dos clientes",
+      "Vende abaixo do custo",
+      "Paga demasiados impostos sobre o prejuízo"
+     ],
+     "answer": 1,
+     "explanation": "O lucro regista-se na venda, e o dinheiro chega mais tarde. A diferença tem de sair de algum lado."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que crescer depressa pode piorar a falta de dinheiro?",
+     "answer": "Porque cada encomenda nova obriga a pagar materiais e trabalho agora, e só se recebe depois. Quanto mais se cresce, maior é a quantia adiantada.",
+     "explanation": "Um sinal, pagamentos por fases ou mais prazo dos fornecedores reduzem o buraco."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Lucro e caixa",
+     "back": "O lucro conta quando vendes. A caixa conta quando recebes."
+    },
+    {
+     "id": "f2",
+     "front": "Três prazos",
+     "back": "Dias a receber, mais dias em stock, menos dias a pagar: o tempo que tens de aguentar."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-12",
+   "date": "2027-09-12",
+   "day": 255,
+   "title": "Gelo a vinte euros depois da tempestade",
+   "theme": "Empresas e modelos de negócio",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Expor os argumentos dos dois lados sobre preços em emergências",
+    "Separar eficiência de justiça"
+   ],
+   "concept": "Falta a luz numa cidade. Aparece um homem com um camião de gelo e pede cinco vezes o preço normal. As pessoas fazem fila, compram e insultam-no.",
+   "explanation": "Em 1986, Daniel Kahneman, Jack Knetsch e Richard Thaler perguntaram a canadianos: uma loja vende pás de neve a 15 dólares. Na manhã depois de um nevão, sobe para 20. É justo? **82%** disseram que não.\n\nMuitos economistas diriam que sim. Vê os argumentos.\n\n**A favor do preço alto.** Há menos gelo do que gente a querê-lo. Se o preço não subir, quem chega primeiro leva vinte sacos para as cervejas, e quem precisa dele para a insulina fica sem nada. O preço alto **faz pensar** antes de levar a mais. E chama gelo de longe: ninguém conduz trezentos quilómetros de noite para vender ao preço do costume.\n\n**Contra.** O preço não vai para quem **precisa** mais. Vai para quem **pode pagar** mais. Vinte euros é um incómodo para uns e um dia de comida para outros. Depois, uma troca numa emergência é menos livre do que parece: a pessoa aceita porque não tem alternativa. E as comunidades vivem de confiança. Quem aproveita uma desgraça gasta essa confiança.\n\nO mesmo estudo ajuda a perceber a intuição. Quando os **custos** do vendedor sobem e ele passa a diferença, a maioria aceita: 79%, no caso de uma mercearia. O que revolta é **ganhar com a falta**, e não o preço em si.\n\nO homem do camião deixa ainda uma pergunta incómoda. Ele fez alguma coisa: trouxe gelo. Eu, que fiquei em casa indignado, não trouxe nenhum. Será ele o pior dos dois? Alguns filósofos pensam que não. Outros respondem que ajudar mal alguém ainda pode ser **explorá-lo**.\n\nHá caminhos pelo meio: limitar a quantidade por pessoa, deixar cobrar os custos extra e um ganho moderado, o Estado comprar caro e distribuir barato. Cada um tem um preço.\n\nO exercício é separar **duas perguntas**: isto faz chegar mais gelo a mais gente? E isto trata as pessoas como deve ser? Podes responder sim a uma e não à outra.",
+   "example": "Há 100 sacos e 300 famílias. A 4 euros, o preço normal, as primeiras 40 levam-nos todos. A 20, compram 100 famílias, um saco cada, quase nenhuma pobre. A 4 euros com limite de um por família, compram as 100 primeiras da fila, ricas ou pobres, mas amanhã não vem nenhum camião. Qual escolhes? Muda alguma coisa se em vez de gelo forem bolachas?",
+   "application": "Procura um caso de hoje em que o preço sobe com a aflição: viagens em dia de greve, geradores, quartos perto de um hospital. Escreve primeiro o que sentes. Depois responde às duas perguntas em separado. Vê se a segunda resposta mudou.",
+   "extra": "Em 2020, com a pandemia, a discussão voltou por causa das máscaras e do álcool-gel. Vários países fixaram preços máximos, e houve quem os defendesse e quem os culpasse de prateleiras vazias.",
+   "sources": [
+    {
+     "title": "Fairness as a Constraint on Profit Seeking: Entitlements in the Market",
+     "author": "Daniel Kahneman, Jack L. Knetsch e Richard Thaler, American Economic Review",
+     "year": 1986,
+     "url": "https://eml.berkeley.edu/~saez/course131/Kahneman-FairnessConstraintProfit-1986.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Segundo o estudo de 1986, que subida de preço aceitava a maioria das pessoas?",
+     "options": [
+      "A que cobre uma subida dos custos do vendedor",
+      "A que aproveita uma falta súbita",
+      "Qualquer uma, se for anunciada",
+      "Nenhuma, em caso algum"
+     ],
+     "answer": 0,
+     "explanation": "Passar custos parecia aceitável. Ganhar mais por haver falta parecia injusto a uma grande maioria."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Qual é a melhor razão a favor de deixar subir o preço, e qual a melhor contra?",
+     "answer": "A favor: evita que os primeiros levem tudo e atrai mais produto de fora. Contra: distribui por quem pode pagar, e não por quem precisa, e aproveita-se de quem não tem alternativa.",
+     "explanation": "Uma é sobre resultados, e a outra é sobre justiça e respeito. É possível dar razão às duas."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 6: que custos fazem com que exista uma empresa em vez de mil contratos?",
+     "answer": "Os de procurar, negociar, escrever contratos e vigiar. Quando são altos, compensa ter a tarefa dentro da empresa.",
+     "explanation": "Mandar também custa, e isso limita o tamanho."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 11: porque pode um marceneiro com lucro ficar sem dinheiro?",
+     "answer": "Porque paga madeira e ordenados logo e só recebe do cliente meses depois. O lucro já conta, mas o dinheiro ainda não chegou.",
+     "explanation": "Crescer aumenta a quantia adiantada."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Pás de neve",
+     "back": "82% acharam injusto subir de 15 para 20 dólares depois de um nevão."
+    },
+    {
+     "id": "f2",
+     "front": "Duas perguntas",
+     "back": "Faz chegar mais a mais gente? Trata as pessoas como deve ser?"
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-13",
+   "date": "2027-09-13",
+   "day": 256,
+   "title": "O mercado dos limões",
+   "theme": "Empresas e modelos de negócio",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a informação assimétrica",
+    "Identificar sinais que a resolvem"
+   ],
+   "concept": "Um carro com um mês perde logo muito valor. Parte da culpa não é do carro. É da pergunta que toda a gente faz: porque estará ele a vendê-lo?",
+   "explanation": "Queres comprar um carro usado. Há bons e há maus, a que os americanos chamam **limões**. O dono sabe qual tem. Tu não.\n\nQuanto ofereces? Sem saber, ofereces um preço **médio**. Para o dono de um limão, é ótimo. Para o dono de um carro bom, é um insulto, e ele desiste. Agora há mais limões entre os que sobram. Os compradores percebem e oferecem menos. Saem os carros razoáveis. E assim por diante. No limite, **só restam limões**, embora houvesse quem quisesse vender carros bons e quem os quisesse comprar.\n\nGeorge **Akerlof** publicou esta ideia em 1970. Três revistas recusaram o artigo. Duas acharam-no trivial. Outra disse que, se aquilo fosse verdade, não se podia vender nada. Em 2001 deram-lhe o Nobel.\n\nA última revista tinha tocado no ponto. Vende-se muita coisa, e isso obriga a perguntar: **o que inventámos para o mercado não morrer?** Quase tudo o que rodeia uma venda serve para isto:\n\n- **Garantia.** Só a oferece quem espera não a pagar. A promessa vale porque sairia cara a quem mente.\n- **Marca e reputação.** Quem quer vender durante trinta anos tem muito a perder com um limão.\n- **Inspeção** por alguém independente.\n- **Leis** que obrigam a dizer os defeitos conhecidos.\n\nRepara no que têm em comum: não são **palavras**. \"Está impecável, era de uma senhora idosa\" não custa nada, e por isso não prova nada. Um bom sinal é aquele que ao mentiroso **sai caro**.\n\nO problema aparece noutros sítios. Um seguro de saúde voluntário atrai quem se sente doente, fica mais caro e afasta os saudáveis. Um candidato a emprego sabe coisas sobre si que o patrão não sabe.\n\nOs carros usados reais funcionam melhor do que no modelo, e os estudos dividem-se sobre quanto há mesmo de limões. O artigo não descreve um stand. Descreve uma **força**, e ensina a ver o que a segura.",
+   "example": "Três donos aceitam vender por 8000, 6000 e 4000 euros. Um comprador informado daria mais 500 por qualquer dos carros. Mas ele não sabe qual é qual, e oferece a média: 6500. O dono do de 8000 sai. A média dos que ficam desce para 5500. Sai o de 6000. Fica o pior. Dois negócios bons para os dois lados não se fizeram, sem ninguém ter mentido.",
+   "application": "Na próxima compra em segunda mão, não perguntes \"está em bom estado?\". Pede uma coisa que só custe a quem tem algo a esconder: \"Posso levá-lo a um mecânico meu amanhã?\" Repara na reação antes de reparares na resposta. E quando fores tu a vender, oferece isso antes de to pedirem.",
+   "extra": "Quando és tu quem tem o carro bom, a desconfiança também te custa dinheiro. Mostrar as faturas das revisões não é vaidade. É a prova que falta ao comprador.",
+   "sources": [
+    {
+     "title": "The Market for Lemons",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Market_for_Lemons"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque desaparecem os carros bons no modelo de Akerlof?",
+     "options": [
+      "Porque avariam mais",
+      "Porque são caros de produzir",
+      "O preço médio que os compradores oferecem não chega para quem tem um carro bom",
+      "Os compradores preferem carros maus"
+     ],
+     "answer": 2,
+     "explanation": "O vendedor sabe mais do que o comprador. O preço médio premeia os maus e afasta os bons."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que uma garantia é um sinal mais credível do que um elogio?",
+     "answer": "Porque sai cara a quem está a mentir: vai ter de pagar as avarias. Um elogio custa o mesmo a quem diz a verdade e a quem engana.",
+     "explanation": "Um bom sinal é barato para o honesto e caro para o outro."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Informação assimétrica",
+     "back": "Um dos lados sabe mais do que o outro sobre o que se está a trocar."
+    },
+    {
+     "id": "f2",
+     "front": "Sinal credível",
+     "back": "Uma prova que sairia cara a quem mentisse: garantia, inspeção, reputação."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-14",
+   "date": "2027-09-14",
+   "day": 257,
+   "title": "Os segredos das empresas que ganharam",
+   "theme": "Empresas e modelos de negócio",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Reconhecer o viés da sobrevivência e o efeito de halo",
+    "Avaliar um livro de gestão"
+   ],
+   "concept": "Escolhem-se empresas de sucesso, procura-se o que têm em comum e escreve-se um livro. Parece ciência. É como perguntar o segredo a quem ganhou a lotaria.",
+   "explanation": "Em 1982, um livro chamado *In Search of Excellence* estudou empresas americanas excelentes e listou o que tinham em comum: paixão pelos clientes, autonomia, valores claros. Vendeu milhões. O professor Phil **Rosenzweig** foi ver o que aconteceu depois às 35 que estavam na bolsa. A **maioria** ficou atrás do mercado.\n\nO que correu mal? Três coisas, e encontras as três em metade dos conselhos de sucesso.\n\n**1. Só se olha para quem sobrou.** Se dez vencedoras \"arriscaram tudo\", talvez arriscar seja o segredo. Ou talvez cem tenham arriscado tudo e noventa já não existam para dar entrevistas. É o **viés da sobrevivência**. Uma característica só explica o sucesso se for **mais rara** entre as que falharam.\n\n**2. O resultado pinta tudo o resto.** Quando a Cisco subia, em 2000, os jornais elogiavam-lhe a estratégia, a cultura e o chefe. Um ano depois, com as ações a cair de 80 para 14 dólares, as mesmas coisas passaram a arrogância e desordem. A empresa não tinha mudado tanto num ano. Mudou o **halo**. Se perguntares aos empregados de uma empresa que ganha se há bom ambiente, dizem que sim. O ambiente fez o lucro, ou foi o lucro que fez o ambiente?\n\n**3. Houve sorte, e a sorte não se repete.** Quem escolhe as melhores do ano escolhe as boas **e** as que tiveram sorte. No ano a seguir, a sorte reparte-se de novo, e em média elas descem. Não perderam o jeito. Chama-se **regressão à média**.\n\nIsto não prova que ouvir os clientes seja inútil. Prova que **esta forma de procurar** não o consegue mostrar. Para saber, tinhas de escolher as empresas **antes** do resultado, medir o que faziam sem saber quem ia ganhar e incluir as que morreram.\n\nRosenzweig diz que a maioria dos livros destes funciona ao nível da **história**. Uma boa história ensina a pensar. Só não é uma receita.",
+   "example": "Põe 1024 pessoas a prever, todos os anos, se a bolsa sobe ou desce, atirando uma moeda ao ar. Ao fim de 10 anos, uma delas, em média, acertou sempre. Vão entrevistá-la. Conta que se levanta às cinco, lê muito e confia no instinto. É tudo verdade. Alguém escreve o livro. As outras 1023 também se levantavam cedo, algumas.",
+   "application": "Pega no último conselho de sucesso que leste. Faz três perguntas. Quantos fizeram o mesmo e falharam? A qualidade foi medida antes ou depois de se saber o resultado? Quanto pode ter sido sorte? Se a resposta às três for \"não se sabe\", guarda o conselho como ideia, e não como regra.",
+   "extra": "O exemplo clássico da sobrevivência é da Segunda Guerra Mundial. O estatístico Abraham Wald estudou os aviões que voltavam com buracos e fez notar que os que caíam não estavam na amostra. As zonas sem buracos nos que voltavam eram as que mais importava proteger.",
+   "sources": [
+    {
+     "title": "The Halo Effect: Debunking Some Hot Business Books with One of His Own",
+     "author": "Knowledge at Wharton",
+     "year": 2007,
+     "url": "https://knowledge.wharton.upenn.edu/article/the-halo-effect-debunking-some-hot-business-books-with-one-of-his-own/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Dez empresas de sucesso arriscaram muito. O que falta saber para concluir que arriscar compensa?",
+     "options": [
+      "O nome dos presidentes",
+      "Quantas arriscaram o mesmo e falharam",
+      "Quanto cresceram no último ano",
+      "O que dizem os empregados delas"
+     ],
+     "answer": 1,
+     "explanation": "Se as que falharam arriscaram tanto como as outras, arriscar não explica a diferença."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque descem, em média, as empresas do topo no ano seguinte?",
+     "answer": "Porque chegaram ao topo com mérito e alguma sorte. A sorte não se repete da mesma maneira, por isso o resultado seguinte tende a aproximar-se do seu normal.",
+     "explanation": "É a regressão à média. Não precisa de nenhuma causa nova."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Viés da sobrevivência",
+     "back": "Tirar lições só de quem ficou, sem olhar para quem desapareceu."
+    },
+    {
+     "id": "f2",
+     "front": "Efeito de halo",
+     "back": "O bom resultado faz parecer boa a estratégia, a cultura e o chefe."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-15",
+   "date": "2027-09-15",
+   "day": 258,
+   "title": "A pior fábrica da América",
+   "theme": "Empresas e modelos de negócio",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Contar o caso NUMMI",
+    "Explicar porque é difícil copiar um sistema"
+   ],
+   "concept": "Tinha greves, garrafas nos carros e um em cada cinco trabalhadores a faltar. Fecharam-na. Dois anos depois reabriu com quase as mesmas pessoas e fazia dos melhores carros do grupo.",
+   "explanation": "Fremont, Califórnia. Em 1982, a General Motors fechou uma fábrica com má fama. Um dirigente sindical chamou àquela gente a pior mão de obra da indústria automóvel americana. Bebia-se, faltava-se, sabotava-se. As faltas passavam muitas vezes dos **20%**.\n\nEm 1984, a GM reabriu-a em sociedade com a **Toyota**. Chamaram-lhe **NUMMI**. A Toyota queria aprender a trabalhar nos Estados Unidos. A GM queria aprender a fazer carros pequenos bons. E a mão de obra? Em grande parte, **a mesma**.\n\nNum ano, segundo John Shook, que trabalhou no projeto pela Toyota, passou da pior qualidade da GM à **melhor**. As faltas caíram para **2%**.\n\nO que mudou? O símbolo é uma **corda** ao longo da linha. Na fábrica antiga, a regra era nunca parar: um carro com defeito seguia, e alguém o arranjava no fim. Na nova, quem visse um problema **devia** puxar a corda. Tocava uma música, vinha logo um chefe de equipa ajudar e, se não se resolvesse a tempo, a linha parava.\n\nPensa no que a corda diz. Diz que o teu juízo conta. E diz que alguém **vem**. Uma corda que ninguém atende seria pior do que não haver corda. Shook tira daqui uma lição: não se muda a cultura com discursos para que as pessoas passem a agir de outra forma. Muda-se **o que as pessoas fazem**, e a maneira de pensar vai atrás.\n\nE a GM, espalhou a receita? Tentou noutra fábrica, em Van Nuys, com a mesma corda. **Não resultou.** Os operários não tinham perdido o emprego e desconfiaram. Os chefes não acorriam. Houve quem copiasse a disposição das máquinas, à vista de todos, sem copiar as relações, que não se veem. Os gestores que tinham aprendido em Fremont queixam-se de que quase ninguém lhes perguntou nada.\n\nA GM só mudou a sério nos anos 2000. Faliu em 2009. A NUMMI fechou em 2010.",
+   "example": "Uma clínica lê sobre a corda e põe um botão vermelho em cada sala: \"Carregue se vir um risco.\" Na primeira semana, uma auxiliar carrega. Ninguém aparece. À tarde, a chefe pergunta quem parou a consulta. O botão ainda lá está. Nunca mais ninguém lhe tocou. A clínica conclui que não há riscos.",
+   "application": "Procura uma \"corda\" onde trabalhas ou em casa: uma forma de dizer que algo está mal. Quando alguém a puxou pela última vez, quem veio e em quanto tempo? Se fores tu quem deve vir, da próxima vez chega depressa e começa por \"obrigado\". É isso que faz a corda funcionar.",
+   "extra": "O edifício não ficou vazio muito tempo. Em 2010, foi comprado por uma pequena marca de carros elétricos chamada Tesla.",
+   "sources": [
+    {
+     "title": "How to Change a Culture: Lessons From NUMMI",
+     "author": "John Shook, MIT Sloan Management Review",
+     "year": 2010,
+     "url": "https://sloanreview.mit.edu/article/how-to-change-a-culture-lessons-from-nummi/"
+    },
+    {
+     "title": "The End of the Line for GM-Toyota Joint Venture",
+     "author": "NPR",
+     "year": 2010,
+     "url": "https://www.npr.org/transcripts/125229157"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que mostra o caso NUMMI sobre os maus resultados da fábrica antiga?",
+     "options": [
+      "Que vinham sobretudo do sistema de trabalho, porque a maioria das pessoas era a mesma",
+      "Que os trabalhadores americanos eram incapazes",
+      "Que bastavam máquinas novas",
+      "Que o sindicato era a causa única"
+     ],
+     "answer": 0,
+     "explanation": "Com quase a mesma gente e outro sistema, a qualidade e as faltas mudaram num ano."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não chegou copiar a corda noutra fábrica?",
+     "answer": "Porque a corda só funciona se alguém acorrer e se não houver castigo para quem a puxa. Copiou-se o que se via, e não a confiança e a maneira de reagir que a faziam funcionar.",
+     "explanation": "As partes visíveis de um sistema são as mais fáceis de copiar e, muitas vezes, as menos importantes."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Corda da NUMMI",
+     "back": "Quem vê um defeito chama ajuda. Se não se resolver a tempo, a linha para."
+    },
+    {
+     "id": "f2",
+     "front": "Lição de Shook",
+     "back": "Muda o que as pessoas fazem, e a maneira de pensar vai atrás."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-16",
+   "date": "2027-09-16",
+   "day": 259,
+   "title": "As melhores equipas tinham mais erros",
+   "theme": "Empresas e modelos de negócio",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Definir segurança psicológica",
+    "Distinguir errar de contar o erro"
+   ],
+   "concept": "Uma investigadora esperava que as boas equipas de enfermagem errassem menos. Os números disseram o contrário. Quase deitou o estudo fora.",
+   "explanation": "Nos anos 1990, Amy **Edmondson**, aluna de doutoramento, estudava erros em hospitais. Tinha duas medidas: um questionário que dizia que equipas trabalhavam melhor e a contagem de erros de cada uma. Esperava o óbvio: melhor equipa, menos erros.\n\nSaiu ao contrário. As melhores equipas tinham **mais erros registados**.\n\nPodia ter concluído que o bom ambiente torna as pessoas descuidadas. Mas reparou numa palavra: **registados**. Um erro só aparece na lista se alguém o contar. Talvez as boas equipas não errassem mais. Talvez **falassem** mais. Observadas as equipas mais de perto, foi isso que apareceu: numas, um engano era assunto de conversa; noutras, escondia-se.\n\nChamou-lhe **segurança psicológica**: a convicção, partilhada pela equipa, de que se pode perguntar, discordar ou admitir um erro **sem ser humilhado ou castigado** por isso.\n\nVale a pena dizer o que **não** é:\n\n- Não é ser simpático. Uma equipa onde ninguém discorda por delicadeza não a tem.\n- Não é baixar a exigência. Edmondson insiste que as duas andam juntas: exigência sem segurança dá medo, e segurança sem exigência dá conforto.\n- Não é impunidade. Quem faz de propósito ou esconde responde por isso.\n\nPara quem manda, a consequência é estranha. Se a tua equipa **nunca** te traz más notícias, há duas hipóteses. Uma é que corre tudo bem. A outra é que deixaram de te contar. **Zero erros é um número que merece uma pergunta.**\n\nComo se constrói? Com pouca filosofia. Quem manda diz \"posso estar a falhar alguma coisa\". Faz perguntas que não se respondem com sim: \"o que é que te preocupa neste plano?\" E, sobretudo, reage bem à primeira má notícia. As pessoas aprendem com o que acontece **ao mensageiro**.\n\nEstes estudos mostram uma associação, repetida em muitos sítios. Não provam que o ambiente, sozinho, faça a equipa boa.",
+   "example": "Duas cozinhas de restaurante. Na A, num mês, 14 enganos anotados: sal a mais, um alergénio trocado, apanhado a tempo. Na B, zero. O dono quer premiar a B. Antes, pergunta à lavadora de pratos o que volta nos pratos. Volta mais comida da B. Os enganos existiam. Só não havia quem os escrevesse.",
+   "application": "Lembra-te da última vez que alguém te trouxe uma má notícia. Quais foram as tuas primeiras palavras? Para a próxima, prepara uma frase e usa-a antes de qualquer pergunta: \"Ainda bem que disseste.\" Só depois: \"O que precisamos de fazer agora?\" A culpa, se houver, pode esperar uma hora.",
+   "extra": "Compara com a corda de ontem. É a mesma ideia num objeto: puxar a corda é admitir um problema em frente de todos. Só se puxa onde isso não sai caro.",
+   "sources": [
+    {
+     "title": "Amy Edmondson: Psychological Safety Is Critically Important in Medicine",
+     "author": "Gabrielle Redford, AAMC",
+     "year": 2019,
+     "url": "https://www.aamc.org/news/amy-edmondson-psychological-safety-critically-important-medicine"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque tinham as melhores equipas mais erros registados?",
+     "options": [
+      "Trabalhavam mais horas",
+      "Eram menos exigentes",
+      "O questionário estava avariado",
+      "Sentiam-se à vontade para os contar"
+     ],
+     "answer": 3,
+     "explanation": "A contagem media erros contados, e não erros cometidos. Onde há medo, a lista fica curta."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que a segurança psicológica não é o contrário da exigência?",
+     "answer": "Porque trata de poder falar sem ser humilhado, e não de aceitar trabalho fraco. Com exigência alta e segurança alta, os problemas aparecem cedo e corrigem-se.",
+     "explanation": "Exigência com medo produz silêncio."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Segurança psicológica",
+     "back": "Poder perguntar, discordar ou admitir um erro sem ser humilhado ou castigado."
+    },
+    {
+     "id": "f2",
+     "front": "Zero erros",
+     "back": "Pode querer dizer que não há, ou que ninguém os conta."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-17",
+   "date": "2027-09-17",
+   "day": 260,
+   "title": "Quem paga quando é grátis",
+   "theme": "Empresas e modelos de negócio",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever um mercado de dois lados",
+    "Explicar porque um dos lados é subsidiado"
+   ],
+   "concept": "Um bar deixa entrar uns de graça e cobra aos outros. Uma consola vende-se quase sem lucro. Um cartão dá-te pontos. É sempre a mesma conta.",
+   "explanation": "Quanto deve custar uma consola de jogos? O bom senso diz: o que custa a fazer, mais um lucro. As marcas fazem muitas vezes o contrário. Vendem-na com pouco ganho, ou mesmo a perder, e ganham em **cada jogo**, porque quem o publica lhes paga uma parte.\n\nA consola não é bem um produto. É um **lugar de encontro** entre dois grupos: quem joga e quem faz jogos. Quem joga só a compra se houver jogos. Quem faz jogos só trabalha para ela se houver quem jogue. Jean-Charles Rochet e Jean **Tirole** estudaram estes casos em 2003 e chamaram-lhes **mercados de dois lados**.\n\nA ideia central é esta: não interessa só **quanto** se cobra no total. Interessa **como se divide** entre os dois lados. Cobra-se pouco ao lado que atrai o outro, ou que foge ao menor aumento. Cobra-se ao que tem mais a ganhar com o encontro. Os autores fizeram uma lista:\n\n- **Jornais**: baratos para quem lê, caros para quem anuncia.\n- **Cartões**: pontos para quem paga, comissão para a loja.\n- **Centros comerciais**: entrada livre para ti, renda para as lojas.\n\nVês agora porque o grátis não é generosidade nem, por si só, armadilha. Diz-se muito que \"se não pagas, o produto és tu\". É meia verdade: também não pagas para entrar no centro comercial. A pergunta melhor é **quem paga, e o que lhe estão a vender**: a tua compra, a tua atenção, ou o que sabem de ti?\n\nEstes negócios têm um problema de arranque. Sem um lado, o outro não vem: **o ovo e a galinha**. Resolve-se pagando aos primeiros, começando num sítio pequeno, ou sendo útil a um dos lados mesmo sozinho.\n\nE têm um perigo. Quando os dois lados já lá estão, sair custa. É aí que as condições mudam: comissões mais altas, mais anúncios. Quem depende de uma só plataforma tem um negócio construído em **terreno alugado**.",
+   "example": "Uma aplicação junta explicadores e alunos. No início, cobra 20% ao explicador e nada ao aluno. Um aluno paga 15 euros, o explicador recebe 12. Resulta: há alunos. Ao terceiro mês, os dois trocam telefones e combinam 13,50 por fora. O aluno poupa 1,50 e o explicador ganha 1,50. A aplicação criou o encontro e perdeu a venda. O que podia oferecer para eles quererem ficar?",
+   "application": "Lista três serviços que usas sem pagar. Para cada um, escreve quem paga e o que recebe em troca. Se não conseguires responder a um deles em cinco minutos, esse merece uma visita às definições de privacidade.",
+   "extra": "Tirole recebeu o Nobel da Economia em 2014 por trabalhos sobre empresas com muito poder de mercado. Uma das conclusões: as regras normais da concorrência podem falhar aqui. Um preço de zero num dos lados não prova, só por si, que se quer esmagar um rival.",
+   "sources": [
+    {
+     "title": "Platform Competition in Two-Sided Markets",
+     "author": "Jean-Charles Rochet e Jean Tirole, Journal of the European Economic Association",
+     "year": 2003,
+     "url": "https://www.ugr.es/~scarbo/ROCHETIR.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Num mercado de dois lados, a quem se costuma cobrar pouco ou nada?",
+     "options": [
+      "Ao lado mais rico",
+      "Ao lado cuja presença atrai o outro",
+      "Aos dois, por igual",
+      "Ao que chegou primeiro, para sempre"
+     ],
+     "answer": 1,
+     "explanation": "O lado subsidiado é o que faz a plataforma valer a pena para o outro, que paga."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que é o problema do ovo e da galinha numa plataforma?",
+     "answer": "Cada lado só vem se o outro já lá estiver. No início não está nenhum, por isso é preciso pagar aos primeiros, começar pequeno ou ser útil a um lado sozinho.",
+     "explanation": "Muitas plataformas falham aqui, e não por má tecnologia."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Mercado de dois lados",
+     "back": "Um lugar que junta dois grupos em que cada um precisa do outro: jogadores e criadores, leitores e anunciantes."
+    },
+    {
+     "id": "f2",
+     "front": "Grátis",
+     "back": "Pergunta quem paga e o que lhe estão a vender."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-18",
+   "date": "2027-09-18",
+   "day": 261,
+   "title": "O desconto que obriga a trabalhar mais",
+   "theme": "Empresas e modelos de negócio",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Calcular o efeito de um desconto na margem",
+    "Distinguir preço pelo custo e preço pelo valor"
+   ],
+   "concept": "Baixar o preço 10% parece pouco. Conforme a margem, pode obrigar-te a vender mais um terço só para ficares na mesma.",
+   "explanation": "Vendes uma coisa a **10 euros** que te custa **6**. Ganhas 4. Um cliente pede 10% de desconto. \"São só 10%.\" Fazes a 9.\n\nNão perdeste 10%. Perdeste 1 euro dos teus 4: **25% da margem**. Se vendias 100 e ganhavas 400, agora precisas de vender **134** para ganhar o mesmo. Mais um terço do trabalho, do material e das entregas.\n\nAo contrário, sobe para 11. A margem passa a 5. Podes perder **20 clientes em 100** e continuas a ganhar 400, com menos trabalho. Por isso o preço é o botão mais forte de um negócio, e o que mais se mexe sem fazer contas.\n\nA regra: divide a mudança de preço pela margem **nova**.\n\n- Desconto de 1 com margem nova de 3: precisas de 1 ÷ 3 = **33% mais** vendas.\n- Aumento de 1 com margem nova de 5: aguentas perder 1 ÷ 5 = **20%**.\n\nE que preço pôr no início? Há duas maneiras.\n\n**Pelo custo**: soma os custos e junta uma percentagem. É simples, e tem um defeito: o cliente não quer saber quanto te custou.\n\n**Pelo valor**: quanto vale para quem compra, e quanto custa a alternativa? Quem repara a caldeira num domingo de janeiro não vende uma hora de trabalho. Vende uma casa quente. O custo diz-te o **mínimo**. O valor diz-te o **máximo**. O preço vive no meio, e a concorrência empurra-o.\n\nCuidado com os extremos. Muito barato também afasta: quando não se sabe avaliar a qualidade, o preço serve de pista. E muito caro, para quem não tem escolha, é outra conversa, como viste com o gelo.\n\nSe tiveres de ceder, **troca em vez de baixar**: \"faço a 9 se levar dez\", ou \"se pagar hoje\", ou \"sem a entrega\". Mostras que o preço queria dizer alguma coisa. Um desconto dado sem razão ensina o cliente a pedir sempre.",
+   "example": "Uma pessoa faz bolos por encomenda, a 25 euros. Ingredientes e gás: 10. Margem: 15. Faz 20 por mês e ganha 300. Sente-se atrasada e cansada. Sobe para 30: margem de 20. Perde 4 clientes e fica com 16. Ganha 320 e faz menos quatro bolos. Se tivesse feito um desconto para 20, precisava de 30 bolos para os mesmos 300.",
+   "application": "Se vendes alguma coisa, mesmo horas de trabalho, escreve o preço, o custo e a margem. Calcula as duas contas para 10% abaixo e 10% acima. Se não vendes nada, faz ao contrário: na próxima compra, em vez de pedires desconto, pergunta o que podes oferecer em troca. Pagar logo ou levar dois costuma valer.",
+   "extra": "O cêntimo a menos no preço, como 9,99, tem efeito em vários estudos, mas não em todos. Uma explicação é lermos da esquerda para a direita e ficarmos com o 9.",
+   "sources": [],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Vendes a 20 euros algo que te custa 15. Fazes 10% de desconto. Quanto tens de vender a mais para ganhar o mesmo?",
+     "options": [
+      "10%",
+      "25%",
+      "Cerca de 67%",
+      "40%"
+     ],
+     "answer": 2,
+     "explanation": "A margem desce de 5 para 3. Perdes 2 por venda, e 2 ÷ 3 é cerca de 67%. Margens curtas tornam os descontos caríssimos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que o custo dá o preço mínimo e o valor dá o máximo?",
+     "answer": "Abaixo do custo, cada venda dá prejuízo. Acima do valor que tem para o cliente, ou do preço da alternativa, ele não compra. O preço fica entre os dois.",
+     "explanation": "Há exceções, como vender uma consola a perder para ganhar nos jogos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Desconto e margem",
+     "back": "Vendas extra necessárias = desconto ÷ margem nova."
+    },
+    {
+     "id": "f2",
+     "front": "Troca, não baixes",
+     "back": "Dar desconto só em troca de alguma coisa: quantidade, rapidez, menos serviço."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-19",
+   "date": "2027-09-19",
+   "day": 262,
+   "title": "E se os trabalhadores mandassem?",
+   "theme": "Empresas e modelos de negócio",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Descrever o modelo cooperativo de Mondragón",
+    "Discutir se a democracia deve entrar na empresa"
+   ],
+   "concept": "Votas em quem governa o país. No trabalho, passas metade do dia a obedecer a quem não escolheste. No País Basco há milhares de pessoas que votam nas duas coisas.",
+   "explanation": "Porque achamos natural eleger um presidente de câmara e estranho eleger um chefe?\n\nHá respostas. A mais comum: **podes sair**. De um emprego despedes-te, de um país é mais difícil. Outra: quem manda é quem arriscou o dinheiro. Do outro lado, filósofos como Elizabeth **Anderson** respondem que sair custa muito a quem precisa do salário, e que uma empresa decide sobre horários, corpo e palavra de forma que não aceitaríamos a um governo.\n\nEm vez de discutir no vazio, olhemos para um caso. **Mondragón**, no País Basco, começou em 1956 com um padre, José María Arizmendiarrieta, e um grupo de alunos seus. Hoje é um conjunto de cooperativas com cerca de **70 mil pessoas**: fábricas, um banco, uma universidade, supermercados. Os sócios trabalhadores são donos. Cada um tem **um voto**, seja qual for o cargo. São eles que votam a diferença entre o salário mais alto e o mais baixo, que fica em média em **5 para 1**.\n\nFunciona? Dura há setenta anos e compete em mercados duros. Já não é uma curiosidade.\n\nTem falhas, e ensinam mais do que o elogio. Em 2013 faliu a **Fagor**, dos eletrodomésticos, a cooperativa que deu origem ao grupo. O grupo tinha-lhe emprestado dinheiro e decidiu parar. Muitos sócios foram colocados noutras cooperativas. Quem era só empregado ficou com menos proteção. É a outra crítica: grande parte dos trabalhadores **não é sócia**, sobretudo nos supermercados e nas fábricas de fora. Uma democracia com gente que trabalha e não vota.\n\nFicam perguntas que as contas não resolvem. O voto dá decisões mais lentas, ou melhores, por virem de quem conhece a máquina? É justo que quem arrisca as poupanças mande tanto como quem chegou ontem? E se é bom modelo, porque é **raro**? Uns dizem que por render menos. Outros, que por ser difícil arranjar capital quando não se vende poder em troca.",
+   "example": "Uma cooperativa de 40 pessoas perde uma encomenda. Numa empresa comum, a direção despede 4. Aqui, vota-se. Proposta: todos descem 10% durante um ano e ninguém sai. Passa por 27 contra 13. Uns 13 ganham menos contra a sua vontade. Quatro mantêm o emprego. Foi mais justo? Ou só distribuiu o mal de outra maneira?",
+   "application": "Pensa numa decisão do teu trabalho, passado ou presente, que os trabalhadores deviam votar, e noutra que não deviam. Escreve o critério que as separa: saber técnico, rapidez, quem sofre as consequências? Esse critério é a tua filosofia política da empresa.",
+   "extra": "Em Portugal, a Constituição reconhece um setor cooperativo ao lado do público e do privado. Há cooperativas de crédito, de ensino, de habitação e muitas agrícolas, embora nestas os donos costumem ser os produtores, e não os empregados.",
+   "sources": [
+    {
+     "title": "Mondragon Corporation",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mondragon_Corporation"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Numa cooperativa como as de Mondragón, como se distribui o poder de voto dos sócios?",
+     "options": [
+      "Um voto por pessoa, seja qual for o cargo",
+      "Um voto por cada ação",
+      "Só votam os fundadores",
+      "Votam os chefes de cada secção"
+     ],
+     "answer": 0,
+     "explanation": "É a diferença central para uma empresa por ações, onde manda quem tem mais capital."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que crítica se faz a Mondragón do ponto de vista da própria democracia?",
+     "answer": "Que muitos trabalhadores não são sócios, por exemplo nos supermercados e em fábricas de fora. Trabalham lá, mas não votam e têm menos proteção quando algo corre mal.",
+     "explanation": "A crítica usa os valores do modelo contra a sua prática."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 13: porque é que uma garantia convence mais do que um elogio do vendedor?",
+     "answer": "Porque sai cara a quem está a mentir, que terá de pagar a avaria. Um elogio custa o mesmo a honestos e a mentirosos.",
+     "explanation": "Um bom sinal separa os dois."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 16: porque pode uma lista com zero erros ser má notícia?",
+     "answer": "Porque pode mostrar que ninguém se atreve a contá-los. O número mede o que se regista, e não o que acontece.",
+     "explanation": "Repara no que acontece a quem dá más notícias."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Mondragón",
+     "back": "Grupo de cooperativas bascas: um sócio, um voto, e salários em média de 5 para 1."
+    },
+    {
+     "id": "f2",
+     "front": "Argumento da saída",
+     "back": "\"Podes despedir-te.\" A resposta: sair custa muito a quem precisa do salário."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-20",
+   "date": "2027-09-20",
+   "day": 263,
+   "title": "Não vendem hambúrgueres",
+   "theme": "Empresas e modelos de negócio",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como funciona um franchising",
+    "Reconhecer o problema do agente"
+   ],
+   "concept": "A maior cadeia de hambúrgueres do mundo só é dona de um em cada vinte dos seus restaurantes. O resto são contratos, uma marca e muitos terrenos.",
+   "explanation": "O McDonald's tinha, no fim de 2025, mais de **45 mil** restaurantes. Cerca de **95%** pertencem a outras pessoas. São **franchisados**: gente que paga para usar o nome, o método e a ementa, e que fica com os lucros e os riscos daquela loja.\n\nPorque não abrir as lojas todas? Primeiro, crescer custa dinheiro, e assim é o dinheiro **de outros**. Mas há uma razão mais funda.\n\nImagina que tens 100 lojas com gerentes a ordenado. O gerente ganha o mesmo quer limpe bem a casa de banho, quer não. Tu não estás lá. É o **problema do agente**: alguém trabalha por ti, os interesses dele não são os teus, e não consegues ver tudo. Podes vigiar mais, o que é caro. Ou podes fazer com que ele **ganhe com o que tu queres**. Um franchisado que pôs as poupanças na loja não precisa que lhe digam para apagar as luzes.\n\nO problema não desaparece. **Muda de sítio.** O franchisado pode poupar na carne: fica com a poupança, e o estrago reparte-se por toda a marca. Daí as regras minuciosas e as inspeções. E a marca pode abrir outra loja a dois quilómetros: ela ganha mais, e ele, menos.\n\nE como ganha a marca? No início, Ray **Kroc** recebia 1,9% das vendas e ainda dava uma parte aos irmãos McDonald. Não chegava. A solução veio de Harry **Sonneborn**: a empresa ficava com o **terreno**, comprado ou alugado, e arrendava-o ao franchisado. A renda era um valor mínimo ou uma percentagem das vendas, conforme o que fosse **maior**. Se a loja corria bem, a empresa ganhava. Se corria mal, ganhava na mesma. E um inquilino que não cumprisse as regras perdia a casa.\n\nDiz-se que é uma imobiliária disfarçada. É exagero: sem hambúrgueres, os terrenos valiam muito menos. Mas a frase obriga a boa pergunta: **onde está mesmo o dinheiro?**",
+   "example": "Uma loja vende 80 000 euros num mês. A renda é o maior de dois valores: 6000 euros ou 10% das vendas. Paga 8000. Num mês mau, vende 45 000. Dez por cento seriam 4500, mas paga 6000. A marca tem um chão e não tem teto. O franchisado tem o contrário: se sobrar pouco, é ele quem fica com pouco. (Os números são inventados.)",
+   "application": "Pensa em alguém que faz trabalho por ti: um canalizador, uma seguradora, um agente imobiliário, um colega. Como é pago? O que ganha se fizer bem, e se fizer mal? Um agente que recebe 5% do preço quer vender-te a casa **cara**, mas quer mais ainda vendê-la **depressa**. Não é desonesto. É a conta dele.",
+   "extra": "Os irmãos Richard e Maurice McDonald, que inventaram a cozinha rápida e o nome, venderam a marca e o negócio a Kroc em 1961 por 2,7 milhões de dólares. O restaurante original ficou de fora do acordo. Kroc abriu um concorrente ali perto.",
+   "sources": [
+    {
+     "title": "McDonald's Corporation, relatório anual 10-K de 2025",
+     "author": "McDonald's Corporation",
+     "year": 2026,
+     "url": "https://www.lobbyregister.bundestag.de/media/6a/f9/769258/10-k-2025.pdf"
+    },
+    {
+     "title": "Ray Kroc: Burger Baron",
+     "author": "Entrepreneur",
+     "year": 2008,
+     "url": "https://www.entrepreneur.com/growing-a-business/ray-kroc/197544"
+    },
+    {
+     "title": "Harry J. Sonneborn",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Harry_J._Sonneborn"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que problema resolve, em parte, ter donos em vez de gerentes a ordenado?",
+     "options": [
+      "O preço da carne",
+      "A falta de clientes",
+      "Os impostos sobre os terrenos",
+      "Alguém que age por ti ter interesses diferentes dos teus, sem o poderes vigiar sempre"
+     ],
+     "answer": 3,
+     "explanation": "O dono da loja fica com o resultado do seu esforço, por isso cuida dela sem ser vigiado."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque precisa a marca de regras apertadas, se os franchisados são donos?",
+     "answer": "Porque o franchisado pode poupar na qualidade e ficar com a poupança, enquanto o dano à reputação se reparte por todas as lojas.",
+     "explanation": "Alinhar interesses num ponto cria desvios noutro."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Problema do agente",
+     "back": "Quem age por ti tem interesses próprios e tu não vês tudo."
+    },
+    {
+     "id": "f2",
+     "front": "Franchising",
+     "back": "Usar marca e método de outro, pagando, e ficar com os lucros e riscos da loja."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-21",
+   "date": "2027-09-21",
+   "day": 264,
+   "title": "Ganhaste o leilão? Azar o teu",
+   "theme": "Empresas e modelos de negócio",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a maldição do vencedor",
+    "Ajustar uma oferta ao número de concorrentes"
+   ],
+   "concept": "Um frasco com moedas foi a leilão entre estudantes de gestão. Em média, acharam-no menos valioso do que era. Quem o ganhou perdeu dinheiro.",
+   "explanation": "Em 1983, Max **Bazerman** e William **Samuelson** publicaram uma experiência com turmas de gestão. Levavam um frasco com moedas, ou outros objetos, que valia ao certo **8 dólares**. Ninguém sabia quanto. Cada aluno escrevia uma oferta em segredo, e a mais alta ganhava.\n\nOs alunos eram cautelosos. A estimativa média era **5,13 dólares**, muito abaixo do verdadeiro valor. E, no entanto, em 48 leilões, a oferta vencedora foi em média **10,01**. O vencedor típico **perdeu 2 dólares**.\n\nComo pode um grupo prudente produzir vencedores imprudentes? Porque o leilão não escolhe a pessoa média. Escolhe a **mais otimista** da sala. Se vinte pessoas avaliam uma coisa que vale o mesmo para todas, umas erram para baixo e outras para cima. Quem ganha é, quase sempre, quem errou mais **para cima**. Chama-se **maldição do vencedor**.\n\nA ideia nasceu no petróleo. Engenheiros repararam, em 1971, que as empresas ganhavam direitos de exploração e depois o poço rendia menos do que o previsto. As previsões não eram más. Eram **as que ganhavam** que eram más.\n\nO que fazer? Antes de oferecer, pergunta: **se eu ganhar, o que é que isso me ensina?** Ensina que todos os outros acharam que valia menos. Desconta isso já, na oferta. E aqui o instinto falha: com **mais concorrentes** devias baixar, e na experiência as pessoas ofereciam o mesmo. Devias, porque ser o mais otimista de trinta é pior do que ser o mais otimista de três.\n\nIsto vale quando a coisa tem um valor **parecido para todos**: um poço, uma empresa, um terreno para revenda. Se compras um quadro porque o adoras, não há maldição: vale para ti o que vale para ti.\n\nVês o padrão das últimas semanas? Olhar só para quem ganhou é olhar para uma amostra **escolhida**.",
+   "example": "Uma casa precisa de obras. Cinco empreiteiros fazem orçamentos: 18, 21, 22, 24 e 25 mil. Ganha o de 18. Pode ser o mais eficiente. Ou pode ser aquele que se esqueceu do telhado. É a maldição ao contrário: ganha quem mais **subestimou** o custo. A meio da obra vêm os extras. Por isso convém perguntar ao mais barato o que está incluído, e aos outros porque são mais caros.",
+   "application": "Da próxima vez que licitares ou fizeres uma proposta, escreve o teu limite antes e, ao lado, quantos concorrentes há. Se forem muitos, baixa. E faz a pergunta: ficava contente ou desconfiado se aceitassem logo? Se for desconfiado, a oferta está alta.",
+   "extra": "O mesmo acontece quando se contrata: o candidato que mais impressionou em cinco entrevistas é, em média, um pouco menos bom do que pareceu. É a regressão à média com outro fato.",
+   "sources": [
+    {
+     "title": "I Won the Auction But Don't Want the Prize",
+     "author": "Max H. Bazerman e William F. Samuelson, Journal of Conflict Resolution",
+     "year": 1983,
+     "url": "https://www.cs.princeton.edu/courses/archive/spr10/cos444/papers/BazermanSamuelson83.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque perde dinheiro, muitas vezes, quem ganha um leilão destes?",
+     "options": [
+      "Porque há sempre taxas escondidas",
+      "Porque o vendedor mente",
+      "Porque ganha quem mais sobrestimou o valor",
+      "Porque as pessoas avaliam quase sempre acima"
+     ],
+     "answer": 2,
+     "explanation": "Na experiência, a média avaliava abaixo. Mas a oferta mais alta vem do maior erro para cima."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Com mais concorrentes, deves oferecer mais ou menos? Porquê?",
+     "answer": "Menos, se o valor for igual para todos. Ganhar a muitos quer dizer que foste o mais otimista de muitos, por isso o teu erro é provavelmente maior.",
+     "explanation": "Na experiência, as pessoas não baixavam as ofertas quando havia mais concorrentes."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Maldição do vencedor",
+     "back": "Quando o valor é comum a todos, ganha quem mais o sobrestimou."
+    },
+    {
+     "id": "f2",
+     "front": "Pergunta antes de licitar",
+     "back": "Se eu ganhar, o que me ensina isso sobre a minha estimativa?"
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-22",
+   "date": "2027-09-22",
+   "day": 265,
+   "title": "O homem que tinha noventa por cento",
+   "theme": "Empresas e modelos de negócio",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever a ascensão e a divisão da Standard Oil",
+    "Discutir quando o tamanho é um problema"
+   ],
+   "concept": "Vendia petróleo de iluminação cada vez mais barato. Teve quase todo o mercado. O tribunal partiu-lhe a empresa em bocados, e ele ficou mais rico.",
+   "explanation": "Por volta de 1870, o petróleo servia para **candeeiros**. John D. **Rockefeller** tinha uma refinaria em Cleveland, nos Estados Unidos, e uma obsessão por não desperdiçar nada. Entre 1865 e 1870, com muitos a refinar, o preço do querosene tinha caído para menos de metade. Muita gente passou a ter luz à noite.\n\nTambém fazia outras coisas. Como despachava muito, exigia aos caminhos de ferro **descontos secretos** que os rivais não tinham. Num caso, 71%. Em 1872, em poucas semanas, ficou com quase todas as refinarias da cidade. A oferta era vender ou enfrentar aquilo. Por volta de 1880, a **Standard Oil** controlava cerca de **90%** da refinação americana.\n\nIsso é mau? Pensa um pouco. O cliente pagava pouco. A empresa era eficiente. Onde está o crime?\n\nA acusação tem três partes. Uma é o **meio**: ganhar por fazer melhor é uma coisa, ganhar por ter um acordo que os outros nem conhecem é outra. Outra é o **futuro**: quem fica sozinho pode subir o preço ou deixar de melhorar. A terceira é o **poder**: uma empresa daquele tamanho influencia leis e jornais.\n\nA jornalista **Ida Tarbell**, filha de um pequeno produtor de petróleo que passou mal com a ascensão da Standard, passou anos em arquivos e publicou a história em 19 partes, a partir de 1902. Em 1911, o Supremo Tribunal mandou **dividir** a empresa em mais de trinta.\n\nA ironia: a quota já vinha a descer, para menos de 70%, com petróleo novo no Texas e noutros sítios e novos rivais. E as partes, somadas, passaram a valer **mais**. Rockefeller tinha cerca de um quarto de cada uma e ficou mais rico do que nunca.\n\nOs historiadores ainda discutem. Uns veem um predador. Outros dizem que a acusação de vender abaixo do custo para arruinar rivais nunca ficou provada. A pergunta voltou com as empresas da internet: se o serviço é bom e barato, ou grátis, **o tamanho em si já é um problema?**",
+   "example": "Dez padarias numa vila. Uma compra farinha em grande e baixa o preço. Fecham cinco. Combina com o moinho que só vende aos outros mais caro. Fecham mais três. O pão continua barato durante dois anos. Depois sobe, e quem queira abrir outra padaria não tem farinha. Em que momento devia alguém ter feito alguma coisa? No primeiro, castigavas a eficiência. No último, já é tarde.",
+   "application": "Escolhe um serviço dominante que uses. Responde: é bom porque ganhou, ou ganhou porque é bom? O que te custaria mudar amanhã: dinheiro, tempo, contactos? Quanto mais difícil for sair, menos o preço baixo te protege.",
+   "extra": "Algumas marcas que ainda hoje existem descendem desses bocados, como a Exxon e a Mobil, que se voltaram a juntar em 1999, e a Chevron.",
+   "sources": [
+    {
+     "title": "Reappraising Standard Oil",
+     "author": "William F. Shughart II, Regulation, Cato Institute",
+     "year": 2025,
+     "url": "https://www.cato.org/regulation/summer-2025/reappraising-standard-oil"
+    },
+    {
+     "title": "Standard Oil",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Standard_Oil"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque se podia acusar a Standard Oil, se vendia barato?",
+     "options": [
+      "Porque o querosene era de má qualidade",
+      "Por ganhar também com acordos secretos e por poder abusar quando ficasse sozinha",
+      "Porque era proibido ter uma empresa grande",
+      "Porque Rockefeller era estrangeiro"
+     ],
+     "answer": 1,
+     "explanation": "O problema discutido eram os meios e o poder futuro. Ser grande ou eficiente não bastava para a condenação."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que facto usa quem acha que a divisão de 1911 veio tarde ou era desnecessária?",
+     "answer": "A quota da empresa já estava a cair, de cerca de 90% para menos de 70%, por causa de novo petróleo e novos concorrentes.",
+     "explanation": "Outros respondem que 70% e o poder político ainda eram demais. Os factos não fecham a discussão."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Standard Oil",
+     "back": "Cerca de 90% da refinação americana por volta de 1880. Dividida em 1911."
+    },
+    {
+     "id": "f2",
+     "front": "Três queixas contra um monopólio",
+     "back": "Os meios usados, o que pode fazer depois e o poder fora do mercado."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-23",
+   "date": "2027-09-23",
+   "day": 266,
+   "title": "O bilhete já está pago",
+   "theme": "Empresas e modelos de negócio",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Reconhecer um custo irrecuperável",
+    "Decidir a olhar para a frente"
+   ],
+   "concept": "Compraste bilhetes para um concerto. Chove, estás doente e não te apetece. Vais \"porque já pagaste\". O dinheiro não volta, vás ou fiques.",
+   "explanation": "Em 1985, Hal Arkes e Catherine **Blumer** perguntaram a pessoas o que fariam no lugar do presidente de uma empresa de aviões. Já gastou 10 milhões a criar um avião invisível ao radar. Faltam os últimos 10%. Um rival acaba de lançar um **melhor e mais barato**. Continua?\n\nDe 48 pessoas, **41** disseram que sim. Outro grupo recebeu a mesma pergunta sem os milhões já gastos: vale a pena pôr dinheiro num avião pior do que o do rival? De 60, só **10** disseram que sim.\n\nO futuro era igual nos dois casos. A única diferença estava no **passado**. Chama-se **custo irrecuperável**, o custo afundado de que falámos em janeiro: o que já se gastou e não volta, decidas o que decidires. A regra é fácil de dizer: não deve contar.\n\nPorque conta tanto? Desistir obriga a reconhecer a perda, e isso dói mais do que continuar. Há a vergonha de parecer esbanjador. E há uma regra de criança, \"não se estraga\", que quase sempre é boa e aqui engana: acabar à força um prato que já não te apetece não poupa o dinheiro. Junta-lhe **uma indisposição**.\n\nOs mesmos autores fizeram uma experiência num teatro. Quem pagou a assinatura inteira foi a mais peças do que quem, por sorte, recebeu um desconto. Meses depois, a diferença tinha **desaparecido**. O passado pesa, mas vai ficando leve. A amostra era pequena, mas estudos maiores continuam a encontrar o efeito, com tamanhos variados.\n\nNas empresas é mais grave, porque quem começou o projeto é muitas vezes quem decide se continua. Parar é assinar por baixo do próprio erro. Ajuda **dar a decisão a outra pessoa** e marcar, no início, o que faria parar.\n\nCuidado com o exagero contrário. Às vezes continuar é certo, porque falta pouco e o que vem compensa. O passado também **ensina**: se derrapou três vezes, deve derrapar outra. O que gastaste não conta como razão. O que aprendeste conta.",
+   "example": "Um casal gastou 4000 euros a arranjar um carro velho. Avaria outra vez: 1500. Vale 2000 depois de arranjado. \"Agora não podemos desistir, já lá pusemos 4000.\" Conta para a frente: pagar 1500 para ter um carro de 2000 que avaria muito, ou vender para peças por 400 e procurar outro? Os 4000 não aparecem em nenhuma das duas contas.",
+   "application": "Escolhe uma coisa em que continuas sobretudo por já teres investido muito: um curso, uma subscrição, um projeto, um livro. Faz a pergunta limpa: **se hoje me oferecessem isto do zero, aceitava?** Se a resposta for não, escreve o que falta para parares.",
+   "extra": "Os britânicos e os franceses continuaram a pagar o Concorde muito depois de se perceber que não ia dar lucro. Por isso, em biologia, o mesmo erro se chama por vezes \"falácia do Concorde\".",
+   "sources": [
+    {
+     "title": "The Psychology of Sunk Cost",
+     "author": "Hal R. Arkes e Catherine Blumer, Organizational Behavior and Human Decision Processes",
+     "year": 1985,
+     "url": "https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que deve contar na decisão de continuar um projeto?",
+     "options": [
+      "O que ainda falta gastar e o que ainda se pode ganhar",
+      "O total já gasto",
+      "Há quantos anos começou",
+      "Quem teve a ideia"
+     ],
+     "answer": 0,
+     "explanation": "O que já se gastou é igual em todas as opções, por isso não ajuda a escolher entre elas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "De que maneira pode o passado contar legitimamente?",
+     "answer": "Como informação. Se o projeto já derrapou várias vezes, isso ajuda a prever que volte a derrapar. O que não vale é usar o dinheiro perdido como razão para gastar mais.",
+     "explanation": "Aprender com o passado é diferente de o querer recuperar."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Custo irrecuperável",
+     "back": "O que já se gastou e não volta, decidas o que decidires."
+    },
+    {
+     "id": "f2",
+     "front": "Pergunta limpa",
+     "back": "Se hoje me oferecessem isto do zero, aceitava?"
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-24",
+   "date": "2027-09-24",
+   "day": 267,
+   "title": "Dar a receita e vender o jantar",
+   "theme": "Empresas e modelos de negócio",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como se ganha dinheiro com software livre",
+    "Reconhecer o risco de um bem comum sem dono"
+   ],
+   "concept": "Uma empresa vendeu durante anos uma coisa que qualquer pessoa podia copiar de graça. A IBM pagou 34 mil milhões de dólares por ela.",
+   "explanation": "O telemóvel Android, a maioria dos sites e quase todos os supercomputadores assentam em **Linux**, um sistema que qualquer pessoa pode copiar, estudar e alterar. Chama-se **código aberto**. Não é só ser grátis. É poder **ver a receita** e mudá-la.\n\nQuem o escreve? Voluntários, mas também muitos engenheiros pagos por grandes empresas. Porque pagaria uma empresa por uma coisa que os rivais também vão usar? Porque é uma peça de que **todos** precisam e que não distingue ninguém. Sai mais barato fazê-la a meias e competir no resto.\n\nE como se ganha dinheiro? A **Red Hat**, fundada nos anos 1990, começou por vender caixas com discos. Fraco negócio: o conteúdo era livre. Em 2001 mudou. Passou a vender **assinaturas** a empresas: versões testadas, correções durante anos, e alguém a quem telefonar às três da manhã. O programa continuava aberto. O que se pagava era **poder dormir**. Em 2018, já fazia quase 3 mil milhões de dólares por ano, e a IBM anunciou a compra por **34 mil milhões**.\n\nHá outras vias: vender o serviço já montado, dar a base e cobrar os extras. Um dirigente da Red Hat resumiu: código aberto é uma forma de **desenvolver**, e não um modelo de negócio. O negócio tens de o inventar à parte.\n\nAgora o lado frágil. Investigadores ligados a Harvard calcularam quanto custaria às empresas se cada uma tivesse de reescrever o código aberto que usa: **8,8 biliões** de dólares. Escrever uma vez as peças mais usadas custaria uns 4 mil milhões. E **5%** dos programadores fizeram mais de 90% desse valor.\n\nÉ uma estimativa, com muitas suposições. Mas aponta para um facto: peças de que o mundo depende podem estar nas mãos de **duas ou três pessoas cansadas**. Em 2014, descobriu-se uma falha grave numa biblioteca que protegia boa parte da internet. Tinha uma equipa minúscula e quase nenhum dinheiro.",
+   "example": "Uma avó publica a receita do seu arroz-doce. Qualquer pessoa a pode fazer. Mesmo assim, vende travessas todas as semanas. Quem compra não paga o segredo. Paga não ter de mexer o tacho uma hora, saber que sai sempre igual e poder ligar-lhe se a festa mudar de dia. Se alguém melhorar a receita e lho disser, o arroz dela também melhora.",
+   "application": "Procura um programa livre que uses, talvez sem saber: o navegador Firefox, o VLC, a Wikipédia (que é conteúdo livre). Descobre quem o paga. Se o usas todas as semanas há anos, pensa se faz sentido um donativo pequeno, ou contar um erro bem descrito.",
+   "extra": "Na escala portuguesa, um bilião é um milhão de milhões. Os 8,8 biliões correspondem aos \"8.8 trillion\" do artigo em inglês. É um engano frequente em notícias traduzidas.",
+   "sources": [
+    {
+     "title": "Open Source Software: The $9 Trillion Resource Companies Take for Granted",
+     "author": "Rachel Layne, Harvard Business School Working Knowledge",
+     "year": 2024,
+     "url": "https://www.library.hbs.edu/working-knowledge/open-source-software-the-nine-trillion-resource-companies-take-for-granted"
+    },
+    {
+     "title": "How Red Hat Scaled From an Unlikely Startup to a Major Global Enterprise",
+     "author": "Greg Satell, Inc.",
+     "year": 2019,
+     "url": "https://inc.com/greg-satell/how-red-hat-scaled-from-an-unlikely-startup-to-a-major-global-enterprise.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que vendia a Red Hat, se o programa era livre?",
+     "options": [
+      "O direito exclusivo de usar o Linux",
+      "Publicidade dentro do sistema",
+      "Os dados dos utilizadores",
+      "Versões testadas, correções e apoio durante anos"
+     ],
+     "answer": 3,
+     "explanation": "Pagava-se a confiança e o apoio. O código podia ser copiado por qualquer pessoa."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque colaboram empresas rivais no mesmo código aberto?",
+     "answer": "Porque todas precisam daquela peça e nenhuma se distingue por a ter. Partilhar o custo sai mais barato, e competem naquilo que as distingue.",
+     "explanation": "Os custos de transação do dia 6 ajudam a ver porque nem tudo se compra ou se faz em casa."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Código aberto",
+     "back": "Qualquer pessoa pode ver, usar e alterar o código, conforme a licença."
+    },
+    {
+     "id": "f2",
+     "front": "Vender o que falta",
+     "back": "Se a receita é livre, vende-se teste, apoio e tranquilidade."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-25",
+   "date": "2027-09-25",
+   "day": 268,
+   "title": "Três folhas que contam a vida de uma empresa",
+   "theme": "Empresas e modelos de negócio",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Dizer o que mostra cada demonstração financeira",
+    "Fazer três contas rápidas a uma empresa"
+   ],
+   "concept": "Vais trabalhar para uma empresa, vender-lhe a crédito ou comprar ações. Há três folhas que dizem se está de saúde. Lê-las demora menos do que se pensa.",
+   "explanation": "As contas de uma empresa parecem feitas para afastar gente. No fundo respondem a três perguntas.\n\n**1. O que tem e o que deve?** É o **balanço**, uma fotografia num dia. De um lado, o **ativo**: máquinas, stock, dinheiro, faturas por receber. Do outro, de onde veio: o **passivo**, que é o que deve, e o **capital próprio**, que é o que sobra para os donos. Os dois lados dão sempre o mesmo:\n\n**ativo = passivo + capital próprio**\n\n**2. Ganhou ou perdeu?** É a **demonstração de resultados**, um filme do ano: vendas, menos custos, dá o resultado.\n\n**3. Entrou ou saiu dinheiro?** São os **fluxos de caixa**. Já sabes, desde o dia 11, porque não é a mesma coisa que o lucro.\n\nTrês contas chegam para começar:\n\n- **Autonomia financeira** = capital próprio ÷ ativo. Que parte é mesmo dos donos? Quanto mais baixa, mais a empresa depende de quem lhe emprestou.\n- **Liquidez geral** = ativo corrente ÷ passivo corrente. O que se transforma em dinheiro num ano chega para pagar o que se deve num ano? Abaixo de 1, pergunta porquê.\n- **Margem líquida** = resultado ÷ vendas. De cada 100 euros vendidos, quantos sobram?\n\nNão há números bons para todos. Um supermercado vive bem com liquidez abaixo de 1, porque recebe antes de pagar. Uma obra não. **Compara com empresas do mesmo ramo e com a própria empresa há três anos.** A direção em que vai diz mais do que o valor.\n\nE lê as **notas** no fim. É lá que se escreve em letra pequena o processo em tribunal, a dívida que vence em março, o cliente que representa 60% das vendas.\n\nEstas folhas também mentem, às vezes. Dentro da lei há escolhas: em quantos anos se desconta uma máquina, quando se conta uma venda. Um sinal simples de alarme é ver **lucros a subir vários anos** e o dinheiro das operações a descer.",
+   "example": "Uma empresa tem ativo de 500 mil euros e deve 350. Capital próprio: 150. Autonomia: 150 ÷ 500 = 30%. Tem 120 mil em caixa, stock e clientes, e 160 mil a pagar este ano: liquidez de 0,75. Vendeu 800 mil e ganhou 40: margem de 5%. Dá lucro. Mas se dois clientes se atrasarem, não paga as contas de março.",
+   "application": "Escolhe uma empresa portuguesa cotada em bolsa e procura o relatório e contas no site dela. Encontra só cinco números: ativo, capital próprio, vendas, resultado líquido e fluxo de caixa das operações. Faz a autonomia e a margem. Compara com o ano anterior, que vem na coluna ao lado. Vinte minutos chegam.",
+   "extra": "A regra dos dois lados iguais foi descrita num livro impresso em Veneza em 1494 pelo frade Luca Pacioli, amigo de Leonardo da Vinci. Ele não a inventou: explicou o que os mercadores já faziam.",
+   "sources": [
+    {
+     "title": "Análise Financeira na Gestão Empresarial",
+     "author": "Célia Nogueira, Caixa Geral de Depósitos",
+     "year": 2019,
+     "url": "https://www.cgd.pt/Sustentabilidade/Negocio-Responsavel/Documents/MasterclassV_AnaliseFinanceiranaGestaoEmpresarial.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que folha mostra o que a empresa tem e deve num determinado dia?",
+     "options": [
+      "A demonstração de resultados",
+      "O balanço",
+      "Os fluxos de caixa",
+      "O relatório do presidente"
+     ],
+     "answer": 1,
+     "explanation": "O balanço é uma fotografia. A demonstração de resultados e os fluxos de caixa descrevem um período."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Uma empresa tem liquidez geral de 0,75. O que significa, e porque pode não ser grave?",
+     "answer": "O que se transforma em dinheiro num ano só cobre 75% do que vence nesse ano. Pode não ser grave se receber dos clientes antes de pagar aos fornecedores, como um supermercado.",
+     "explanation": "Compara sempre com o mesmo ramo e com anos anteriores."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Balanço",
+     "back": "Ativo = passivo + capital próprio. Uma fotografia num dia."
+    },
+    {
+     "id": "f2",
+     "front": "Sinal de alarme",
+     "back": "Lucros a subir vários anos e o dinheiro das operações a descer."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-26",
+   "date": "2027-09-26",
+   "day": 269,
+   "title": "Trezentas vezes mais",
+   "theme": "Empresas e modelos de negócio",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Conhecer explicações para os salários de topo",
+    "Distinguir merecimento de valor de mercado"
+   ],
+   "concept": "Nas maiores empresas americanas, o presidente ganha num dia de trabalho mais do que um trabalhador típico num ano. Será que o merece? Primeiro é preciso perceber a pergunta.",
+   "explanation": "O Economic Policy Institute, um centro americano próximo dos sindicatos, faz a conta todos os anos para as 350 maiores empresas dos Estados Unidos. Em 2025, os presidentes receberam em média 27,9 milhões de dólares, **325 vezes** o trabalhador típico do seu ramo. Em 1965 eram **21 vezes**. Mais de 80% vinha em **ações**, e não em ordenado.\n\nNão extrapoles: são gigantes americanas. Na Europa as diferenças são menores, e a dona da pastelaria não ganha 300 vezes o pasteleiro.\n\nPorque subiu tanto?\n\n**Explicação do mercado.** As empresas cresceram muito. Se um presidente um pouco melhor aumenta em 1% uma empresa de 100 mil milhões, isso são mil milhões. Compensa disputá-lo.\n\n**Explicação do poder.** Quem fixa o salário é um conselho que o presidente ajuda a escolher, aconselhado por consultores que comparam com outros presidentes. Ninguém quer pagar ao seu \"abaixo da média\", e a média sobe todos os anos.\n\nAs duas podem ser verdade ao mesmo tempo.\n\nAgora a pergunta de filosofia. \"**Merece**\" pode querer dizer três coisas:\n\n- **Contribuiu** tanto? Difícil de medir. Quando as ações sobem porque a bolsa toda subiu, quem contribuiu?\n- **Esforçou-se** tanto? Ninguém trabalha 300 vezes mais.\n- **É o que o mercado paga?** Isso descreve um preço. Não diz que é justo, tal como o preço do gelo não dizia.\n\nLembras-te de janeiro? O filósofo Robert **Nozick** responderia que a pergunta está errada: se todas as trocas foram livres, o resultado é legítimo, por muito desigual que seja. John **Rawls** perguntaria se aquela diferença melhora a vida de quem está pior, e se as regras seriam aceites por quem não soubesse que lugar ia ter.\n\nNenhum dos dois aceita a resposta preguiçosa. Um exige que as trocas sejam **mesmo livres**. O outro exige que a desigualdade **sirva para alguma coisa**.",
+   "example": "Uma empresa de 1000 trabalhadores ganha mais 10 milhões. O presidente recebe 2. Mudou uma estratégia, é certo. Mas o preço do que vende subiu 15% no mundo inteiro, e uma engenheira resolveu uma avaria que ia parar a fábrica. Se tivesses os 10 milhões na mão e a lista dos nomes, como os dividias? Repara no critério que usaste sem dar por isso.",
+   "application": "Escreve quanto achas que devia ser a diferença máxima entre o mais bem pago e o mais mal pago numa empresa. Um número. Depois aplica-o a três casos: um clube de futebol, um hospital e uma empresa fundada pela própria pessoa. Se o número mudou, encontraste a tua teoria.",
+   "extra": "Nas cooperativas de Mondragón, do dia 19, a diferença votada anda em média por 5 para 1. Há quem saia para ganhar mais fora. É o preço do modelo, e pagam-no de olhos abertos.",
+   "sources": [
+    {
+     "title": "CEO pay surged in 2025: CEOs are paid 325 times as much as the typical worker",
+     "author": "Elise Gould e Josh Bivens, Economic Policy Institute",
+     "year": 2026,
+     "url": "https://www.epi.org/blog/ceo-pay-surged-in-2025-ceos-are-paid-325-times-as-much-as-the-typical-worker/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque não chega dizer \"é o que o mercado paga\" para mostrar que um salário é justo?",
+     "options": [
+      "Porque o mercado engana-se sempre",
+      "Porque os salários são secretos",
+      "Porque isso descreve um preço, e a justiça é outra pergunta",
+      "Porque só contam as horas de trabalho"
+     ],
+     "answer": 2,
+     "explanation": "Um preço diz o que alguém aceitou pagar. Para dizer que é justo é preciso acrescentar um argumento, como o de Nozick."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Quais são as duas grandes explicações para a subida dos salários de topo?",
+     "answer": "A do mercado: empresas maiores disputam gestores, porque uma pequena diferença de talento vale muito. A do poder: os conselhos são próximos do presidente e copiam uma média que sobe todos os anos.",
+     "explanation": "Não se excluem."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 21: porque perde muitas vezes quem ganha um leilão?",
+     "answer": "Porque ganha quem fez a estimativa mais otimista. Se o valor é igual para todos, a oferta mais alta vem de quem mais errou para cima.",
+     "explanation": "Com mais concorrentes, o efeito é maior."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 23: que pergunta ajuda a ignorar um custo irrecuperável?",
+     "answer": "\"Se hoje me oferecessem isto do zero, aceitava?\" Obriga a olhar só para o que falta gastar e o que se pode ganhar.",
+     "explanation": "O passado conta como informação, e não como dívida."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "325 para 1",
+     "back": "Presidentes das 350 maiores empresas americanas e trabalhador típico do ramo, em 2025. Em 1965: 21."
+    },
+    {
+     "id": "f2",
+     "front": "Nozick e Rawls",
+     "back": "Um pergunta se as trocas foram livres. O outro, se a diferença serve quem está pior."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-27",
+   "date": "2027-09-27",
+   "day": 270,
+   "title": "A rolha que quase perdeu a garrafa",
+   "theme": "Empresas e modelos de negócio",
+   "category": "economia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Contar a crise da cortiça",
+    "Explicar como a concorrência melhora quem sobrevive"
+   ],
+   "concept": "Portugal produz cerca de metade da cortiça do mundo. Dominar um mercado parece uma garantia. Foi quase uma armadilha.",
+   "explanation": "Durante gerações, fechar uma garrafa de vinho queria dizer **cortiça**. Não havia rival. O sobreiro só dá boa cortiça ao fim de uns quarenta anos e volta a dar de nove em nove. Quem ia abrir uma concorrência?\n\nO problema tinha um nome feio, **TCA**. É uma substância que se forma quando certos fungos encontram compostos com cloro. Bastam quantidades ínfimas para o vinho cheirar a cave húmida. O cliente abria uma garrafa cara, provava e deitava fora. A culpa ia para a rolha.\n\nOs produtores de vinho queixavam-se há anos. No final dos anos 1990 apareceram alternativas a sério: **plástico** e cápsulas de **rosca**, baratas e sem esse cheiro. A Austrália e a Nova Zelândia mudaram em massa. A quota da cortiça caiu a pique.\n\nFoi o susto que fez o trabalho. Segundo a associação do setor, investiram-se quase **500 milhões de euros** em doze anos. Passou a lavar-se de outra maneira, a tirar o TCA com vapor, a examinar rolhas uma a uma, com máquinas que detetam poucas partes por **bilião**. Nos lotes medidos por um grupo de produtores californianos, o TCA desceu 95% entre 2001 e 2017.\n\nResultado, por volta de 2018: em cada 19 garrafas no mundo, 12 levavam cortiça, 5 rosca e 2 plástico. Já não é o monopólio. É um produto **melhor** do que teria sido sem rivais.\n\nA lição não é que a concorrência faz bem a todos. Fecharam fábricas e perderam-se empregos. É que **quem não tem rivais ouve pior**. As queixas já lá estavam. O que faltava era a possibilidade de o cliente se ir embora.\n\nE continua tudo em aberto. As rolhas são mais de 70% do que Portugal exporta em cortiça, e as exportações desceram 5% em 2024. Bebe-se menos vinho. Por isso se procuram outros usos: isolamento, pavimentos, peças para comboios e naves. Depender de um só cliente é outra forma de não ter alternativa.",
+   "example": "Uma aldeia tem um só café. O pão é da véspera e os clientes resmungam. O dono diz que está sempre cheio. Abre outro ao lado, com pão fresco. Em dois meses, o primeiro tem pão fresco, uma máquina nova e metade dos clientes. Perguntam-lhe porque não o fez antes. \"Ninguém se queixou.\" Tinham-se queixado todos.",
+   "application": "Pensa numa coisa em que és a única opção de alguém: no trabalho, em casa, num grupo. Que queixas ouviste mais do que uma vez e arrumaste? Escolhe uma e trata-a **como se** essa pessoa pudesse mudar-se amanhã.",
+   "extra": "A primeira cortiça que se tira de um sobreiro não serve para rolhas de qualidade. A segunda também não. Só a terceira, com a árvore já com uns 43 anos. Quem planta raramente é quem vende.",
+   "sources": [
+    {
+     "title": "The Cork Comeback",
+     "author": "Carla Capalbo, Decanter",
+     "year": 2018,
+     "url": "https://www.decanter.com/premium/the-cork-comeback-385215/"
+    },
+    {
+     "title": "Exportações de cortiça caem 5,2% para 1.148 ME em 2024 após anos de recordes",
+     "author": "Lusa, RTP Notícias",
+     "year": 2025,
+     "url": "https://www.rtp.pt/noticias/economia/exportacoes-de-cortica-caem-52-para-1148-me-em-2024-apos-anos-de-recordes_n1635228"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que levou a indústria da cortiça a resolver o problema do TCA?",
+     "options": [
+      "Os clientes passarem a ter alternativas",
+      "Uma lei europeia",
+      "A descoberta do problema, que ninguém conhecia",
+      "A falta de sobreiros"
+     ],
+     "answer": 0,
+     "explanation": "As queixas eram antigas. A ameaça de perder os clientes é que trouxe o investimento."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode uma empresa dominante ouvir mal os clientes?",
+     "answer": "Porque os clientes não têm para onde ir. As queixas não se transformam em vendas perdidas, e por isso parecem menos importantes do que são.",
+     "explanation": "Quando a alternativa aparece, já há muita gente com vontade de sair."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "TCA",
+     "back": "Substância que dá ao vinho cheiro a cave húmida. Bastam quantidades ínfimas."
+    },
+    {
+     "id": "f2",
+     "front": "Lição da rolha",
+     "back": "Quem não tem rivais ouve pior. A possibilidade de sair dá força à queixa."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-28",
+   "date": "2027-09-28",
+   "day": 271,
+   "title": "O melhor vendedor dá um mau chefe",
+   "theme": "Empresas e modelos de negócio",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o princípio de Peter",
+    "Separar premiar de promover"
+   ],
+   "concept": "Promove-se quem se destaca. Parece justo. Um estudo com milhares de vendedores mostra que, muitas vezes, se perde um bom vendedor e se ganha um mau chefe.",
+   "explanation": "Em 1969, Laurence **Peter** e Raymond Hull publicaram um livro a brincar com uma ideia séria. Numa hierarquia, quem faz bem o trabalho é promovido. Se fizer bem o seguinte, é promovido outra vez. Só para de subir quando chega a um lugar que **não sabe fazer**. E aí fica. Conclusão: com tempo, cada lugar é ocupado por alguém incompetente para ele.\n\nChama-se **princípio de Peter**. Durante décadas foi uma piada de escritório. Depois, três economistas, Alan Benson, Danielle Li e Kelly Shue, foram ver os números: **214 empresas**, muitos milhares de vendedores e mais de 1500 promoções a chefe.\n\nEncontraram duas coisas.\n\n- Quem vendia mais tinha mais hipóteses de ser **promovido**. Vender o dobro subia a probabilidade em cerca de 14%.\n- Quem vendia mais era, em média, **pior chefe**. Entre os novos chefes, o dobro das vendas anteriores andava com uma quebra de 7,5% nas vendas da **equipa**.\n\nNão é que vender bem estrague as pessoas. É que vender sozinho e ajudar outros a vender são **trabalhos diferentes**, e as empresas escolhiam pelo primeiro. Havia uma pista melhor: quem tinha experiência de vender **em conjunto** com colegas costumava dar melhor chefe.\n\nEntão são parvas, as empresas? Talvez não. Os autores acham que muitas aceitam o custo de propósito. Se o melhor vendedor vir ser promovido outro, porque se há de esforçar? A promoção faz dois trabalhos ao mesmo tempo: **escolhe** o chefe e **premeia** o esforço. O problema é que os dois pedem pessoas diferentes.\n\nA saída é separá-los. Premiar com dinheiro, autonomia ou um título de especialista quem é excelente no que faz. Escolher para chefe quem mostra sinais de o saber ser. E deixar **voltar atrás** sem vergonha, o que quase ninguém faz.\n\nÉ um estudo sobre vendas. Noutras profissões, saber muito do ofício pode ajudar bastante quem manda.",
+   "example": "Uma escola escolhe para diretora a melhor professora de Matemática. Os alunos perdem as melhores aulas. Os colegas ganham alguém que detesta reuniões e corrige horários até à meia-noite. Dois anos depois, está infeliz e ninguém sabe como lhe dizer. Quem fazia as pazes entre departamentos sem cargo nenhum era o professor de Educação Física.",
+   "application": "Se te oferecerem um cargo, pergunta como é uma **terça-feira normal** de quem o tem. Gostavas dessa terça-feira? Se fores tu a escolher alguém, escreve primeiro três coisas que o novo trabalho exige, e só depois os nomes. Procura quem já as faz sem lhe pedirem.",
+   "extra": "Peter tinha um conselho irónico para quem não quisesse chegar ao seu nível de incompetência: mostrar pequenas incapacidades inofensivas, como estacionar de vez em quando no lugar do chefe.",
+   "sources": [
+    {
+     "title": "The Peter Principle Isn't Just Real, It's Costly",
+     "author": "Jay Fitzgerald, NBER Digest",
+     "year": 2018,
+     "url": "https://www.nber.org/digest/may18/peter-principle-isnt-just-real-its-costly"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que mostrou o estudo das 214 empresas?",
+     "options": [
+      "Que nenhum vendedor pode ser chefe",
+      "Que os chefes devem ser escolhidos à sorte",
+      "Que os promovidos vendiam pouco",
+      "Que se promovia quem vendia mais, e que esses davam em média piores chefes"
+     ],
+     "answer": 3,
+     "explanation": "A competência antiga decidia a promoção, embora não previsse, e até contrariasse, o bom desempenho como chefe."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque podem as empresas continuar a promover assim, mesmo sabendo o custo?",
+     "answer": "Porque a promoção também é um prémio. Se o melhor não for promovido, os outros podem deixar de se esforçar. A solução é premiar de outras formas e escolher chefes por critérios próprios.",
+     "explanation": "Uma mesma ferramenta está a fazer dois trabalhos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Princípio de Peter",
+     "back": "Sobe-se até ao lugar que já não se sabe fazer, e fica-se lá."
+    },
+    {
+     "id": "f2",
+     "front": "Premiar e promover",
+     "back": "Premeia o que a pessoa fez. Promove pelo que o novo lugar pede."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-29",
+   "date": "2027-09-29",
+   "day": 272,
+   "title": "A Lego quase morreu de tantas ideias",
+   "theme": "Empresas e modelos de negócio",
+   "category": "historia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Contar a crise da Lego",
+    "Explicar o custo da complexidade"
+   ],
+   "concept": "Parques, relógios, roupa, jogos de computador. A empresa mais criativa dos brinquedos inovou até ficar sem dinheiro. Salvou-se a fazer menos.",
+   "explanation": "A **Lego** passou décadas a crescer com uma coisa: um tijolo que encaixa em todos os outros. Nos anos 1990, assustou-se. As crianças trocavam cedo os brinquedos por ecrãs, havia cópias baratas, e em 1998 veio o primeiro prejuízo.\n\nA resposta foi a que qualquer consultor aplaudiria: **inovar**. Parques temáticos, eletrónica, jogos, joias, centros educativos, conjuntos do Star Wars e do Harry Potter. Algumas ideias eram boas. Os filmes vendiam bem, nos anos em que havia filme. Mas somavam-se produtos sem se somarem vendas. Em 2003, a empresa perdeu uns **300 milhões de dólares** e estava quase sem dinheiro.\n\nO que tinha corrido mal? Cada conjunto novo queria **peças novas**. Cada peça precisa de um molde caro, de um lugar no armazém, de uma previsão. De umas havia montanhas, de outras faltava sempre uma, e sem ela não se fecha a caixa. Ninguém tinha decidido complicar. Tinham decidido, cem vezes, uma coisa razoável.\n\nChama-se **custo da complexidade**, e é traiçoeiro porque não aparece em nenhuma fatura. O desenhador vê o seu conjunto, bonito e vendável. Não vê a décima de segundo que acrescentou a tudo o resto.\n\nEm 2004, a família dona chamou Jørgen Vig **Knudstorp**, de 35 anos. Vendeu 70% dos quatro parques. Cortou muitas peças exclusivas e obrigou os desenhadores a usar as que havia. Voltou a falar com os **fãs adultos**, que sabiam o que a marca valia melhor do que ela. E voltou ao tijolo.\n\nRepara no que **não** fez: não proibiu ideias. Deu-lhes uma moldura. Com menos peças diferentes, os desenhadores tiveram de ser mais inventivos, e não menos. Poucos anos depois, crescia mais de 20% ao ano.\n\nCuidado com a versão bonita. Também houve despedimentos, sorte e bons filmes. E, em 2017, as vendas voltaram a descer. Nenhuma cura é para sempre.",
+   "example": "Um restaurante tem 12 pratos e corre bem. Junta 3 por estação. Ao fim de dois anos são 36. Cada um tem quem o peça. Mas são 90 ingredientes, metade usados num só prato, o peixe estraga-se e a cozinha demora. O dono contrata mais uma pessoa. O prato que mais vende continua a ser o bife de sempre, agora mais lento. Qual dos 24 novos é o culpado? Nenhum. São os 24.",
+   "application": "Conta quantas aplicações, subscrições, projetos ou compromissos juntaste no último ano, e quantos tiraste. Escolhe uma regra simples para o próximo mês: **entra um, sai um**. O que custa não é cada coisa. É a soma de todas.",
+   "extra": "Dois tijolos de Lego de 2×4 encaixam de 24 maneiras. Seis tijolos iguais, da mesma cor, dão mais de 900 milhões de combinações. Não eram precisas mais peças para haver mais ideias.",
+   "sources": [
+    {
+     "title": "HBS Cases: LEGO",
+     "author": "Maggie Starvish, Harvard Business School Working Knowledge",
+     "year": 2013,
+     "url": "https://www.library.hbs.edu/working-knowledge/hbs-cases-lego"
+    },
+    {
+     "title": "Innovation Almost Bankrupted LEGO, Until It Rebuilt with a Better Blueprint",
+     "author": "Knowledge at Wharton",
+     "year": 2012,
+     "url": "https://knowledge.wharton.upenn.edu/article/innovation-almost-bankrupted-lego-until-it-rebuilt-with-a-better-blueprint/"
+    },
+    {
+     "title": "Restacking the Rules of Innovation",
+     "author": "Richard Milne, Think:Act, Roland Berger",
+     "year": 2019,
+     "url": "https://www.rolandberger.com/en/insights/publications/thinkact-magazine/restacking-the-rules-of-innovation"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é traiçoeiro o custo da complexidade?",
+     "options": [
+      "Porque só atinge empresas pequenas",
+      "Porque se reparte por tudo e não aparece associado a nenhuma decisão",
+      "Porque é ilegal",
+      "Porque só se nota no primeiro dia"
+     ],
+     "answer": 1,
+     "explanation": "Cada acrescento parece razoável sozinho. O custo está na soma, e ninguém é responsável por ela."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Como é que ter menos peças pode tornar os desenhadores mais criativos?",
+     "answer": "Um limite obriga a encontrar combinações novas do que já existe, em vez de resolver cada problema com uma peça nova. O sistema também fica mais barato e mais fácil de montar.",
+     "explanation": "As ideias continuaram, dentro de uma moldura."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Custo da complexidade",
+     "back": "Cada coisa nova pesa um pouco em todas as outras. Ninguém recebe essa fatura."
+    },
+    {
+     "id": "f2",
+     "front": "Lego, 2003",
+     "back": "Prejuízo de cerca de 300 milhões de dólares, depois de anos a acrescentar produtos."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-09-30",
+   "date": "2027-09-30",
+   "day": 273,
+   "title": "Oitenta e um por cento",
+   "theme": "Empresas e modelos de negócio",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Reconhecer o excesso de confiança de quem começa",
+    "Descrever um negócio numa página"
+   ],
+   "concept": "Perguntaram a quase três mil novos empresários que hipóteses tinham. Um terço respondeu: dez em dez. Hoje juntas o mês numa folha.",
+   "explanation": "Em 1988, três investigadores publicaram as respostas de **2994** americanos que tinham acabado de abrir ou comprar um negócio. Que probabilidade tem de resultar? **81%** deram a si próprios 7 em 10 ou mais. **33%** deram **10 em 10**. E um negócio parecido com o seu, de outra pessoa? Aí, só 39% davam 7 ou mais.\n\nTodos os negócios são \"o de outra pessoa\" para alguém. E quem estava mal preparado sentia-se **tão otimista** como quem estava bem preparado.\n\nAgora os factos, noutro país e noutra época. Das empresas que nascem em Portugal, cerca de **92%** chegam ao primeiro ano, **77%** ao terceiro e **67%** ao quinto, segundo o INE. Não são tão poucas como se diz por aí (\"nove em cada dez falham\" não é o que estes dados mostram). Mas uma em cada três desaparece. E sobreviver não é prosperar. Também fechar nem sempre é falhar: há quem se reforme ou encontre melhor.\n\nO otimismo é um defeito? Se toda a gente fizesse a conta a frio, talvez muitas boas ideias não nascessem. O problema é confundir **coragem** com **previsão**. Podes arriscar sabendo que as hipóteses são duas em três. É até mais corajoso.\n\nPara descrever um negócio, o teu ou o de outros, chega **uma página** com seis perguntas:\n\n1. **Quem** tem o problema, e como o resolve hoje?\n2. **O que** lhe ofereces, e porque havia de mudar?\n3. **Como se cobra**, e a quem?\n4. **Quantas vendas** pagam os custos fixos?\n5. **Quando** entra e quando sai o dinheiro?\n6. **O que teria de ser verdade** para isto falhar?\n\nEncontraste cada uma neste mês. A sexta é a que o entusiasmo salta.\n\nFica uma ideia que atravessou quase tudo. Uma empresa é feita de incentivos, de histórias e de contas, e é preciso ler **as três**. Quem só lê a história compra o sapo de papel. Quem só lê as contas não percebe porque alguém puxa a corda.",
+   "example": "Uma página, para lavar bicicletas ao domicílio. Quem: quem pedala ao fim de semana e não tem quintal. Hoje, não lava. Oferta: 20 minutos à porta. Cobra 12 euros, gasta 2. Fixos: 400 por mês, incluindo parte do seu tempo. São 40 lavagens. Entra logo, sai antes: a carrinha. Para falhar basta que quem não lava **não se importe** de não lavar. É essa que se testa primeiro, com dez pessoas e um balde.",
+   "application": "Escolhe um negócio que conheças bem, o café da esquina ou uma ideia tua, e preenche as seis linhas. Demora vinte minutos. Onde não souberes, escreve \"não sei\" e como podias saber até domingo. Uma página com três \"não sei\" honestos vale mais do que vinte sem nenhum.",
+   "extra": "Amanhã começa outubro, com computação e tecnologia. Leva a pergunta de hoje: o que teria de ser verdade para isto falhar? Serve para programas tão bem como para empresas.",
+   "sources": [
+    {
+     "title": "Entrepreneurs' Perceived Chances for Success",
+     "author": "Arnold C. Cooper, Carolyn Y. Woo e William C. Dunkelberg, Journal of Business Venturing",
+     "year": 1988,
+     "url": "https://gwern.net/doc/psychology/cognitive-bias/1988-cooper.pdf"
+    },
+    {
+     "title": "High-Growth Companies and Gazelles: Demography of Non-Financial Companies in Portugal, 2024",
+     "author": "Instituto Nacional de Estatística",
+     "year": 2026,
+     "url": "https://www.ine.pt/xurl/doc/774321772"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que mostra melhor que aqueles empresários estavam confiantes de mais?",
+     "options": [
+      "Um terço ter falido no primeiro ano",
+      "Terem pedido dinheiro emprestado",
+      "Darem a si próprios hipóteses muito melhores do que a negócios parecidos de outros",
+      "Não terem estudado gestão"
+     ],
+     "answer": 2,
+     "explanation": "Se os negócios são parecidos, as hipóteses também deviam ser. A diferença está em quem avalia."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Das seis perguntas da página, porque é a sexta a mais fácil de esquecer?",
+     "answer": "Porque quem está entusiasmado procura razões para resultar. Perguntar o que faria falhar obriga a encontrar o ponto mais fraco, que é o que convém testar primeiro.",
+     "explanation": "É barato testar cedo e caro descobrir tarde."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 20: o que é o problema do agente?",
+     "answer": "Alguém age em teu nome, tem interesses próprios e não consegues ver tudo o que faz. Resolve-se em parte com vigilância ou fazendo com que ganhe quando tu ganhas.",
+     "explanation": "A solução costuma criar um desvio noutro sítio."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 3: o que mudou a Xerox na 914, se a máquina era a mesma?",
+     "answer": "A forma de cobrar. Alugava barato, com cópias incluídas, e ganhava com as cópias a mais. O risco passou do cliente para a empresa.",
+     "explanation": "Uma tecnologia precisa de um modelo de negócio."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Sobrevivência em Portugal, INE",
+     "back": "Cerca de 92% ao fim de um ano, 77% ao fim de três e 67% ao fim de cinco."
+    },
+    {
+     "id": "f2",
+     "front": "Uma página",
+     "back": "Quem, o quê, como se cobra, quantas vendas, quando entra o dinheiro, o que faria falhar."
+    }
+   ]
+  }
+ ]
+}
