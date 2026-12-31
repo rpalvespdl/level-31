@@ -1,0 +1,2004 @@
+{
+ "format": "level31-content",
+ "version": 1,
+ "lessons": [
+  {
+   "id": "l31-2027-11-01",
+   "date": "2027-11-01",
+   "day": 305,
+   "title": "Um milhão são onze dias",
+   "theme": "Universo, física e matemática",
+   "category": "economia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Sentir a diferença entre um milhão e mil milhões",
+    "Transformar números enormes em números que se julgam"
+   ],
+   "concept": "Um milhão de segundos são onze dias e meio. Mil milhões de segundos são quase trinta e dois anos. Nas notícias, as duas palavras parecem vizinhas.",
+   "explanation": "Experimenta. Desenha uma linha. Numa ponta escreve **mil**. Na outra, **mil milhões**. Agora marca onde fica **um milhão**.\n\nEm 2013, três investigadores pediram isto a adultos americanos. Cerca de metade acertou. Quase todos os outros puseram o milhão **perto do meio**. Soa bem: mil, milhão, mil milhões, três degraus. Mas um milhão é a milésima parte de mil milhões. Numa linha de um metro, fica a **um milímetro** da ponta do mil.\n\nO erro vem das palavras. Subimos de nome em nome, como quem sobe uma escada, e esquecemos que cada degrau é **mil vezes** maior do que o anterior. A cabeça lida bem com três, vinte, até duzentos. Daí para cima, quase só ouve \"muito\".\n\nIsto custa dinheiro. Um corte de dois milhões num orçamento de vinte mil milhões parece notícia. É uma parte em **dez mil**: num ordenado de mil euros, dez cêntimos.\n\nHá dois remédios, e cabem num guardanapo.\n\n**Dividir por pessoas.** Portugal tem perto de 11 milhões de habitantes. Uma obra de 500 milhões são uns 45 euros por cada um. Agora já se pode discutir se vale a pena.\n\n**Comparar com o todo.** Milhões em quê? Num ano ou em dez? De um total de quanto? Um número grande sozinho não diz nada.\n\nE há uma armadilha de tradução. Em Portugal, **um bilião** é um milhão de milhões. No Brasil e em inglês, *bilhão* e *billion* são mil milhões. Uma notícia mal traduzida multiplica por mil sem ninguém dar por isso.\n\nEste mês vais encontrar números enormes: distâncias, idades, possibilidades. Também alguns muito pequenos. Ninguém os consegue **sentir**. O truque de quem trabalha com eles é outro: arranjar uma comparação que caiba na mão e fazer a conta.",
+   "example": "Uma pessoa ganha 1000 euros por dia, todos os dias, sem gastar nada. Chega ao milhão em mil dias: menos de três anos. Para chegar a mil milhões precisa de um milhão de dias. São mais de **2700 anos**. Teria de ter começado antes de Roma ser uma república.",
+   "application": "Procura hoje uma notícia com a palavra \"milhões\". Divide o número pelos habitantes do país, ou pelas pessoas a quem se destina. Escreve o resultado ao lado do título. Depois pergunta: por ano ou ao todo? Muda a tua opinião?",
+   "extra": "Para baixo acontece o mesmo. Um milímetro é a milésima parte do metro. Um milésimo de milímetro é o tamanho de uma bactéria. Um átomo é ainda umas dez mil vezes mais pequeno do que ela.",
+   "sources": [
+    {
+     "title": "Estimating Large Numbers",
+     "author": "David Landy, Noah Silbert e Aleah Goldin, Cognitive Science",
+     "year": 2013,
+     "url": "https://eric.ed.gov/?id=EJ1014519"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Numa linha que vai de mil a mil milhões, onde fica um milhão?",
+     "options": [
+      "Mesmo a meio",
+      "Quase colado ao mil",
+      "A um terço do caminho",
+      "Quase colado aos mil milhões"
+     ],
+     "answer": 1,
+     "explanation": "Um milhão é a milésima parte de mil milhões. O meio da linha é cerca de 500 milhões."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que perguntas a um número grande de uma notícia antes de o achares grande?",
+     "answer": "Quanto dá por pessoa, em quanto tempo, e que parte é do total. Sem isso, não se sabe se é muito ou pouco.",
+     "explanation": "Dois milhões em vinte mil milhões são uma parte em dez mil."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Milhão e mil milhões, em segundos",
+     "back": "Onze dias e meio. Quase trinta e dois anos."
+    },
+    {
+     "id": "f2",
+     "front": "Bilião e *billion*",
+     "back": "Em Portugal, um bilião é um milhão de milhões. *Billion* é mil milhões."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-02",
+   "date": "2027-11-02",
+   "day": 306,
+   "title": "O polegar que mede estrelas",
+   "theme": "Universo, física e matemática",
+   "category": "ciencia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a paralaxe com o próprio polegar",
+    "Perceber porque não se ver nada também era um argumento"
+   ],
+   "concept": "Fecha um olho, depois o outro. O polegar salta. Com este salto, e um planeta em movimento, mede-se a distância a uma estrela sem sair de casa.",
+   "explanation": "Estica o braço, levanta o polegar e olha para ele só com o olho esquerdo. Troca para o direito. O polegar **salta** contra o fundo. Aproxima-o da cara e repete: salta mais.\n\nO salto chama-se **paralaxe**. Vês a mesma coisa de dois sítios, e o que está perto mexe-se mais do que o que está longe. Se souberes a distância entre os dois sítios e o tamanho do salto, a geometria dá-te a distância. Sem fita métrica.\n\nPara as estrelas, os olhos estão demasiado juntos. Mas a Terra dá a volta ao Sol. Uma fotografia em janeiro e outra em julho são tiradas de dois pontos separados por **300 milhões de quilómetros**. As estrelas próximas deviam saltar contra as distantes.\n\nDurante séculos procurou-se esse salto. Ninguém o viu. E isso foi usado como argumento, muito razoável, **contra** a ideia de que a Terra se move. Havia duas saídas: ou a Terra estava parada, ou as estrelas ficavam a distâncias absurdas. A verdade era a absurda.\n\nEm 1838, Friedrich **Bessel** mediu por fim um salto em que se podia confiar, numa estrela fraca chamada **61 do Cisne**. Escolheu-a porque se deslocava depressa no céu, sinal de que talvez estivesse perto. Era minúsculo: o tamanho de uma moeda de dois centímetros vista a mais de **6 quilómetros**. Deu uma distância de cerca de 10 anos-luz. O valor de hoje é 11,4.\n\nUm **ano-luz** é o caminho que a luz faz num ano, quase 10 biliões de quilómetros. A luz dessa estrela que te chega hoje saiu de lá há mais de onze anos.\n\nEntre 2014 e 2025, um telescópio espacial, o **Gaia**, mediu assim mais de mil milhões de estrelas. O princípio é o do teu polegar. Só mudou a paciência com que se mede o salto. Para lá de certa distância, porém, o salto é pequeno demais. Amanhã vês como se deu o passo seguinte.",
+   "example": "Faz a conta com o polegar. Num adulto, os olhos estão a uns 6,5 centímetros um do outro e o braço esticado põe o polegar a uns 65: dez vezes mais. Por isso, a distância a uma coisa é cerca de **dez vezes** o que o polegar parece saltar à altura dela. Se ele salta de uma ponta à outra de um camião de 12 metros, o camião está a uns 120 metros.",
+   "application": "Sai à rua e escolhe uma casa ao longe. Tapa um ponto dela com o polegar, troca de olho e calcula, em metros, quanto o polegar andou sobre a paisagem. Uma porta tem perto de um metro de largo. Multiplica por dez. Depois confirma num mapa.",
+   "extra": "A estrela mais próxima do Sol, Proxima do Centauro, está a 4,2 anos-luz. Se o Sol fosse uma laranja em Lisboa, ela seria uma cereja a mais de dois mil quilómetros.",
+   "sources": [
+    {
+     "title": "61 Cygni",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/61_Cygni"
+    },
+    {
+     "title": "The Distances of the Stars",
+     "author": "Instituto Max Planck de Radioastronomia",
+     "year": 2020,
+     "url": "https://www.mpifr-bonn.mpg.de/pressreleases/2020/11"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que faz com que uma estrela próxima pareça mudar de sítio ao longo do ano?",
+     "options": [
+      "A estrela dá a volta à Terra",
+      "A luz curva-se na atmosfera",
+      "O universo está a crescer",
+      "A Terra muda de lugar, e vemo-la de outro ponto"
+     ],
+     "answer": 3,
+     "explanation": "É o mesmo que trocar de olho. Quanto mais perto está a estrela, maior o salto."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que não ver paralaxe parecia provar que a Terra estava parada?",
+     "answer": "Porque, se a Terra se movesse, as estrelas próximas deviam saltar. O salto existia, mas era pequeno demais para os instrumentos: as estrelas estavam muito mais longe do que se imaginava.",
+     "explanation": "Não ver uma coisa só prova que ela não existe se o instrumento a conseguisse ver."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Paralaxe",
+     "back": "O salto aparente de uma coisa vista de dois sítios. Quanto mais perto, maior."
+    },
+    {
+     "id": "f2",
+     "front": "Ano-luz",
+     "back": "Uma distância: quase 10 biliões de quilómetros, o que a luz anda num ano."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-03",
+   "date": "2027-11-03",
+   "day": 307,
+   "title": "Trinta cêntimos à hora para medir o universo",
+   "theme": "Universo, física e matemática",
+   "category": "historia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que é uma vela padrão",
+    "Contar o que Henrietta Leavitt descobriu e para que serviu"
+   ],
+   "concept": "Num gabinete de Harvard, uma mulher paga à hora comparava manchas em placas de vidro. Descobriu a régua com que se mediu o tamanho do universo.",
+   "explanation": "Uma luz fraca na noite. É uma lanterna perto ou um farol longe? Só de olhar, não sabes. Era este o problema dos astrónomos em 1900. A paralaxe de ontem só servia para as estrelas vizinhas. Para as outras, brilho fraco podia querer dizer duas coisas.\n\nEm Harvard, o trabalho de examinar milhares de fotografias do céu em vidro estava entregue a mulheres a quem chamavam **computadoras**. Não podiam, em geral, usar os telescópios. **Henrietta Leavitt** ganhava 30 cêntimos de dólar à hora. A tarefa dela era encontrar estrelas **variáveis**, que brilham mais e menos, num ritmo certo. Catalogou mais de 1700 em duas nuvens de estrelas do céu do sul.\n\nReparou então numa coisa. Num certo tipo de variáveis, as **cefeidas**, as mais brilhantes eram as mais **lentas**. E como estavam todas na mesma nuvem, estavam todas mais ou menos à mesma distância. Logo, não pareciam mais brilhantes: **eram**.\n\nVê o que isto dá. Medes quantos dias uma cefeida demora a piscar. O ritmo diz-te quanta luz ela emite de verdade. Comparas com a luz que te chega. A diferença é a **distância**. É como se cada farol piscasse a sua potência. Chama-se a isto uma **vela padrão**.\n\nO trabalho saiu em 1912, num texto assinado pelo diretor, Edward Pickering, que na primeira frase dizia que era dela. Leavitt morreu em 1921.\n\nDois anos depois, Edwin **Hubble** encontrou uma cefeida numa mancha chamada Andrómeda. Discutia-se se era uma nuvem dentro da nossa galáxia. Contou os dias, fez a conta, e estava longe demais: era **outra galáxia**. O universo conhecido deixou de caber na nossa.\n\nFalta um pormenor honesto. O ritmo só dizia quem brilhava mais do que quem. Para ter quilómetros, foi preciso medir de outra maneira a distância a algumas cefeidas. As réguas do céu são uma **escada**: cada degrau apoia-se no de baixo.",
+   "example": "Duas lâmpadas iguais, uma a 10 metros e outra a 20. A segunda não parece metade do brilho, parece **um quarto**, porque a luz se espalhou por uma área quatro vezes maior. Ao contrário: se sabes que são iguais e uma te parece 100 vezes mais fraca, está 10 vezes mais longe. É a conta toda.",
+   "application": "Pensa em medidas que só fazes por comparação: a idade pela cara, a distância pelo tamanho de um carro, o trânsito pelo barulho. Cada uma tem uma \"vela padrão\", algo que julgas saber de certeza. Escolhe uma e pergunta: e se a minha referência estiver errada?",
+   "extra": "Aconteceu com a de Hubble. Havia dois tipos de cefeidas e ele não sabia. Pôs Andrómeda a menos de um milhão de anos-luz. Está a cerca de dois milhões e meio. O degrau estava torto, mas a conclusão aguentou.",
+   "sources": [
+    {
+     "title": "Henrietta Swan Leavitt",
+     "author": "William B. Ashworth Jr., Linda Hall Library",
+     "year": 2024,
+     "url": "https://www.lindahall.org/about/news/scientist-of-the-day/henrietta-swan-leavitt/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é que as cefeidas servem para medir distâncias?",
+     "options": [
+      "Porque o ritmo a que piscam revela quanta luz emitem",
+      "Porque estão todas à mesma distância da Terra",
+      "Porque são as estrelas mais próximas",
+      "Porque nunca mudam de brilho"
+     ],
+     "answer": 0,
+     "explanation": "Sabendo a luz que emitem e a que nos chega, a diferença dá a distância."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque foi importante que as estrelas de Leavitt estivessem todas na mesma nuvem?",
+     "answer": "Porque assim estavam quase à mesma distância. Uma estrela que parecia mais brilhante era mesmo mais brilhante, e o ritmo podia ser ligado à luz verdadeira.",
+     "explanation": "Tirou uma das duas explicações possíveis para o brilho."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Vela padrão",
+     "back": "Uma luz cuja potência verdadeira se conhece. O brilho aparente dá a distância."
+    },
+    {
+     "id": "f2",
+     "front": "Dobro da distância",
+     "back": "A luz que chega é quatro vezes mais fraca."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-04",
+   "date": "2027-11-04",
+   "day": 308,
+   "title": "Que coincidência!",
+   "theme": "Universo, física e matemática",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque bastam 23 pessoas",
+    "Distinguir a coincidência que te calha da que calha a alguém"
+   ],
+   "concept": "Numa sala com 23 pessoas, é mais provável do que não que duas façam anos no mesmo dia. Quase ninguém acredita. O erro está na pergunta que fazemos sem querer.",
+   "explanation": "Numa festa há 23 pessoas. Quantas hipóteses há de duas fazerem anos no mesmo dia? O ano tem 365. Muita gente divide 23 por 365 e responde 6 por cento. São **50,7%**.\n\nO engano é este: cada um pensa \"alguém fazer anos **comigo**\". Isso é raro, com 22 pessoas à volta. Mas a pergunta era outra: **duas quaisquer**. E 23 pessoas formam **253 pares**. São 253 oportunidades, não 22.\n\nÉ uma lente para quase todas as coincidências. Vemos a que aconteceu e perguntamos: \"qual era a probabilidade **disto**?\" Era minúscula. A pergunta certa é: \"qual era a probabilidade de acontecer **alguma coisa** que me espantasse assim?\"\n\nSonhas com um amigo e ele telefona. Mas quantas pessoas conheces? Quantas noites sonhas? Quantas vezes sonhaste e **ninguém** ligou? Dessas não te lembras, porque não houve nada para lembrar.\n\nEm 1989, dois matemáticos, Persi **Diaconis** e Frederick **Mosteller**, deram a isto um nome: a **lei dos números verdadeiramente grandes**. Com uma amostra grande que chegue, qualquer coisa estranha é provável. Um dos exemplos é uma mulher que ganhou a lotaria duas vezes em New Jersey. Os jornais escreveram \"uma hipótese em 17 biliões\". Era a conta para uma pessoa certa, com dois bilhetes. Mas milhões de pessoas jogam, semana após semana. Que **alguém, algures** nos Estados Unidos, ganhasse duas vezes em sete anos era mais provável do que não.\n\nTambém não te peço que deixes de te espantar. Muitas descobertas começaram com alguém que reparou numa coincidência e não a largou. O médico que vê três casos da mesma doença rara na mesma rua faz bem em ir ver a água.\n\nA diferença está no passo seguinte. A coincidência é uma boa razão para **procurar**. É uma má razão para **concluir**.",
+   "example": "Se quiseres que alguém faça anos **contigo**, com 50% de hipóteses, precisas de 253 pessoas à volta. É o mesmo 253 de há pouco. Faz sentido: são precisas mais ou menos 253 comparações para chegar aos 50%. Contigo, cada pessoa dá uma. Todos com todos, 23 pessoas já as dão. Com 50 pessoas numa sala, chega-se aos **97%**.",
+   "application": "Testa. Junta as datas de anos de um grupo de 23 ou mais: uma turma, uma equipa de futebol e os suplentes, os contactos do telemóvel. Procura um par. Depois, na próxima coincidência que te contarem, faz só uma pergunta: de quantas maneiras podia ter havido uma história parecida?",
+   "extra": "Se aceitares datas iguais **ou** seguidas, bastam 14 pessoas. Alargar um pouco o que conta como coincidência aumenta muito as coincidências.",
+   "sources": [
+    {
+     "title": "Methods for Studying Coincidences",
+     "author": "Persi Diaconis e Frederick Mosteller, Journal of the American Statistical Association",
+     "year": 1989,
+     "url": "https://www.stat.berkeley.edu/users/aldous/157/Papers/diaconis_mosteller.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque bastam 23 pessoas para ser provável um par com os mesmos anos?",
+     "options": [
+      "Porque há meses com mais nascimentos",
+      "Porque 23 é quase um mês",
+      "Porque com 23 pessoas há 253 pares, e qualquer um serve",
+      "Porque as pessoas da mesma festa são parecidas"
+     ],
+     "answer": 2,
+     "explanation": "Contam-se os pares, não as pessoas. Ninguém pediu que fosse contigo."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Sonhaste com alguém e essa pessoa ligou. Que perguntas fazes antes de concluir alguma coisa?",
+     "answer": "Quantas vezes sonhei com alguém que não ligou? Quantas pessoas e quantos dias há em que podia acontecer? De quantas maneiras podia ter-me espantado?",
+     "explanation": "Só guardamos os acertos. Os falhanços não deixam memória."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Lei dos números verdadeiramente grandes",
+     "back": "Com oportunidades suficientes, qualquer coisa estranha acaba por acontecer a alguém."
+    },
+    {
+     "id": "f2",
+     "front": "Perante uma coincidência",
+     "back": "Boa razão para procurar. Má razão para concluir."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-05",
+   "date": "2027-11-05",
+   "day": 309,
+   "title": "Uma lâmpada a um dia de luz",
+   "theme": "Universo, física e matemática",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como se ouve um sinal tão fraco",
+    "Perceber o que custa trabalhar com um dia de atraso"
+   ],
+   "concept": "A Voyager 1 fala connosco com 22 watts, menos do que uma lâmpada antiga. Está tão longe que a luz demora um dia inteiro a lá chegar.",
+   "explanation": "A **Voyager 1** partiu em 1977, com computadores anteriores aos nossos primeiros PC. Em 18 de novembro de 2026, chegou a um **dia-luz** da Terra: 25,9 mil milhões de quilómetros. Nada feito por mãos humanas está mais longe.\n\nO rádio dela gasta uns **22 watts**. Uma lâmpada antiga gastava 60. Ao chegar aqui, o sinal espalhou-se tanto que uma antena de 70 metros apanha cerca de um milionésimo de bilionésimo de watt. São dezassete zeros depois da vírgula, e só então um 1.\n\nComo é que se ouve isto? Com três ideias, e já conheces duas.\n\n**Apontar.** A Voyager tem uma antena de 3,7 metros virada para a Terra. Em vez de iluminar o céu todo, faz um feixe estreito. Do lado de cá, a antena é enorme e está muito fria, para não fazer barulho próprio.\n\n**Falar devagar.** Envia **160 bits por segundo**. Quanto mais tempo se demora em cada bit, mais fácil é distingui-lo do ruído. É o limite de Shannon, da aula de 5 de outubro, visto do outro lado.\n\n**Repetir com inteligência.** Os dados levam bits a mais que permitem corrigir os que se estragam, como no quadrado rasgado de 15 de outubro.\n\nO difícil é o tempo. Perguntas \"estás bem?\" e a resposta chega **dois dias** depois. Não se conduz uma máquina assim. Cada ordem tem de ser pensada inteira, com o que ela deve fazer se correr mal. Por isso a sonda sabe pôr-se sozinha em segurança e esperar.\n\nE a energia acaba. O gerador perde uns 4 watts por ano. Os engenheiros vão desligando instrumentos, um a um, para manter os outros vivos. Em novembro de 2026, durante três semanas, só chegou o sinal de base, sem dados. Reiniciou-se de cá um computador dos anos 70 e, em dezembro, os dados voltaram. No fim desse ano, a causa ainda era desconhecida. Procura como está agora.",
+   "example": "Uma fotografia de telemóvel pode ter 2 megabytes: 16 milhões de bits. A 160 bits por segundo, são 100 mil segundos. Quase **28 horas** a enviar, mais 24 de viagem. As câmaras da Voyager foram desligadas em 1990. O que ela manda agora são medições de partículas e campos, que cabem em poucos números.",
+   "application": "Imagina que só podes trocar duas mensagens por semana com quem te está a fazer um trabalho. O que lhe dizias de uma só vez? Escreve-o: o objetivo, o que fazer se falhar, quando parar e esperar. Compara com a última mensagem que mandaste a pedir alguma coisa.",
+   "extra": "Leva a bordo um disco de cobre dourado com música, saudações em 55 línguas e sons da Terra. Mesmo apontada, demoraria mais de 70 mil anos a chegar à distância da estrela mais próxima.",
+   "sources": [
+    {
+     "title": "NASA's Voyager 1 Makes History Reaching One Light-Day From Earth",
+     "author": "NASA/JPL",
+     "year": 2026,
+     "url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+    },
+    {
+     "title": "Voyager 1 is online again after tense 3-week blackout",
+     "author": "Andrew Paul, Popular Science",
+     "year": 2026,
+     "url": "https://www.popsci.com/science/voyager-1-back-online-2026"
+    },
+    {
+     "title": "Voyager 1 is still transmitting from more than 25 billion kilometres away",
+     "author": "Make Tech Easier",
+     "year": 2026,
+     "url": "https://maketecheasier.com/voyager-1-signal-power-distance/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é que a Voyager 1 envia os dados tão devagar?",
+     "options": [
+      "Porque os computadores dela são lentos",
+      "Porque a luz anda mais devagar no espaço",
+      "Para poupar espaço na memória",
+      "Porque um sinal muito fraco só se distingue do ruído com mais tempo por bit"
+     ],
+     "answer": 3,
+     "explanation": "Menos bits por segundo, mais energia em cada um. É o que permite ouvir 22 watts a um dia-luz."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não se pode conduzir uma sonda a um dia-luz como se conduz um drone?",
+     "answer": "Porque entre a ordem e a resposta passam dois dias. As instruções têm de ir completas, com o que fazer se algo falhar, e a sonda tem de saber proteger-se sozinha.",
+     "explanation": "Quanto maior o atraso, mais se tem de prever."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Dia-luz",
+     "back": "O que a luz anda num dia: 25,9 mil milhões de quilómetros."
+    },
+    {
+     "id": "f2",
+     "front": "Ouvir um sinal muito fraco",
+     "back": "Apontar bem, falar devagar, acrescentar bits que corrigem erros."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-06",
+   "date": "2027-11-06",
+   "day": 310,
+   "title": "Encontra o norte sem telemóvel",
+   "theme": "Universo, física e matemática",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Localizar a Estrela Polar em novembro",
+    "Usar a altura dela para saber a latitude"
+   ],
+   "concept": "Há uma estrela que não sai do sítio a noite toda. Encontrá-la leva dois minutos, e a altura a que está diz-te onde estás no planeta.",
+   "explanation": "Olha para o céu de hora a hora. Tudo roda, devagar. Quase todas as estrelas nascem a leste e põem-se a oeste, porque é a Terra que gira. Mas há um ponto que fica quieto: o que está por cima do **Polo Norte**. Quase nesse ponto calhou haver uma estrela, a **Polar**.\n\nSe a encontrares, encontraste o norte. Primeiro, um aviso: **não é a mais brilhante** do céu. É vulgar. Tens de lá chegar por vizinhas.\n\nO caminho mais conhecido é a **Ursa Maior**, em forma de caçarola. As duas estrelas do lado de fora da taça apontam para a Polar: prolonga a linha umas cinco vezes. Só que em novembro, ao princípio da noite, a caçarola anda rente ao horizonte, muitas vezes atrás de casas ou montes.\n\nUsa então o outro lado. **Cassiopeia** são cinco estrelas em W, e nesta altura, ao serão, está bem alta. Conforme a hora, parece um M. A Ursa Maior e a Cassiopeia ficam em lados opostos da Polar, como duas pessoas numa roda gigante: quando uma desce, a outra sobe. O lado aberto do W dá para o lado da Polar, que fica a uns **três punhos** de braço esticado.\n\nAgora a parte de que mais gosto. A altura da Polar acima do horizonte é, quase ao grau, a tua **latitude**. No Polo, está por cima da cabeça, a 90 graus. No equador, encostada ao horizonte. Em Lisboa, a cerca de **39**. Um punho fechado com o braço esticado mede perto de 10 graus. Em Portugal, conta quase quatro punhos.\n\nOs navegadores portugueses mediam assim quanto tinham descido para sul. Com um problema: perto do equador, a Polar **desaparece** no horizonte, e foi preciso aprender a usar o Sol.\n\nPara ver bem, dá aos olhos **vinte minutos** sem ecrã. Um olhar ao telemóvel e recomeças do princípio.",
+   "example": "Estás em Faro, a 37 graus de latitude. Vais de carro até Bragança, quase a 42. São quase cinco graus, meio punho. À noite, a Polar está meio punho mais alta do que na véspera. Estás uns 530 quilómetros mais a norte e o céu mostra-o: cada grau são cerca de **111 quilómetros**.",
+   "application": "Hoje, se houver céu limpo, sai ao serão. Encontra o W, passa à Polar e conta os punhos até ao horizonte. Vira-te para ela: à tua frente é norte, à direita leste, atrás sul. Confirma com a bússola só no fim. Repara também num prédio: de que lado é que ele tem o norte?",
+   "extra": "A Polar não vai servir sempre. O eixo da Terra balança como um pião, muito devagar, numa volta de cerca de 26 mil anos. Quando se construíram as pirâmides, a estrela do norte era outra.",
+   "sources": [
+    {
+     "title": "Cassiopeia the Queen",
+     "author": "Deborah Byrd, EarthSky",
+     "year": 2026,
+     "url": "https://earthsky.org/constellations/constellation-cassiopeia-the-queen-lady-of-the-chair-how-to-find-history-myth/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que te diz a altura da Estrela Polar acima do horizonte?",
+     "options": [
+      "A tua latitude, quase ao grau",
+      "A hora da noite",
+      "A distância ao mar",
+      "A estação do ano"
+     ],
+     "answer": 0,
+     "explanation": "No Polo está a 90 graus, no equador a zero. Em Portugal, a uns 40."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que a Polar não parece mover-se durante a noite?",
+     "answer": "Porque está quase por cima do Polo Norte, no prolongamento do eixo da Terra. Tudo parece rodar à volta desse ponto, e a Polar está quase em cima dele.",
+     "explanation": "Quem roda é a Terra."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Achar a Polar em novembro",
+     "back": "Pela Cassiopeia, o W, alta ao serão. A Ursa Maior está baixa."
+    },
+    {
+     "id": "f2",
+     "front": "Um punho de braço esticado",
+     "back": "Cerca de 10 graus de céu."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-07",
+   "date": "2027-11-07",
+   "day": 311,
+   "title": "O ponto azul pálido",
+   "theme": "Universo, física e matemática",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Discutir se ser pequeno é não ter importância",
+    "Separar tamanho, raridade e valor"
+   ],
+   "concept": "Visto de longe, tudo o que já aconteceu cabe em menos de um ponto de uma fotografia. Quer isso dizer que não vale nada?",
+   "explanation": "Em fevereiro de 1990, a Voyager 1 virou a câmara para trás, a uns **6 mil milhões de quilómetros**, e fotografou a Terra. Aparece como um ponto, mais pequeno do que um píxel, num raio de luz. O astrónomo Carl **Sagan** chamou-lhe o **ponto azul pálido**. Ali estavam todas as pessoas de quem já ouviste falar.\n\nHá quem olhe para aquilo e sinta alívio: os meus problemas são pequenos. E há quem sinta um buraco: então **nada importa**.\n\nVamos ver se o segundo salto aguenta. \"Somos muito pequenos, logo não temos importância.\" Falta aqui uma frase: \"**só o que é grande importa**\". Acreditas nela? Uma baleia vale mais do que uma criança? Se amanhã fosses do tamanho de uma galáxia, a tua vida ganhava sentido? O filósofo Thomas **Nagel** fez notar isto em 1971. A sensação é real. O argumento não se vê.\n\nGuy **Kahane**, num ensaio de 2013, vai mais longe. Uma dor é tão má num universo enorme como num pequeno. O tamanho não lhe tira nada. O que muda com o tamanho é a **atenção**: numa multidão, cada um parece menos.\n\nE aqui há uma volta. Se o universo estivesse cheio de vida e de inteligência, seríamos mais uns. Mas se estivermos **sós**, então este ponto é o único sítio onde alguma coisa é boa ou má **para alguém**. Tudo o resto é pedra, gás e escuro. Nesse caso seríamos, diz ele, de imensa importância. Não sabemos qual é o caso. Lá iremos, no fim do mês.\n\nO argumento também não prova que a tua vida **tem** sentido. Prova menos do que isso, e é bastante: a fotografia não to pode **tirar**.\n\nHá uma leitura mais modesta, que era a de Sagan. Não há sinal de que venha ajuda de fora. Se este ponto é tudo o que temos, convém tratá-lo bem, e uns aos outros também.",
+   "example": "Uma pessoa perde o comboio e pensa: \"Daqui a mil anos, ninguém se lembra.\" Fica mais leve. Outra fez uma promessa a um filho, pensa a mesma coisa e falha-a sem remorso. A frase é a mesma. Serviu para largar o que não importava e para largar o que importava. Logo, não é ela que decide **qual é qual**.",
+   "application": "Pega numa preocupação desta semana. Escreve: importa a quem? Durante quanto tempo? Usa a escala que lhe serve, dias, anos ou uma vida, em vez da do universo. Depois faz o mesmo com uma coisa boa que aconteceu. Repara se usas a mesma régua para as duas.",
+   "extra": "A fotografia não tinha utilidade científica, e houve quem achasse que não valia o risco para a câmara. Sagan insistiu durante anos. Pouco depois de a tirar, as câmaras foram desligadas para sempre.",
+   "sources": [
+    {
+     "title": "Our Cosmic Insignificance",
+     "author": "Guy Kahane, Noûs",
+     "year": 2013,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4340547/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que falta ao argumento \"somos minúsculos, logo não importamos\"?",
+     "options": [
+      "Medir melhor o universo",
+      "A premissa de que só o que é grande importa",
+      "Saber se há vida noutros planetas",
+      "Nada, está completo"
+     ],
+     "answer": 1,
+     "explanation": "O tamanho e o valor são coisas diferentes. A dor de alguém não encolhe por o universo ser grande."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que, para Kahane, estarmos sós nos tornaria mais importantes?",
+     "answer": "Porque seríamos o único lugar onde existe alguém para quem as coisas são boas ou más. O resto do universo não teria nada com valor próprio.",
+     "explanation": "É uma hipótese: não sabemos se estamos sós."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 2: como se mede a distância a uma estrela próxima?",
+     "answer": "Pela paralaxe. Observa-se com seis meses de intervalo, de lados opostos da órbita da Terra, e mede-se quanto a estrela salta contra o fundo. Quanto maior o salto, mais perto está.",
+     "explanation": "É o polegar visto com um olho e depois com o outro."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 4: porque é mais útil perguntar \"alguma coisa assim\" do que \"exatamente isto\"?",
+     "answer": "Porque havia muitas maneiras de nos espantarmos. A probabilidade daquela coincidência é minúscula, mas a de acontecer alguma, a alguém, é grande.",
+     "explanation": "23 pessoas, 253 pares."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Ponto azul pálido",
+     "back": "A Terra fotografada pela Voyager 1 em 1990, a 6 mil milhões de quilómetros."
+    },
+    {
+     "id": "f2",
+     "front": "Pequeno e sem importância",
+     "back": "Só são o mesmo para quem achar que o valor vem do tamanho."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-08",
+   "date": "2027-11-08",
+   "day": 312,
+   "title": "Quanto custa um sonho",
+   "theme": "Universo, física e matemática",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Calcular o que volta, em média, de uma aposta",
+    "Saber para onde vai o resto"
+   ],
+   "concept": "O Euromilhões devolve em prémios metade do que recebe. Então porque joga gente sensata? Vamos fazer as contas sem dar lições a ninguém.",
+   "explanation": "Cinco números em cinquenta, duas estrelas em doze. As combinações são **139 838 160**. A tua aposta é uma. Como sentir isto? Joga uma vez em cada sorteio, duas vezes por semana. Acertas, em média, **uma vez em 1,3 milhões de anos**.\n\nAgora o dinheiro. No fim de 2026, uma aposta custa 2,50 euros em Portugal: 2,20 para o Euromilhões e 30 cêntimos para o M1lhão. Do que entra no Euromilhões, **metade** volta em prémios. O resto vai para as causas sociais, para quem vende e para quem organiza. E dos prémios grandes, o Estado fica ainda com 20% do que passar de 5 mil euros.\n\nOu seja: por cada 2,20 euros, voltam em média 1,10. É muito caro como **investimento**. Mas isso já se sabia. O que se compra, então?\n\nEm julho ficou a resposta curta: compra-se um bocado de sonho. Aqui são três dias dele. Há quem gaste mais numa cerveja, que dura menos. Visto assim, **uma** aposta de vez em quando é um divertimento com preço conhecido.\n\nA conta muda com a quantidade. A segunda aposta duplica o custo. **Não duplica o sonho.** Passar de zero para uma hipótese é passar do impossível ao possível, e é isso que a cabeça compra. De uma para dez, ficas com dez em 140 milhões, que se sente exatamente igual.\n\nE convém ver quem paga. Quem tem pouco gasta numa aposta a mesma quantia que quem tem muito, e portanto uma fatia **maior** do que ganha. É uma razão para olhar com cuidado para o que o jogo financia, por boas que sejam as causas.\n\nEscolher números não aumenta a hipótese. Mas pode mudar o **prémio**. Quem joga datas de anos fica pelos números até 31. Se esses saírem, é provável que haja mais gente com quem dividir.\n\nO jogo é barato enquanto for uma despesa. Fica caro quando passa a ser um **plano**.",
+   "example": "E comprar todas as combinações? São 139 838 160 vezes 2,50 euros: quase **350 milhões**. Garantes o primeiro prémio e todos os outros. Mas nenhum prémio chega a tanto, o imposto leva parte, e podes ter de dividir com quem acertou com uma aposta só. Já para não falar de preencher 140 milhões de apostas em três dias.",
+   "application": "Se jogas, soma o que gastaste no último ano, com raspadinhas. Multiplica por dez anos. Não é para te sentires mal: é para decidires de olhos abertos. Se o total te surpreendeu, ou se já jogaste para recuperar o que perdeste, fala com alguém de confiança ou com o teu médico. Há ajuda, e funciona melhor cedo.",
+   "extra": "Atirar uma moeda ao ar e sair cara 27 vezes seguidas é um pouco **mais** provável, uma em 134 milhões, do que acertar no primeiro prémio.",
+   "sources": [
+    {
+     "title": "Prémios do Euromilhões",
+     "author": "euro-millions.com",
+     "url": "https://www.euro-millions.com/pt/premios-do-euromilhoes"
+    },
+    {
+     "title": "Prémio de Euromilhões, Placard ou lotaria paga imposto?",
+     "author": "DECO PROteste",
+     "year": 2024,
+     "url": "https://www.deco.proteste.pt/familia-consumo/ferias-lazer/dicas/premio-de-euromilhoes-placard-ou-lotaria-paga-imposto"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque faz pouco sentido fazer dez apostas em vez de uma?",
+     "options": [
+      "Porque é proibido",
+      "Porque as dez se anulam umas às outras",
+      "Porque custa dez vezes mais e a hipótese continua, na prática, a ser quase zero",
+      "Porque só conta a primeira"
+     ],
+     "answer": 2,
+     "explanation": "Dez em 140 milhões sente-se igual a uma em 140 milhões. O custo é que se nota."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Escolher números altos muda a hipótese de ganhar? E o que pode mudar?",
+     "answer": "Não muda a hipótese: todas as combinações têm a mesma. Pode mudar o valor, porque menos gente os escolhe e há menos com quem dividir.",
+     "explanation": "Muita gente joga datas, que não passam de 31."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Primeiro prémio do Euromilhões",
+     "back": "Uma hipótese em quase 140 milhões por aposta."
+    },
+    {
+     "id": "f2",
+     "front": "O que volta em prémios",
+     "back": "Cerca de metade do que se aposta."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-09",
+   "date": "2027-11-09",
+   "day": 313,
+   "title": "Cair sem nunca chegar ao chão",
+   "theme": "Universo, física e matemática",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque flutuam os astronautas",
+    "Descrever uma órbita como uma queda"
+   ],
+   "concept": "Os astronautas flutuam porque no espaço não há gravidade. É o que quase toda a gente diz, e está errado. Lá em cima há quase tanta como aqui.",
+   "explanation": "A Estação Espacial Internacional anda a uns **400 quilómetros** de altura. A gravidade ali é **90%** da que sentes agora. Se houvesse uma torre até lá e subisses com uma balança, um peso de 70 quilos marcava uns 62. Não flutuavas nada.\n\nEntão porque flutuam eles? Porque estão a **cair**. Eles, a estação e a caneta, todos juntos, à mesma velocidade.\n\nJá sentiste um bocadinho disto, no instante em que um elevador arranca para baixo ou no cimo de um baloiço. O que chamas \"peso\" é o chão a empurrar-te os pés. Se o chão cair contigo, deixa de empurrar. A gravidade continua lá. O que desaparece é a **resistência** a ela.\n\nMas se caem, porque não batem? Newton imaginou um canhão no alto de uma montanha. Dispara na horizontal: a bala faz uma curva e cai ao longe. Mais pólvora, cai mais longe. Ora a Terra é redonda. O chão também **se afasta para baixo**. Em 8 quilómetros, desce cerca de 5 metros. E 5 metros é quanto uma coisa cai no primeiro segundo.\n\nJunta as duas. Se a bala fizer **8 quilómetros por segundo**, ao fim de um segundo caiu 5 metros e o chão desceu 5 metros. Está à mesma altura. E no segundo seguinte também. Cai para sempre e nunca chega. Isso é uma **órbita**.\n\nA estação faz quase isso: 28 mil quilómetros por hora, uma volta à Terra em hora e meia. O truque de chegar ao espaço não é a altura. É a **velocidade para o lado**. Subir a 400 quilómetros e parar é cair a direito.\n\nA **Lua** faz o mesmo. Anda a cair para nós desde que existe. E a grande ideia de Newton foi essa: a coisa que faz cair a maçã e a que segura a Lua são **uma só**. Até aí, o céu e a terra tinham regras diferentes.",
+   "example": "Pega numa garrafa de plástico com um furo no fundo, cheia de água. Enquanto a seguras, a água sai. Deixa-a cair de alto: durante a queda, **a água para de sair**. A garrafa e a água caem ao mesmo ritmo, e uma já não pesa sobre a outra. É a estação espacial, durante meio segundo.",
+   "application": "Faz a experiência da garrafa sobre a relva ou na banheira, e filma em câmara lenta. Depois explica a alguém porque é que os astronautas flutuam, sem dizer que \"não há gravidade\". Se conseguires em três frases, percebeste.",
+   "extra": "Há aviões que dão isto a sentir. Sobem e depois seguem a curva de uma bala, em queda livre, durante uns 20 segundos. Os passageiros flutuam. A NASA treinou neles os astronautas, que lhes puseram a alcunha de \"cometa do vómito\".",
+   "sources": [
+    {
+     "title": "What Is Microgravity?",
+     "author": "NASA",
+     "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque flutuam os astronautas na Estação Espacial?",
+     "options": [
+      "Porque caem ao mesmo ritmo que a estação",
+      "Porque lá não há gravidade",
+      "Porque não há ar",
+      "Porque a Lua os puxa para o outro lado"
+     ],
+     "answer": 0,
+     "explanation": "A gravidade é 90% da daqui. Falta é um chão que os empurre."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que uma nave em órbita não cai ao chão, se está sempre a cair?",
+     "answer": "Porque anda tão depressa para o lado que a Terra, sendo redonda, se curva ao mesmo ritmo da queda. Cai, mas a distância ao chão mantém-se.",
+     "explanation": "A 8 quilómetros por segundo, cai 5 metros num segundo e o chão desce os mesmos 5."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Órbita",
+     "back": "Uma queda com tanta velocidade para o lado que nunca chega ao chão."
+    },
+    {
+     "id": "f2",
+     "front": "Peso que sentes",
+     "back": "É o chão a empurrar-te. Em queda livre, desaparece, e a gravidade não."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-10",
+   "date": "2027-11-10",
+   "day": 314,
+   "title": "Quase de certeza que não é verdade",
+   "theme": "Universo, física e matemática",
+   "category": "historia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como se sabe de que é feita uma estrela",
+    "Discutir o que faz a autoridade a uma prova"
+   ],
+   "concept": "Aos 25 anos, Cecilia Payne descobriu de que são feitas as estrelas. Na própria tese, escreveu que devia estar enganada. Não estava.",
+   "explanation": "Em 1835, o filósofo Auguste **Comte** deu um exemplo do que nunca se saberia: a composição química das estrelas. Ninguém pode lá ir buscar um bocado. Parecia seguro.\n\nMas a luz traz um recado. Se a passares por um prisma, abre-se num arco-íris, e nesse arco-íris há **riscos escuros**. Cada elemento, sódio, ferro, cálcio, engole cores que são só suas. É como um código de barras. Em 1868, no do Sol, havia um risco que não correspondia a nada conhecido. Chamaram-lhe **hélio**, de *helios*, sol. Só décadas depois se encontrou na Terra.\n\nNo início do século XX, já se liam os riscos de milhares de estrelas. E como se viam muitos de ferro e de outros metais, concluía-se que o Sol era feito mais ou menos do mesmo que a Terra.\n\nCecilia **Payne** chegou de Inglaterra a Harvard em 1923, porque lá uma mulher podia fazer ciência com mais facilidade. Usou uma física nova para perceber que um risco forte não quer dizer **muito** de um elemento. Depende da **temperatura**. Corrigido isso, os metais eram quase uma poeira. O hidrogénio era cerca de um **milhão de vezes** mais abundante do que eles.\n\nHenry **Russell**, o astrónomo mais respeitado do país, leu e respondeu que era claramente impossível. Payne tinha 25 anos e o futuro nas mãos dele. Na tese de 1925 manteve os números. E acrescentou que aquela abundância era, **quase de certeza, falsa**.\n\nQuatro anos depois, Russell chegou ao mesmo resultado por outro caminho. Publicou, citou-a, e foi a ele que muitos deram o crédito.\n\nO universo visível é sobretudo **hidrogénio e hélio**. As rochas, o ferro e tu são o resto.\n\nPayne ficou em Harvard, paga durante anos como assistente técnica enquanto dava aulas que não vinham no catálogo. Em 1956 foi a primeira mulher promovida ali a professora catedrática.",
+   "example": "Um candeeiro de rua amarelo antigo dá luz de **sódio**, quase de uma só cor. Uma pitada de sal fino que caia na chama de um fogão a gás, sem nada que arda por perto, dá o mesmo amarelo. O sal tem sódio. Acabaste de identificar um elemento sem lhe tocar, só pela cor. Uma estrela lê-se assim, com muito mais riscos.",
+   "application": "Olha para o reflexo de uma lâmpada num CD antigo. Uma lâmpada fluorescente dá cores separadas. Uma antiga, de filamento, dá um arco-íris contínuo. Não uses o Sol: o reflexo faz mal aos olhos. Depois lembra-te de um resultado teu que alguém mais velho despachou com um \"impossível\". Tinhas dados? Guardaste-os?",
+   "extra": "Os núcleos do hidrogénio do teu corpo, uns 10% do peso, vêm do primeiro segundo do universo. O oxigénio, o carbono e o ferro foram feitos depois, dentro de estrelas.",
+   "sources": [
+    {
+     "title": "A Century Ago, Pioneering Astrophysicist Cecilia Payne-Gaposchkin Showed Us What Stars Are Made Of",
+     "author": "Elizabeth Landau, Smithsonian Magazine",
+     "year": 2025,
+     "url": "https://www.smithsonianmag.com/science-nature/a-century-ago-pioneering-astrophysicist-cecilia-payne-gaposchkin-showed-us-what-stars-are-made-of-180986193/"
+    },
+    {
+     "title": "Cecilia Payne-Gaposchkin",
+     "author": "Science History Institute",
+     "url": "https://www.sciencehistory.org/education/scientific-biographies/cecilia-payne-gaposchkin/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que erro corrigiu Payne ao ler a luz das estrelas?",
+     "options": [
+      "Confundia-se o Sol com as outras estrelas",
+      "Usavam-se prismas defeituosos",
+      "Pensava-se que as estrelas não tinham metais",
+      "Pensava-se que riscos fortes queriam dizer muita quantidade, quando dependem da temperatura"
+     ],
+     "answer": 3,
+     "explanation": "Feita a correção, o hidrogénio aparece muito à frente de tudo o resto."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que devia Payne ter escrito, e porque escreveu outra coisa?",
+     "answer": "Os dados apontavam para estrelas feitas de hidrogénio. Escreveu que o resultado era quase de certeza falso porque o maior nome da área o achava impossível e a carreira dela dependia disso. Mas deixou lá os números.",
+     "explanation": "Quem publica os números deixa que outros confirmem. Russell chegou ao mesmo quatro anos depois."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Como se sabe de que é feita uma estrela",
+     "back": "Cada elemento risca a luz em cores próprias, como um código de barras."
+    },
+    {
+     "id": "f2",
+     "front": "De que é feito o universo visível",
+     "back": "Sobretudo hidrogénio e hélio."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-11",
+   "date": "2027-11-11",
+   "day": 315,
+   "title": "Três portas e dez mil cartas",
+   "theme": "Universo, física e matemática",
+   "category": "psicologia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque se deve trocar de porta",
+    "Ver o que muda se o apresentador não souber nada"
+   ],
+   "concept": "Uma mulher respondeu a um problema de concurso numa revista. Recebeu dez mil cartas, quase todas a dizer que estava errada. Estava certa.",
+   "explanation": "Três portas. Atrás de uma há um carro. Atrás das outras, cabras. Escolhes a porta 1. O apresentador, que **sabe** onde está o carro, abre a 3 e mostra uma cabra. Pergunta: queres trocar para a 2?\n\nQuase toda a gente pensa: sobram duas, é metade para cada uma, tanto faz. E fica. Em 1990, a colunista americana Marilyn **vos Savant** respondeu que se deve **trocar**: ganhas duas vezes em três. Recebeu dez mil cartas. Nove em cada dez discordavam, e várias vinham de matemáticos.\n\nVê com calma. Ao escolher a porta 1, acertaste **uma vez em três**. Duas vezes em três, o carro está numa das outras. O apresentador vem e tira a cabra **dessas duas**. Não te disse nada sobre a tua, porque consegue sempre mostrar uma cabra. Então os dois terços ficam todos na porta que sobra.\n\nSe ainda custa, põe **cem portas**. Escolhes uma. Ele, que sabe tudo, abre 98 com cabras e deixa só a 57 fechada. Continuas com a tua?\n\nO segredo é que ele **não abriu ao calhas**. A escolha dele traz informação. E é aqui que quase toda a gente se perde: vê duas portas e conta portas, em vez de perguntar **como** se chegou às duas.\n\nProva disso: se o apresentador não soubesse nada e a cabra tivesse aparecido por sorte, aí sim, era metade. A cena é igual. A resposta é outra.\n\nEm 2010, dois psicólogos puseram **pombos** a jogar, muitas vezes seguidas, com comida como prémio. No primeiro dia trocavam 36% das vezes. Ao fim de trinta, **96%**. Estudantes, em duzentos jogos, passaram só de 57% para 66%. Os pombos não têm teoria. Contam o que lhes acontece.\n\nNós temos a teoria de que \"são duas, é metade\". E temos medo: perder por ter **trocado** dói mais do que perder por ter ficado.",
+   "example": "Escreve os três casos, sempre com escolha na porta 1.\n- Carro na 1: ele abre a 2 ou a 3. Trocar **perde**.\n- Carro na 2: ele só pode abrir a 3. Trocar **ganha**.\n- Carro na 3: ele só pode abrir a 2. Trocar **ganha**.\n\nOs três são igualmente prováveis. Trocar ganha em dois.",
+   "application": "Joga com três cartas, uma delas um ás, e um amigo a fazer de apresentador. Vinte jogos sem trocar, vinte a trocar. Aponta. É o melhor argumento que existe. E leva a pergunta contigo: quando alguém te mostra uma coisa, **sabia** o que estava a esconder?",
+   "extra": "O grande matemático Paul Erdős, segundo quem lá estava, só se convenceu ao ver uma simulação em computador. Não ficou contente: queria uma razão, não um resultado.",
+   "sources": [
+    {
+     "title": "Are Birds Smarter Than Mathematicians? Pigeons (Columba livia) Perform Optimally on a Version of the Monty Hall Dilemma",
+     "author": "Walter Herbranson e Julia Schroeder, Journal of Comparative Psychology",
+     "year": 2010,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3086893"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque compensa trocar de porta?",
+     "options": [
+      "Porque o apresentador quer ajudar",
+      "A tua porta continua com um terço, e os outros dois terços ficam na que ele deixou fechada",
+      "Porque a segunda escolha é sempre melhor",
+      "Porque as portas do meio têm mais carros"
+     ],
+     "answer": 1,
+     "explanation": "Ele sabe onde está o carro e evita-o. É a escolha dele que te dá informação."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que mudaria se o apresentador abrisse uma porta ao calhas e saísse uma cabra por sorte?",
+     "answer": "A hipótese passava a ser metade para cada porta. A abertura já não vinha de quem sabe, e por isso não empurra o carro para a outra porta.",
+     "explanation": "A mesma cena pode valer informação diferente. Importa como foi produzida."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Problema das três portas",
+     "back": "Trocar ganha duas vezes em três, se quem abre souber onde está o carro."
+    },
+    {
+     "id": "f2",
+     "front": "Quando te mostram uma coisa",
+     "back": "Pergunta como foi escolhida, e não só o que lá está."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-12",
+   "date": "2027-11-12",
+   "day": 316,
+   "title": "Encontrar um planeta pela sombra",
+   "theme": "Universo, física e matemática",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o método dos trânsitos",
+    "Perceber porque a lista dos encontrados engana"
+   ],
+   "concept": "Já se conhecem mais de seis mil planetas à volta de outras estrelas. Menos de cem foram vistos numa imagem. Os outros, apanhámo-los de outra maneira.",
+   "explanation": "Um mosquito passa à frente de um farol, a quilómetros de ti. Não vês o mosquito. Mas se medires a luz do farol com muito cuidado, ela **baixa** um bocadinho. E se baixar a cada três minutos, sempre o mesmo, ficas a saber que há ali um mosquito, o tamanho dele e o tempo da volta.\n\nÉ assim que se encontra a maior parte dos **exoplanetas**, planetas de outras estrelas. A estrela é milhões de vezes mais brilhante e afoga tudo à volta. Então vigia-se a luz dela durante meses, à espera de uma quebra regular. Chama-se **trânsito**.\n\nA quebra diz o tamanho. Um planeta como Júpiter tapa cerca de **1%** de uma estrela como o Sol. Um como a Terra, menos de **uma parte em dez mil**. É por isso que se faz do espaço, onde o ar não treme.\n\nHá muitas maneiras de se ser enganado. Uma mancha na estrela também a escurece. Duas estrelas a taparem-se uma à outra também. Por isso, um sinal é só um **candidato** até ser confirmado por outra via. Em setembro de 2025, a NASA contava **6000 confirmados** e mais de 8000 à espera.\n\nE agora o cuidado principal. Olhando para a lista, vês muitos planetas grandes colados à estrela, com anos de poucos dias. Parece que o universo é assim. Mas esses são os **mais fáceis de apanhar**: tapam mais e passam mais vezes. Um gémeo da Terra passaria uma vez por ano, com uma sombra minúscula, e só se o alinhamento fosse perfeito, o que acontece em **uma estrela em cada duzentas**. Os outros existem e não os vemos.\n\nA lista mostra o que há **vezes** o que conseguimos ver. Os astrónomos corrigem isso com contas. Feita a correção, planetas são coisa banal: há provavelmente pelo menos tantos como estrelas.\n\nAté 1992 não se conhecia nenhum. Podia ser que fôssemos o único caso.",
+   "example": "Um planeta passa à frente da estrela a 3 de março, a 13 de março e a 23 de março. O ano dele tem dez dias. A luz cai 0,25%. A sombra tapa 0,25% do disco, e a raiz quadrada de 0,0025 é 0,05. O planeta tem **5% da largura** da estrela. Se ela for como o Sol, é uns cinco planetas e meio como a Terra, lado a lado.",
+   "application": "Sempre que vires uma lista de \"encontrados\", clientes que se queixam, defeitos detetados, crimes registados, pergunta: o que seria difícil de apanhar com este método? Escreve um exemplo do teu dia a dia em que vês muito do que é fácil de ver.",
+   "extra": "O primeiro à volta de uma estrela como o Sol foi anunciado em 1995 por Michel Mayor e Didier Queloz. Não viram sombra nenhuma: viram a estrela a **bambolear**, puxada pelo planeta. Ganharam o Nobel em 2019.",
+   "sources": [
+    {
+     "title": "NASA's Tally of Planets Outside Our Solar System Reaches 6,000",
+     "author": "NASA/JPL",
+     "year": 2025,
+     "url": "https://www.jpl.nasa.gov/news/nasas-tally-of-planets-outside-our-solar-system-reaches-6000/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque há tantos planetas grandes e próximos da estrela na lista dos conhecidos?",
+     "options": [
+      "Porque são os únicos que existem",
+      "Porque os pequenos já foram destruídos",
+      "Porque são os mais fáceis de detetar: tapam mais luz e passam mais vezes",
+      "Porque a NASA só procura esses"
+     ],
+     "answer": 2,
+     "explanation": "A lista junta o que existe com o que o método consegue ver. São coisas diferentes."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que dizem a profundidade da quebra de luz e o tempo entre quebras?",
+     "answer": "A profundidade diz o tamanho do planeta em relação à estrela. O tempo entre quebras diz a duração do ano dele.",
+     "explanation": "Um Júpiter tapa cerca de 1% de um Sol. Uma Terra, menos de uma parte em dez mil."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Trânsito",
+     "back": "O planeta passa à frente da estrela e a luz baixa um pouco, a intervalos certos."
+    },
+    {
+     "id": "f2",
+     "front": "Candidato",
+     "back": "Um sinal que parece planeta mas ainda não foi confirmado por outra via."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-13",
+   "date": "2027-11-13",
+   "day": 317,
+   "title": "Um número sozinho não quer dizer nada",
+   "theme": "Universo, física e matemática",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Fazer contas com as unidades à vista",
+    "Apanhar erros antes que custem caro"
+   ],
+   "concept": "Uma sonda perdeu-se em Marte porque um programa falava em libras e o outro ouvia newtons. A defesa contra isto aprende-se em cinco minutos.",
+   "explanation": "Em setembro de 1999, a sonda **Mars Climate Orbiter** passou por trás de Marte e nunca mais respondeu. Devia passar a mais de 200 quilómetros de altura. As contas feitas depois deram uns **57**. Aí a atmosfera já a podia destruir.\n\nUm programa em terra calculava o efeito dos pequenos motores em **libras-força**. O seguinte lia os mesmos números como **newtons**. Uma libra-força são 4,45 newtons. Durante nove meses, cada pequeno acerto entrou na conta com o tamanho errado.\n\nO número estava certo. Faltava-lhe o **apelido**.\n\nO remédio é simples: escreve a unidade em todos os passos e trata-a como se fosse um número. Corta-se em cima e em baixo.\n\nQuantos metros por segundo são 90 quilómetros por hora? Cada quilómetro tem 1000 metros. Cada hora tem 3600 segundos. Então 90 × 1000 ÷ 3600 = **25 metros por segundo**. Os quilómetros cortam com quilómetros, as horas com horas, e sobra o que querias. Se tivesses dividido ao contrário, sobrava uma unidade absurda, e **a unidade avisava-te**.\n\nÉ também assim que se reconstrói uma fórmula esquecida. Queres saber quanto gasta um carro em euros por quilómetro. Tens litros por 100 quilómetros e euros por litro. Só há uma maneira de os litros desaparecerem: multiplicar.\n\nTrês hábitos:\n\n**Escreve a unidade sempre**, mesmo num papel. \"Comprar 6\" não é um recado.\n\n**Desconfia dos nomes iguais.** Uma \"caneca\" americana não é a tua. Milhas podem ser de terra ou do mar.\n\n**Compara com algo que conheces.** Deu 25 metros por segundo? São duas piscinas olímpicas em quatro segundos. Num carro na estrada, é possível.\n\nHouve navegadores que notaram que alguma coisa não batia em Marte. Falaram disso por conversa e por correio, sem o caminho formal. Ninguém fechou o assunto. O engano das unidades foi a causa. O silêncio à volta dele foi o que o deixou chegar a Marte.",
+   "example": "Um carro gasta 6 litros aos 100 quilómetros e o litro custa 1,70 euros. 6 litros/100 km × 1,70 euros/litro: os litros cortam e fica 10,20 euros por 100 km, ou seja **10 cêntimos por quilómetro**. Uma viagem de 300 quilómetros: 30,60 euros. Sem portagens.",
+   "application": "Escolhe uma coisa que compras ou usas muito e converte-a para uma unidade que te diga algo: o gás em euros por banho, o café em euros por ano, a internet em euros por dia. Escreve as unidades em cada passo. Com medicamentos, não faças contas de cabeça: miligramas e mililitros não são a mesma coisa, e um farmacêutico confirma em segundos.",
+   "extra": "Em 1983, um avião canadiano ficou sem combustível a meio do voo. Na conta do abastecimento usaram-se libras em vez de quilos, e levava menos de metade do necessário. O piloto, que também voava em planadores, aterrou-o numa pista desativada. Ninguém morreu.",
+   "sources": [
+    {
+     "title": "Lost In Translation: The Mars Climate Orbiter Mishap",
+     "author": "NASA, System Failure Case Studies",
+     "year": 2009,
+     "url": "https://sma.nasa.gov/docs/default-source/safety-messages/safetymessage-2009-08-01-themarsclimateorbitermishap.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Para que serve escrever as unidades em todos os passos de uma conta?",
+     "options": [
+      "Para as unidades se cortarem e avisarem quando a conta está montada ao contrário",
+      "Para a conta parecer mais científica",
+      "Só serve nas contas de física",
+      "Para não ser preciso calculadora"
+     ],
+     "answer": 0,
+     "explanation": "Se no fim sobra uma unidade que não faz sentido, o erro está à vista."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não basta dizer que a sonda se perdeu por causa das libras?",
+     "answer": "Porque o engano podia ter sido apanhado. Faltaram testes que comparassem os programas, e os navegadores que notaram desvios só falaram por vias informais. Ninguém fechou o assunto.",
+     "explanation": "A unidade errada foi a causa. A falta de verificação deixou-a passar."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Quilómetros por hora para metros por segundo",
+     "back": "Multiplica por 1000 e divide por 3600. Ou divide por 3,6."
+    },
+    {
+     "id": "f2",
+     "front": "Mars Climate Orbiter",
+     "back": "Perdida em 1999: um programa dava libras-força, o outro lia newtons."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-14",
+   "date": "2027-11-14",
+   "day": 318,
+   "title": "O hotel cheio que tem sempre quartos",
+   "theme": "Universo, física e matemática",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Comparar infinitos emparelhando",
+    "Explicar porque há infinitos maiores do que outros"
+   ],
+   "concept": "Um hotel com infinitos quartos, todos ocupados. Chega mais um hóspede. Há lugar. E esta é a parte fácil.",
+   "explanation": "O matemático David **Hilbert** contou esta história numa lição, há cem anos. Um hotel tem quartos 1, 2, 3, sem fim. Está **cheio**. Chega um viajante. O gerente pede a cada hóspede que passe para o quarto seguinte. O 1 vai para o 2, o 2 para o 3. Ninguém fica na rua, porque não há último. E o quarto 1 está livre.\n\nChega um autocarro com infinitos passageiros. O gerente manda cada um para o quarto com o **dobro** do número. Os pares ficam cheios. Os ímpares, infinitos, estão vagos.\n\nParece batota, porque confundimos duas ideias que nas coisas finitas andam juntas: \"cheio\" e \"não cabe mais\".\n\nComo se compara, então, o tamanho de coisas sem fim? Georg **Cantor** propôs fazer como quem não sabe contar. Numa sala, se cada pessoa tem uma cadeira e não sobra nada, há tantas pessoas como cadeiras. **Emparelhar** chega. E 1 com 2, 2 com 4, 3 com 6: cada número tem o seu dobro. Há tantos pares como números. A parte é **do tamanho do todo**.\n\nEntão os infinitos são todos iguais? **Não.** Esta é a descoberta. Imagina uma lista com todos os números entre 0 e 1, com as casas decimais todas, um por linha. Constrói agora um número novo: diferente do primeiro na primeira casa, do segundo na segunda, do terceiro na terceira. Não está em nenhuma linha, porque difere de **cada uma** em pelo menos uma casa. A lista estava incompleta, fosse ela qual fosse. Os números da reta são **mais** do que os de contar.\n\nHouve grandes matemáticos que não o quiseram aceitar. Hoje é a base de quase toda a matemática.\n\nExiste algum infinito **a sério**, com coisas lá dentro? Aristóteles dizia que não: só há processos que nunca acabam. Hilbert, curiosamente, concordava que na natureza não se encontra nenhum. Não sabemos se o universo tem fim.",
+   "example": "Faz a tua diagonal com três linhas. 0,**5**12… 0,3**3**3… 0,71**8**… Soma 1 a cada algarismo a negro (um 9 passaria a 1): 6, 4, 9. O número novo começa por 0,649. Não é o primeiro (a primeira casa é 6 e não 5). Não é o segundo (4 e não 3). Não é o terceiro. Continua para sempre e não é nenhum.",
+   "application": "Discute isto com alguém: há mais números de contar ou mais números pares? Deixa a pessoa responder. Depois emparelha. Repara no que faz a intuição quando perde: procura uma razão para a regra não valer. É uma boa altura para perguntar porque aceitamos uma definição.",
+   "extra": "Entre o infinito dos números de contar e o da reta, há algum no meio? Cantor morreu sem saber. Provou-se depois que as regras habituais da matemática **não chegam** para decidir.",
+   "sources": [
+    {
+     "title": "Hilbert's paradox of the Grand Hotel",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hilbert%27s_paradox_of_the_Grand_Hotel"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Como mostrou Cantor que há infinitos maiores do que outros?",
+     "options": [
+      "Contou até ao fim",
+      "Mediu a reta com uma régua",
+      "Provou que há mais números inteiros do que pares",
+      "Mostrou que a qualquer lista dos números entre 0 e 1 falta sempre algum"
+     ],
+     "answer": 3,
+     "explanation": "Constrói-se um número que difere de cada linha numa casa. Não está na lista, seja ela qual for."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se diz que há tantos números pares como números de contar?",
+     "answer": "Porque se podem emparelhar um a um: 1 com 2, 2 com 4, 3 com 6. Não sobra nenhum de um lado nem do outro, e é isso que quer dizer ter o mesmo tamanho.",
+     "explanation": "Nas coisas infinitas, a parte pode ser do tamanho do todo."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 9: porque flutuam os astronautas, se a gravidade lá é quase igual?",
+     "answer": "Porque eles e a estação estão a cair ao mesmo ritmo. Não há chão que os empurre, e é esse empurrão que sentimos como peso.",
+     "explanation": "Andam tão depressa para o lado que nunca chegam ao chão."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 11: porque se deve trocar de porta?",
+     "answer": "A primeira escolha acerta uma vez em três. O apresentador sabe onde está o carro e tira a cabra das outras duas, por isso os dois terços ficam na porta que sobra.",
+     "explanation": "Se ele abrisse ao calhas, era metade."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Mesmo tamanho, para Cantor",
+     "back": "Poder emparelhar um a um, sem sobras."
+    },
+    {
+     "id": "f2",
+     "front": "Argumento da diagonal",
+     "back": "Um número diferente de cada linha da lista prova que a lista estava incompleta."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-15",
+   "date": "2027-11-15",
+   "day": 319,
+   "title": "Quem inventa números começa mal",
+   "theme": "Universo, física e matemática",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque o 1 aparece mais à frente",
+    "Usar um indício sem o tratar como prova"
+   ],
+   "concept": "Em muitas listas de contas verdadeiras, três em cada dez números começam por 1. Quem inventa contas costuma não saber disto.",
+   "explanation": "Junta as populações de todos os concelhos, os valores de uma pilha de faturas ou o tamanho dos ficheiros do teu computador. Olha só para o **primeiro algarismo**. Há nove possíveis. Seria de esperar 11% para cada um. Mas o **1** aparece cerca de **30%** das vezes, e o **9** menos de **5%**.\n\nChama-se **lei de Benford**. Parece magia e é só crescimento.\n\nTens 100 euros no banco, a crescer devagar. Para o número deixar de começar por 1, tem de chegar a 200: precisa de **dobrar**. Depois, de 200 a 300, basta crescer metade. E de 900 a 1000 é só 11%, um instante. A seguir volta ao 1, e fica lá outra vez muito tempo. As coisas que crescem por **percentagens** passam a vida nos números baixos.\n\nPor isso, quem estuda fraudes gosta dela. Quando inventamos valores, tendemos a espalhar os algarismos por igual, para \"parecer ao acaso\". Fica bonito demais.\n\nEm 2011, quatro investigadores alemães testaram as contas que os países entregavam à União Europeia. As que mais se afastavam da lei eram as da **Grécia**. Já se sabia, por outras vias, que essas contas tinham sido retocadas.\n\nRepara na ordem: **já se sabia**. É fácil encontrar o culpado quando se conhece o fim. E aqui entram os cuidados.\n\nA lei só serve para valores que cobrem **várias ordens de grandeza**: de dezenas a milhões. A altura das pessoas começa quase toda por 1, e não há fraude. Preços que acabam em 99, números de telefone, limites fixos: não serve.\n\nE um desvio **não prova nada**. Uma empresa que vende sobretudo um artigo de 60 euros terá muitos seis. É um motivo para abrir a gaveta e ver. Já se usou esta lei para gritar \"fraude\" em eleições, com resultados de mesas de voto que nunca a seguiriam, porque têm todas tamanhos parecidos.",
+   "example": "Escreve as potências de 2: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024… até à trigésima, que passa dos mil milhões. Conta quantas começam por 1. São **nove em trinta**: 30%. Começadas por 9, nenhuma. A primeira só aparece na 53.ª. Ninguém escolheu estes números. Só dobraram.",
+   "application": "Vai ao extrato do banco ou às faturas de um ano e conta os primeiros algarismos de uns cem valores. Depois pede a um amigo que **invente** cem despesas e conta as dele. Compara. Se o teu extrato se afastar da regra, procura a razão inocente primeiro: uma renda fixa, um passe mensal.",
+   "extra": "A pista foi vista em 1881 por um astrónomo, Simon Newcomb. As tabelas de cálculo da biblioteca tinham as **primeiras páginas** muito mais gastas: as dos números que começam por 1. Benford redescobriu-a mais de cinquenta anos depois e ficou com o nome.",
+   "sources": [
+    {
+     "title": "Fact and Fiction in EU-Governmental Economic Data",
+     "author": "Bernhard Rauch, Max Göttsche, Gernot Brähler e Stefan Engel, German Economic Review",
+     "year": 2011,
+     "url": "https://ideas.repec.org/a/bpj/germec/v12y2011i3p243-255.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é que tantos números reais começam por 1?",
+     "options": [
+      "Porque as pessoas preferem o 1",
+      "Porque um valor que cresce por percentagens tem de dobrar para sair do 1",
+      "Porque o 1 é o primeiro da lista",
+      "Porque os computadores arredondam para baixo"
+     ],
+     "answer": 1,
+     "explanation": "De 1 a 2 é preciso dobrar. De 9 a 10 basta crescer 11%. Passa-se mais tempo no 1."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "As contas de uma empresa não seguem a lei de Benford. O que concluis?",
+     "answer": "Que vale a pena ver melhor, e mais nada. Pode haver preços fixos, um produto dominante ou valores todos do mesmo tamanho. O desvio é um indício e não uma prova.",
+     "explanation": "E a lei só se aplica a valores que cobrem várias ordens de grandeza."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Lei de Benford",
+     "back": "Em muitos dados reais, cerca de 30% dos números começam por 1 e menos de 5% por 9."
+    },
+    {
+     "id": "f2",
+     "front": "Quando não serve",
+     "back": "Valores todos do mesmo tamanho, preços fixos, números de telefone."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-16",
+   "date": "2027-11-16",
+   "day": 320,
+   "title": "O ruído que não era dos pombos",
+   "theme": "Universo, física e matemática",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que é a radiação de fundo",
+    "Corrigir a imagem do Big Bang como explosão"
+   ],
+   "concept": "Dois físicos não conseguiam calar um zumbido na antena. Limparam-na, enxotaram os pombos, e o zumbido ficou. Vinha do princípio do universo.",
+   "explanation": "No início dos anos 60, em New Jersey, Arno **Penzias** e Robert **Wilson** queriam medir ondas de rádio do céu com uma antena em forma de corneta. Havia um **ruído** a mais. Vinha de todos os lados, de dia e de noite, em qualquer estação do ano.\n\nSuspeitaram de tudo. De Nova Iorque, ali ao lado. Dos cabos. De um casal de **pombos** que vivia na antena e a tinha forrado do que os pombos forram. Apanharam-nos e limparam aquilo durante horas. O ruído continuou.\n\nA uns cinquenta quilómetros, em Princeton, a equipa de Robert **Dicke** estava a construir um aparelho para procurar precisamente aquilo. Se o universo já foi muito quente e denso, devia ter ficado um resto dessa luz, arrefecido, por todo o lado. Quando o telefone tocou e Dicke ouviu a descrição, disse aos colegas: \"Passaram-nos à frente.\"\n\nO que é essa luz? O universo está a **crescer**: quase todas as galáxias se afastam umas das outras. Anda para trás no tempo e fica tudo mais junto e mais quente. No princípio era como o interior de uma estrela, e a luz não conseguia passar, como num nevoeiro. Cerca de **380 mil anos** depois, arrefeceu o suficiente para o nevoeiro levantar. A luz desse momento anda à solta há quase **13,8 mil milhões de anos**. Esticada pela expansão, é hoje micro-ondas, a menos de 3 graus do zero absoluto.\n\nAgora o erro mais comum. O Big Bang não foi uma **explosão num sítio**, com estilhaços a voar para o vazio. Não há centro. Foi o próprio espaço a crescer, **em todo o lado**. É por isso que o ruído chega de todas as direções por igual.\n\nE cuidado com o que a teoria diz. Conta muito bem o que aconteceu **a partir** de um começo muito quente. Sobre o que houve antes, ou se a palavra \"antes\" faz sentido, não sabemos.",
+   "example": "Desenha pontos num elástico e estica-o. Escolhe um ponto qualquer: todos os outros se afastam dele, e os mais distantes afastam-se mais depressa. Agora escolhe outro ponto. Vês exatamente o mesmo. Cada um julga estar no centro. O elástico não tem centro, está só a esticar.",
+   "application": "Pensa num \"ruído\" que já deixaste de ouvir: um erro que aparece sempre na mesma folha, um atraso que ninguém explica, uma queixa que se repete. Tira os pombos primeiro, as causas simples. Se continuar igual, deixa de lhe chamar ruído. Escreve o que seria se fosse uma mensagem.",
+   "extra": "A ideia de que devia haver esse resto de calor já tinha sido publicada em 1948, por Ralph Alpher e Robert Herman. Quase ninguém se lembrou dela. Uma previsão certa também se pode perder.",
+   "sources": [
+    {
+     "title": "Discovery of the Cosmic Microwave Background",
+     "author": "APS News, This Month in Physics History",
+     "year": 2002,
+     "url": "https://www.aps.org/apsnews/2002/07/discovery-cosmic-microwave-background"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque chega a radiação de fundo de todas as direções por igual?",
+     "options": [
+      "Porque as antenas a espalham",
+      "Porque a Terra está no centro do universo",
+      "Porque o Big Bang aconteceu em todo o espaço, e não num sítio",
+      "Porque o Sol a reflete"
+     ],
+     "answer": 2,
+     "explanation": "Foi o espaço todo que esteve quente e denso. Não há um ponto de onde tenha saído."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque fizeram bem Penzias e Wilson em limpar a antena antes de pensar no universo?",
+     "answer": "Porque as explicações simples são mais prováveis e fáceis de testar. Só depois de as eliminarem é que o ruído que restava merecia uma explicação fora do comum.",
+     "explanation": "Sem isso, ninguém devia acreditar neles."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Radiação de fundo",
+     "back": "Luz do universo jovem, com 380 mil anos, hoje em micro-ondas e muito fria."
+    },
+    {
+     "id": "f2",
+     "front": "Big Bang",
+     "back": "O espaço a crescer em todo o lado. Não foi uma explosão num sítio vazio."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-17",
+   "date": "2027-11-17",
+   "day": 321,
+   "title": "A experiência que não encontrou nada",
+   "theme": "Universo, física e matemática",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que procuravam Michelson e Morley",
+    "Perceber o valor de um resultado nulo"
+   ],
+   "concept": "Em 1887, dois homens mediram o vento que a Terra devia sentir ao atravessar o espaço. Deu zero. É um dos zeros mais importantes da história.",
+   "explanation": "O som precisa de ar. As ondas do mar precisam de água. A luz é uma onda, portanto também precisa de **alguma coisa** onde ondular, mesmo no vazio entre as estrelas. No século XIX, isto era evidente. Chamavam-lhe **éter**.\n\nSe o éter enche o espaço e a Terra o atravessa a 30 quilómetros por segundo, devíamos sentir um **vento de éter**, como quem põe a mão fora da janela do carro. A luz andaria um pouco mais devagar contra esse vento do que atravessada nele.\n\nAlbert **Michelson** e Edward **Morley** montaram, em Cleveland, um aparelho para o apanhar. Um feixe de luz dividia-se em dois, em ângulo reto. Cada um ia e vinha entre espelhos, e juntavam-se de novo. Se um se atrasasse uma fração da largura de uma onda, o desenho de riscas mexia-se. Puseram tudo sobre uma pedra a **flutuar em mercúrio**, para poder rodar sem tremer.\n\nEsperavam que as riscas se deslocassem 0,4 da distância entre elas. Viram, no máximo, uns 0,02, dentro do erro. O resultado foi, segundo Michelson, decididamente **negativo**.\n\nNinguém deitou o éter fora no dia seguinte. Michelson ficou desiludido. Fizeram-se remendos. Um deles propunha que os objetos **encolhem** no sentido do movimento, na medida certa para esconder o vento. Parecia uma desculpa.\n\nEm 1905, Albert **Einstein** virou a questão. E se não houver vento porque a luz tem **a mesma velocidade para toda a gente**, ande quem mede para onde andar? Aceitando isto, o tempo e o comprimento é que têm de ceder. O éter deixou de fazer falta. E o encolhimento aparecia sozinho, como consequência.\n\nAté que ponto Einstein partiu desta experiência é discutido entre historiadores. É mais consensual que ela ajudou os outros a aceitar a ideia.\n\nUm \"não encontrámos\" só vale quando se podia **ter encontrado**. Este podia. Por isso obrigou a física a mudar.",
+   "example": "Um rio corre a 3 metros por segundo e tu nadas a 5. Vais 100 metros contra a corrente e voltas: 50 segundos mais 12,5, ou seja, **62,5**. Outro nadador atravessa 100 metros a direito e volta. Parte da força gasta-se a não ser arrastado e avança a 4: **50 segundos**. A diferença revela o rio. Com a luz, os dois nadadores chegavam sempre ao mesmo tempo.",
+   "application": "Pensa numa coisa que procuraste e não encontraste: uma avaria, um efeito de um suplemento, a prova de uma suspeita. Pergunta: se existisse, eu tinha visto? Se sim, o teu \"nada\" é uma resposta. Se não, ainda não procuraste.",
+   "extra": "Uma consequência estranha: os relógios que se movem atrasam-se. A 60% da velocidade da luz, uma hora deles são 75 minutos dos nossos. Não é ilusão. Mede-se com relógios em aviões e partículas em aceleradores.",
+   "sources": [
+    {
+     "title": "Michelson–Morley experiment",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Michelson%E2%80%93Morley_experiment"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque foi tão importante não encontrar nada?",
+     "options": [
+      "Porque o aparelho conseguia ver o efeito, se existisse, e não o viu",
+      "Porque provou que a luz não é uma onda",
+      "Porque Michelson quis provar que Einstein tinha razão",
+      "Porque mostrou que a Terra está parada"
+     ],
+     "answer": 0,
+     "explanation": "Um resultado nulo só diz alguma coisa quando o instrumento era capaz de encontrar."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que ideia de Einstein tornou o éter desnecessário?",
+     "answer": "A de que a velocidade da luz é a mesma para toda a gente, seja qual for o movimento de quem mede. Então não há vento para sentir, e são o tempo e o comprimento que se ajustam.",
+     "explanation": "O encolhimento, que parecia um remendo, passou a ser uma consequência."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Éter",
+     "back": "O meio onde se julgava que a luz ondulava. Ninguém o encontrou."
+    },
+    {
+     "id": "f2",
+     "front": "Resultado nulo útil",
+     "back": "Não encontrar, com um instrumento que podia ter encontrado."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-18",
+   "date": "2027-11-18",
+   "day": 322,
+   "title": "A roleta não se lembra",
+   "theme": "Universo, física e matemática",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Reconhecer a falácia do jogador",
+    "Distinguir quando as séries dizem alguma coisa"
+   ],
+   "concept": "Em 1913, no casino de Monte Carlo, a bola caiu no preto 26 vezes seguidas. Perderam-se fortunas a apostar no vermelho, que tinha mesmo de sair.",
+   "explanation": "Foi a 18 de agosto. A meio da série, as pessoas correram para a mesa. Dez pretos seguidos, quinze, vinte. O vermelho estava **em dívida**. A cada volta, apostavam mais. E a cada volta, a hipótese de sair vermelho era exatamente a de sempre: um pouco menos de metade.\n\nA bola não sabe o que fez. Não tem memória nem vergonha. É a **falácia do jogador**: achar que o acaso se corrige.\n\nDe onde vem? De uma ideia certa mal aplicada. Em muitas jogadas, pretos e vermelhos ficam perto de metade cada um. É verdade. Mas ficam perto porque as séries se **diluem** no meio de milhares de outras jogadas. Ninguém vem **compensar**. Esperamos que dez lançamentos se portem como dez mil.\n\nFora dos casinos, faz estragos. Um estudo com juízes de asilo nos Estados Unidos mostrou que aceitavam menos o terceiro pedido depois de dois aceites do que depois de dois recusados: 5,5 pontos percentuais a menos, quando a média de aceitação era 29%. Os casos não tinham nada a ver uns com os outros. O juiz sentia talvez que já era de mais. Coisa parecida apareceu em quem decide empréstimos e em árbitros de basebol.\n\nExiste o erro contrário: a **mão quente**. \"Marcou três, passa-lhe a bola.\" Em 1985, um estudo célebre concluiu que era ilusão, e durante trinta anos ensinou-se assim. Em 2018, Joshua **Miller** e Adam **Sanjurjo** encontraram um erro subtil nas contas. Corrigido, os **mesmos dados** apontavam para uma mão quente verdadeira. Os adeptos não estavam assim tão enganados.\n\nA diferença entre os dois casos está numa pergunta: **há alguma coisa que passe de uma vez para a outra?** Numa roleta, não. Numa pessoa, pode haver: confiança, cansaço, lesão. Numa máquina, também: uma peça gasta.\n\nSe nada passa, a série não diz nada. Se passa, procura o quê.",
+   "example": "Dez caras seguidas com uma moeda honesta. Vais lançá-la mais 990 vezes. O que esperas no fim? Das 990, metade: 495. Mais as dez que já saíram: **505 em 1000**. São 50,5%. As dez caras não foram pagas de volta. Ficaram lá, perdidas na multidão.",
+   "application": "Na próxima vez que pensares \"já é altura de\" ou \"não pode falhar outra vez\", para e faz a pergunta: o que passa de uma vez para a seguinte? Se tens decisões em série, avaliar trabalhos, entrevistar pessoas, olha para cada caso antes de te lembrares do anterior.",
+   "extra": "O erro subtil vê-se em casa. Escreve as oito sequências de três moedas. Em cada uma, vê que parte das jogadas **a seguir a uma cara** deu cara, e faz a média das seis em que isso existe. Não dá metade. Dá cinco em doze.",
+   "sources": [
+    {
+     "title": "Gambler's fallacy",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gambler%27s_fallacy"
+    },
+    {
+     "title": "Decision-Making under the Gambler's Fallacy: Evidence from Asylum Judges, Loan Officers, and Baseball Umpires",
+     "author": "Daniel Chen, Tobias Moskowitz e Kelly Shue, NBER",
+     "year": 2016,
+     "url": "https://nber.org/system/files/working_papers/w22026/w22026.pdf"
+    },
+    {
+     "title": "Surprised by the Hot Hand Fallacy? A Truth in the Law of Small Numbers",
+     "author": "Joshua Miller e Adam Sanjurjo, Econometrica",
+     "year": 2018,
+     "url": "https://arxiv.org/pdf/1902.01265"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Depois de 20 pretos seguidos numa roleta honesta, qual é a hipótese de sair vermelho?",
+     "options": [
+      "Quase certa",
+      "Muito menor do que antes",
+      "Depende do casino",
+      "A mesma de sempre, um pouco menos de metade"
+     ],
+     "answer": 3,
+     "explanation": "A bola não tem memória. As séries diluem-se com muitas jogadas, não são compensadas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode uma série dizer alguma coisa num jogador de basquetebol e nada numa roleta?",
+     "answer": "Porque numa pessoa há coisas que passam de uma jogada para outra, como a confiança ou o cansaço. Na roleta, nada passa: cada volta começa do zero.",
+     "explanation": "É a pergunta a fazer antes de ler uma série."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Falácia do jogador",
+     "back": "Achar que o acaso se corrige e que o outro resultado está \"em dívida\"."
+    },
+    {
+     "id": "f2",
+     "front": "Ler uma série",
+     "back": "Pergunta o que passa de uma vez para a outra. Se nada, a série não diz nada."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-19",
+   "date": "2027-11-19",
+   "day": 323,
+   "title": "Medir menos do que um protão",
+   "theme": "Universo, física e matemática",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que é uma onda gravitacional",
+    "Perceber para que servem dois detetores"
+   ],
+   "concept": "Dois buracos negros chocaram há 1300 milhões de anos. Em 2015, um túnel de quatro quilómetros esticou e encolheu muito menos do que o tamanho de um protão. Alguém deu por isso.",
+   "explanation": "Um **buraco negro** é um lugar onde há tanta matéria em tão pouco espaço que nem a luz sai. Não aspira nada: de longe, atrai como outra coisa com o mesmo peso. Dois deles, à roda um do outro, vão-se aproximando até se fundirem.\n\nSegundo Einstein, a gravidade é o espaço **curvado** pela matéria. Se a matéria se agita com violência, o espaço ondula, como um lago. A onda passa por nós e estica tudo num sentido enquanto encolhe no outro. São as **ondas gravitacionais**. Einstein previu-as em 1916 e duvidou que alguém as visse. O efeito é ridiculamente pequeno.\n\nO **LIGO** foi construído para isso. São dois túneis de **4 quilómetros**, em L. A luz divide-se em dois feixes, vai, volta e junta-se. Se um braço ficar mais comprido do que o outro, as ondas de luz desencontram-se. Reconheces? É o aparelho de Michelson e Morley, de há dois dias, com paciência de um século em cima.\n\nDeteta mudanças mais pequenas do que **um décimo milésimo da largura de um protão**. Com esta finura, sente-se tudo: camiões, ondas do mar, o calor dos espelhos. Como saber que não é um camião? Há **dois** LIGO, a três mil quilómetros um do outro. Um camião não passa nos dois.\n\nA 14 de setembro de 2015, os dois mexeram-se com o mesmo desenho e **7 milésimos de segundo** de diferença. Dois buracos negros, um com 36 vezes a massa do Sol e outro com 29, tinham-se tornado um só, com **62**. Faz a conta: faltam 3. Três sóis inteiros foram-se em ondas, numa fração de segundo.\n\nOs astrónomos sempre tiveram só olhos: luz, rádio, raios X. Os buracos negros não dão luz nenhuma. Agora há uma espécie de **ouvido**. Já se apanharam centenas destes choques. Da ideia à primeira deteção passaram uns quarenta anos, e muita gente séria achou que era dinheiro deitado fora.",
+   "example": "Um protão mede menos de dois milionésimos de milionésimo de milímetro. O LIGO nota 4 quilómetros a mudarem menos do que um décimo milésimo disso. É como medir a distância até à estrela mais próxima e dar por ela mudar **menos do que a largura de um cabelo**.",
+   "application": "A ideia dos dois detetores serve para tudo. Escolhe uma informação em que te vais basear esta semana. Tens uma segunda fonte que **não** tenha ido beber à primeira? Se o mesmo camião as pode abanar às duas, contas só uma.",
+   "extra": "Em 2010, uma pequena equipa pôs em segredo um sinal falso nos dados, para ver se os colegas o descobriam e como reagiam. Escreveram o artigo inteiro antes de saberem que era um teste. Aceitaram-no: era para isso que servia.",
+   "sources": [
+    {
+     "title": "Gravitational Waves Detected 100 Years After Einstein's Prediction",
+     "author": "LIGO/Caltech",
+     "year": 2016,
+     "url": "https://www.ligo.caltech.edu/news/ligo20160211"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Para que serve ter dois detetores tão longe um do outro?",
+     "options": [
+      "Para somar os dois comprimentos",
+      "Para excluir perturbações locais: uma onda verdadeira aparece nos dois",
+      "Para trabalharem por turnos",
+      "Para um vigiar o céu do norte e outro o do sul"
+     ],
+     "answer": 1,
+     "explanation": "Um camião abana um. Uma onda gravitacional passa pelos dois, com milésimos de segundo de diferença."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Entraram 36 e 29 massas do Sol e saiu um buraco negro com 62. O que aconteceu ao resto?",
+     "answer": "Faltam 3 massas do Sol. Foram libertadas em ondas gravitacionais, que esticam e encolhem o espaço ao passar.",
+     "explanation": "A massa transformou-se em energia, em menos de um segundo."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Onda gravitacional",
+     "back": "Uma ondulação do espaço. Estica num sentido e encolhe no outro ao passar."
+    },
+    {
+     "id": "f2",
+     "front": "Buraco negro",
+     "back": "Tanta matéria em tão pouco espaço que nem a luz sai. Ao longe, atrai como outra coisa qualquer do mesmo peso."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-20",
+   "date": "2027-11-20",
+   "day": 324,
+   "title": "A pizza maior",
+   "theme": "Universo, física e matemática",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Comparar tamanhos pela área e pelo volume",
+    "Usar a regra na cozinha e nas compras"
+   ],
+   "concept": "Duas pizzas médias de 25 centímetros ou uma grande de 33? Dito assim, duas parecem muito mais. São só 15% mais.",
+   "explanation": "A área de um círculo cresce com o **quadrado** do diâmetro. Se dobrares a largura, não tens o dobro da pizza. Tens **quatro vezes**.\n\nUma de 25 centímetros tem 491 centímetros quadrados. Uma de 33 tem 855. A largura cresceu um terço. A comida cresceu **74%**. É por isso que a grande quase sempre compensa.\n\nA regra é uma das mais úteis que há, e tem três linhas. Se multiplicares o tamanho de uma coisa por 2:\n- os **comprimentos** ficam a 2 vezes\n- as **áreas**, 4 vezes\n- os **volumes** e o peso, 8 vezes\n\nE o que importa está quase sempre na **diferença** entre a segunda e a terceira.\n\nO calor entra pela superfície e tem de aquecer o volume. Uma batata com o dobro da largura tem 8 vezes mais batata para aquecer e só 4 vezes mais casca por onde entra o calor. Demora muito mais. Corta-a em cubos pequenos e tens a mesma batata com muito mais superfície: fica pronta depressa. É também por isso que o gelo picado gela a bebida num instante e derrete logo, que o café moído fino sai mais forte, e que um bebé arrefece mais depressa do que tu.\n\nCom os animais dá-se o mesmo. O peso cresce com o volume, mas a força de um osso cresce com a **área** do corte. Uma formiga do tamanho de um cavalo não levantava nada: as pernas partiam. É por isso que as pernas de um elefante são grossas como troncos e as de um veado são finas. Os gigantes dos contos, com o nosso feitio e dez vezes a nossa altura, pesavam **mil vezes** mais sobre ossos cem vezes mais fortes.\n\nGalileu escreveu isto em 1638. Um modelo que aguenta não prova que a ponte aguente.\n\nQuando alguém te disser que uma coisa é \"o dobro\", pergunta: o dobro de **quê**?",
+   "example": "Média: 25 cm, 8 euros. Grande: 33 cm, 12 euros. A média sai a 8 ÷ 491, uns 1,63 cêntimos por centímetro quadrado. A grande, a 12 ÷ 855, uns **1,40**. Mas se só gostas da borda, conta o perímetro: 79 centímetros contra 104, e a média ganha, a 10,2 cêntimos por centímetro contra 11,6.",
+   "application": "Abre a ementa de uma pizzaria. Para cada tamanho, multiplica o diâmetro por si mesmo e divide o preço pelo resultado. Não precisas do π, porque é igual em todas. A que der menos é a melhor compra, se não a deitares fora. Faz o mesmo com panelas, vasos e televisões.",
+   "extra": "Uma televisão de 65 polegadas e uma de 50, do mesmo formato: a diagonal cresce 30%, a imagem cresce **69%**.",
+   "sources": [],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Uma pizza tem o dobro do diâmetro de outra, com a mesma espessura. Quanta pizza tem, comparada com a outra?",
+     "options": [
+      "O dobro",
+      "O triplo",
+      "Quatro vezes a outra",
+      "Oito vezes a outra"
+     ],
+     "answer": 2,
+     "explanation": "A área cresce com o quadrado. Se a espessura também dobrasse, seriam oito."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque cozem mais depressa as batatas cortadas em cubos?",
+     "answer": "Porque há a mesma quantidade de batata e muito mais superfície por onde o calor entra. Além disso, o meio de cada pedaço fica mais perto da água.",
+     "explanation": "A superfície cresce com o quadrado e o volume com o cubo. As coisas pequenas têm muita superfície para o que pesam."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Dobro do tamanho",
+     "back": "Comprimentos 2 vezes, áreas 4 vezes, volumes 8 vezes."
+    },
+    {
+     "id": "f2",
+     "front": "Comparar pizzas",
+     "back": "Preço a dividir pelo diâmetro ao quadrado. Ganha a que der menos."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-21",
+   "date": "2027-11-21",
+   "day": 325,
+   "title": "Os números existem sem nós?",
+   "theme": "Universo, física e matemática",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Comparar três respostas à pergunta",
+    "Discutir porque a matemática serve tão bem ao mundo"
+   ],
+   "concept": "O cinco já existia antes de haver quem contasse? Os matemáticos trabalham como se sim. Quando lhes perguntas, muitos mudam de assunto.",
+   "explanation": "Ninguém tropeçou num **sete**. Vês sete pedras, sete dias. O sete, sozinho, não está em lado nenhum. Mas também não é um capricho: que 7 seja primo não depende de votação, nem de ti.\n\nUma resposta antiga é que os números **existem**, fora do espaço e do tempo, e que os descobrimos como se descobre uma ilha. Chama-se **platonismo**. Explica porque pessoas que nunca se falaram chegam aos mesmos teoremas. Deixa um problema enorme: se não estão em lado nenhum e nunca nos tocaram, como sabemos deles?\n\nOutra é que os **inventámos**, como o xadrez. Escolhem-se regras e vê-se o que dá. Dentro do xadrez também há verdades que não dependem de ninguém. Explica bem a liberdade: pode haver geometrias diferentes. Explica mal porque um jogo inventado haveria de prever eclipses.\n\nA terceira, defendida por Hartry **Field**, é que a matemática é uma **ficção útil**. \"Sherlock Holmes vivia em Baker Street\" é verdade na história. \"Há infinitos primos\", também. Podia fazer-se ciência sem números, só com muito mais trabalho. Field tentou mostrá-lo com a teoria da gravidade de Newton.\n\nContra ele há um argumento forte. Acreditamos nos eletrões porque as nossas melhores teorias não funcionam sem eles. **Também não funcionam sem números.** Porquê acreditar nuns e não nos outros?\n\nE fica o espanto, que o físico Eugene **Wigner** tornou famoso em 1960: porque serve a matemática **tão bem**? Os gregos estudaram as elipses por gosto. Mais de 1700 anos depois, Kepler descobriu que os planetas seguem uma. Mas cuidado com as portas de 11 de novembro: vemos os casos em que serviu. A matemática que nunca serviu para nada enche bibliotecas e não dá histórias.\n\nNão há acordo. E repara no curioso: discordam sobre **o que é** um número, e nunca sobre se 7 é primo.",
+   "example": "Imagina uma civilização noutra estrela, sem dedos, no fundo de um oceano. Teria o número π? Se desenhasse círculos, a razão seria a mesma. Mas talvez nunca **contasse**, se vivesse entre correntes e não entre coisas separadas. Talvez começasse pelo contínuo, e os inteiros lhe parecessem uma curiosidade tardia. O que lá fosse igual, descobrimos. O que fosse diferente, inventámos.",
+   "application": "Escolhe uma destas coisas e diz se foi descoberta ou inventada: o zero, a semana de sete dias, a tabuada, o metro. Escreve a razão numa frase. Vê se a mesma razão se aguenta nas outras três. É aí que a posição se testa.",
+   "extra": "O zero deu séculos de discussão, e os números negativos também. \"Menos três maçãs\" parecia absurdo a gente muito séria. Depois serviram para as dívidas, e o absurdo passou.",
+   "sources": [
+    {
+     "title": "Indispensability Arguments in the Philosophy of Mathematics",
+     "author": "Mark Colyvan, Stanford Encyclopedia of Philosophy",
+     "year": 2023,
+     "url": "https://plato.stanford.edu/entries/mathphil-indis/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual é o argumento mais forte contra dizer que os números são só uma ficção?",
+     "options": [
+      "As melhores teorias científicas não funcionam sem eles, tal como não funcionam sem eletrões",
+      "Toda a gente aprende números na escola",
+      "Os números estão escritos em livros muito antigos",
+      "As calculadoras nunca se enganam"
+     ],
+     "answer": 0,
+     "explanation": "Se é por isso que aceitamos os eletrões, custa recusar os números. Field responde que se pode passar sem eles."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Qual é o problema principal de achar que os números existem fora do espaço e do tempo?",
+     "answer": "Explicar como os conhecemos. Se não estão em lado nenhum e nunca nos afetam, não se vê como chegámos até eles.",
+     "explanation": "Em troca, explica bem porque todos chegam aos mesmos teoremas."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 17: o que procuravam Michelson e Morley, e o que valeu não o encontrarem?",
+     "answer": "O vento do éter, que a Terra devia sentir ao atravessar o espaço. O aparelho podia vê-lo e não o viu. Isso abalou a ideia do éter, que Einstein depois dispensou.",
+     "explanation": "Um \"nada\" com um bom instrumento é uma resposta."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 18: porque não se aposta no vermelho depois de muitos pretos?",
+     "answer": "Porque a roleta não tem memória. A hipótese é a mesma em cada volta. As séries diluem-se com muitas jogadas, e nada as vem compensar.",
+     "explanation": "Pergunta sempre o que passa de uma vez para a outra."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Platonismo",
+     "back": "Os números existem por si, e descobrimo-los."
+    },
+    {
+     "id": "f2",
+     "front": "Ficção útil",
+     "back": "A matemática é verdadeira dentro da sua história e poupa trabalho à ciência."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-22",
+   "date": "2027-11-22",
+   "day": 326,
+   "title": "Para que serve um acelerador de partículas",
+   "theme": "Universo, física e matemática",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Avaliar o retorno da ciência fundamental",
+    "Ler com cuidado um estudo de custo e benefício"
+   ],
+   "concept": "\"E isso serve para quê?\" É a pergunta certa para quem gasta milhares de milhões a chocar partículas. A resposta honesta tem números e uma parte sem número nenhum.",
+   "explanation": "O **CERN**, na fronteira da Suíça com a França, faz chocar protões quase à velocidade da luz para ver do que é feita a matéria. Nenhum país o pagava sozinho. Em 2017, custou a cada adulto francês cerca de **2,70 euros** por ano.\n\nO que se recebe? A resposta habitual é a **Web**. Foi inventada ali em 1989, para os cientistas partilharem documentos, e entregue de graça ao mundo em 1993. É uma boa história e um mau argumento. Escolhe-se o acerto e esquece-se o resto, e talvez alguém a tivesse inventado noutro lado.\n\nUm grupo de economistas de Milão tentou fazer a conta como se faz para uma ponte. Para a renovação do grande acelerador, chegou a **1,8 francos** de benefício por cada franco gasto, com 94% de hipóteses de o saldo ser positivo. De onde vem?\n\n- Cerca de 40%, dos **jovens** que lá se formam e que ganham mais o resto da vida, quase sempre fora da física.\n- Outros 38%, de **empresas** que aprenderam a fazer peças difíceis, e de programas oferecidos a todos.\n- O resto, visitas, cultura, e o que os contribuintes dizem que pagariam para que aquilo existisse.\n\nAgora as perguntas de quem já viu contas destas. Esses jovens, brilhantes, ganhariam menos **sem** o CERN? Foi preciso supor. E o texto saiu na revista do próprio CERN, assinado por quem fez as contas. Não o torna falso. Pede uma segunda opinião.\n\nO mais curioso é o que ficou **de fora**. As descobertas. Puseram zero, porque ninguém sabe quanto valem. Quando se descobriu o eletrão, em 1897, ninguém sabia para que servia.\n\nÉ esse o problema económico. O conhecimento aproveita a todos, também a quem não pagou, e chega décadas depois. Uma empresa que o pagasse não o conseguia guardar para si. Por isso quase só os Estados o pagam.\n\nE por isso a pergunta \"serve para quê?\" se faz sempre. É justa. Só chega cedo demais.",
+   "example": "Duas propostas de 100 milhões. A primeira: uma estrada, retorno previsto de 1,5. A segunda: investigação, 95% de hipóteses de dar quase nada e 5% de dar 40 vezes mais. Em média, 0,05 × 40 = **2**. É a melhor na média e falha dezanove vezes em vinte. Quem financia um só projeto parece tolo quase sempre. Quem financia muitos, não.",
+   "application": "Pega num gasto teu que não sabes defender com números: um curso, uma viagem, um instrumento. Escreve o que esperas receber, o que receberias na mesma sem ele, e o que não consegues pôr em dinheiro. Só depois decide. Deixar uma linha em branco é mais honesto do que inventar um valor.",
+   "extra": "A partícula de **Higgs** foi prevista em 1964. O CERN só a encontrou em 2012, quase cinquenta anos depois. Ainda não se conhece uma utilidade prática para ela.",
+   "sources": [
+    {
+     "title": "The collider dividend",
+     "author": "Massimo Florio e Jessica Catalano, CERN Courier",
+     "year": 2026,
+     "url": "https://cerncourier.com/a/the-collider-dividend/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque são quase sempre os Estados a pagar a ciência fundamental?",
+     "options": [
+      "Porque as empresas não têm cientistas",
+      "Porque dá sempre lucro em poucos anos",
+      "Porque é proibido às empresas",
+      "Porque o benefício é de todos, chega tarde e quem paga não o consegue guardar para si"
+     ],
+     "answer": 3,
+     "explanation": "Quem pagasse sozinho ficava com o custo e repartia o ganho com toda a gente."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que pergunta fazes a um estudo que diz que os jovens formados no CERN ganham mais?",
+     "answer": "Ganhariam menos sem o CERN? São pessoas escolhidas por serem muito boas, e parte do que ganham viria na mesma. Conta só a diferença.",
+     "explanation": "É preciso imaginar o que aconteceria sem ele, e isso é sempre uma estimativa."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Ciência fundamental",
+     "back": "Procura perceber, sem utilidade marcada. O ganho é de todos e chega tarde."
+    },
+    {
+     "id": "f2",
+     "front": "Argumento da Web",
+     "back": "Um acerto escolhido a dedo não mostra o retorno do conjunto."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-23",
+   "date": "2027-11-23",
+   "day": 327,
+   "title": "As estrelas que deviam fugir",
+   "theme": "Universo, física e matemática",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque se fala em matéria escura",
+    "Separar o que se vê do que se supõe"
+   ],
+   "concept": "As estrelas da borda de Andrómeda andam tão depressa que deviam ter saltado para o vazio. Alguma coisa as segura. Não sabemos o quê.",
+   "explanation": "Mercúrio, colado ao Sol, corre a 47 quilómetros por segundo. Neptuno, lá longe, arrasta-se a 5. Quanto mais longe, mais devagar, porque a gravidade enfraquece. Quem anda depressa demais para o sítio onde está **foge**.\n\nNuma galáxia, quase toda a luz está no meio. Então as estrelas da borda deviam andar devagar, como Neptuno. No fim dos anos 60, Vera **Rubin** e Kent **Ford** apontaram um aparelho novo à galáxia de **Andrómeda** e mediram. As de fora andavam **tão depressa como as de dentro**.\n\nRubin achou que talvez fosse um caso estranho e mediu outras. Em 1980 publicou **21 galáxias**. Em todas, o mesmo.\n\nSó há duas saídas. Ou há ali **mais matéria** do que a que se vê, uma nuvem enorme à volta de cada galáxia, que pesa e não brilha. Ou a **lei da gravidade** está errada a grandes distâncias.\n\nA primeira chama-se **matéria escura**. Não foi só Rubin. Em 1933, Fritz **Zwicky** já tinha visto galáxias a mover-se depressa demais dentro de um enxame. E a luz que passa junto dos enxames curva-se mais do que devia. E a radiação da aula do dia 16 tem um padrão que só bate certo com ela. Contas diferentes dão quase o mesmo: umas **cinco vezes** mais matéria escura do que normal.\n\nDo outro lado, há quem prefira mexer na lei. Acerta muito bem em galáxias sozinhas. Falha nos enxames e na radiação de fundo. Por isso a maioria aposta na matéria escura.\n\nMas é uma aposta. Há décadas que se procura a **partícula**, em tanques no fundo de minas, e ninguém a apanhou. Lembras-te de julho? Urano fugia do caminho, supôs-se um planeta invisível, e lá estava Neptuno. Mercúrio também fugia, supôs-se outro planeta, e não havia. Era a **lei** que estava errada.\n\nEstamos a meio dessa história. Ainda não sabemos qual das duas é.",
+   "example": "Um carrossel com cadeiras presas por correntes. Se rodar muito depressa e as correntes forem fracas, as cadeiras voam. Vês uma cadeira a rodar a toda a velocidade, presa por um fio de lã. Não voa. O que concluis? Ou há uma corrente que não estás a ver, ou não percebes nada de fios de lã. As duas são possíveis e nenhuma se decide só a olhar.",
+   "application": "Procura na tua vida um efeito sem causa visível: uma conta que sobe, um colega que muda de humor, uma planta que definha. Escreve duas explicações: \"há aqui algo que não vejo\" e \"estou enganado sobre como isto funciona\". Que observação daria razão a uma e não à outra?",
+   "extra": "Rubin tinha dificuldade em entrar em observatórios, porque eram só para homens. Num deles disseram-lhe que não havia casa de banho para senhoras. Conta-se que recortou uma saia de papel e a colou no boneco da porta.",
+   "sources": [
+    {
+     "title": "June 1980: Vera Rubin Publishes Paper Hinting at Dark Matter",
+     "author": "Tess Joosse, APS News",
+     "year": 2023,
+     "url": "https://www.aps.org/apsnews/2023/05/vera-rubin-paper-dark-matter"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que observou Vera Rubin nas galáxias?",
+     "options": [
+      "Partículas de matéria escura",
+      "Que as estrelas de fora andam quase tão depressa como as de dentro",
+      "Que as galáxias não rodam",
+      "Que as estrelas de fora são as mais brilhantes"
+     ],
+     "answer": 1,
+     "explanation": "Pela matéria que se vê, as de fora deviam andar devagar. Ou há mais matéria, ou a lei falha."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que a matéria escura ainda não é um caso fechado?",
+     "answer": "Porque só se conhecem os efeitos dela na gravidade. Ninguém detetou a partícula, e é possível, embora menos provável, que seja a lei da gravidade a falhar.",
+     "explanation": "Com Neptuno, faltava um planeta. Com Mercúrio, a lei é que estava errada."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Matéria escura",
+     "back": "Pesa e não brilha. Seria umas cinco vezes mais do que a normal. Ninguém sabe o que é."
+    },
+    {
+     "id": "f2",
+     "front": "Curva de rotação plana",
+     "back": "As estrelas de fora andam tão depressa como as de dentro."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-24",
+   "date": "2027-11-24",
+   "day": 328,
+   "title": "A professora que não vinha no programa",
+   "theme": "Universo, física e matemática",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Contar o caminho de Emmy Noether",
+    "Explicar a ligação entre simetria e conservação"
+   ],
+   "concept": "As aulas vinham anunciadas em nome de David Hilbert. Quem aparecia para as dar era Emmy Noether. Não recebia nada, e resolveu um problema de Einstein.",
+   "explanation": "Emmy **Noether** nasceu em 1882, em Erlangen, na Alemanha. Quando quis estudar matemática, as mulheres só podiam **assistir**, com licença. Doutorou-se em 1907 e passou anos a trabalhar na universidade sem cargo nem salário.\n\nEm 1915, David **Hilbert** e Felix **Klein**, dois dos maiores nomes da época, chamaram-na a Göttingen. Tinham um problema. Na nova teoria de Einstein, a **conservação da energia** portava-se de forma estranha, e ninguém percebia porquê.\n\nA faculdade recusou dar a uma mulher o direito de ensinar. Hilbert contornou: anunciava o curso em nome dele, \"com a assistência da Dra. E. Noether\". A assistente era a professora.\n\nEm julho de 1918, a resposta foi lida na Academia de Göttingen. Por Klein, porque ela não era membro. Era muito maior do que a pergunta. Cada vez que as leis da natureza têm uma **simetria contínua**, que se pode variar aos poucos, há uma quantidade que **se conserva**.\n\nEm português corrente: uma experiência feita hoje dá o mesmo que a mesma experiência amanhã. As leis não ligam ao dia. **Por isso** a energia se conserva. Dá o mesmo aqui ou no Porto. As leis não ligam ao lugar. **Por isso** se conserva a quantidade de movimento, a que uma bola de bilhar passa à outra. Dá o mesmo virada para norte ou para leste. **Por isso** se conserva a rotação, e a Terra não para de girar.\n\nEram regras soltas, descobertas uma a uma. Passaram a ter uma **razão**. Ainda hoje, quem procura leis novas começa por procurar simetrias.\n\nEm 1919 deixaram-na ensinar em nome próprio. Um pagamento, pequeno, só uns anos depois. Entretanto mudou outra área inteira, a álgebra. Em 1933, os nazis despediram-na por ser judia. Foi para os Estados Unidos e morreu dois anos depois, aos 53, na sequência de uma operação.",
+   "example": "Uma patinadora roda com os braços abertos. Encolhe-os e gira muito mais depressa. Ninguém a empurrou. A quantidade de rotação conserva-se: com o peso mais perto do eixo, tem de girar mais depressa para dar o mesmo total. E conserva-se porque as leis não têm uma direção preferida. A pista podia estar virada para qualquer lado.",
+   "application": "Senta-te numa cadeira giratória com espaço à volta, um livro em cada mão, braços abertos. Pede que te deem um impulso leve. Encolhe os braços. Depois procura simetrias noutra coisa: uma regra que dê o mesmo resultado seja quem for a pessoa. O que é que essa simetria protege?",
+   "extra": "Em abril, na aula sobre o que é a energia, apareceu o nome dela numa nota no fim. É frequente. A maior parte das pessoas que usa o teorema de Noether nunca ouviu o resto da história.",
+   "sources": [
+    {
+     "title": "Emmy Amalie Noether",
+     "author": "J. J. O'Connor e E. F. Robertson, MacTutor, Universidade de St Andrews",
+     "year": 2014,
+     "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/"
+    },
+    {
+     "title": "In her short life, mathematician Emmy Noether changed the face of physics",
+     "author": "Emily Conover, Science News",
+     "year": 2018,
+     "url": "https://www.sciencenews.org/article/emmy-noether-theorem-legacy-physics-math"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que mostrou o teorema de Noether?",
+     "options": [
+      "Que a energia se pode criar com simetrias",
+      "Que Einstein estava errado",
+      "Que a cada simetria contínua das leis corresponde uma quantidade que se conserva",
+      "Que a natureza é sempre bonita"
+     ],
+     "answer": 2,
+     "explanation": "As leis não dependem do dia, e por isso a energia se conserva. O mesmo com o lugar e com a direção."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se conserva a energia, segundo Noether?",
+     "answer": "Porque as leis da natureza são as mesmas em qualquer momento. A mesma experiência, feita hoje ou amanhã, dá o mesmo resultado, e essa simetria no tempo obriga a energia a conservar-se.",
+     "explanation": "Onde essa simetria falha, a conservação também pode falhar."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Simetria no tempo",
+     "back": "As leis não ligam ao dia. Logo, a energia conserva-se."
+    },
+    {
+     "id": "f2",
+     "front": "Simetria no lugar e na direção",
+     "back": "Dão a conservação da quantidade de movimento e da rotação."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-25",
+   "date": "2027-11-25",
+   "day": 329,
+   "title": "\"Eu não sou de números\"",
+   "theme": "Universo, física e matemática",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a relação entre medo e desempenho na matemática",
+    "Escolher uma forma realista de recomeçar"
+   ],
+   "concept": "Ninguém diz com orgulho que não sabe ler. Que não sabe matemática, diz-se a rir, à mesa. Vale a pena perguntar o que essa frase faz a quem a diz.",
+   "explanation": "Há pessoas a quem uma conta num ecrã aperta o estômago. Chama-se **ansiedade matemática**, e não é raro: cerca de **um em cada cinco** alunos tem-na em grau moderado ou alto. Muitos levam-na para a vida adulta e escolhem cursos, empregos e bancos a fugir dela.\n\nA primeira pergunta é o que vem antes. Têm medo porque são maus, ou são maus porque têm medo?\n\nUma análise de **223 estudos** confirmou que as duas coisas andam juntas, com força pequena a moderada. Isso quer dizer que há muita gente ansiosa que é boa em contas, e muita gente descansada que é má. E quanto ao sentido, as duas coisas parecem **alimentar-se**. Uma má nota assusta. O susto faz evitar. Quem evita não treina. Quem não treina tem outra má nota.\n\nA explicação mais repetida é que o medo ocupa a **memória de trabalho**, o pequeno espaço mental onde se seguram os números enquanto se faz a conta. Faz sentido. Mas uma grande análise de 2022 procurou esse efeito e achou-o muito **fraco**, quase nulo. Ainda se discute.\n\nE o que ajuda? Também aqui a resposta fácil desiludiu. Quatro truques rápidos, como escrever sobre os medos antes de um teste, foram experimentados com 300 estudantes. **Não** baixaram a ansiedade nem subiram as notas. O que os investigadores apontam como melhor prevenção é menos bonito: ganhar **bases sólidas**. Saber mesmo, devagar, sem saltar degraus.\n\nÉ uma boa notícia. Quer dizer que o problema tem uma parte que se trabalha.\n\nE há a frase. \"Eu não sou de números\" parece uma descrição. Funciona como uma **licença**: dispensa de tentar e explica a falha antes de ela acontecer. Dita à frente de uma criança, ensina-lhe que há dois tipos de pessoas.\n\n\"Ainda não aprendi isto\" é mais comprido. E tem uma porta.",
+   "example": "Um adulto treme com percentagens desde o 6.º ano. Recomeça por uma só coisa: **10%** é andar com a vírgula uma casa. De 80 euros, 8. Faz isto uma semana, em tudo. Depois 5%, que é metade: 4. Depois 15%, que é a soma: 12. Ao fim de um mês calcula descontos na fila. Não ficou \"de números\". Subiu três degraus sem saltar nenhum.",
+   "application": "Encontra o último degrau onde te sentes seguro na matemática, mesmo que seja a tabuada do 6. Escolhe o seguinte e faz dez minutos por dia, uma semana, **sem relógio** e com as respostas à mão. Se tens crianças perto, troca durante a mesma semana a frase por \"deixa-me pensar\".",
+   "extra": "A análise de 223 estudos não encontrou diferença entre rapazes e raparigas na força da ligação. As raparigas dizem, em média, ter mais ansiedade. Não quer dizer que saibam menos.",
+   "sources": [
+    {
+     "title": "A Meta-analysis of the Relation Between Math Anxiety and Math Achievement",
+     "author": "Connie Barroso e outros, Psychological Bulletin",
+     "year": 2021,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8300863"
+    },
+    {
+     "title": "How to solve for math anxiety?",
+     "author": "Kirsten Weir, Monitor on Psychology, APA",
+     "year": 2023,
+     "url": "https://www.apa.org/monitor/2023/10/preventing-math-anxiety"
+    },
+    {
+     "title": "Math Performance and Academic Anxiety Forms, from Sociodemographic to Cognitive Aspects",
+     "author": "Sara Caviola e outros, Educational Psychology Review",
+     "year": 2022,
+     "url": "https://link.springer.com/article/10.1007/s10648-021-09618-5"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que parece ligar a ansiedade e os maus resultados em matemática?",
+     "options": [
+      "Alimentam-se uma à outra: o medo leva a evitar, e evitar impede de aprender",
+      "A ansiedade é sempre a causa de tudo",
+      "Não há ligação nenhuma",
+      "Quem tem ansiedade nunca consegue ser bom"
+     ],
+     "answer": 0,
+     "explanation": "A ligação é pequena a moderada, e provavelmente vai nos dois sentidos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é \"eu não sou de números\" mais do que uma descrição?",
+     "answer": "Porque serve de licença para não tentar e explica a falha antes de ela acontecer. Quem não tenta não treina, e a frase acaba por se confirmar.",
+     "explanation": "\"Ainda não aprendi isto\" descreve o mesmo sem fechar a porta."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Ansiedade matemática",
+     "back": "Medo perante contas. Atinge cerca de um em cada cinco alunos."
+    },
+    {
+     "id": "f2",
+     "front": "O que mais ajuda",
+     "back": "Bases sólidas, um degrau de cada vez. Os truques rápidos não mostraram efeito."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-26",
+   "date": "2027-11-26",
+   "day": 330,
+   "title": "O tempo daqui a dez dias",
+   "theme": "Universo, física e matemática",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque há um limite para a previsão",
+    "Ler uma previsão conforme a distância"
+   ],
+   "concept": "A previsão a seis dias vale hoje o que valia há dez anos a de cinco. Ganhámos um dia por década. Há uma razão para não ganharmos sempre.",
+   "explanation": "No inverno de 1961, Edward **Lorenz** corria num computador do MIT um modelo muito simples do tempo. Quis repetir uma parte. Copiou os números do papel, foi buscar um café, e quando voltou o tempo simulado não tinha **nada a ver** com o anterior.\n\nA máquina estava boa. O papel dizia **0,506**. Lá dentro, o computador usava **0,506127**. A diferença, menos de uma parte em mil, tinha crescido até mudar tudo.\n\nÉ isto o **caos**. Não é falta de regras: o modelo era exato. É que diferenças mínimas no começo **crescem** depressa. Em 1972, Lorenz deu a uma palestra um título que ficou: pode o bater de asas de uma borboleta no Brasil causar um tornado no Texas? Muita gente ouviu que a borboleta manda no tempo. A ideia é outra. Há tantas borboletas que nunca saberemos o começo com precisão que chegue.\n\nEntão como melhorou a previsão? Os satélites medem melhor o **começo**. Os computadores aguentam mapas mais finos. E deixou-se de fazer **uma** previsão. Fazem-se umas cinquenta, cada uma com um começo ligeiramente diferente. Se quase todas dão chuva, há confiança. Se se espalham, ninguém sabe, e o honesto é dizê-lo.\n\nDesde fevereiro de 2025, o centro europeu usa também um modelo de **inteligência artificial**, que não calcula a física do ar: aprendeu com décadas de tempo passado. Em várias medidas foi mais certeiro, e gasta cerca de mil vezes menos energia. Mas parte do mesmo começo imperfeito.\n\nPor isso há um teto. Uma trovoada prevê-se com **horas**. Uma tempestade grande, com **uma a duas semanas**. Para lá disso, não se sabe se chove no dia 14. Sabe-se se o mês tem mais hipóteses de ser seco.\n\nO **clima** é outra pergunta. Não sei o que sai no próximo dado. Sei muito bem a média de mil.",
+   "example": "Supõe, para simplificar, que o erro **dobra** a cada dois dias. Ao fim de dez dias dobrou cinco vezes: 32 vezes maior. Agora compras aparelhos duas vezes melhores e cortas o erro inicial a metade. Quanto ganhas? **Dois dias.** Outra melhoria igual, mais dois dias. Cada passo custa o mesmo esforço ou mais, e dá sempre o mesmo bocadinho.",
+   "application": "Durante uma semana, aponta a previsão para o sábado seguinte, todos os dias. Vê quando deixou de mudar. É aí que vale a pena decidir. Regra prática: até três dias, planeia. De quatro a sete, tem um plano B. Acima de dez, com um símbolo de sol e uma hora marcada, desconfia da aplicação.",
+   "extra": "O mesmo Lorenz mostrou que nem sempre vale a pena prever mais longe. Vale saber **quando** se pode confiar. Há dias em que a atmosfera está calma e uma semana é fácil, e há dias em que nem amanhã.",
+   "sources": [
+    {
+     "title": "When the Butterfly Effect Took Flight",
+     "author": "Peter Dizikes, MIT Technology Review",
+     "year": 2011,
+     "url": "https://www.technologyreview.com/2011/02/22/196987/when-the-butterfly-effect-took-flight/"
+    },
+    {
+     "title": "The quiet revolution of numerical weather prediction",
+     "author": "Peter Bauer, Alan Thorpe e Gilbert Brunet, Nature",
+     "year": 2015,
+     "url": "https://www.icon-art.kit.edu/userguide/images/8/84/Nature14956.pdf"
+    },
+    {
+     "title": "ECMWF's AI forecasts become operational",
+     "author": "ECMWF",
+     "year": 2025,
+     "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque há um limite para prever o tempo, mesmo com ótimos computadores?",
+     "options": [
+      "Porque o tempo não segue leis",
+      "Porque os satélites falham à noite",
+      "Porque as borboletas não são vigiadas",
+      "Porque pequenos erros no começo crescem até tomarem conta da previsão"
+     ],
+     "answer": 3,
+     "explanation": "As regras são conhecidas. O começo é que nunca se mede com precisão infinita."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Para que servem cinquenta previsões em vez de uma?",
+     "answer": "Para ver quanto se afastam entre si. Se quase todas concordam, há confiança. Se se espalham, o futuro está em aberto, e isso também é informação.",
+     "explanation": "Cada uma parte de um começo ligeiramente diferente, dentro do erro das medições."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Caos",
+     "back": "Há regras exatas, mas diferenças minúsculas no começo crescem depressa."
+    },
+    {
+     "id": "f2",
+     "front": "Previsão do tempo",
+     "back": "Ganha cerca de um dia por década. O teto anda por uma a duas semanas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-27",
+   "date": "2027-11-27",
+   "day": 331,
+   "title": "Trinta e um dominós",
+   "theme": "Universo, física e matemática",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Procurar o que nunca muda num problema",
+    "Distinguir não conseguir de ser impossível"
+   ],
+   "concept": "Um tabuleiro de xadrez sem dois cantos opostos. Trinta e um dominós. Podes tentar a vida toda. Ou podes perceber em dez segundos.",
+   "explanation": "Um tabuleiro de xadrez tem 64 casas. Corta dois cantos **opostos**. Ficam 62. Um dominó tapa duas casas vizinhas. Trinta e um dominós tapam 62. Consegues cobrir o tabuleiro?\n\nExperimenta em papel. Quase dá. Sobram sempre pelo menos duas casas que não se tocam. Mudas aqui, sobram noutro lado. Ao fim de uma hora, o que sabes? Que **tu** não conseguiste. Pode haver uma maneira.\n\nAgora olha para as **cores**. Um dominó tapa sempre uma casa branca e uma preta, ponhas como puseres. Trinta e um dominós tapam 31 brancas e 31 pretas. Mas dois cantos opostos são da **mesma cor**. Ficaram 32 de uma e 30 da outra. **Não dá.** Nem hoje, nem com um computador, nem com uma ideia genial.\n\nO problema é de 1946, do filósofo Max **Black**. E o que ele ensina é o truque preferido dos matemáticos: procurar uma coisa que **não muda**, faças o que fizeres. Chama-se **invariante**. Se o princípio e o fim diferem nela, não há caminho entre os dois.\n\nTem duas vantagens enormes. A primeira é poupar tempo. A segunda é a diferença entre \"ninguém conseguiu\" e \"**ninguém pode** conseguir\". Mil tentativas falhadas são um indício. Uma razão é uma prova.\n\nFora do papel, os invariantes também existem.\n- O dia tem **24 horas**. Um plano que some 27 não se resolve com motivação.\n- Numa mesa, o que uns **ganham** no jogo outros perdem.\n- Num ano, a soma do que entra menos o que sai é o que a conta mexeu. Se não bate, falta uma linha.\n\nAntes de te esforçares mais, pergunta: há aqui uma soma que **não fecha**?\n\nMas cuidado com o contrário. Muita coisa dita impossível só era difícil. A diferença está em conseguires mostrar o quê. Se não sabes dizer **qual** é o invariante, ainda só estás cansado.",
+   "example": "Numa festa há 15 pessoas. Pode cada uma conhecer exatamente 3 das outras? Tenta desenhar. Agora conta: 15 vezes 3 são **45** pontas de linha. Mas cada amizade tem **duas** pontas, uma em cada pessoa, e 45 é ímpar. Impossível. Com 14 pessoas, 42 pontas, 21 linhas: aí já se consegue.",
+   "application": "Faz o tabuleiro a sério, com moedas ou feijões e pedaços de papel, e dá-o a alguém. Não digas nada durante cinco minutos. Depois, uma palavra: \"cores\". Repara na cara. E escolhe um plano teu que anda sempre a falhar: soma as horas, ou o dinheiro, que ele pede. Fecha?",
+   "extra": "Se em vez disso cortares **uma casa de cada cor**, onde quiseres, dá sempre. Provou-o Ralph Gomory: percorre-se o tabuleiro todo num só caminho fechado, e os dois cortes partem-no em pedaços que os dominós enchem certos.",
+   "sources": [
+    {
+     "title": "Mutilated chessboard problem",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mutilated_chessboard_problem"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é impossível cobrir o tabuleiro sem dois cantos opostos?",
+     "options": [
+      "Porque 62 é um número grande demais",
+      "Porque cada dominó tapa uma casa de cada cor, e ficaram 32 de uma e 30 da outra",
+      "Porque os dominós não chegam",
+      "Porque ninguém o conseguiu até hoje"
+     ],
+     "answer": 1,
+     "explanation": "Dois cantos opostos têm a mesma cor. A conta das cores nunca fecha."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que diferença há entre \"tentei muito e não consegui\" e \"é impossível\"?",
+     "answer": "A primeira fala de quem tentou e deixa em aberto que haja uma maneira. A segunda precisa de uma razão que valha para todas as tentativas, como as cores do tabuleiro.",
+     "explanation": "Sem a razão, só se sabe que ainda não se conseguiu."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Invariante",
+     "back": "O que não muda, faças o que fizeres. Se começo e fim diferem nele, não há caminho."
+    },
+    {
+     "id": "f2",
+     "front": "15 pessoas com 3 amigos cada",
+     "back": "Impossível: 45 pontas não formam pares."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-28",
+   "date": "2027-11-28",
+   "day": 332,
+   "title": "Porque não te lembras de amanhã",
+   "theme": "Universo, física e matemática",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que é a entropia sem dizer \"desordem\"",
+    "Perceber o que fica por explicar na seta do tempo"
+   ],
+   "concept": "Um ovo parte-se e nunca se junta. Mas as leis que regem cada bocadinho do ovo funcionam igualmente bem de trás para a frente. De onde vem então a direção do tempo?",
+   "explanation": "Filma duas bolas de bilhar a chocar e passa o filme ao contrário. Ninguém nota. Filma um ovo a cair e passa ao contrário. Toda a gente ri. No entanto, o ovo é feito de partículas, e cada uma segue leis que **não distinguem** para trás de para a frente. (Há exceções minúsculas, que não chegam para explicar o ovo.)\n\nLudwig **Boltzmann** encontrou a chave: **contar**. Um ovo inteiro só se faz de poucas maneiras. Um ovo partido faz-se de uma quantidade incrível de maneiras, pedaço para aqui, gema para ali. Se tudo se mexe ao acaso, é quase certo passar de poucas para muitas. O contrário não é proibido. É só tão improvável que nunca o verás.\n\nÀ medida de quantas maneiras há chama-se **entropia**. Costuma traduzir-se por desordem, e engana. É mais **contagem** do que arrumação. O café e o leite misturam-se porque há muito mais maneiras de estarem misturados.\n\nParece resolvido. Mas ainda em vida de Boltzmann lhe fizeram uma pergunta terrível. Se é só contagem, e as leis são iguais nos dois sentidos, então o argumento também vale **para trás**. O mais provável seria que este ovo inteiro tivesse vindo de um ovo partido. E não veio. Veio de uma galinha.\n\nFalta uma peça: que o universo tenha **começado** com entropia muito baixa. Os filósofos chamam-lhe **hipótese do passado**. Se começou em poucas maneiras, tudo o resto é ir passando de poucas para muitas. O ovo inteiro, a estrela, tu: restos desse começo. O tempo tem direção porque um dos lados tem uma ponta **especial**.\n\nE porque começou assim? Não sabemos. Uns acham que precisa de explicação. Outros, que é um facto como uma lei. E também se discute se é isto que explica porque te **lembras** de ontem e não de amanhã, ou se falta ainda qualquer coisa.\n\nFica com isto: nas leis das partículas, ninguém encontrou o **agora**.",
+   "example": "Cem moedas numa caixa, todas com a cara para cima. Só há **uma** maneira. Abana. Para saírem 50 e 50 há cerca de 100 000 000 000 000 000 000 000 000 000 de maneiras: um 1 e vinte e nove zeros. Se abanasses uma vez por segundo desde o começo do universo, ainda não tinhas visto as cem caras. Um ovo tem muito mais do que cem moedas.",
+   "application": "Escolhe três coisas da tua semana e filma-as na cabeça ao contrário: beber um café, escrever uma mensagem, uma bola a saltar. Quais pareciam normais? Depois a pergunta mais séria: que coisa tua é fácil de desfazer e difícil de refazer? Trata-a com o cuidado que o ovo pede.",
+   "extra": "Um frigorífico arrefece e um ser vivo cresce e organiza-se. Não violam nada: por cada pedacinho de ordem que fazem, deitam mais entropia para fora, em calor. A soma sobe sempre.",
+   "sources": [
+    {
+     "title": "Thermodynamic Asymmetry in Time",
+     "author": "Craig Callender, Stanford Encyclopedia of Philosophy",
+     "year": 2026,
+     "url": "https://plato.stanford.edu/entries/time-thermo/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é que um ovo partido não se volta a juntar?",
+     "options": [
+      "Porque as leis da física o proíbem",
+      "Porque o tempo empurra as partículas",
+      "Porque há muitíssimo mais maneiras de estar partido do que inteiro",
+      "Porque se perdeu matéria"
+     ],
+     "answer": 2,
+     "explanation": "Não é proibido. É tão improvável que nunca se verá."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não basta contar maneiras para explicar a direção do tempo?",
+     "answer": "Porque a mesma contagem, feita para trás, diria que o passado também tinha mais entropia. É preciso juntar que o universo começou num estado de entropia muito baixa.",
+     "explanation": "Porque começou assim, não se sabe."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 23: quais são as duas saídas para as estrelas rápidas da borda das galáxias?",
+     "answer": "Ou há ali matéria que pesa e não se vê, a matéria escura, ou a lei da gravidade falha a grandes distâncias. A maioria aposta na primeira, mas ninguém detetou a partícula.",
+     "explanation": "Com Neptuno faltava matéria. Com Mercúrio falhava a lei."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 27: o que é um invariante e para que serve?",
+     "answer": "É uma coisa que não muda, faças o que fizeres. Se o ponto de partida e o de chegada diferem nela, não há caminho entre os dois, e prova-se que é impossível.",
+     "explanation": "No tabuleiro, eram as cores."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Entropia",
+     "back": "Mede de quantas maneiras as partes se podem dispor sem se notar diferença no todo."
+    },
+    {
+     "id": "f2",
+     "front": "Hipótese do passado",
+     "back": "O universo começou com entropia muito baixa. Porquê, não se sabe."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-29",
+   "date": "2027-11-29",
+   "day": 333,
+   "title": "O elefante e a cidade",
+   "theme": "Universo, física e matemática",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Ler uma regra de escala",
+    "Distinguir uma regularidade da causa dela"
+   ],
+   "concept": "Uma cidade com o dobro da gente não tem o dobro das estradas. Tem menos. E a soma dos salários não é o dobro. É mais. O crime faz como os salários.",
+   "explanation": "Um elefante pesa como 200 mil ratinhos. Não come como 200 mil ratinhos. Come muito menos. Quando um animal tem o **dobro** do peso, gasta só cerca de **70%** mais energia. Ser grande poupa.\n\nEm 2007, um grupo de físicos perguntou se as cidades eram assim. Juntaram dados de centenas, nos Estados Unidos, na China e na Europa. Apareceram três famílias.\n\n**Coisas de cada um.** Casas, água em casa. Dobro da gente, **dobro** das casas. Cada pessoa precisa da sua.\n\n**Coisas partilhadas.** Estradas, bombas de gasolina. Dobro da gente, só uns **70 a 80%** mais. Aqui a cidade é um elefante: a mesma rua serve mais pessoas.\n\n**Coisas que nascem do encontro.** Salários, patentes. Dobro da gente, **mais do que** o dobro. Por pessoa, uns 9% a mais nos salários e 20% nas patentes. Nenhum animal faz isto. Quanto mais gente se cruza, mais negócios, ideias e trocas. E o **crime** está na mesma família, com uns 12%. Vem do mesmo sítio, do encontro. As doenças que se pegam também.\n\nÉ uma ideia bonita, e diz uma coisa séria: não se fica com metade do pacote.\n\nAgora, os travões. **O que é uma cidade?** Só o concelho? Também os arredores onde as pessoas dormem? Os próprios autores avisam que a escolha muda o resultado: se contares mal os limites, o bónus encolhe.\n\n**Causa e efeito.** As pessoas ganham mais porque a cidade é grande, ou quem ganha mais vai para lá? As duas coisas, em doses que se discutem. Mudares-te não te dá os 9%.\n\nE o salário não é o que **sobra**. A renda também sobe com o tamanho, e muitas vezes come a diferença.\n\nUma regra de escala é um ponto de comparação. Se a tua cidade tem menos crime do que o tamanho dela faria esperar, vale a pena ver o que faz de diferente. É mais útil do que uma lista das cidades com mais crimes, que no fundo é uma lista das **maiores**.",
+   "example": "Cidade A: 100 mil habitantes, 3000 crimes. Cidade B: 200 mil, 6500 crimes. A notícia diz que B é pior, até por habitante: 32,5 por mil contra 30. Mas pela regra, com o dobro da gente esperavam-se 3000 × 2,23, uns **6700**. B está ligeiramente **melhor** do que o tamanho dela prevê.",
+   "application": "Procura uma tabela que compare concelhos em números totais: acidentes, lojas, assaltos, médicos. Divide pelos habitantes. A ordem mudou? Depois pergunta de que família é aquilo: de cada um, partilhado ou nascido do encontro. Só então diz quem está bem.",
+   "extra": "A regra dos animais tem uma consequência curiosa. Os pequenos vivem depressa e pouco, os grandes devagar e muito. Em número de batimentos do coração, um rato e um elefante andam por ordens de grandeza parecidas: perto de mil milhões na vida inteira.",
+   "sources": [
+    {
+     "title": "Growth, innovation, scaling, and the pace of life in cities",
+     "author": "Luís Bettencourt, José Lobo, Dirk Helbing, Christian Kühnert e Geoffrey West, PNAS",
+     "year": 2007,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1852329"
+    },
+    {
+     "title": "The hypothesis of urban scaling: formalization, implications and challenges",
+     "author": "Luís Bettencourt, José Lobo e Hyejin Youn",
+     "year": 2013,
+     "url": "https://www.arxiv.org/pdf/1301.5919"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Quando uma cidade dobra de população, o que acontece em média aos salários totais e às estradas?",
+     "options": [
+      "Os salários mais do que dobram e as estradas menos do que dobram",
+      "Os dois dobram",
+      "Os salários ficam iguais e as estradas dobram",
+      "Os dois crescem menos do que o dobro"
+     ],
+     "answer": 0,
+     "explanation": "As estradas partilham-se. Os salários crescem com os encontros. O crime também."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não podes concluir que mudar para uma cidade com o dobro da gente te aumenta o salário 9%?",
+     "answer": "Porque quem tem mais qualificações vai mais para cidades grandes, e parte da diferença é das pessoas e não do lugar. E a renda também sobe, por isso o que sobra pode não mudar.",
+     "explanation": "A regra descreve cidades. Não faz promessas a cada pessoa."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Três famílias da cidade",
+     "back": "De cada um: dobro. Partilhadas: menos do dobro. Nascidas do encontro: mais do que o dobro."
+    },
+    {
+     "id": "f2",
+     "front": "Animal com o dobro do peso",
+     "back": "Gasta só cerca de 70% mais energia."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-11-30",
+   "date": "2027-11-30",
+   "day": 334,
+   "title": "Onde está toda a gente?",
+   "theme": "Universo, física e matemática",
+   "category": "ciencia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o paradoxo de Fermi",
+    "Ver porque uma média pode esconder a resposta"
+   ],
+   "concept": "Há centenas de milhares de milhões de estrelas na galáxia, quase todas com planetas. E não ouvimos ninguém. O silêncio quer dizer alguma coisa?",
+   "explanation": "Verão de 1950, almoço em Los Alamos. A conversa vai em discos voadores. De repente, o físico Enrico **Fermi** pergunta: \"Mas onde está toda a gente?\" Riram-se todos.\n\nSegundo quem lá estava, Fermi duvidava era das **viagens** entre estrelas. A versão forte veio em 1975, com outro autor: se houvesse civilizações, uma já teria tido milhões de anos para chegar cá. Não estão cá. Logo, não existem. É a esta que se chama o **paradoxo de Fermi**.\n\nAs respostas são muitas. As distâncias são brutais. Podem não querer falar. Podem durar pouco. A vida pode ser comum e a inteligência raríssima. Ou procurámos mal: escutámos uma parte mínima do céu, pouco tempo.\n\nPara arrumar a questão usa-se uma **multiplicação**: quantas estrelas, que parte com planetas, que parte com vida, que parte com inteligência, quanto tempo dura. Cada um mete os seus palpites, e saem milhares de civilizações. Aí o silêncio parece um mistério.\n\nEm 2018, três investigadores de Oxford apontaram o erro. Em alguns destes números, a nossa ignorância é **imensa**. A probabilidade de a vida começar pode ser um em dois ou um em mil milhões de milhões. Meter lá um palpite médio é fingir que se sabe. Fizeram a conta com a ignorância toda lá dentro. Resultado: a hipótese de estarmos **sós na galáxia** andava entre 30 e 50%, conforme os dados usados. Se assim é, o silêncio não tem nada de estranho.\n\nIsto **não prova** que estamos sós. Diz que não temos razão para nos espantarmos. A resposta está por saber.\n\nE é bom vê-lo depois de um mês destes. Medimos estrelas com o polegar, a luz do começo com uma antena suja, um choque de buracos negros com espelhos. Tudo isso feito a partir de um ponto azul. Se há mais alguém, não sabemos. Se não há, a conversa depende de nós.\n\nAmanhã começa **dezembro**, o último mês: a sociedade e o futuro.",
+   "example": "Nove condições, cada uma com 1 hipótese em 10. Juntas, uma em mil milhões por estrela. Com 100 mil milhões de estrelas, esperas **100** civilizações, e uma galáxia vazia é quase impossível. Agora admite que não sabes: cada condição pode estar em qualquer ponto entre 0 e 2 em 10. A média é a mesma. Mas a galáxia vazia passa a ter **21%** de hipóteses. Só mudou a honestidade.",
+   "application": "Pega numa previsão tua feita de vários passos: um negócio, uma obra, uma mudança. Escreve para cada passo um intervalo, o pior e o melhor caso razoáveis, em vez de um número. Multiplica os piores. Multiplica os melhores. O espaço entre os dois é o que na verdade sabes. Guarda a folha para o balanço do ano.",
+   "extra": "Se um dia se encontrar vida em Marte ou numa lua de Saturno, nascida **à parte** da nossa, a conta muda num instante. Dois começos no mesmo sistema solar queriam dizer que começar é fácil.",
+   "sources": [
+    {
+     "title": "Dissolving the Fermi Paradox",
+     "author": "Anders Sandberg, Eric Drexler e Toby Ord",
+     "year": 2018,
+     "url": "https://arxiv.org/abs/1806.02404"
+    },
+    {
+     "title": "The Fermi Paradox Is Not Fermi's, and It Is Not a Paradox",
+     "author": "Robert H. Gray, Scientific American",
+     "url": "https://www.scientificamerican.com/article/the-fermi-paradox-is-not-fermi-s-and-it-is-not-a-paradox/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que erro apontaram os investigadores de Oxford às contas sobre civilizações?",
+     "options": [
+      "Usavam poucas estrelas",
+      "Esqueciam-se da idade do universo",
+      "Punham palpites únicos onde a ignorância é enorme",
+      "Multiplicavam em vez de somar"
+     ],
+     "answer": 2,
+     "explanation": "Com a incerteza toda dentro da conta, uma galáxia sem mais ninguém deixa de ser estranha."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O silêncio do céu prova que estamos sós?",
+     "answer": "Não. Escutámos pouco, as distâncias são enormes e há muitas explicações possíveis. O que o estudo mostra é que o silêncio também não é um mistério: estarmos sós seria bastante provável com o que sabemos.",
+     "explanation": "Falta de prova só pesa quando se procurou bem."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 16: porque não foi o Big Bang uma explosão num sítio?",
+     "answer": "Porque foi o próprio espaço a crescer, em todo o lado. Não há centro nem um vazio à volta. Por isso a radiação de fundo chega de todas as direções por igual.",
+     "explanation": "Cada ponto do elástico vê os outros a afastar-se."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 26: porque se fazem cinquenta previsões do tempo em vez de uma?",
+     "answer": "Porque o começo nunca se conhece exatamente e os erros crescem. Vendo quanto as cinquenta se afastam, fica-se a saber quanta confiança merece a previsão.",
+     "explanation": "Mostrar a incerteza é parte da resposta. Hoje também."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Paradoxo de Fermi",
+     "back": "Com tantas estrelas, porque não vemos sinais de mais ninguém?"
+    },
+    {
+     "id": "f2",
+     "front": "Um palpite médio no lugar da ignorância",
+     "back": "Dá uma falsa certeza. Usa um intervalo."
+    }
+   ]
+  }
+ ]
+}
