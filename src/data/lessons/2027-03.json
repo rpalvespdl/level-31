@@ -1,0 +1,2046 @@
+{
+ "format": "level31-content",
+ "version": 1,
+ "lessons": [
+  {
+   "id": "l31-2027-03-01",
+   "date": "2027-03-01",
+   "day": 60,
+   "title": "A agricultura foi um bom negócio?",
+   "theme": "História das civilizações",
+   "category": "economia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o paradoxo da agricultura",
+    "Distinguir o que é bom para um grupo do que é bom para cada pessoa"
+   ],
+   "concept": "A agricultura alimentou mais gente, mas não melhor cada pessoa. Uma mudança pode vencer sem melhorar a vida de quem a faz.",
+   "explanation": "Durante quase toda a nossa história, as pessoas viveram da caça, da pesca e da recolha. Há cerca de 11 mil anos, no Próximo Oriente, algumas começaram a semear. O mesmo aconteceu depois, de forma independente, na China, na Mesoamérica, nos Andes e noutros lugares. Parece progresso puro. Os ossos contam outra história.\n\nUm estudo de 2022 juntou esqueletos e ADN antigo de 167 adultos europeus. Os genes dão uma ideia da altura que cada um poderia atingir, e os ossos mostram a que atingiu. Os primeiros agricultores ficaram, em média, quase quatro centímetros abaixo do esperado, quando comparados com quem viveu antes. Os autores pedem prudência, porque a diferença encolhe quando se tem em conta a ascendência. Mas o sinal vai no sentido de muitos outros estudos: dieta menos variada, mais doenças, mais cáries.\n\nEntão porque é que a agricultura ganhou? Porque um hectare semeado sustenta muito mais gente do que um hectare de floresta. Os grupos agrícolas cresceram, ocuparam terra e empurraram ou absorveram os vizinhos. Não precisavam de viver melhor. Bastava-lhes serem mais.\n\nHá ainda uma armadilha. Cada passo parecia sensato: semear um pouco, ficar mais tempo, ter mais filhos. Algumas gerações depois, havia bocas a mais para voltar atrás, e ninguém se lembrava de outra vida. Ninguém escolheu a mudança inteira.\n\nE depois veio o que não existia antes: **excedente**. O cereal guarda-se. Pode alimentar quem não o cultiva, como o oleiro, o soldado ou o escriba. Também pode ser contado, taxado e roubado. Quase tudo o que vais ver este mês, das cidades aos impostos, assenta num celeiro.\n\nRepara na pergunta que fizemos: bom para quem? Vai ser útil o mês inteiro.",
+   "example": "Uma aldeia de 100 pessoas come bem do que recolhe. Outra, no mesmo espaço, semeia e alimenta 500, cada uma com uma dieta pior. Pergunta a uma pessoa qualquer onde preferia viver e talvez escolha a primeira. Pergunta que aldeia terá mais descendentes daqui a mil anos e a resposta é a segunda.",
+   "application": "Procura na tua vida uma mudança que foi aceite passo a passo e que ninguém escolheu por inteiro: um horário, uma aplicação, uma despesa mensal. Pergunta duas coisas. Se me propusessem hoje o resultado completo, aceitava? E quanto custaria sair? A primeira resposta diz-te se vale a pena; a segunda, porque continuas.",
+   "extra": "Muitas sociedades viveram séculos entre os dois mundos, com hortas e caça ao mesmo tempo. A passagem não foi uma revolução de uma tarde, e nem sempre foi num só sentido.",
+   "sources": [
+    {
+     "title": "An integrative skeletal and paleogenomic analysis of stature variation suggests relatively reduced health for early European farmers",
+     "author": "Stephanie Marciniak, Christina M. Bergey, Ana Maria Silva e colegas",
+     "year": 2022,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9169634"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque se espalhou a agricultura, se a saúde de cada agricultor podia piorar?",
+     "options": [
+      "Porque os agricultores não sabiam que estavam doentes",
+      "Porque sustentava mais pessoas na mesma terra e os seus grupos cresciam",
+      "Porque exigia menos trabalho",
+      "Porque a caça tinha acabado em todo o mundo"
+     ],
+     "answer": 1,
+     "explanation": "O número contava mais do que o bem-estar. Grupos maiores ocupam terra, mesmo que cada pessoa viva pior."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que torna o cereal diferente de fruta fresca na formação de um Estado?",
+     "answer": "Guarda-se, conta-se e transporta-se. Permite acumular excedente, alimentar quem não cultiva e cobrar impostos. A fruta estraga-se e é difícil de taxar ou armazenar.",
+     "explanation": "A palavra essencial é excedente armazenável."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Excedente",
+     "back": "Produção acima do que os produtores consomem. Permite alimentar quem faz outras coisas."
+    },
+    {
+     "id": "f2",
+     "front": "O paradoxo da agricultura",
+     "back": "Sustentou mais gente, mas a saúde de muitos dos primeiros agricultores terá piorado."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-02",
+   "date": "2027-03-02",
+   "day": 61,
+   "title": "Um relógio escondido em cada osso",
+   "theme": "História das civilizações",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como funciona a datação por carbono 14",
+    "Calcular uma idade simples a partir da meia-vida"
+   ],
+   "concept": "Tudo o que viveu deixa de repor carbono 14 quando morre. O que falta diz-nos há quanto tempo.",
+   "explanation": "Como sabemos que uma semente tem dez mil anos? Durante muito tempo, não sabíamos. Os arqueólogos diziam que uma camada era mais antiga do que outra, mas não quanto. No fim dos anos 1940, em Chicago, Willard Libby mudou isso.\n\nOs raios cósmicos criam sem parar, no alto da atmosfera, uma forma instável de carbono, o **carbono 14**. As plantas absorvem-no do ar, os animais comem as plantas, e cada ser vivo mantém uma pequena proporção dele. Quando morre, deixa de o repor. A partir daí, metade desaparece a cada 5730 anos, aproximadamente. É a **meia-vida**. Medes o que resta e sabes há quanto tempo o relógio começou a contar.\n\nO método tem limites que convém conhecer. Só serve para o que já esteve vivo: osso, madeira, carvão, linho. Uma pedra não se data assim. Passados cerca de 60 mil anos, resta tão pouco que já não se distingue da contaminação. E a data é a da morte do organismo, não a do uso. Uma viga pode vir de uma árvore cortada séculos antes da casa.\n\nHá ainda um problema mais subtil. A quantidade de carbono 14 na atmosfera variou ao longo do tempo. Se supusermos que foi constante, erramos, às vezes por séculos. A solução veio das árvores. Cada anel é um ano. Medindo o carbono em anéis de idade conhecida, construiu-se uma curva que corrige o relógio. Chama-se **calibração**, e por isso as datas sérias aparecem como um intervalo e uma probabilidade, e não como um ano exato.\n\nVale a pena reparar na forma como se ganhou confiança. Libby começou por objetos cuja idade já se conhecia por outros meios, como madeira de um túmulo egípcio. Um instrumento novo prova-se primeiro onde sabemos a resposta.",
+   "example": "Um pedaço de carvão tem um quarto do carbono 14 que teria uma árvore viva. Uma meia-vida deixa metade. Duas deixam um quarto. A idade é cerca de 2 × 5730 = 11 460 anos, antes de calibrar. Se tivesse um oitavo, seriam três meias-vidas, uns 17 200 anos.",
+   "application": "Quando leres que algo \"tem 5000 anos\", pergunta três coisas. O que foi exatamente datado, o objeto ou algo encontrado ao lado? Com que método? E qual é o intervalo? Usa a mesma ideia noutros instrumentos: antes de confiares numa balança ou num sensor novo, testa-o com um peso ou valor que já conheces.",
+   "extra": "Os testes nucleares dos anos 1950 e 1960 quase duplicaram o carbono 14 na atmosfera do hemisfério norte. O pico ficou gravado em tudo o que cresceu nessa altura, e hoje ajuda a detetar falsificações.",
+   "sources": [
+    {
+     "title": "Carbon-14 dating, explained",
+     "author": "Steve Koppes e Louise Lerner, Universidade de Chicago",
+     "url": "https://news.uchicago.edu/explainer/carbon-14-dating-explained"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Um osso conserva um oitavo do carbono 14 original. Quantas meias-vidas passaram?",
+     "options": [
+      "Duas",
+      "Quatro",
+      "Três",
+      "Oito"
+     ],
+     "answer": 2,
+     "explanation": "Metade, um quarto, um oitavo: três divisões por dois. São cerca de 17 200 anos antes de calibrar."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Datou-se a madeira de uma porta e o resultado é 200 anos anterior à casa. Dá duas explicações possíveis.",
+     "answer": "A madeira pode ter sido cortada muito antes e reutilizada, ou vir do interior de uma árvore velha, cujos anéis centrais são mais antigos. O método data a morte daquela madeira, e não a construção.",
+     "explanation": "Distinguir a data do material da data do uso é o ponto essencial."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Meia-vida do carbono 14",
+     "back": "Cerca de 5730 anos: o tempo em que metade desaparece."
+    },
+    {
+     "id": "f2",
+     "front": "Porque se calibra uma data de carbono 14?",
+     "back": "Porque a quantidade na atmosfera variou. Os anéis das árvores permitem corrigir."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-03",
+   "date": "2027-03-03",
+   "day": 62,
+   "title": "Uruk, ou como viver com desconhecidos",
+   "theme": "História das civilizações",
+   "category": "historia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Descrever o que mudou com as primeiras cidades",
+    "Explicar porque uma cidade exige instituições"
+   ],
+   "concept": "Uma cidade não é uma aldeia grande. É um lugar onde a maioria das pessoas não se conhece, e por isso precisa de regras, registos e papéis definidos.",
+   "explanation": "Imagina que nunca viste mais de duzentas pessoas juntas. Conheces todas pelo nome, sabes quem é de confiança e quem te deve um favor. Agora entras em Uruk, no sul do atual Iraque, por volta de 3200 a. C. É a maior povoação da região, talvez do mundo. Milhares de rostos, e nenhum te conhece.\n\nUma aldeia funciona com memória e reputação. Uma cidade não consegue. Quando não sabes quem é o outro, precisas de alguma coisa que substitua o conhecimento pessoal. Em Uruk vês essas substituições a aparecer quase ao mesmo tempo.\n\nGrandes edifícios de tijolo de barro, decorados com mosaicos de cones pintados, mostravam a todos onde estava o poder. Selos cilíndricos, rolados sobre barro húmido, deixavam uma marca que identificava quem se responsabilizava por um jarro ou uma porta. Pequenas placas registavam bens e rações de trabalhadores. Algumas tarefas passaram a ocupar pessoas o dia inteiro.\n\nCom isto veio também a **desigualdade organizada**. Quem controlava o celeiro e as contas controlava muita gente. As rações escritas nas placas eram o alimento de trabalhadores dependentes, alguns talvez sem escolha.\n\nA influência de Uruk chegou muito longe, do atual Irão ao Egito. Os arqueólogos discutem se por comércio, migração, imitação ou força. Por volta de 3000 a. C., essa rede desfez-se. Repara: a primeira grande expansão urbana que conhecemos já inclui um recuo.\n\nAs cidades matavam muito. Água suja e gente junta faziam delas lugares de doença, e muitas só mantiveram o tamanho por receberem gente do campo. Mesmo assim, as pessoas continuaram a chegar. Fosse por proteção, por trabalho, por fé ou por obrigação, alguma coisa ali valia o risco.",
+   "example": "Pensa no que fazes ao entrar num autocarro. Confias que o condutor sabe conduzir, que o bilhete vale, que ninguém te tira o lugar à força. Não conheces ninguém. A farda, o bilhete e as regras fazem o trabalho que numa aldeia fazia a memória. Uruk foi um dos primeiros lugares onde alguém teve de inventar isso.",
+   "application": "Escolhe um grupo de que fazes parte e que cresceu: uma equipa, uma associação, um grupo de amigos. O que deixou de funcionar só com conversa? Muitas vezes, o problema não são as pessoas, é continuar com regras de aldeia num sítio que já é cidade. Uma lista visível ou um papel definido pode bastar.",
+   "extra": "Gilgamesh, herói do poema mais célebre da Mesopotâmia, é apresentado como rei de Uruk. Pode ter existido, por volta de 2700 a. C., mas o que dele se conta é lenda.",
+   "sources": [
+    {
+     "title": "Uruk: The First City",
+     "author": "The Metropolitan Museum of Art",
+     "year": 2003,
+     "url": "https://www.metmuseum.org/essays/uruk-the-first-city"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que problema resolvia um selo cilíndrico numa cidade?",
+     "options": [
+      "Identificava um responsável entre pessoas que não se conheciam",
+      "Decorava jarros para venda",
+      "Servia de moeda",
+      "Ensinava as crianças a escrever"
+     ],
+     "answer": 0,
+     "explanation": "A marca substitui o conhecimento pessoal: mostra quem fechou, autorizou ou respondia por algo."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que uma cidade não é apenas uma aldeia maior?",
+     "answer": "Porque numa aldeia todos se conhecem e a reputação chega. Numa cidade, a maioria é desconhecida, e são precisas instituições: registos, regras, selos, funções especializadas e autoridades.",
+     "explanation": "A diferença essencial é a passagem da memória pessoal para sistemas."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O que substitui a reputação numa cidade?",
+     "back": "Registos, selos, regras e funções definidas."
+    },
+    {
+     "id": "f2",
+     "front": "Uruk",
+     "back": "Cidade do sul da Mesopotâmia, por volta de 3200 a. C. a maior da região."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-04",
+   "date": "2027-03-04",
+   "day": 63,
+   "title": "Deuses que vigiam: uma ideia bonita e um artigo retirado",
+   "theme": "História das civilizações",
+   "category": "psicologia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a hipótese dos deuses moralizadores",
+    "Distinguir ausência de prova de prova de ausência"
+   ],
+   "concept": "Acreditar que alguém nos vê pode aumentar a cooperação. Se foi isso que tornou possíveis as grandes sociedades, ainda não sabemos.",
+   "explanation": "Porque é que alguém numa cidade enorme pagaria uma dívida a um desconhecido que nunca mais verá? Uma resposta elegante diz: porque acreditava que um deus estava a ver.\n\nA hipótese é esta. Em grupos pequenos, os vizinhos vigiam. Em sociedades grandes, isso falha. As que acreditavam em **deuses moralizadores**, que castigam quem engana, cooperavam melhor, cresciam mais e espalhavam a sua fé. A religião seria uma espécie de polícia invisível.\n\nComo se testa uma ideia sobre dez mil anos? Uma equipa reuniu dados de 414 sociedades e, em 2019, publicou na Nature uma conclusão contrária: as sociedades complexas apareciam primeiro e os deuses moralizadores depois. Seriam consequência, e não causa.\n\nOutro grupo foi ver os dados e encontrou um problema. Em 61% dos casos, a base não dizia se havia deuses moralizadores. Dizia que não se sabia. Os autores tinham tratado o desconhecido como ausente. Ora, a informação aparece quase sempre quando aparece a escrita. Antes dela, não há textos que nos digam em que acreditavam as pessoas. O silêncio dos documentos tinha sido lido como o silêncio dos deuses.\n\nCom outro tratamento dos mesmos dados, o resultado invertia-se. Os críticos não cantaram vitória: avisaram que os dados eram fracos demais para sustentar qualquer das conclusões. Em 2021, o artigo foi retirado. Os autores publicaram depois uma nova versão, com mais dados, e mantêm a sua posição. O debate continua.\n\nFica uma regra que serve para muito mais do que religião: **ausência de prova não é prova de ausência**, a não ser que tivéssemos procurado bem num sítio onde ela devia aparecer.\n\nE fica um bom exemplo de ciência a funcionar. Alguém publicou os dados, alguém os verificou, e um resultado famoso caiu à vista de todos.",
+   "example": "Não encontras registos de roubos numa vila antes de 1950. Eram todos honestos? Talvez só tenha sido aberto um posto de polícia em 1950. A pergunta decisiva é: se tivesse havido roubos, teríamos como saber? Se a resposta for não, o vazio não te diz nada.",
+   "application": "Da próxima vez que leres \"não há registo de problemas\", pergunta se alguém estava a registar. No trabalho é um teste muito útil: um equipamento sem avarias anotadas pode ser excelente, ou pode ter um caderno que ninguém preenche. Escolhe hoje um \"nunca aconteceu\" e verifica como se saberia.",
+   "extra": "O argumento tem uma versão correta. Se procuraste bem, com um método capaz de encontrar, então não encontrar já conta como prova. É por isso que um exame negativo é útil, quando o exame é bom.",
+   "sources": [
+    {
+     "title": "Corrected analyses show that moralizing gods precede complex societies but serious data concerns remain",
+     "author": "Bret Beheim, Quentin Atkinson, Joseph Bulbulia e colegas",
+     "year": 2019,
+     "url": "https://pure.mpg.de/pubman/item/item_3241739_7/component/file_3241750/Beheim_Corrected_PsyArXiv_2019.pdf"
+    },
+    {
+     "title": "Critique topples Nature paper on belief in gods",
+     "author": "Retraction Watch",
+     "year": 2021,
+     "url": "https://retractionwatch.com/2021/07/07/critique-topples-nature-paper-on-belief-in-gods/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual foi a falha principal apontada ao artigo de 2019?",
+     "options": [
+      "Estudar poucas religiões modernas",
+      "Usar um computador para analisar história",
+      "Defender que os deuses existem",
+      "Tratar casos desconhecidos como se fossem casos de ausência"
+     ],
+     "answer": 3,
+     "explanation": "A maior parte dos dados era desconhecida. Contá-los como ausência empurrava os deuses para mais tarde."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Quando é que não encontrar uma coisa já conta como prova de que ela não existe?",
+     "answer": "Quando se procurou bem, com um método capaz de a detetar, num lugar onde deveria aparecer se existisse. Sem essas condições, o vazio pode dever-se apenas a falta de registo.",
+     "explanation": "A pergunta de controlo é: se existisse, teríamos dado por isso?"
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Ausência de prova",
+     "back": "Só conta como prova de ausência se tivéssemos dado pela coisa caso existisse."
+    },
+    {
+     "id": "f2",
+     "front": "Deuses moralizadores",
+     "back": "Divindades que castigam ou premeiam o comportamento moral. O seu papel na cooperação em grande escala é discutido."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-05",
+   "date": "2027-03-05",
+   "day": 64,
+   "title": "A escrita começou por fazer contas",
+   "theme": "História das civilizações",
+   "category": "tecnologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Descrever o caminho dos registos à escrita",
+    "Explicar porque uma tecnologia ganha usos que ninguém previu"
+   ],
+   "concept": "Na Mesopotâmia, a escrita nasceu para contabilizar. Só muitos séculos depois serviu para contar histórias.",
+   "explanation": "Se tivesses de inventar a escrita, para que a usarias? Talvez para uma oração, uma lei, uma carta de amor. Quem a inventou no sul da Mesopotâmia, há mais de cinco mil anos, usou-a para outra coisa: cereais, ovelhas, cerveja e rações.\n\nConhecem-se cerca de cinco mil placas desta primeira fase, a que se chama protocuneiforme. Perto de 85% são registos administrativos. Quase todas as restantes são listas de sinais e de palavras, usadas talvez para formar escribas. Não há uma única história.\n\nE antes da escrita? A arqueóloga Denise Schmandt-Besserat propôs um caminho engenhoso. Durante milénios, usaram-se pequenas peças de barro para contar: um cone para uma medida de cevada, um disco para uma ovelha. Mais tarde, guardaram-nas dentro de bolas de barro, como prova de uma dívida. Para saber o que estava lá dentro sem a partir, carimbavam as peças no exterior. Até que alguém terá percebido que a marca chegava e que as peças já não eram precisas.\n\nA última parte, das bolas às placas com números, é bem aceite. Já a ideia de que cada peça antiga tinha um significado fixo durante milhares de anos é discutida: algumas aparecem em sepulturas de crianças, longe de qualquer armazém.\n\nO passo decisivo foi outro. Os primeiros sinais representavam **coisas**. Quando um sinal passou a representar um **som**, foi possível escrever nomes, verbos e, por fim, tudo o que se diz. Demorou séculos. As primeiras frases completas só aparecem bem dentro do terceiro milénio a. C.\n\nÉ um padrão que voltarás a ver. Uma tecnologia nasce para um problema aborrecido e acaba a mudar o mundo por uma porta lateral. A escrita foi inventada também no Egito, talvez de forma independente, na China e na Mesoamérica, e nem sempre pelo mesmo motivo.",
+   "example": "Um escriba desenha três traços e uma cabeça de boi: três bois. Funciona. Agora tenta escrever \"o boi que o meu irmão prometeu não chegou\". Com desenhos de coisas, não consegues. Precisas de sinais para sons e para relações entre palavras. A distância entre as duas frases são vários séculos de invenção.",
+   "application": "Olha para uma folha de cálculo ou uma lista que uses. Que informação ficou de fora por não caber numa coluna? Muitas vezes é o porquê. Acrescenta esta semana uma coluna \"motivo\" a um registo teu e vê, daqui a um mês, se te poupa perguntas.",
+   "extra": "Não sabemos ao certo que língua falavam os primeiros escribas. O sumério é a hipótese mais comum, mas os sinais iniciais davam poucas pistas sobre sons.",
+   "sources": [
+    {
+     "title": "From Accounting to Writing",
+     "author": "Denise Schmandt-Besserat",
+     "url": "https://sites.utexas.edu/dsb/tokens/from-accounting-to-writing/"
+    },
+    {
+     "title": "Proto-cuneiform",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Proto-cuneiform"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que mudança permitiu escrever frases, e não só listas de bens?",
+     "options": [
+      "Usar tábuas maiores",
+      "Trocar o barro por papiro",
+      "Usar sinais para representar sons",
+      "Reduzir o número de sinais numéricos"
+     ],
+     "answer": 2,
+     "explanation": "Com sinais para sons, passa a ser possível escrever nomes e palavras sem desenho óbvio, e por fim frases completas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que ter encontrado sobretudo registos de contas é um bom argumento sobre a origem da escrita, mas não uma prova absoluta?",
+     "answer": "Porque mostra para que servia nos textos que sobreviveram, e o barro conserva-se bem. Outros usos em materiais que se estragam podiam ter-se perdido. É o cuidado da aula de ontem com a ausência de prova.",
+     "explanation": "A sobrevivência desigual dos documentos é um problema constante em história."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Para que servia a escrita mais antiga da Mesopotâmia?",
+     "back": "Sobretudo para contabilidade: cerca de 85% das placas."
+    },
+    {
+     "id": "f2",
+     "front": "O passo que tornou a escrita completa",
+     "back": "Sinais que representam sons, e não apenas coisas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-06",
+   "date": "2027-03-06",
+   "day": 65,
+   "title": "Interrogar um documento com quatro mil anos",
+   "theme": "História das civilizações",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Aplicar quatro perguntas a uma fonte histórica",
+    "Separar o que um documento diz do que prova"
+   ],
+   "concept": "Um documento não é uma janela para o passado. É a versão de alguém, escrita para alguém, com uma intenção.",
+   "explanation": "Por volta de 1750 a. C., na cidade de Ur, um homem chamado Nanni estava furioso. Mandara o criado comprar cobre a um mercador chamado Ea-nasir. O metal prometido era bom. O que lhe apresentaram era mau, e a resposta foi mais ou menos esta: se queres, leva; se não queres, vai-te embora. Nanni mandou escrever a queixa numa placa de barro. Está hoje no Museu Britânico e tornou-se famosa como a reclamação de cliente mais antiga que se conhece.\n\nÉ irresistível concluir que Ea-nasir era um aldrabão. Mas vamos interrogar o documento com quatro perguntas.\n\n**Quem fala?** Nanni, o cliente zangado. Não temos a resposta de Ea-nasir.\n\n**A quem e para quê?** Ao próprio mercador, para recuperar dinheiro e conseguir melhor tratamento. Quem reclama tem motivos para carregar nas tintas.\n\n**O que mais existe?** Aqui a acusação ganha força. Nas mesmas ruínas, que se pensa serem a casa de Ea-nasir, apareceram outras cartas com queixas, de outras pessoas. Fontes independentes que concordam valem mais do que uma muito expressiva. Ainda assim, quem guarda cartas de elogio? E terá tido problemas toda a vida ou apenas num mau período?\n\n**O que diz sem querer?** É a pergunta mais rica. Nanni quer falar de cobre, mas conta-nos que havia comércio por mar a longa distância, depósitos em dinheiro, mensageiros enviados de uma cidade a outra, noções de qualidade e de reputação. Nada disto foi escrito para nos convencer, e por isso confiamos mais.\n\nO testemunho involuntário é muitas vezes o melhor. Um contrato, uma lista de compras ou um recibo raramente mentem sobre aquilo que consideram óbvio.",
+   "example": "Lês um email antigo de um colega: \"Como sempre, tive de resolver tudo sozinho no sábado.\" O que ele afirma: fez tudo sozinho. O que podes provar: alguém trabalhou num sábado, havia algo urgente e ele queria que se soubesse. O \"sempre\" e o \"tudo\" ficam por confirmar.",
+   "application": "Escolhe uma mensagem, uma notícia ou uma avaliação de um produto que leste hoje e aplica as quatro perguntas por escrito: quem fala, a quem e para quê, o que mais existe, o que diz sem querer. Demora três minutos. A quarta costuma ser a que mais surpreende.",
+   "extra": "A tradução é mais uma camada. A carta foi traduzida várias vezes, com diferenças. Quando uma frase famosa de um texto antigo te parecer perfeita demais, procura outra tradução.",
+   "sources": [
+    {
+     "title": "Complaint tablet to Ea-nāṣir",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Complaint_tablet_to_Ea-n%C4%81%E1%B9%A3ir"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual destas conclusões tem o apoio mais sólido na carta de Nanni?",
+     "options": [
+      "Ea-nasir enganava todos os clientes",
+      "Existia comércio de cobre com depósitos e intermediários",
+      "O cobre de Ur era o pior da região",
+      "Nanni tinha razão em tudo"
+     ],
+     "answer": 1,
+     "explanation": "É informação que a carta dá sem ter interesse em inventar. As outras dependem da versão de uma parte ou generalizam."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que o que um documento diz sem querer é muitas vezes o mais fiável?",
+     "answer": "Porque o autor não está a tentar convencer-nos desse ponto. Trata-o como evidente, logo tem menos motivos para o deformar.",
+     "explanation": "Pensa nos pormenores banais de um recibo ou de uma lista."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Quatro perguntas a uma fonte",
+     "back": "Quem fala? A quem e para quê? O que mais existe? O que diz sem querer?"
+    },
+    {
+     "id": "f2",
+     "front": "Porque valem mais duas fontes independentes?",
+     "back": "Porque é menos provável errarem ou mentirem da mesma forma sem se combinarem."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-07",
+   "date": "2027-03-07",
+   "day": 66,
+   "title": "O que queremos dizer com \"civilização\"?",
+   "theme": "História das civilizações",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Avaliar uma definição por listas de critérios",
+    "Separar o uso descritivo do uso valorativo de uma palavra"
+   ],
+   "concept": "Civilização pode descrever um tipo de sociedade ou elogiá-la. Muitos erros nascem de passar de um sentido para o outro sem dar por isso.",
+   "explanation": "Vais passar um mês a estudar civilizações. Convém perguntar o que são.\n\nO arqueólogo Gordon Childe propôs em 1950 uma lista que ficou célebre, sobre o que distingue as primeiras cidades: povoações grandes, especialistas a tempo inteiro, excedente concentrado, grandes monumentos, uma classe dirigente, escrita, ciências exatas, arte elaborada, comércio a longa distância e uma organização política baseada na residência, e não no parentesco.\n\nParece sólida, até a testares. Os Incas governaram milhões de pessoas sem uma escrita como a nossa: usavam quipus, cordas com nós. O vale do Indo tinha cidades planeadas, mas não encontramos lá palácios nem reis evidentes. Dizemos que não eram civilizações? Ou a lista descreve apenas a Mesopotâmia, promovida a modelo?\n\nListas assim são úteis como **ponto de partida para comparar**. Tornam-se perigosas quando viram um exame em que se passa ou se chumba.\n\nO segundo problema está na própria palavra. \"Civilizado\" descreve, mas também elogia. O contrário soa a insulto. Durante séculos, chamar bárbaros a outros povos ajudou a justificar que os conquistassem, em nome de uma missão civilizadora. A mesma sociedade que construía catedrais transportava escravos. Qual das duas coisas conta para a definição?\n\nAlguns investigadores abandonaram o termo e preferem falar em sociedades complexas ou em Estados. É mais neutro, mas esconde outra suposição: a de que complexo é melhor ou mais avançado. Um grupo que vive do que recolhe, com mil nomes para plantas e regras finas de partilha, não é simples.\n\nNeste mês vamos usar \"civilização\" num sentido modesto: uma sociedade com cidades, desigualdade e instituições que duram mais do que as pessoas. Sem medalhas.",
+   "example": "Compara \"Portugal tem baixa densidade no interior\" com \"o interior está atrasado\". A primeira frase mede-se. A segunda traz escondida uma estrada com um único sentido e um destino certo. Sempre que uma palavra disser onde se devia estar, deixou de ser só descrição.",
+   "application": "Revisão da semana: escolhe uma palavra que elogia fingindo que descreve, como moderno, profissional, natural ou avançado. Escreve o que ela mede de facto e o que aprova em silêncio. Usa a versão medida durante um dia e repara no que muda na conversa.",
+   "extra": "O historiador Marshall Hodgson brincava com o mapa mundial que aumenta a Europa. Voltaremos a esse mapa no dia 27.",
+   "sources": [
+    {
+     "title": "The Urban Revolution",
+     "author": "V. Gordon Childe",
+     "year": 1950,
+     "url": "https://faculty.washington.edu/plape/citiesaut11/readings/Childe-urban%20revolution%201950.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Os Incas governavam um grande Estado sem um sistema de escrita como o nosso. O que mostra isto sobre a lista de Childe?",
+     "options": [
+      "Que serve para comparar, mas não como exame com critérios obrigatórios",
+      "Que os Incas não tinham administração",
+      "Que a escrita não tem importância",
+      "Que a lista está certa e a arqueologia errada"
+     ],
+     "answer": 0,
+     "explanation": "Uma lista nascida de alguns casos pode falhar noutros. O contraexemplo não a torna inútil: muda o modo de a usar."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que diferença há entre usar \"civilização\" para descrever e para valorizar? Dá um exemplo do risco.",
+     "answer": "Descrever é indicar características, como cidades e instituições. Valorizar é dizer que é melhor. O risco é passar de uma para a outra, por exemplo ao justificar uma conquista por o outro povo não ser civilizado.",
+     "explanation": "Uma boa resposta identifica a passagem escondida."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 1: porque é que a agricultura se espalhou apesar de poder piorar a saúde?",
+     "answer": "Porque sustentava mais pessoas na mesma terra, e os grupos agrícolas cresciam e expandiam-se.",
+     "explanation": "Bom para o tamanho do grupo não é o mesmo que bom para cada um."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 4: porque não basta dizer que não há registo de uma coisa?",
+     "answer": "Porque pode simplesmente ninguém ter registado. É preciso saber se, existindo, teríamos dado por ela.",
+     "explanation": "Ausência de prova não é prova de ausência."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Civilização: descrever ou elogiar?",
+     "back": "A palavra faz as duas coisas. É preciso notar quando se passa de uma para a outra."
+    },
+    {
+     "id": "f2",
+     "front": "Quipu",
+     "back": "Cordas com nós que os Incas usavam para registar informação."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-08",
+   "date": "2027-03-08",
+   "day": 67,
+   "title": "O navio que levava bronze por fazer",
+   "theme": "História das civilizações",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque o bronze exigia comércio",
+    "Ver uma rede de trocas através de uma carga"
+   ],
+   "concept": "O bronze precisa de dois metais que raramente aparecem juntos. Uma tecnologia pode obrigar o mundo a ligar-se.",
+   "explanation": "Por volta de 1320 a. C., um navio afundou-se ao largo da atual Turquia, num lugar chamado Uluburun. Levava cerca de dez toneladas de cobre e uma de estanho. Não é acaso: dez para um é mais ou menos a receita do bronze. No porão ia, por fazer, o equipamento de um pequeno exército.\n\nO cobre não era o problema. Chipre tinha-o em abundância, e era de lá que aquele vinha. O estanho era. É um metal raro, com poucas jazidas, longe das grandes cidades do Mediterrâneo oriental. Quem queria bronze tinha de o ir buscar muito longe ou de confiar em quem fosse.\n\nDe onde veio? Em 2022, uma equipa comparou a composição química dos lingotes com a de minérios conhecidos. Cerca de dois terços pareciam vir dos montes Tauro, na própria Turquia. O outro terço, da Ásia Central, talvez dos atuais Usbequistão e Tajiquistão, a uns três mil quilómetros. A atribuição tem incertezas e outros investigadores discutem-na, mas a distância impressiona.\n\nO mais interessante é quem estava no início da cadeia. Não há sinais de um grande império a dirigir aquelas minas. Os autores falam de comunidades pequenas, algumas de pastores, que extraíam minério e o passavam adiante, de mão em mão. Um palácio no Egito dependia, sem o saber, de um pastor nas montanhas da Ásia.\n\nÉ o que hoje chamamos **cadeia de abastecimento**. Tem as mesmas virtudes: cada um faz o que pode fazer melhor, e todos ficam com bronze. E tem o mesmo ponto fraco. Se um elo se parte, a ponta da cadeia fica sem metal e nem percebe porquê.\n\nGuarda esta ideia. Cerca de um século depois do naufrágio, muitos elos partiram-se quase ao mesmo tempo. Vemos isso na quarta-feira.",
+   "example": "Se misturares 10 toneladas de cobre com 1 de estanho, tens 11 de bronze, com 1/11 de estanho, cerca de 9%. Com 1 quilo por espada, sem contar perdas, daria para 11 mil. Repara no que manda: se faltar o estanho, as dez toneladas de cobre continuam a ser só cobre. O ingrediente escasso decide a produção.",
+   "application": "Pensa em algo que usas todos os dias e que depende de um elo raro: uma peça, um fornecedor, uma pessoa que sabe fazer uma coisa. O que acontece se falhar duas semanas? Se a resposta for grave, tens duas opções simples: uma reserva ou uma segunda origem. Escreve qual é mais barata.",
+   "extra": "O navio levava também vidro azul, ébano, marfim, resina e objetos de várias culturas. Os mergulhadores fizeram mais de vinte mil descidas para o escavar, entre 1984 e 1994.",
+   "sources": [
+    {
+     "title": "Tin from Uluburun shipwreck shows small-scale commodity exchange fueled continental tin supply across Late Bronze Age Eurasia",
+     "author": "Wayne Powell, Michael Frachetti, Cemal Pulak e colegas",
+     "year": 2022,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710885"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Um reino tem cobre em abundância e perde o acesso ao estanho. O que limita a sua produção de bronze?",
+     "options": [
+      "O preço do cobre",
+      "O número de navios de guerra",
+      "A falta de escribas",
+      "O estanho, por ser o ingrediente escasso"
+     ],
+     "answer": 3,
+     "explanation": "Num produto que exige dois ingredientes em proporção fixa, quem falta primeiro decide a quantidade."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que nos ensina a origem do estanho sobre quem fazia funcionar o comércio antigo?",
+     "answer": "Que não eram só reis e palácios. Pequenas comunidades, sem controlo central, podiam estar no início de redes de milhares de quilómetros.",
+     "explanation": "Uma resposta completa menciona a ausência de um controlo único."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Receita do bronze",
+     "back": "Cerca de dez partes de cobre para uma de estanho."
+    },
+    {
+     "id": "f2",
+     "front": "O ponto fraco de uma cadeia longa",
+     "back": "A falha de um elo raro interrompe a produção na outra ponta."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-09",
+   "date": "2027-03-09",
+   "day": 68,
+   "title": "Uma civilização que ainda não conseguimos ler",
+   "theme": "História das civilizações",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Tirar conclusões de objetos sem textos",
+    "Avaliar uma hipótese sobre poder a partir do que falta"
+   ],
+   "concept": "Mesmo sem lermos uma palavra, tijolos, pesos e esgotos dizem muito sobre como se organizava uma sociedade.",
+   "explanation": "Entre 2600 e 1900 a. C., no vale do Indo, no que é hoje o Paquistão e o noroeste da Índia, floresceu uma das maiores civilizações antigas. Tem mais de mil povoações conhecidas. Tinha uma escrita, ou algo parecido, com uns quatrocentos a seiscentos sinais. E ninguém a consegue ler.\n\nAs inscrições são curtíssimas, com cerca de cinco sinais em média. Não há uma pedra de Roseta, com o mesmo texto noutra língua. Há até quem defenda que não era uma escrita. Já foram anunciadas dezenas de decifrações, e nenhuma convenceu os especialistas.\n\nO que se pode saber sem ler? Bastante. Em Mohenjo-daro e Harappa, as ruas principais tinham esgotos cobertos, e muitas casas tinham água e zona de banho. Isso exige planeamento e manutenção durante gerações. Usavam pesos de pedra em cubos, com um sistema comum a grandes distâncias. Isso exige um acordo sobre medidas entre pessoas que nunca se viam.\n\nA surpresa está no que falta. Não há palácios evidentes, nem túmulos reais, nem grandes estátuas de reis, nem templos claramente identificados. No Egito, da mesma época, tudo isso grita. O arqueólogo Adam Green defendeu em 2020 que devemos levar o silêncio a sério: talvez uma sociedade grande e complexa tenha funcionado sem uma classe governante no topo.\n\nAplica o que aprendeste na quinta-feira. É ausência de prova ou prova de ausência? Aqui o argumento é mais forte, porque se escava há um século nas maiores cidades, e palácios são difíceis de perder. Mas não fecha a questão. O poder pode não deixar monumentos, e grande parte dessas cidades continua por escavar.\n\nA ciência do passado trabalha muitas vezes assim: não com certezas, mas com hipóteses que vão resistindo.",
+   "example": "Imagina arqueólogos do futuro numa cidade nossa, sem lerem nada. Encontram tomadas elétricas iguais em milhares de casas. Concluem que havia uma norma comum e uma rede. Acertam. Encontram muitos ecrãs virados para sofás e concluem que eram altares. A primeira inferência assenta na repetição e na função, a segunda na imaginação.",
+   "application": "Entra numa oficina, cozinha ou escritório e tenta descrever a organização só pelos objetos: o que está gasto, o que está etiquetado, o que está fora do lugar. Vais aprender mais sobre o que lá se faz de facto do que com o manual. É assim que se descobre a diferença entre o procedimento e a prática.",
+   "extra": "As cidades foram abandonadas aos poucos, a partir de cerca de 1900 a. C. A antiga história de uma invasão violenta perdeu apoio. As hipóteses atuais falam sobretudo de mudanças no clima e nos rios.",
+   "sources": [
+    {
+     "title": "Killing the Priest-King: Addressing Egalitarianism in the Indus Civilization",
+     "author": "Adam S. Green",
+     "year": 2020,
+     "url": "https://www.repository.cam.ac.uk/handle/1810/328128"
+    },
+    {
+     "title": "Indus Valley Civilisation",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Encontram-se pesos iguais em cidades separadas por centenas de quilómetros. Qual é a conclusão mais segura?",
+     "options": [
+      "Que havia um só rei em todas",
+      "Que todos falavam a mesma língua",
+      "Que existia uma norma de medida partilhada",
+      "Que as cidades foram fundadas no mesmo ano"
+     ],
+     "answer": 2,
+     "explanation": "A repetição prova um padrão comum. Quem o impôs, um rei, mercadores ou costume, já é outra pergunta."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que a falta de palácios no Indo é um argumento mais forte do que a falta de registos de deuses no dia 4?",
+     "answer": "Porque palácios são grandes, duradouros e procurou-se durante um século nas zonas escavadas. Se existissem, seria de esperar encontrá-los. No dia 4, faltavam textos que nunca poderiam existir antes da escrita.",
+     "explanation": "A diferença está na probabilidade de darmos por eles se existissem."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Porque não se lê a escrita do Indo?",
+     "back": "Textos muito curtos, língua desconhecida e nenhum texto bilingue."
+    },
+    {
+     "id": "f2",
+     "front": "O que falta nas cidades do Indo?",
+     "back": "Palácios, túmulos reais e grandes estátuas de governantes evidentes."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-10",
+   "date": "2027-03-10",
+   "day": 69,
+   "title": "1200 a. C.: quando quase tudo caiu ao mesmo tempo",
+   "theme": "História das civilizações",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever o colapso do fim da Idade do Bronze",
+    "Explicar uma crise por várias causas ligadas"
+   ],
+   "concept": "Sistemas muito ligados são ricos e frágeis. O colapso raramente tem uma só causa: tem uma cadeia.",
+   "explanation": "Em 1250 a. C., o Mediterrâneo oriental era um mundo ligado. Egípcios, Hititas, Micénicos e os reinos da Síria trocavam cobre, cereais, princesas e cartas. Em poucas décadas, à volta de 1200, o império hitita desapareceu, os palácios da Grécia arderam, cidades como Ugarit foram destruídas e o Egito sobreviveu encolhido. Em partes da Grécia, deixou-se até de escrever durante séculos.\n\nDurante muito tempo, houve um culpado. Textos egípcios falam de invasores vindos do mar, os chamados **Povos do Mar**. Caso encerrado? Aplica as perguntas do dia 6. Quem fala é o faraó, a gravar uma vitória num templo. E de onde vinham aqueles povos, e porque se moviam com famílias e carroças? Podiam ser tanto consequência da crise como causa.\n\nHá outras pistas. Em 2023, uma equipa estudou madeira de zimbro da Anatólia central. Os anéis e a química indicam uma seca severa durante três anos seguidos, por volta de 1198 a 1196 a. C., com margem de alguns anos. Um ano mau aguenta-se com reservas. Dois custam. Três esvaziam os celeiros de um império que não tinha mar por perto para importar comida com facilidade.\n\nMas a seca também não chega. Outras zonas sofreram e resistiram. Os próprios autores falam dela como um possível ponto de viragem, sobre problemas que já existiam.\n\nA explicação que hoje convence mais gente junta as peças: seca, fome, revoltas, migrações, guerras, sismos em alguns lugares, e o corte do comércio que fornecia o estanho. Cada problema agravava o seguinte. A mesma rede que espalhava riqueza espalhou o **choque**.\n\nNem todos perderam. Depois dos palácios, os Fenícios prosperaram, o ferro espalhou-se e um alfabeto simples, ao alcance de quem não era escriba, viajou pelo Mediterrâneo. Estás a ler um descendente dele.",
+   "example": "Uma fábrica perde um fornecedor, o que se resolve. Na mesma semana avaria uma máquina e adoecem dois técnicos. Cada problema, sozinho, estava previsto. Os três juntos param tudo, porque o plano para cada um contava com os outros dois a funcionar. Procurar \"a causa\" da paragem é fazer a pergunta errada.",
+   "application": "Pega num plano importante para ti e escreve os três problemas mais prováveis. Agora imagina que acontecem na mesma semana. O que cai primeiro? Uma reserva de tempo ou de dinheiro parece desperdício nos dias bons. É o que separa um ano mau de um colapso.",
+   "extra": "A cidade de Ugarit deixou-nos cartas dramáticas sobre navios inimigos à vista. Uma antiga história dizia que uma delas ainda estava no forno quando a cidade ardeu. Os arqueólogos abandonaram essa versão, mas ela continua a circular.",
+   "sources": [
+    {
+     "title": "Rare drought coincided with Hittite Empire collapse",
+     "author": "David Nutt, Cornell Chronicle",
+     "year": 2023,
+     "url": "https://news.cornell.edu/node/325828"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é que as inscrições egípcias sobre os Povos do Mar não chegam para explicar o colapso?",
+     "options": [
+      "Porque foram escritas em grego",
+      "Porque são uma versão de vencedor e não dizem porque se moviam aqueles povos",
+      "Porque são muito posteriores aos acontecimentos",
+      "Porque o Egito não foi afetado"
+     ],
+     "answer": 1,
+     "explanation": "Uma fonte interessada pode ser verdadeira e incompleta. As migrações podiam resultar da mesma crise."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Explica porque uma rede de comércio pode tornar um conjunto de reinos mais rico e mais frágil.",
+     "answer": "Permite especialização e acesso a bens distantes, o que aumenta a riqueza. Mas cada um passa a depender dos outros, e a falha de um elo ou uma crise num ponto propaga-se aos restantes.",
+     "explanation": "A mesma ligação faz as duas coisas."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Colapso do fim da Idade do Bronze",
+     "back": "Por volta de 1200 a. C.: queda dos Hititas, dos palácios micénicos e de Ugarit, por várias causas ligadas."
+    },
+    {
+     "id": "f2",
+     "front": "Porque são perigosos três anos de seca seguidos?",
+     "back": "Um ano gasta reservas. Vários seguidos esgotam-nas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-11",
+   "date": "2027-03-11",
+   "day": 70,
+   "title": "Atenas: votar para expulsar, sortear para governar",
+   "theme": "História das civilizações",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever o ostracismo e o sorteio",
+    "Avaliar que problema humano cada um tentava resolver"
+   ],
+   "concept": "Os atenienses desconfiavam do poder concentrado. Criaram regras que não exigiam líderes virtuosos, só limites a quem se destacasse demais.",
+   "explanation": "Um homem que não sabia escrever aproximou-se de um desconhecido e pediu-lhe que gravasse um nome num caco: Aristides. \"Fez-te algum mal?\", perguntou o outro. \"Nenhum. Mas estou farto de o ouvir chamar o Justo.\" O desconhecido escreveu o nome. Era Aristides.\n\nA anedota é contada por Plutarco, séculos mais tarde, e pode ser inventada. O processo era real. No século V a. C., a assembleia de Atenas decidia, uma vez por ano, se queria fazer um **ostracismo**. Se quisesse, os cidadãos votavam escrevendo um nome num pedaço de cerâmica. Com votos suficientes, o mais votado saía da cidade por dez anos. Não era acusado de crime, não perdia os bens e podia voltar.\n\nPorquê castigar quem não fez nada de errado? Porque não era um castigo, era um travão. Os atenienses tinham vivido sob tiranos e sabiam que o perigo podia vir de alguém popular. Preferiam afastá-lo antes.\n\nA outra invenção soa ainda mais estranha. A maior parte dos cargos, e um conselho de 500 cidadãos, era preenchida por **sorteio**. Para eles, a eleição favorecia os ricos, os conhecidos e os que falam bem. O sorteio dizia que governar era tarefa de qualquer cidadão, e era difícil de comprar. Os generais, onde a competência decidia vidas, eram eleitos.\n\nConvém não romantizar. Mulheres, escravos e estrangeiros residentes, a maioria dos habitantes, estavam excluídos. E o ostracismo foi manipulado: num poço apareceram cerca de 190 cacos com o nome de Temístocles, escritos por apenas catorze mãos. Alguém os preparou para distribuir.\n\nPor volta de 417 a. C., dois rivais juntaram os apoiantes e fizeram expulsar um terceiro. O mecanismo caiu em desuso. Uma regra sobrevive enquanto é difícil de usar contra o seu propósito.",
+   "example": "Uma equipa de dez pessoas elege sempre o mesmo porta-voz, o mais confiante. Experimenta sortear por três meses. Os calados aprendem, o confiante descansa e as decisões deixam de ter dono. Mas ninguém sortearia quem opera a grua. A pergunta ateniense era essa: esta tarefa pede competência rara ou apenas bom senso e igualdade?",
+   "application": "Numa decisão de grupo que se repete, como quem faz a ata, quem escolhe o restaurante ou quem apresenta, propõe um sorteio ou uma rotação. Repara em quem se opõe e porquê. E num processo que controles, pergunta: se alguém o quisesse usar mal, como faria? Fecha essa porta primeiro.",
+   "extra": "O sorteio está a voltar. Vários países reuniram assembleias de cidadãos escolhidos ao acaso para discutir temas difíceis. A Irlanda fê-lo antes dos referendos sobre o casamento entre pessoas do mesmo sexo e sobre o aborto.",
+   "sources": [
+    {
+     "title": "Ostracism",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ostracism"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque sorteavam os atenienses a maior parte dos cargos, mas elegiam os generais?",
+     "options": [
+      "Porque ninguém queria ser general",
+      "Porque o sorteio era mais lento",
+      "Porque os generais eram estrangeiros",
+      "Porque separavam funções ao alcance de qualquer cidadão das que exigiam uma competência rara"
+     ],
+     "answer": 3,
+     "explanation": "O sorteio protege a igualdade e dificulta a compra de cargos. A guerra pedia uma perícia que não se podia deixar ao acaso."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que mostram os cacos com o nome de Temístocles escritos por poucas mãos?",
+     "answer": "Que alguém preparou votos em quantidade para distribuir, ou seja, que havia campanhas organizadas. Uma regra feita contra o poder concentrado também podia ser manipulada por grupos.",
+     "explanation": "É um testemunho involuntário, como os do dia 6."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Ostracismo",
+     "back": "Votação que afastava alguém de Atenas por dez anos, sem crime e sem perda de bens."
+    },
+    {
+     "id": "f2",
+     "front": "Argumento ateniense a favor do sorteio",
+     "back": "A eleição favorece ricos e conhecidos. O sorteio trata os cidadãos como iguais e é difícil de comprar."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-12",
+   "date": "2027-03-12",
+   "day": 71,
+   "title": "O betão que se remenda",
+   "theme": "História das civilizações",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como o betão romano fechava fendas",
+    "Desconfiar da explicação \"trabalho mal feito\""
+   ],
+   "concept": "O que parecia descuido no betão romano pode ter sido parte do que o fez durar. Um defeito é às vezes uma função que ainda não percebemos.",
+   "explanation": "A cúpula do Panteão, em Roma, tem quase 1900 anos e continua a ser a maior do mundo em betão sem armadura. Muitas pontes nossas precisam de obras ao fim de cinquenta. O que sabiam os romanos?\n\nA resposta habitual era a cinza vulcânica, que misturavam com cal e que reage formando um material muito resistente. É verdade, mas havia um pormenor incómodo. O betão romano está cheio de pequenos grumos brancos de cal. Os livros explicavam-nos como mistura mal feita.\n\nAdmir Masic e a sua equipa, no MIT, acharam isto estranho. Gente que descrevia receitas com tanto cuidado misturava mal em toda a parte durante séculos? Em 2023 propuseram outra explicação. Os romanos usariam **cal viva** diretamente na mistura, que aquece muito ao reagir com a água. O calor deixava grumos de cal quebradiços e reativos.\n\nE para que servem? Quando abre uma fenda, ela tende a passar pelos grumos. Se entrar água, a cal dissolve-se, volta a solidificar e tapa a fenda. A equipa fez amostras com e sem cal viva, partiu-as e fez passar água. Em duas semanas, a primeira tinha fechado. A segunda nunca fechou. Em 2025, a mesma equipa estudou uma obra em Pompeia, parada pela erupção, e encontrou sinais de que ali se misturava mesmo cal viva a seco.\n\nAgora, as cautelas. O ensaio foi feito com amostras novas de laboratório. Não sabemos se os romanos entendiam o mecanismo ou se apenas repetiam o que resultava. E há um **enviesamento de sobrevivência** enorme: admiramos os edifícios que ficaram de pé e não vemos os que caíram. Além disso, o nosso betão leva aço por dentro, que permite vãos impossíveis para um romano, mas que enferruja e o racha. Fazemos coisas diferentes, com fragilidades diferentes.\n\nMesmo assim, a lição fica. Durar mais significa produzir menos cimento, uma indústria responsável por perto de 8% das emissões mundiais de CO₂.",
+   "example": "Uma aplicação antiga tem um passo que parece inútil: espera dois segundos antes de gravar. Um programador novo apaga-o, para ficar mais rápida. No mês seguinte, perdem-se registos. A espera dava tempo a outro sistema para terminar. Ninguém o tinha escrito.",
+   "application": "Antes de eliminares algo que te parece absurdo num processo, numa máquina ou num ficheiro, descobre porque foi lá posto. Pergunta a quem lá está há mais tempo. Se ninguém souber, remove-o de forma reversível e observa. E quando fores tu a fazer uma coisa estranha com boa razão, deixa a razão escrita.",
+   "extra": "O escritor G. K. Chesterton deu a imagem clássica: se encontrares uma vedação no meio de um caminho e não souberes para que serve, ainda não estás em condições de a tirar.",
+   "sources": [
+    {
+     "title": "Riddle solved: Why was Roman concrete so durable?",
+     "author": "David L. Chandler, MIT News",
+     "year": 2023,
+     "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"
+    },
+    {
+     "title": "Pompeii offers insights into ancient Roman building technology",
+     "author": "Zach Winn, MIT News",
+     "year": 2025,
+     "url": "https://news.mit.edu/2025/pompeii-offers-insights-ancient-roman-building-technology-1209"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Dizer que os romanos construíam melhor porque os seus edifícios ainda existem é arriscado. Porquê?",
+     "options": [
+      "Porque os edifícios foram todos reconstruídos",
+      "Porque o Panteão não é romano",
+      "Porque só vemos os que sobreviveram e não os que caíram",
+      "Porque o betão moderno é mais antigo"
+     ],
+     "answer": 2,
+     "explanation": "É enviesamento de sobrevivência. A amostra que observamos foi escolhida pelo tempo."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Explica por palavras tuas como um grumo de cal pode tapar uma fenda.",
+     "answer": "A fenda passa pelo grumo, que é frágil. Quando entra água, dissolve parte da cal, que volta a cristalizar como carbonato de cálcio e preenche o espaço.",
+     "explanation": "Fenda, água, dissolução, cristalização: os quatro passos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Betão romano: grumos de cal",
+     "back": "Reagem com a água que entra nas fendas e tapam-nas."
+    },
+    {
+     "id": "f2",
+     "front": "A vedação de Chesterton",
+     "back": "Não retires uma coisa antes de saberes porque foi lá posta."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-13",
+   "date": "2027-03-13",
+   "day": 72,
+   "title": "Quantas pessoas cabiam em Roma?",
+   "theme": "História das civilizações",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Estimar uma quantidade desconhecida a partir de outra",
+    "Dizer que pressuposto domina o erro"
+   ],
+   "concept": "Uma boa estimativa não adivinha a resposta. Decompõe-na em partes que se podem discutir uma a uma.",
+   "explanation": "Ninguém fez um recenseamento da cidade de Roma que tenha chegado até nós. Mesmo assim, lerás que tinha um milhão de habitantes no tempo de Augusto. De onde vem o número?\n\nDe uma conta. Em 1934, Whitney Oates juntou duas pistas de autores antigos. Um dizia que o Egito enviava todos os anos 20 milhões de módios de cereal, sendo o módio uma medida de quase nove litros. Outro dizia que o Egito fornecia um terço do que Roma comia. Logo, Roma recebia cerca de 60 milhões de módios.\n\nQuanto comia cada pessoa? Outras fontes sugerem uns quatro módios por mês, ou 48 por ano. Agora é uma divisão: 60 milhões a dividir por 48 dá 1,25 milhões de pessoas.\n\nBonito, e muito frágil. Os autores das duas frases antigas não eram contabilistas: os números redondos podem ser exagero. E se as crianças comiam metade? E se parte do cereal se perdia no caminho, ia para o exército ou para animais? Se o consumo médio fosse de três módios, a conta daria 1,7 milhões. Se só chegassem 40 milhões, daria pouco mais de 800 mil.\n\nEntão para que serve? Para três coisas. Dá a **ordem de grandeza**: Roma não tinha cem mil habitantes nem dez milhões. Mostra que **pressuposto** pesa mais, e por isso onde vale a pena procurar melhor informação. E permite **cruzar caminhos**. Outros métodos, pela área da cidade ou pelo número de homens que recebiam cereal do Estado, dão resultados entre meio milhão e pouco mais de um milhão. Quando métodos independentes se aproximam, ganhamos confiança.\n\nO físico Enrico Fermi era famoso por este tipo de contas. A regra dele era simples: antes de dizer que não se sabe, ver o que se pode dividir.",
+   "example": "Quantos barbeiros há numa cidade de 60 mil pessoas? Metade corta o cabelo em barbeiros: 30 mil. Cada um vai 10 vezes por ano: 300 mil cortes. Um barbeiro faz 12 por dia, 240 dias: 2880 por ano. Dá uns 104. Se a lista telefónica mostrar 90, ótimo. Se mostrar 10, um dos pressupostos está muito errado, e aprendeste qual procurar.",
+   "application": "Estima hoje algo que possas verificar depois: os litros de água que gastas por mês, os quilómetros que andas por ano, o custo anual do café. Decompõe em três fatores, faz a conta e só depois procura o valor real. Escreve qual dos fatores estava mais errado.",
+   "extra": "Regra prática: se não souberes um valor, escolhe um mínimo e um máximo razoáveis e usa a média geométrica. Entre 10 e 1000, isso dá 100 e não 505, porque o erro neste tipo de contas costuma ser de vezes e não de somas.",
+   "sources": [
+    {
+     "title": "The Population of Rome",
+     "author": "Whitney J. Oates",
+     "year": 1934,
+     "url": "https://penelope.uchicago.edu/Thayer/E/Journals/CP/29/2/Population_of_Rome*.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Na estimativa de Roma, se cada pessoa comesse 6 módios por mês em vez de 4, com os mesmos 60 milhões por ano, a população seria de cerca de:",
+     "options": [
+      "1,9 milhões",
+      "830 mil",
+      "1,25 milhões",
+      "300 mil"
+     ],
+     "answer": 1,
+     "explanation": "6 × 12 = 72 módios por ano. 60 milhões ÷ 72 ≈ 833 mil. Mais consumo por pessoa significa menos pessoas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é útil chegar ao mesmo valor por dois métodos independentes?",
+     "answer": "Porque é pouco provável que erros diferentes empurrem ambos para o mesmo resultado. A concordância aumenta a confiança. Se os métodos usarem a mesma fonte, já não são independentes.",
+     "explanation": "Compara com as cartas de Ea-nasir, no dia 6."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Estimativa de Fermi",
+     "back": "Decompor uma pergunta em fatores razoáveis e multiplicá-los para obter a ordem de grandeza."
+    },
+    {
+     "id": "f2",
+     "front": "O que procurar depois de estimar?",
+     "back": "O pressuposto que mais altera o resultado."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-14",
+   "date": "2027-03-14",
+   "day": 73,
+   "title": "Houve uma Idade Axial?",
+   "theme": "História das civilizações",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a tese de Jaspers",
+    "Avaliar uma grande narrativa com perguntas simples"
+   ],
+   "concept": "É fascinante encontrar um padrão na história do mundo. Um padrão tem de poder falhar para nos ensinar alguma coisa.",
+   "explanation": "Buda, Confúcio, os profetas de Israel, os primeiros filósofos gregos. Viveram todos, mais século menos século, entre 800 e 200 a. C. Em 1949, o filósofo Karl Jaspers chamou a esse período **Idade Axial**, o eixo da história. Em lugares sem contacto entre si, dizia, os seres humanos teriam começado ao mesmo tempo a perguntar pelo sentido da vida, a criticar os costumes e a imaginar uma lei moral acima dos reis.\n\nÉ uma ideia bela, com uma mensagem generosa depois da guerra: há uma humanidade comum. Será verdadeira?\n\nVamos tratá-la como tratámos os outros temas do mês. Primeira pergunta: **o que ficou de fora?** Zaratustra tem datas muito incertas. Jesus e Maomé, centrais para metade do mundo atual, ficam depois. O faraó Akhenaton, que concentrou o culto num só deus, fica antes. Se aceitas quem encaixa e chamas precursor ou herdeiro a quem não encaixa, o padrão nunca falha.\n\nSegunda: **quão largo é o alvo?** Seiscentos anos é muito tempo. Num período tão longo, é provável que apareçam pensadores importantes em várias regiões populosas, até por acaso.\n\nTerceira: **o que veríamos se fosse falsa?** Em 2018, uma equipa procurou em dez regiões os traços que a tese descreve, como uma moral universal ou limites ao poder dos governantes. Encontrou alguns bem antes e outros bem depois do período, e em sítios que Jaspers não referiu. Não viu um salto único e simultâneo.\n\nIsto não apaga a pergunta. Algo mudou em muitas sociedades grandes: escrita mais espalhada, cidades, dinheiro, impérios, gente deslocada das suas tradições. Talvez as mesmas pressões levem a perguntas parecidas. É uma tese mais modesta, e também mais fácil de testar.\n\nAs grandes narrativas são mapas. Ajudam a ver o conjunto, desde que não se confundam com o terreno.",
+   "example": "Atira cem dardos a uma parede e depois desenha o alvo à volta da zona com mais buracos. Parece uma pontaria notável. Se desenhares primeiro o alvo, o resultado já diz alguma coisa. Definir um período depois de escolher os sábios que lá cabem corre o risco de desenhar o alvo no fim.",
+   "application": "Revisão da semana: pensa numa teoria tua sobre a tua vida, do género \"corre-me sempre mal à segunda tentativa\". Lista três casos a favor e procura três contra. Se tiveres de inventar exceções para cada um dos contrários, já sabes o que se passa.",
+   "extra": "A expressão inglesa para o exemplo dos dardos é \"a falácia do atirador do Texas\", que dispara contra o celeiro e só depois pinta o alvo.",
+   "sources": [
+    {
+     "title": "A systematic assessment of 'Axial Age' proposals using global comparative historical evidence",
+     "author": "Daniel A. Mullins, Daniel Hoyer, Christina Collins e colegas",
+     "year": 2018,
+     "url": "https://ora.ox.ac.uk/objects/uuid:14ede417-21f7-406d-95cf-45a3c74fc756"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Alguém defende uma tese histórica e chama \"exceção\" a cada caso contrário. Qual é o problema?",
+     "options": [
+      "A tese fica protegida de qualquer prova e deixa de se poder testar",
+      "As exceções são sempre falsas",
+      "As teses históricas nunca podem ser gerais",
+      "Faltam datas exatas"
+     ],
+     "answer": 0,
+     "explanation": "Uma tese que nada pode contradizer também não nos informa. Pode haver exceções, mas têm de ter uma razão independente."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que um período de 600 anos enfraquece a surpresa da coincidência?",
+     "answer": "Porque é um intervalo tão longo que se espera encontrar pensadores influentes em várias regiões, mesmo sem uma causa comum. Quanto mais largo o alvo, menos significativo é acertar.",
+     "explanation": "Pensa no salmão de fevereiro: muitas oportunidades geram coincidências."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 10: porque dizemos que o colapso de 1200 a. C. não teve uma só causa?",
+     "answer": "Porque seca, fome, guerras, migrações e quebra do comércio se agravaram umas às outras, num sistema muito ligado.",
+     "explanation": "A seca pode ter sido o ponto de viragem, sobre problemas que já existiam."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 12: que erro cometemos ao julgar a construção romana só pelo que resta?",
+     "answer": "Enviesamento de sobrevivência: não vemos os edifícios que caíram.",
+     "explanation": "Os maus exemplos desapareceram da amostra."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Idade Axial",
+     "back": "Tese de Jaspers: entre 800 e 200 a. C., várias culturas teriam dado ao mesmo tempo um salto moral e filosófico. É contestada."
+    },
+    {
+     "id": "f2",
+     "front": "Desenhar o alvo depois do tiro",
+     "back": "Escolher o padrão depois de ver os dados, e apresentá-lo como descoberta."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-15",
+   "date": "2027-03-15",
+   "day": 74,
+   "title": "O imperador que pagava com menos prata",
+   "theme": "História das civilizações",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a desvalorização da moeda romana",
+    "Ligar despesa do Estado, moeda e confiança"
+   ],
+   "concept": "Pôr menos prata em cada moeda permite pagar mais hoje. Funciona enquanto os outros não dão por isso ou não têm alternativa.",
+   "explanation": "Um imperador do século III tem um problema simples. Precisa de pagar a centenas de milhares de soldados, e se não pagar é provável que o matem. As minas de prata rendem menos e já não há reinos ricos para saquear. O que fazes?\n\nUma solução é recolher as moedas, fundi-las e cunhar mais com a mesma prata, acrescentando cobre. Foi o que aconteceu, devagar e depois depressa. No tempo de Augusto, o **denário** era quase prata pura. Com Marco Aurélio, tinha cerca de 80%. Com Septímio Severo, à volta de metade. Por volta de 260, a moeda que lhe sucedeu tinha uns 5%: era cobre com um banho brilhante.\n\nEssa sucessora nasceu de uma manobra mais direta. Em 215, Caracala criou uma moeda que valia dois denários, por ordem do Estado, mas tinha prata equivalente a um e meio. Adivinha o que as pessoas guardaram em casa e o que usaram para pagar. As moedas boas desapareceram da circulação. É um padrão tão repetido que tem nome, **lei de Gresham**: a moeda má expulsa a boa quando a lei obriga a aceitá-las pelo mesmo valor.\n\nDurante décadas, os preços subiram menos do que se esperaria. Enquanto as pessoas aceitam a moeda pelo nome, o Estado ganha. Na segunda metade do século, a confiança partiu-se, e os preços dispararam. O próprio governo passou a exigir impostos em ouro ou em géneros. Quando quem emite a moeda não a quer receber, está tudo dito.\n\nTerá sido isto que derrubou Roma? Não. O império do Ocidente durou mais dois séculos, e a moeda de ouro reformada por Constantino manteve-se estável durante muito tempo. A desvalorização foi sintoma de guerras, epidemias e disputas pelo trono, e agravou-as.\n\nLembras-te da Alemanha de 1923, em janeiro? O metal é outro. A tentação é a mesma.",
+   "example": "Tens 100 moedas com 90% de prata. Se as fundires e fizeres moedas com 45%, ficas com 200. Pagas o dobro dos salários no primeiro mês. Se todos perceberem e exigirem o dobro das moedas por cada pão, voltaste ao ponto de partida, com uma diferença: quem tinha poupanças em moeda antiga guardou-a, e ninguém confia na nova.",
+   "application": "Procura à tua volta uma desvalorização silenciosa: a embalagem com o mesmo preço e menos produto, o título de cargo que já não quer dizer nada, o \"urgente\" posto em todos os emails. O mecanismo é igual ao do denário. Escolhe um sinal que usas em excesso e devolve-lhe valor, usando-o menos.",
+   "extra": "Os bordos serrilhados de muitas moedas são uma defesa antiga contra outra fraude: raspar um pouco de metal de cada uma antes de a gastar.",
+   "sources": [
+    {
+     "title": "Follow the Money. The Coinage of Later Imperial Rome: A Reflection of Economic Stress and Decline",
+     "author": "Daniela Castanotto, World History Encyclopedia",
+     "year": 2019,
+     "url": "https://www.worldhistory.org/article/1338/follow-the-money--the-coinage-of-later-imperial-ro/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "A lei obriga a aceitar pelo mesmo valor uma moeda antiga com muita prata e uma nova com pouca. O que acontece?",
+     "options": [
+      "As antigas são guardadas e circulam as novas",
+      "As novas são guardadas e circulam as antigas",
+      "Circulam as duas em partes iguais",
+      "Deixa de haver comércio"
+     ],
+     "answer": 0,
+     "explanation": "Quem pode escolher paga com a que vale menos e guarda a melhor. É a lei de Gresham."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que sinal dá um Estado ao recusar receber impostos na sua própria moeda?",
+     "answer": "Que ele próprio não confia no valor dela. Os outros têm então ainda menos razões para a aceitar, e a confiança cai mais depressa.",
+     "explanation": "A moeda assenta na expectativa de que será aceite por alguém amanhã."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Lei de Gresham",
+     "back": "A moeda má expulsa a boa quando a lei obriga a aceitar as duas pelo mesmo valor."
+    },
+    {
+     "id": "f2",
+     "front": "Prata na moeda romana",
+     "back": "De quase pura com Augusto a cerca de 5% por volta de 260."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-16",
+   "date": "2027-03-16",
+   "day": 75,
+   "title": "Uma peste que matou metade, ou quase ninguém",
+   "theme": "História das civilizações",
+   "category": "ciencia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Descrever o debate sobre a peste de Justiniano",
+    "Combinar fontes que dizem coisas diferentes"
+   ],
+   "concept": "O ADN antigo prova que uma bactéria existiu num lugar. Não diz quantos morreram. Cada tipo de prova responde só à sua pergunta.",
+   "explanation": "Em 542, a peste chegou a Constantinopla. Procópio, que lá estava, escreveu que chegaram a morrer dez mil pessoas por dia e que se encheram de corpos as torres de uma muralha. Durante muito tempo, os historiadores calcularam que terá morrido entre um quarto e metade da população do Mediterrâneo, e que esta doença acabou com o sonho de reconstruir o Império Romano.\n\nDepois vieram os laboratórios. Em esqueletos dessa época, da Alemanha a Inglaterra e a Espanha, encontrou-se ADN de *Yersinia pestis*, a bactéria da peste. Caso confirmado? Só metade dele. O ADN mostra que a bactéria estava lá. Não mostra quantos infetou.\n\nEm 2019, uma equipa fez outra pergunta: se morreu metade das pessoas, que marcas deveríamos encontrar? Menos inscrições em túmulos ou, pelo contrário, muitas mais. Menos papiros no Egito. Menos moedas. Campos abandonados, visíveis no pólen preso no fundo dos lagos. Procuraram em tudo isso e não encontraram uma quebra clara. Concluíram que os efeitos foram muito exagerados e que não há base para um número total.\n\nOutros investigadores responderam que estas fontes são grosseiras demais para ver uma catástrofe rápida, e que as testemunhas não deviam ser descartadas. O debate continua. Talvez a verdade varie com o lugar: terrível na capital, quase ausente noutros sítios.\n\nRepara em como cada prova tem um **alcance**. O cronista viu a cidade dele e escrevia para impressionar. O ADN identifica o culpado, mas não conta as vítimas. O pólen vê décadas, não meses. Nenhuma chega sozinha, e a discordância entre elas é informação, não um embaraço.\n\nSobre a Peste Negra do século XIV, pelo contrário, quase tudo aponta no mesmo sentido: foi devastadora. Vais encontrá-la na segunda-feira.",
+   "example": "Numa empresa, um chefe diz que \"toda a gente está doente\". O registo de baixas mostra 6%. A cafetaria vendeu metade dos almoços. Quem tem razão? O chefe viu o seu piso. O registo falha quem ficou em casa sem avisar. E a cafetaria pode ter tido um mau prato. Só cruzando as três se percebe a dimensão.",
+   "application": "Quando tiveres um problema com informações que se contradizem, faz uma tabela com três colunas: a fonte, o que ela consegue ver e o que não consegue. Preenche-a antes de decidires quem tem razão. Muitas vezes, têm todas, cada uma no seu pedaço.",
+   "extra": "Aqueles anos foram maus por outra razão. Erupções vulcânicas em 536 e 540 escureceram o céu e arrefeceram o hemisfério norte. Os anéis das árvores registam alguns dos verões mais frios dos últimos dois mil anos.",
+   "sources": [
+    {
+     "title": "The Justinianic Plague: An inconsequential pandemic?",
+     "author": "Lee Mordechai, Merle Eisenberg, Timothy P. Newfield e colegas",
+     "year": 2019,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926030"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Encontra-se ADN da bactéria da peste em dois esqueletos de um cemitério. O que está provado?",
+     "options": [
+      "Que a peste matou metade da região",
+      "Que o cemitério era só para vítimas de peste",
+      "Que a bactéria estava presente naquelas pessoas",
+      "Que os cronistas exageraram"
+     ],
+     "answer": 2,
+     "explanation": "A presença está provada. A dimensão da epidemia precisa de outro tipo de prova."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que marcas procurarias para testar se uma região perdeu metade da população num século sem censos?",
+     "answer": "Por exemplo, campos abandonados no pólen, menos construções, menos documentos e moedas, salários a subir, aldeias desertas, valas comuns datadas. O ideal é várias independentes que coincidam.",
+     "explanation": "A pergunta útil é: se fosse verdade, o que teria de se ver?"
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O que prova ADN antigo de um micróbio?",
+     "back": "Que estava presente naquele indivíduo, e não quantos morreram."
+    },
+    {
+     "id": "f2",
+     "front": "Fontes que discordam",
+     "back": "Perguntar a cada uma o que consegue e o que não consegue ver."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-17",
+   "date": "2027-03-17",
+   "day": 76,
+   "title": "476: o ano em que quase ninguém deu pela queda",
+   "theme": "História das civilizações",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque 476 é uma data escolhida depois",
+    "Comparar queda e transformação"
+   ],
+   "concept": "As grandes datas são muitas vezes marcadas por quem veio depois. Quem as viveu podia estar a tratar de outra coisa.",
+   "explanation": "A 4 de setembro de 476, um general chamado Odoacro afastou o imperador Rómulo Augústulo, um adolescente, e mandou-o viver para uma propriedade no sul de Itália, com uma pensão. O Senado enviou as insígnias imperiais para Constantinopla, com um recado: não precisamos de outro imperador aqui, um chega. Os manuais chamam a isto a queda do Império Romano do Ocidente.\n\nQuem lá estava teria estranhado. O Senado continuou a reunir. Cobravam-se impostos, e faziam-se jogos. Em teoria, o imperador passava a ser o de Constantinopla, que se considerava romano, e assim continuou por mais mil anos. Além disso, muitos nem reconheciam Rómulo: o imperador legítimo, Júlio Nepos, vivia do outro lado do Adriático e só morreu em 480.\n\nForam autores posteriores que fizeram de 476 um marco, e Edward Gibbon tornou-o célebre no século XVIII.\n\nEntão Roma não caiu? Aqui os historiadores dividem-se. Uns falam de **transformação**: os reis godos usaram leis, bispos e funcionários romanos, e a mudança foi lenta. Outros lembram o que a arqueologia mostra. Em muitas regiões do Ocidente desapareceram a cerâmica de qualidade em casas modestas, as telhas nas casas comuns, as moedas pequenas. A cidade de Roma, que tivera perto de um milhão de habitantes, encolheu para algumas dezenas de milhares.\n\nAs duas coisas podem ser verdade, porque respondem a perguntas diferentes. Para um bispo ou um nobre, houve muita continuidade. Para um camponês da Britânia que deixou de poder comprar uma panela decente, houve um fim, e não veio com data.\n\nÉ essa a utilidade de perguntar sempre \"**para quem?**\". Uma época pode acabar em anos diferentes para pessoas da mesma cidade.",
+   "example": "Em que dia acabou a fotografia em rolo? Podes escolher a primeira câmara digital, o ano em que venderam mais digitais ou a falência da Kodak. Cada data conta outra história. Para o dono da loja que revelava rolos na tua rua, foi no dia em que baixou a porta.",
+   "application": "Pensa numa mudança que está a acontecer agora no teu trabalho e não tem data. O que é que as pessoas daqui a 30 anos dirão que \"aconteceu em 2027\"? Escreve um indicador pequeno e concreto que possas acompanhar. As viragens veem-se mais nas panelas do que nas cerimónias.",
+   "extra": "Os habitantes do império de Constantinopla chamavam-se a si próprios romanos. O nome bizantino foi popularizado por estudiosos ocidentais, depois de esse império ter desaparecido, em 1453.",
+   "sources": [
+    {
+     "title": "Fall of the Western Roman Empire",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é que 476 teria parecido uma data estranha a muitos contemporâneos?",
+     "options": [
+      "Porque o calendário era outro",
+      "Porque Roma já não existia como cidade",
+      "Porque Odoacro era imperador do Oriente",
+      "Porque instituições e impostos continuaram e havia ainda um imperador em Constantinopla"
+     ],
+     "answer": 3,
+     "explanation": "Muito do quotidiano e do Estado manteve-se. O significado da data foi atribuído depois."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Como podem estar certos ao mesmo tempo quem fala de queda e quem fala de transformação?",
+     "answer": "Porque olham para coisas diferentes. Leis, Igreja e elites mostram continuidade. Comércio, conforto material e tamanho das cidades mostram um declínio forte. Também varia de região para região.",
+     "explanation": "A chave é perguntar para quem e em que aspeto."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "476",
+     "back": "Afastamento de Rómulo Augústulo por Odoacro. Marco escolhido por autores posteriores."
+    },
+    {
+     "id": "f2",
+     "front": "Indicador material do fim de uma economia",
+     "back": "Bens comuns, como cerâmica, telhas e moeda pequena, que deixam de chegar às casas modestas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-18",
+   "date": "2027-03-18",
+   "day": 77,
+   "title": "Ninguém disse a Colombo que a Terra era plana",
+   "theme": "História das civilizações",
+   "category": "psicologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Desmontar o mito da Terra plana medieval",
+    "Explicar porque uma história falsa sobrevive"
+   ],
+   "concept": "Acreditamos depressa em histórias que nos fazem sentir mais inteligentes do que os antepassados.",
+   "explanation": "Conheces a cena. Colombo diante dos sábios de Salamanca, a defender que a Terra é redonda, enquanto frades assustados lhe garantem que cairá pela borda. É uma grande cena. Nunca aconteceu assim.\n\nOs gregos sabiam que a Terra era uma esfera desde pelo menos o século IV a. C., e Eratóstenes mediu-lhe a circunferência por volta de 240 a. C. A Idade Média não perdeu a ideia. O livro de astronomia mais usado nas universidades, a partir do século XIII, chamava-se precisamente *Tratado da Esfera*. Houve dois ou três autores que defenderam uma Terra plana, com pouca influência.\n\nA discussão com Colombo foi sobre o **tamanho**. Ele achava que a Terra era uns 25% mais pequena e punha o Japão a cerca de 4500 quilómetros das Canárias. São perto de 20 mil. Os sábios tinham razão, e ele estava errado. Salvou-o um continente de que ninguém, naquela sala, tinha conhecimento.\n\nDe onde veio o mito? Sobretudo do século XIX. Em 1828, o escritor Washington Irving publicou uma biografia de Colombo com cenas inventadas. Depois, autores que queriam mostrar uma guerra eterna entre ciência e religião usaram a história como exemplo. Os historiadores corrigem-na há mais de cem anos, e continuou em manuais escolares.\n\nPorque resiste? Porque tem tudo o que uma boa história pede: um herói sozinho, adversários ridículos e uma moral. E porque nos **elogia**. Se eles eram tão ingénuos, nós somos muito espertos. Uma informação que nos lisonjeia passa pela porta sem mostrar documentos.\n\nHá outra razão, mais simples. Quem a corrige raramente tem uma história melhor. Um facto não substitui uma narrativa; outra narrativa, sim. Experimenta esta: o homem que errou as contas e tropeçou num mundo.",
+   "example": "Um colega conta que \"antigamente ninguém fazia manutenção preventiva, era tudo à martelada\". Soa bem a quem é novo. Pergunta por um exemplo e pede para ver um registo antigo. Podes descobrir folhas de lubrificação preenchidas à mão, mais completas do que as atuais. O passado dos outros é o alvo mais fácil.",
+   "application": "Escolhe uma história que contas com gosto e que faz alguém parecer tolo: um povo, uma geração, uma profissão. Procura cinco minutos a origem dela. Se for falsa, não te limites a retirá-la. Arranja a versão verdadeira e conta-a melhor.",
+   "extra": "Chamar \"Idade das Trevas\" a mil anos é da mesma família. O nome foi dado por humanistas que queriam apresentar a sua época como um novo amanhecer.",
+   "sources": [
+    {
+     "title": "Myth of the flat Earth",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Myth_of_the_flat_Earth"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Sobre o que discordavam de facto Colombo e os seus críticos?",
+     "options": [
+      "Sobre a forma da Terra",
+      "Sobre a distância até à Ásia, que ele subestimava",
+      "Sobre a existência da América",
+      "Sobre a posição do Sol"
+     ],
+     "answer": 1,
+     "explanation": "Todos aceitavam uma Terra esférica. Colombo fazia-a pequena demais, e os críticos tinham razão."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Dá duas razões para um mito histórico sobreviver a correções repetidas.",
+     "answer": "É uma boa história, com herói e moral. E lisonjeia quem a ouve, que se sente superior aos antepassados. Também ajuda quando serve uma posição em debate, ou quando a correção não oferece uma narrativa alternativa.",
+     "explanation": "Compara com o Phineas Gage de fevereiro."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Terra plana na Idade Média",
+     "back": "Mito. As pessoas instruídas sabiam que era esférica. A história espalhou-se no século XIX."
+    },
+    {
+     "id": "f2",
+     "front": "Sinal de alerta numa história sobre o passado",
+     "back": "Faz-nos sentir muito mais inteligentes do que quem lá vivia."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-19",
+   "date": "2027-03-19",
+   "day": 78,
+   "title": "A mesma invenção, dois destinos",
+   "theme": "História das civilizações",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Comparar a imprensa na Coreia e na Europa",
+    "Explicar porque uma invenção depende do que a rodeia"
+   ],
+   "concept": "Uma tecnologia não muda uma sociedade sozinha. Precisa de custos, incentivos e pessoas prontos para a usar.",
+   "explanation": "Quem inventou a impressão com caracteres móveis? Se pensaste em Gutenberg, chegaste quatro séculos atrasado. Por volta de 1040, na China, Bi Sheng fazia caracteres de cerâmica cozida. Na Coreia usou-se metal, e o livro mais antigo impresso assim que ainda existe é o Jikji, de 1377, umas décadas antes de Gutenberg.\n\nEntão porque não houve uma explosão de livros na Ásia Oriental? Em parte, já havia muitos livros. A impressão com blocos de madeira gravados funcionava muito bem, sobretudo para uma escrita com milhares de sinais. Para um alfabeto de duas dúzias de letras, uma caixa de tipos é prática. Para o chinês, é um armazém. Além disso, na Coreia, a impressão com metal ficou sobretudo ao serviço do Estado, sem um mercado que a puxasse.\n\nGutenberg, em Mainz, por volta de 1450, também não teve uma ideia só. Combinou várias: uma liga de chumbo, estanho e antimónio que derretia a baixa temperatura, moldes que permitiam fazer milhares de letras iguais, uma tinta à base de óleo e uma prensa adaptada das que se usavam para vinho ou papel. E tinha clientes: universidades, igrejas, comerciantes e uma população urbana que lia mais.\n\nO resultado foi rápido. Até 1500, mais de duzentas cidades europeias tinham prensas, e o preço dos livros terá descido cerca de dois terços. O economista Jeremiah Dittmar comparou cidades e estimou que as que adotaram cedo a imprensa cresceram bastante mais no século seguinte. O tamanho do efeito varia muito com o método, por isso lê-o como uma indicação forte, e não como uma medida.\n\nA imprensa espalhou ciência, e também panfletos de ódio e manuais de caça às bruxas. Baixar o custo de copiar baixa-o **para tudo**.",
+   "example": "Copiar um livro à mão demora, digamos, 60 dias de trabalho. Compor uma edição pode demorar 100 dias, mais 1 por exemplar. Para um só livro, a prensa é pior: 101 contra 60. Para 500 exemplares, são 600 contra 30 mil. A máquina não ganha sempre. Ganha quando há muitos leitores para o mesmo texto.",
+   "application": "Antes de comprares uma ferramenta nova, no trabalho ou em casa, faz a lista do que ela precisa à volta: tempo para aprender, volume que justifique, alguém que a mantenha, vontade de a usar. Se faltarem dois destes pontos, a ferramenta vai para uma gaveta, por melhor que seja.",
+   "extra": "Um erro de impressão também se multiplica. Em 1631, uma edição inglesa da Bíblia saiu sem um \"não\" e ordenava: cometerás adultério. Os impressores foram multados.",
+   "sources": [
+    {
+     "title": "Movable type",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Movable_type"
+    },
+    {
+     "title": "Ideas, Technology, and Economic Change: The Impact of the Printing Press",
+     "author": "Jeremiah Dittmar",
+     "year": 2009,
+     "url": "https://eml.berkeley.edu/~webfac/eichengreen/dittmar.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é que os caracteres móveis tinham mais vantagem com um alfabeto do que com a escrita chinesa?",
+     "options": [
+      "Porque o papel europeu era melhor",
+      "Porque os chineses não conheciam o metal",
+      "Porque poucas letras diferentes tornam prático fabricar, guardar e reutilizar os tipos",
+      "Porque havia menos leitores na China"
+     ],
+     "answer": 2,
+     "explanation": "Com milhares de sinais, compor e guardar tipos fica caro, e os blocos gravados eram uma boa alternativa."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que quer dizer afirmar que Gutenberg inventou um sistema e não uma peça?",
+     "answer": "Que o resultado dependeu de combinar liga, moldes, tinta, prensa e um mercado de leitores. Nenhuma das partes, sozinha, teria produzido o mesmo efeito.",
+     "explanation": "Uma resposta forte refere também a procura e não apenas a técnica."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Jikji",
+     "back": "Livro coreano de 1377, o mais antigo que se conserva impresso com caracteres móveis de metal."
+    },
+    {
+     "id": "f2",
+     "front": "Quando compensa a imprensa?",
+     "back": "Com muitos exemplares do mesmo texto, que diluem o custo de o compor."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-20",
+   "date": "2027-03-20",
+   "day": 79,
+   "title": "Resolver uma equação com um desenho de 1200 anos",
+   "theme": "História das civilizações",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Completar um quadrado com um desenho",
+    "Explicar o que devemos a al-Khwarizmi"
+   ],
+   "concept": "Antes de haver letras e sinais, a álgebra fazia-se com palavras e figuras. O desenho ainda hoje mostra porque a regra funciona.",
+   "explanation": "Em Bagdade, por volta de 820, o califa al-Mamun reunia sábios que traduziam textos gregos e indianos e os levavam mais longe. Um deles chamava-se Muhammad ibn Musa al-Khwarizmi. Escreveu um manual prático para problemas de heranças, comércio e medição de terras. Do título, *al-jabr*, veio a palavra **álgebra**. Do nome dele, passado ao latim, veio **algoritmo**. E outro livro seu ajudou a espalhar os numerais indianos, com o zero, que usas todos os dias.\n\nVamos resolver um dos problemas dele. Um quadrado mais dez das suas raízes é igual a 39. Hoje escrevemos x² + 10x = 39. Pega em papel.\n\nDesenha um quadrado de lado x. A área é x². Agora precisas de 10x: junta ao lado direito um retângulo de 5 por x, e em baixo outro igual. Tens uma figura quase quadrada, à qual falta um canto. A área do que desenhaste é 39.\n\nQue tamanho tem o canto que falta? 5 por 5, ou seja, 25. Se o acrescentares, tens um quadrado completo com área 39 + 25 = 64. O lado de um quadrado de área 64 é 8. Mas esse lado também é x + 5. Logo, x = 3. Confirma: 9 + 30 = 39.\n\nChama-se **completar o quadrado**, e agora sabes que o nome é literal. A fórmula resolvente que se decora na escola é este desenho, feito uma vez para todos os números.\n\nAl-Khwarizmi não usava letras nem números negativos. Por isso não menciona a outra solução, −13: um lado negativo não faz sentido num desenho. A figura dá a compreensão e impõe o limite. A notação moderna liberta-nos do limite, mas às vezes à custa de percebermos o que fazemos.",
+   "example": "Outro: x² + 6x = 40. Metade de 6 é 3. Dois retângulos de 3 por x e um canto de 3 × 3 = 9. A área completa é 40 + 9 = 49, e o lado é 7. Como o lado é x + 3, x = 4. Confirma: 16 + 24 = 40.",
+   "application": "Resolve com um desenho, sem fórmulas: x² + 8x = 33. Só depois confirma por substituição. A seguir, explica o método a alguém em dois minutos, com papel. Se conseguires explicar porque se soma o canto, sabes mais do que quem decorou a fórmula. A resposta está na pergunta de hoje.",
+   "extra": "Algoritmo significava, na Idade Média, calcular com os numerais novos, por oposição a usar o ábaco. O sentido atual, de sequência de passos bem definida, veio depois.",
+   "sources": [
+    {
+     "title": "Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+     "author": "J. J. O'Connor e E. F. Robertson, MacTutor, Universidade de St Andrews",
+     "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Para resolver x² + 8x = 33 completando o quadrado, que área tem o canto que falta?",
+     "options": [
+      "16",
+      "64",
+      "8",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "Metade de 8 é 4, e o canto é 4 × 4 = 16. A área total é 49, o lado é 7 e x = 3."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que o método do desenho não mostra a solução −13 do primeiro problema?",
+     "answer": "Porque x representa o comprimento de um lado, e um comprimento não é negativo. A solução existe na equação, mas não na figura.",
+     "explanation": "Todo o modelo mostra umas coisas e esconde outras."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Completar o quadrado",
+     "back": "Em x² + bx, juntar (b/2)² para obter um quadrado de lado x + b/2."
+    },
+    {
+     "id": "f2",
+     "front": "Que palavras devemos a al-Khwarizmi?",
+     "back": "Álgebra, do título do seu livro, e algoritmo, do seu nome."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-21",
+   "date": "2027-03-21",
+   "day": 80,
+   "title": "Ibn Khaldun e o segredo da coesão",
+   "theme": "História das civilizações",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a ideia de asabiyya",
+    "Avaliar uma teoria cíclica da história"
+   ],
+   "concept": "Os grupos sobem pela solidariedade e caem pelo conforto que ela lhes trouxe. É uma teoria com mais de seis séculos que ainda nos faz pensar.",
+   "explanation": "Em 1377, num castelo isolado na atual Argélia, um político cansado de intrigas escreveu em poucos meses um livro extraordinário. Chamava-se Ibn Khaldun. Queria escrever uma história do mundo, mas começou por uma pergunta que quase ninguém fazia: porque é que os historiadores se enganam?\n\nDizia que copiavam relatos sem perguntar se eram possíveis. Exércitos de centenas de milhares de homens: como comiam? Como cabiam num vale? Antes de discutir se uma testemunha é honesta, vê se o que ela conta **podia** acontecer. É a estimativa do dia 13, seis séculos antes de Fermi.\n\nDepois procurou padrões. O principal é a **asabiyya**, a força que une um grupo, feita de confiança e disposição para arriscar pelos outros. É forte em quem vive em condições duras, na margem, onde ninguém sobrevive sozinho. Com ela, um grupo pequeno derrota um Estado rico e cansado.\n\nDepois ganha, instala-se, e começa a perdê-la. A primeira geração lembra-se do esforço. A segunda viu-o de perto. A terceira já só conhece o palácio, paga a outros que a defendam e aumenta os impostos para manter o luxo. Ao fim de cerca de 120 anos, chega da margem outro grupo unido.\n\nAplica-se a muitas dinastias que ele conhecia. E ao resto? Há Estados que duraram muito mais, porque transformaram a lealdade entre pessoas em **instituições**: leis, burocracias, sucessões previsíveis. Uma teoria inspirada num lugar pode falhar noutro. E, tal como na Idade Axial, um ciclo elástico encaixa em quase tudo.\n\nJá lhe chamaram pai da sociologia, economista liberal e precursor de Marx. Cada época vê nele o que procura. Talvez seja mais justo dizer que era um homem do seu tempo que fazia perguntas invulgarmente boas.",
+   "example": "Uma empresa nasce com cinco amigos que dormem no escritório. A segunda vaga entra a ouvir essas histórias. A terceira chega para um bom emprego, com seguro e fruta grátis. Ninguém fez nada de mal. Mas quando aparece um concorrente com cinco pessoas que dormem no escritório, já ninguém ali se lembra de como se faz.",
+   "application": "Revisão da semana: pensa num grupo teu que já foi mais unido. O que o unia: uma dificuldade comum, um objetivo, uma pessoa? Não tentes voltar atrás. Pergunta que desafio partilhado, pequeno e verdadeiro, poderia existir agora. A coesão raramente nasce de um jantar; nasce de fazer algo difícil em conjunto.",
+   "extra": "Ibn Khaldun observou também que, no início de uma dinastia, impostos baixos rendem muito, e no fim, impostos altos rendem pouco. Ronald Reagan citou-o por isso. Os especialistas lembram que falava de outro mundo.",
+   "sources": [
+    {
+     "title": "Ibn Khaldûn, The Muqaddima, 1377",
+     "author": "Michiel Leezenberg",
+     "year": 2024,
+     "url": "https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf"
+    },
+    {
+     "title": "Asabiyyah",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Asabiyyah"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Segundo Ibn Khaldun, porque enfraquece um grupo que conquistou o poder?",
+     "options": [
+      "Porque os inimigos ficam com mais ouro",
+      "Porque a sua língua se perde",
+      "Porque os deuses o castigam",
+      "Porque o conforto e a distância do esforço inicial desgastam a solidariedade"
+     ],
+     "answer": 3,
+     "explanation": "O êxito cria as condições que gastam a força que o permitiu."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Como pode um Estado escapar ao ciclo das três gerações?",
+     "answer": "Substituindo a lealdade pessoal por instituições que não dependam de quem as ocupa: leis, regras de sucessão, funcionários competentes, controlo do poder. Não garante a sobrevivência, mas torna-a menos dependente da coesão de uma família.",
+     "explanation": "Liga esta ideia à cidade de desconhecidos do dia 3."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 17: porque se escolheu 476 como data da queda de Roma?",
+     "answer": "Porque autores posteriores fizeram do afastamento de Rómulo Augústulo um marco. Na época, muita coisa continuou, e havia um imperador no Oriente.",
+     "explanation": "A data ajuda a memória, mas não descreve a experiência."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 15: o que diz a lei de Gresham?",
+     "answer": "Que a moeda má expulsa a boa da circulação, quando a lei obriga a aceitar ambas pelo mesmo valor.",
+     "explanation": "As pessoas guardam a melhor e gastam a pior."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Asabiyya",
+     "back": "Coesão e solidariedade que permitem a um grupo agir em conjunto e conquistar poder."
+    },
+    {
+     "id": "f2",
+     "front": "Primeira pergunta de Ibn Khaldun a um relato",
+     "back": "Era possível acontecer assim?"
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-22",
+   "date": "2027-03-22",
+   "day": 81,
+   "title": "Quando os trabalhadores passaram a ser raros",
+   "theme": "História das civilizações",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o efeito da Peste Negra nos salários",
+    "Perceber porque o mesmo choque teve resultados diferentes"
+   ],
+   "concept": "Se há menos trabalhadores e a mesma terra, cada um vale mais. Mas é a força de cada lado que decide quem fica com o ganho.",
+   "explanation": "Entre 1347 e 1351, a Peste Negra matou, segundo muitas estimativas, pelo menos um terço dos europeus. Antes de falar de economia, vale a pena parar nesta frase. Aldeias inteiras ficaram sem ninguém para enterrar os mortos.\n\nOs campos, porém, continuavam lá. As ferramentas e os moinhos também. Quem sobreviveu tinha mais terra por pessoa, e os senhores precisavam de braços que já não havia. É a oferta e procura de janeiro, na forma mais brutal: o trabalho tornara-se **escasso**.\n\nOs poderosos perceberam depressa. Em 1349 e 1351, a coroa inglesa proibiu salários acima dos de antes da peste e obrigou quem podia trabalhar a aceitar emprego. Havia multas e prisão. Resultou por um tempo, e mal. Um proprietário com a colheita a apodrecer pagava mais às escondidas, em dinheiro ou em comida. Nas décadas seguintes, os salários reais nas cidades terão quase duplicado em grande parte da Europa. A tentativa de os travar juntou-se a outras queixas e alimentou a revolta camponesa de 1381.\n\nMas o mesmo choque não deu o mesmo resultado em todo o lado. No noroeste da Europa, muitos camponeses livraram-se de obrigações servis. No leste, nos séculos seguintes, os senhores conseguiram o contrário, e apertaram a servidão. No Egito, os salários também subiram e depois recuaram. O historiador económico Şevket Pamuk aponta para as **instituições** e a organização do trabalho como parte da resposta para a diferença entre o norte e o sul da Europa.\n\nA escassez cria uma oportunidade de negociação, e não um resultado garantido. Quem pode ir-se embora, quem se pode organizar e quem escreve a lei decide o resto.\n\nE há um aviso: um salário mais alto não transforma uma catástrofe em boa notícia.",
+   "example": "Uma quinta produz 100 sacos com 10 pessoas. Com 6, produz 80, porque se abandonam os piores campos. A produção total desce 20%, mas por pessoa sobe de 10 para cerca de 13 sacos. Quem fica com os 3 extra, o dono ou os trabalhadores? A aritmética não responde. Responde a possibilidade de irem trabalhar para a quinta ao lado.",
+   "application": "Pensa na tua posição numa negociação de trabalho. Não perguntes só quanto vale o que fazes. Pergunta quão difícil é substituir-te e quão fácil te é sair. Escolhe uma coisa que melhore uma das duas nos próximos três meses: uma competência rara, um contacto, uma poupança que te deixe dizer não.",
+   "extra": "Com mais rendimento, muita gente comum passou a comer mais carne e a beber mais cerveja. Leis sobre vestuário tentaram impedir que se vestisse acima da sua condição, sinal de que já o fazia.",
+   "sources": [
+    {
+     "title": "The Black Death and the origins of the 'Great Divergence' across Europe, 1300–1600",
+     "author": "Şevket Pamuk",
+     "year": 2007,
+     "url": "https://ata.bogazici.edu.tr/sites/ata.boun.edu.tr/files/faculty/sevket.pamuk/pamuk_ereh_black_death.pdf"
+    },
+    {
+     "title": "Statute of Labourers 1351",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Statute_of_Labourers_1351"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Depois da peste, porque tinha um proprietário individual motivos para violar a lei que congelava os salários?",
+     "options": [
+      "Porque não conhecia a lei",
+      "Porque sem pagar mais perdia trabalhadores para outros e a colheita",
+      "Porque a lei só se aplicava a cidades",
+      "Porque os trabalhadores aceitavam menos"
+     ],
+     "answer": 1,
+     "explanation": "A todos os senhores convinham salários baixos, mas a cada um convinha pagar um pouco mais do que o vizinho. O acordo minava-se por dentro."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que a escassez de trabalhadores não garante, só por si, melhores salários?",
+     "answer": "Porque depende do poder de cada lado. Se as leis ou a força impedirem as pessoas de sair ou de se organizar, os senhores podem até apertar o controlo, como aconteceu no leste da Europa.",
+     "explanation": "Mercado e instituições têm de aparecer os dois."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Peste Negra e salários",
+     "back": "Menos trabalhadores para a mesma terra: em grande parte da Europa, os salários reais subiram muito nas décadas seguintes."
+    },
+    {
+     "id": "f2",
+     "front": "O que decide quem ganha com a escassez?",
+     "back": "A possibilidade de sair, de se organizar e de influenciar as leis."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-23",
+   "date": "2027-03-23",
+   "day": 82,
+   "title": "A batata que atravessou o oceano",
+   "theme": "História das civilizações",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever a troca colombiana",
+    "Explicar como se tenta medir o efeito de uma planta"
+   ],
+   "concept": "Ligar dois mundos separados durante milhares de anos misturou plantas, animais e doenças. O resultado foi alimento para uns e catástrofe para outros.",
+   "explanation": "Em 1491, não havia tomate em Itália, batata na Irlanda nem malagueta na Índia. Não havia cavalos nas planícies americanas, nem trigo, nem vacas. Em poucas gerações, tudo isto mudou de lugar. Chama-se **troca colombiana**, e é talvez a maior mistura de seres vivos provocada por pessoas até então.\n\nA troca não foi igual. Para as Américas foram também a varíola, o sarampo e outras doenças, que ali ninguém conhecia. Quase nenhum adulto tinha defesas, porque ninguém as tivera em criança. Com a guerra, a fome e o trabalho forçado, terá morrido a grande maioria da população nativa em pouco mais de um século. Os números exatos são discutidos. A dimensão do desastre, não.\n\nNo sentido contrário, foram calorias. Um hectare de batata dava, no século XVIII, cerca do triplo da energia de um hectare de trigo ou aveia. Cresce em solos frios e pobres, e guarda-se debaixo da terra, onde é mais difícil um exército levá-la.\n\nQuanto pesou isso? Os economistas Nathan Nunn e Nancy Qian aproveitaram uma diferença natural. Algumas regiões têm terra boa para batata e outras não. Se a batata importou, as primeiras deviam começar a crescer mais **depois** de ela chegar, e não antes. Foi o que encontraram. Estimam que explique cerca de um quarto do aumento do crescimento da população do Velho Mundo entre 1700 e 1900. É uma estimativa, com pressupostos, mas a lógica é a das experiências naturais que viste em janeiro.\n\nE teve um lado escuro. Na Irlanda, muitos pobres dependiam quase só de uma variedade. Quando um míldio a destruiu, a partir de 1845, morreu cerca de um milhão de pessoas, num país que continuava a exportar alimentos. A planta não decide sozinha. Decide com ela quem é dono da terra.",
+   "example": "Uma família precisava de cerca de 0,6 hectares de cereal para comer um ano, mas só de uns 0,2 com batata. Numa parcela de 0,4 hectares, a primeira passa fome; a segunda ainda tem espaço para um porco. Mais filhos sobrevivem, e a parcela volta a ficar pequena.",
+   "application": "Lê a origem de cinco alimentos da tua cozinha e escreve de que continente vêm. É provável que o teu prato \"tradicional\" tenha menos de 400 anos. Depois faz a pergunta da Irlanda: de que coisa dependes sem alternativa? Diversificar é aborrecido até ao ano em que deixa de ser.",
+   "extra": "O milho, a mandioca e a batata-doce chegaram a África e à China pela mesma via. A mandioca, levada em parte por navios portugueses do Brasil, é hoje um alimento de base para centenas de milhões de africanos.",
+   "sources": [
+    {
+     "title": "The Potato's Contribution to Population and Urbanization: Evidence from an Historical Experiment",
+     "author": "Nathan Nunn e Nancy Qian",
+     "year": 2009,
+     "url": "https://www.nber.org/papers/w15157.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque compararam os autores regiões com terra boa e má para batata, antes e depois da sua chegada?",
+     "options": [
+      "Para separar o efeito da batata de outras mudanças que atingiram todas as regiões",
+      "Para descobrir quem trouxe a batata",
+      "Porque só essas regiões tinham registos",
+      "Para mostrar que a batata era mais saborosa"
+     ],
+     "answer": 0,
+     "explanation": "Se o crescimento extra só aparece onde a batata cresce bem e só depois de ela chegar, é menos provável que se deva a outra causa comum."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque foi tão desigual o efeito das doenças entre os dois lados do Atlântico?",
+     "answer": "Porque nas Américas ninguém tinha tido contacto com doenças como a varíola e o sarampo, e quase todos adoeciam ao mesmo tempo. A guerra, a fome e o trabalho forçado agravaram a mortalidade.",
+     "explanation": "A biologia explica parte. A violência explica outra."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Troca colombiana",
+     "back": "Passagem de plantas, animais, pessoas e doenças entre as Américas e o resto do mundo depois de 1492."
+    },
+    {
+     "id": "f2",
+     "front": "Porque teve a batata tanto efeito na Europa?",
+     "back": "Cerca do triplo das calorias por hectare, mesmo em solos pobres."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-24",
+   "date": "2027-03-24",
+   "day": 83,
+   "title": "Quem conquistou Tenochtitlán?",
+   "theme": "História das civilizações",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o papel dos aliados indígenas",
+    "Reconhecer como os vencedores escrevem a sua lenda"
+   ],
+   "concept": "Um punhado de espanhóis não derrubou sozinho um império. Entraram numa guerra que já existia, com milhares de aliados.",
+   "explanation": "A versão conhecida: algumas centenas de espanhóis, com cavalos e pólvora, derrubam em dois anos um império de milhões. Parece um milagre ou uma prova de superioridade. Quem contou a história assim? Sobretudo o próprio Hernán Cortés, em cartas ao rei, a quem pedia recompensas. Aplica as perguntas do dia 6.\n\nAgora conta os combatentes. No cerco final de Tenochtitlán, em 1521, os espanhóis eram à volta de mil. Segundo o historiador Matthew Restall, menos de um em cada cem atacantes. Os outros eram sobretudo povos da região: de Tlaxcala, de Huexotzinco, de Texcoco e de muitas outras cidades. Algumas eram súbditas do império, e Texcoco tinha sido uma das três que o governavam.\n\nPorque lutavam? O império asteca cobrava tributos pesados e fazia guerras frequentes. Tlaxcala estava cercada e resistia há décadas. Para os seus líderes, aqueles estrangeiros com armas estranhas eram uma **oportunidade** para mudar o equilíbrio. Não estavam a trair os seus. Os habitantes de Tlaxcala não eram astecas, tal como um português do século XVI não era castelhano. A palavra \"índios\", que juntava todos, só existia na cabeça dos recém-chegados.\n\nDo outro lado, estava uma cidade com talvez 200 mil habitantes, maior do que quase todas as da Europa. Em 1520, foi atingida pela varíola. Depois veio um cerco de 75 dias, com a água e a comida cortadas. Rendeu-se a 13 de agosto de 1521.\n\nE ali não acabou nada. As guerras continuaram durante décadas, de novo com exércitos na maioria indígenas. Tlaxcala conseguiu privilégios que defendeu nos tribunais por três séculos. A dominação espanhola cresceu devagar, sobre o desastre das epidemias.\n\nPelo caminho, houve massacres e populações escravizadas, e mudar a contagem não absolve disso os espanhóis. Faz outra coisa: devolve aos povos indígenas o papel de quem decide, com os seus interesses e os seus erros de cálculo.",
+   "example": "Uma empresa estrangeira com 10 pessoas \"conquista\" um mercado em dois anos. Vês a fotografia do fundador na revista. Não vês os 900 lojistas locais, fartos do distribuidor anterior, que passaram a vender o produto. Pergunta a um deles e a história muda de herói: \"fomos nós que mudámos de fornecedor\".",
+   "application": "Pega numa história de sucesso que admires e procura os aliados que não aparecem no título: sócios, clientes zangados com a concorrência, um professor, uma lei que mudou. Faz o mesmo com um sucesso teu. A lista ensina-te mais sobre como repetir o resultado do que a versão em que fizeste tudo.",
+   "extra": "Malinche, uma jovem nahua entregue como escrava aos espanhóis, foi a intérprete e negociadora de Cortés. Sem ela, não havia alianças. No México, o nome dela foi durante muito tempo sinónimo de traição, e hoje é muito discutido.",
+   "sources": [
+    {
+     "title": "The three greatest myths of the Fall of Tenochtitlán",
+     "author": "Matthew Restall, OUPblog",
+     "year": 2021,
+     "url": "https://blog.oup.com/2021/08/the-three-greatest-myths-of-the-fall-of-tenochtitlan/"
+    },
+    {
+     "title": "The Fall of Tenochtitlan",
+     "author": "Diego Javier Luis, Origins, Ohio State University",
+     "year": 2021,
+     "url": "https://origins.osu.edu/milestones/fall-tenochtitlan"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é enganador dizer que os guerreiros de Tlaxcala traíram o seu povo?",
+     "options": [
+      "Porque foram obrigados pelos espanhóis",
+      "Porque não chegaram a combater",
+      "Porque eram um povo distinto e rival dos astecas, com interesses próprios",
+      "Porque lutaram dos dois lados"
+     ],
+     "answer": 2,
+     "explanation": "Juntar todos os povos numa só categoria é o olhar de quem chegou de fora. Tlaxcala combatia um inimigo antigo."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que interesse tinha Cortés em contar a conquista como feito de poucos espanhóis?",
+     "answer": "Queria recompensas, cargos e legitimidade junto do rei. Quanto menor o grupo e maior o feito, mais mérito seu. Reconhecer milhares de aliados reduzia a glória e criava dívidas para com eles.",
+     "explanation": "É a pergunta a quem e para quê, do dia 6."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Quem cercou Tenochtitlán em 1521?",
+     "back": "Um exército quase todo indígena, com Tlaxcala à cabeça, e cerca de mil espanhóis."
+    },
+    {
+     "id": "f2",
+     "front": "Porque se aliou Tlaxcala a Cortés?",
+     "back": "Para derrotar um inimigo que a cercava e lhe fazia guerra há décadas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-25",
+   "date": "2027-03-25",
+   "day": 84,
+   "title": "Como se justifica o injustificável",
+   "theme": "História das civilizações",
+   "category": "psicologia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Conhecer a dimensão do tráfico atlântico",
+    "Reconhecer os mecanismos que permitem tolerar uma injustiça"
+   ],
+   "concept": "Muita gente comum participou no tráfico de pessoas ou beneficiou dele sem se achar má. Os mecanismos que o permitiram não desapareceram.",
+   "explanation": "Durante mais de três séculos, cerca de 12,5 milhões de africanos foram embarcados à força para as Américas. Quase dois milhões morreram na viagem. Navios sob bandeira portuguesa e brasileira levaram perto de 5,8 milhões, mais do que os de qualquer outro país. O destino principal foi o Brasil.\n\nEm 1444, desembarcaram em Lagos 235 cativos. O cronista Zurara conta a partilha: famílias separadas, mães agarradas aos filhos, gritos. Escreve que chorou. E, a seguir, explica que era um bem, porque aquelas almas seriam salvas. Está ali quase tudo.\n\nO psicólogo Albert Bandura chamou **desligamento moral** às manobras que nos permitem fazer mal sem nos sentirmos maus. Encontras várias nesta história. A **justificação elevada**: é para os salvar. O **eufemismo**: nos contratos falava-se de peças, e não de pessoas. A **difusão de responsabilidade**: o capitão só transporta, o banqueiro só empresta, o comprador de açúcar só adoça o café. A **desumanização**: inventam-se teorias sobre raças inferiores. Muitos historiadores notam a ordem: a teoria racial cresceu depois do negócio e para o servir.\n\nHouve crueldade direta e deliberada, nos navios e nas plantações. Mas o sistema precisava também de muita gente que não se achava cruel e que olhava apenas para o seu passo.\n\nTambém houve quem visse. Os próprios escravizados resistiram desde o primeiro dia, com fugas, revoltas e comunidades livres, como Palmares, no Brasil. Portugal proibiu a entrada de escravos no reino em 1761, mas manteve o tráfico para o Brasil, só proibiu a exportação a partir das colónias em 1836 e só em 1869 decretou o fim da escravatura no império. Mesmo então, os libertos continuaram obrigados a trabalhar para os antigos senhores durante anos. O Brasil aboliu-a em 1888. As datas mostram outra coisa: saber que é errado e deixar de o fazer são passos separados por muitos interesses.",
+   "example": "Compara: \"Procedeu-se ao ajuste do efetivo\" e \"Despedimos 40 pessoas, algumas com filhos pequenos\". Descrevem o mesmo. A primeira permite não olhar. Um despedimento não se compara a um crime como o tráfico, mas a ferramenta da linguagem é a mesma, e é por isso que vale a pena reconhecê-la em casos pequenos.",
+   "application": "Procura hoje um eufemismo no teu trabalho ou nas notícias e reescreve-o com sujeito e verbo: quem fez o quê a quem. Depois pensa num produto que compras e cuja origem preferes não saber. Não tens de resolver o mundo. Uma pesquisa de dez minutos é o contrário do desligamento.",
+   "extra": "A base de dados SlaveVoyages reúne informação sobre mais de 36 mil viagens. Permite procurar por navio, porto e ano, e transforma um número impossível de imaginar em histórias com data.",
+   "sources": [
+    {
+     "title": "Trans-Atlantic Slave Trade: Estimates",
+     "author": "SlaveVoyages",
+     "url": "https://legacy.slavevoyages.org/assessment/estimates"
+    },
+    {
+     "title": "Atlantic slave trade",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Atlantic_slave_trade"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "\"Eu só tratava dos seguros dos navios.\" Que mecanismo de desligamento moral está aqui?",
+     "options": [
+      "Desumanização",
+      "Eufemismo",
+      "Justificação elevada",
+      "Difusão de responsabilidade"
+     ],
+     "answer": 3,
+     "explanation": "A pessoa reduz a sua parte a um passo técnico, como se o conjunto não lhe dissesse respeito."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que sugere o facto de as teorias raciais terem crescido depois do início do tráfico?",
+     "answer": "Que serviam sobretudo para justificar um negócio já existente, e não que o tivessem causado sozinhas. O interesse veio primeiro e a razão respeitável veio depois.",
+     "explanation": "Compara com as justificações construídas depois do ato, vistas em fevereiro."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Desligamento moral",
+     "back": "Manobras mentais que permitem fazer ou aceitar o mal sem nos sentirmos maus."
+    },
+    {
+     "id": "f2",
+     "front": "Tráfico atlântico",
+     "back": "Cerca de 12,5 milhões de pessoas embarcadas à força. Portugal e Brasil foram os maiores transportadores."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-26",
+   "date": "2027-03-26",
+   "day": 85,
+   "title": "Para voltar, afasta-te",
+   "theme": "História das civilizações",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a volta do mar",
+    "Reconhecer que uma rota é uma tecnologia"
+   ],
+   "concept": "Navegar para longe de casa era, muitas vezes, a maneira mais rápida de lá chegar. O conhecimento dos ventos valia tanto como o navio.",
+   "explanation": "Descer a costa africana era fácil: o vento e a corrente empurram para sul. O problema era voltar. Um navio à vela não avança diretamente contra o vento. Pode fazê-lo em ziguezague, mas é lento, cansa a tripulação e gasta a água doce.\n\nOs navegadores portugueses do século XV encontraram uma resposta que parece loucura. Em vez de lutarem ao longo da costa, viravam para o largo, para noroeste, afastando-se de terra durante semanas. Lá longe, à altura dos Açores, encontravam ventos de oeste que os traziam para casa. Chamou-se **volta do mar**.\n\nHoje percebemos porquê. No Atlântico norte, os ventos e as correntes rodam num enorme círculo, no sentido dos ponteiros do relógio. Quem conhece o círculo não o combate, apanha-o. As ilhas dos Açores ficam no caminho e tornaram-se uma escala preciosa.\n\nA caravela ajudou. Era pequena, ágil, e as velas triangulares permitiam-lhe navegar mais apontada ao vento. Mas levava pouca carga, e nas viagens longas foi dando lugar às naus. O que ficou foi o **método**.\n\nE o método viajou. No Atlântico sul, o círculo roda ao contrário, e por isso Vasco da Gama se afastou imenso da costa africana para a contornar. Colombo voltou das Caraíbas subindo até aos ventos de oeste. Em 1565, Andrés de Urdaneta supôs que o Pacífico tivesse um círculo parecido, subiu até à latitude do Japão e abriu a rota de regresso das Filipinas ao México. Raciocinou por analogia, e acertou.\n\nConvém lembrar que polinésios e navegadores do Índico liam ventos, estrelas e ondas havia muitos séculos. E que as mesmas rotas serviram, como viste ontem, para o pior comércio da história. Uma técnica não escolhe a carga.",
+   "example": "De carro, tens 10 quilómetros por ruas com 25 semáforos ou 22 por uma via rápida. No mapa, a segunda afasta-te do destino. No relógio, chegas 15 minutos mais cedo. A distância certa não é a do mapa, é a que conta as forças do caminho: vento, trânsito, burocracia.",
+   "application": "Pega num objetivo em que estás a remar contra o vento. Há uma corrente que te leve por um caminho mais comprido? Por exemplo, em vez de pedires uma função nova, resolves durante três meses um problema que lhe pertence. Desenha as duas rotas e compara o tempo, e não o comprimento.",
+   "extra": "Chamavam \"latitudes dos cavalos\" às zonas calmas no meio do círculo, onde um navio podia ficar dias parado. A origem do nome é incerta, e a explicação popular dos cavalos atirados ao mar não está provada.",
+   "sources": [
+    {
+     "title": "Volta do mar",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Volta_do_mar"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque era mais rápido, no regresso da costa africana, navegar primeiro para o largo?",
+     "options": [
+      "Porque a água era mais funda",
+      "Porque se apanhavam ventos favoráveis, em vez de lutar contra os da costa",
+      "Porque a Terra é menor nessa zona",
+      "Porque se evitavam os piratas"
+     ],
+     "answer": 1,
+     "explanation": "O caminho é mais comprido, mas o vento empurra. Junto à costa, avançava-se em ziguezague contra ele."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que raciocínio fez Urdaneta no Pacífico, e que risco corria?",
+     "answer": "Supôs que o Pacífico tivesse um círculo de ventos semelhante ao do Atlântico. Arriscava que a analogia falhasse, porque não tinha prova de que os dois oceanos se comportassem da mesma maneira, e podia ficar sem água nem comida.",
+     "explanation": "Uma analogia é uma hipótese, não uma demonstração."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Volta do mar",
+     "back": "Afastar-se da costa para apanhar ventos favoráveis no regresso."
+    },
+    {
+     "id": "f2",
+     "front": "Porque funciona?",
+     "back": "Os ventos e as correntes rodam em grandes círculos nos oceanos."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-27",
+   "date": "2027-03-27",
+   "day": 86,
+   "title": "O mapa que engorda a Gronelândia",
+   "theme": "História das civilizações",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que a projeção de Mercator conserva e distorce",
+    "Escolher um mapa conforme a pergunta"
+   ],
+   "concept": "Não há mapa plano sem distorção. Um bom mapa é aquele cujo erro não prejudica o que queres fazer.",
+   "explanation": "Abre um mapa-mundo na memória. A Gronelândia parece quase do tamanho de África. Na realidade, África é cerca de **catorze** vezes maior.\n\nO mapa que tens na cabeça vem de 1569. Gerard Mercator, em Duisburgo, fê-lo para marinheiros. Precisavam de uma coisa: que uma linha reta no mapa correspondesse a um rumo constante na bússola. Assim, traçavas uma linha entre dois portos, medias o ângulo e seguias. Para o conseguir, Mercator teve de afastar cada vez mais os paralelos à medida que se aproximam dos polos.\n\nO preço é a área. A 60 graus de latitude, as distâncias aparecem com o dobro do tamanho relativo, e as áreas com o quádruplo. A 73, uma latitude média da Gronelândia, as áreas estão ampliadas quase doze vezes. No equador, nada muda. Por isso, a Europa e a Rússia engordam, e África, a Indonésia e o Brasil parecem mais pequenos.\n\nFoi uma conspiração para diminuir o sul? Mercator resolveu um problema de navegação. Mas quando o mapa foi pendurado em salas de aula, para as quais não fora feito, passou a ensinar sem palavras quem é grande. Uma ferramenta boa no lugar errado engana sem mentir.\n\nNenhum outro mapa se livra do problema. Uma esfera não se achata sem rasgar ou esticar: experimenta com a casca de uma laranja. Umas projeções conservam as áreas e torcem as formas. Outras fazem um compromisso. A pergunta certa não é qual é a verdadeira, é **o que preciso de conservar**.\n\nOs mapas do telemóvel usam uma variante de Mercator, e bem. Quando procuras uma rua, interessa que os cruzamentos tenham o ângulo certo, e numa cidade a distorção de tamanho nem se nota.",
+   "example": "O fator de ampliação das distâncias em Mercator é 1 a dividir pelo cosseno da latitude. A 60°, o cosseno é 0,5 e o fator é 2, logo as áreas crescem 2 × 2 = 4 vezes. Nos Açores, a uns 38°, o cosseno é 0,79, o fator é 1,27 e as áreas crescem 1,6 vezes.",
+   "application": "Descasca uma laranja tentando manter a casca inteira e espalma-a na mesa. Vê onde rasga. Depois aplica a ideia a qualquer resumo: um currículo, um gráfico, um relatório. Pergunta o que foi conservado e o que foi esticado. Um resumo honesto diz para que serve.",
+   "extra": "Um avião de Lisboa para Nova Iorque segue uma curva para norte no mapa de Mercator. Na esfera, é quase o caminho mais curto. A linha reta do mapa é que seria o desvio.",
+   "sources": [
+    {
+     "title": "Mercator projection",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mercator_projection"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Queres comparar a área florestal de vários países num mapa. Que projeção escolhes?",
+     "options": [
+      "Uma que conserve as áreas",
+      "Mercator, por ser a mais conhecida",
+      "Uma que conserve os ângulos",
+      "Qualquer uma, porque são todas iguais"
+     ],
+     "answer": 0,
+     "explanation": "A pergunta é sobre áreas, logo são elas que não podem ser distorcidas. As formas podem sair um pouco estranhas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que Mercator serve bem para ver uma cidade no telemóvel e mal para comparar continentes?",
+     "answer": "Numa cidade, a latitude quase não varia, por isso tudo é ampliado por igual e os ângulos ficam certos. Entre continentes, a ampliação muda muito do equador para os polos, e as áreas deixam de se poder comparar.",
+     "explanation": "A escala da pergunta decide a gravidade do erro."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O que conserva Mercator?",
+     "back": "Os ângulos: uma reta corresponde a um rumo constante. Distorce as áreas longe do equador."
+    },
+    {
+     "id": "f2",
+     "front": "Pergunta a fazer a qualquer mapa ou resumo",
+     "back": "O que conserva e o que distorce?"
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-28",
+   "date": "2027-03-28",
+   "day": 87,
+   "title": "A ilha que não se destruiu, e as lições da história",
+   "theme": "História das civilizações",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Comparar a versão do ecocídio com os dados recentes",
+    "Discutir se a história ensina e como"
+   ],
+   "concept": "Usamos o passado como parábola. Quando a parábola nos convém, esquecemo-nos de confirmar se aconteceu.",
+   "explanation": "Uma ilha minúscula no Pacífico. Os habitantes cortam todas as árvores para transportar estátuas gigantes, o solo morre, vem a fome, a guerra, talvez o canibalismo. Quando chegam os europeus, em 1722, resta uma sombra. Moral: é o que nos vai acontecer com o planeta. A história de Rapa Nui, a ilha da Páscoa, foi contada assim em livros de muito sucesso.\n\nA desflorestação foi real. O resto tem vindo a perder apoio. Os ratos levados nas canoas, que comiam as sementes, terão ajudado a acabar com as palmeiras. Os habitantes adaptaram-se, com jardins cobertos de pedras que guardavam a humidade. E em 2024, uma equipa estudou o genoma de quinze antigos habitantes. Se a população tivesse caído a pique no século XVII, isso deixaria uma marca nos genes. Não há essa marca. Há sinais de uma população pequena, a crescer devagar até ao século XIX.\n\nO colapso documentado é outro. Na década de 1860, traficantes vindos do Peru levaram à força uma grande parte dos habitantes. Os poucos que regressaram trouxeram varíola. Em 1877, restavam pouco mais de cem pessoas. A versão do suicídio ecológico tinha um efeito secundário: **culpava as vítimas**.\n\nEntão não se aprende nada com a história? Há quem o diga, porque nada se repete exatamente. Outros usam-na como um armário de onde se tira o exemplo que dá jeito. Há um caminho entre os dois. A história é má a prever e boa a **alargar a imaginação**. Mostra que o que parece permanente já mudou, que as pessoas do passado também não sabiam o fim, e que as coisas podiam ter corrido de outra maneira.\n\nO aviso sobre o ambiente continua válido. Só não precisa de uma ilha mal contada.",
+   "example": "Uma empresa fecha. Versão curta: \"não se adaptou à internet\". Vais ver as contas e encontras uma dívida enorme contraída cinco anos antes para comprar um rival. A primeira versão dá uma palestra. A segunda dá uma lição que podes usar. Desconfia da moral que chega antes dos factos.",
+   "application": "Revisão da semana: escreve uma \"lição da história\" em que acredites. Por baixo, responde: que caso a apoia, que caso a contraria e quem ganha com ela? Se sobreviver às três, guarda-a, com a data. Uma boa lição histórica tem condições, tal como uma receita tem temperaturas.",
+   "extra": "O mesmo estudo encontrou sinais de contacto entre polinésios e povos da América antes da chegada dos europeus à ilha. Os navegadores do Pacífico terão chegado muito mais longe do que se pensava.",
+   "sources": [
+    {
+     "title": "Easter Island population collapse never happened",
+     "author": "Universidade de Copenhaga",
+     "year": 2024,
+     "url": "https://archaeology.ku.dk/news/easter-island-population-collapse-never-happened/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que mostrou o estudo genético de 2024 sobre Rapa Nui?",
+     "options": [
+      "Que nunca houve desflorestação",
+      "Que a ilha foi povoada a partir do Peru",
+      "Que não há sinal de um colapso da população antes da chegada dos europeus",
+      "Que os habitantes atuais não descendem dos antigos"
+     ],
+     "answer": 2,
+     "explanation": "O estudo fala da população e não das árvores. A desflorestação aconteceu, mas sem o colapso demográfico que se contava."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que uma versão errada da história pode ser injusta, mesmo com uma boa mensagem?",
+     "answer": "Porque pode atribuir às vítimas a culpa do que lhes fizeram outros. No caso de Rapa Nui, o suicídio ecológico escondia os raptos e as epidemias do século XIX.",
+     "explanation": "Uma causa justa não dispensa factos certos."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 24: quem formava a maior parte do exército que cercou Tenochtitlán?",
+     "answer": "Povos indígenas da região: Tlaxcala, velha inimiga dos astecas, e muitas cidades que lhes estavam sujeitas ou tinham sido aliadas. Os espanhóis eram uma pequena minoria.",
+     "explanation": "Quem conta a história escolhe quem aparece nela."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 27: que pergunta se deve fazer a um mapa antes de o usar?",
+     "answer": "O que conserva e o que distorce, e se isso serve para o que quero saber.",
+     "explanation": "A mesma pergunta vale para resumos e gráficos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Rapa Nui: o que diz a genética?",
+     "back": "População pequena e estável ou a crescer até ao século XIX, sem sinal de colapso anterior."
+    },
+    {
+     "id": "f2",
+     "front": "Para que serve a história?",
+     "back": "Prevê mal, mas alarga a imaginação e mostra que as coisas podiam ter sido diferentes."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-29",
+   "date": "2027-03-29",
+   "day": 88,
+   "title": "Porque começou em Inglaterra?",
+   "theme": "História das civilizações",
+   "category": "economia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Apresentar três explicações para a Revolução Industrial",
+    "Avaliar uma hipótese pela forma como responde a críticas"
+   ],
+   "concept": "Uma máquina só se espalha se compensar. O que compensa depende dos preços de cada lugar, e os historiadores ainda discutem quais eram.",
+   "explanation": "Em 1700, segundo muitos historiadores, a distância entre Inglaterra e as regiões mais ricas da China ainda era pequena. Em 1850, era enorme. Porquê, e porque ali? É talvez a pergunta mais discutida da história económica.\n\nO historiador Robert Allen propõe olhar para os **preços**. Em Inglaterra, defende, o trabalho era caro e o carvão barato. Uma máquina que gasta carvão para poupar trabalhadores compensava lá e não compensava em França ou na Índia. Os primeiros motores a vapor devoravam combustível, e só faziam sentido à boca de uma mina. Depois foram melhorados, ficaram eficientes e passaram a compensar em toda a parte. Lembra-te da curva de aprendizagem dos painéis solares, em janeiro.\n\nJane Humphries e Benjamin Schneider foram verificar um dos pilares: as mulheres que fiavam, cujo trabalho as máquinas vieram substituir. Encontraram pagamentos muito baixos. Se o trabalho delas era barato, porquê inventar uma máquina para o poupar? Allen respondeu que muitas dessas mulheres trabalhavam poucas horas, e que os registos não dizem quantas. A discussão ainda não está fechada.\n\nOutros olham para fora. Kenneth Pomeranz lembra que regiões da China eram comparáveis à Inglaterra até tarde, e aponta duas vantagens: **carvão** em sítios acessíveis e **colónias** que forneciam açúcar e algodão, produzidos em grande parte por pessoas escravizadas. Outros ainda sublinham uma cultura de artesãos e curiosos que trocavam ideias, ou instituições que protegiam quem investia.\n\nRepara na diferença em relação a uma lista de razões soltas. Uma boa hipótese faz previsões que se podem ir verificar: se o trabalho era caro, os recibos têm de o mostrar. É por isso que o debate avança, mesmo sem acabar.",
+   "example": "Uma máquina custa 40 por dia e substitui 5 trabalhadores. Onde cada um ganha 10, poupas 50 e ganhas 10. Onde cada um ganha 5, poupas 25 e perdes 15. A mesma invenção é brilhante num lugar e absurda no outro. Não faltava inteligência no segundo: faltava a conta dar certo.",
+   "application": "Se te parecer que alguém é atrasado por não usar uma tecnologia, faz a conta pelo lado dele: quanto custa, o que substitui, quanto vale o tempo que poupa. E ao contrário: que ferramenta usas só por parecer moderna? Faz uma dessas contas esta semana, com números.",
+   "extra": "Os salários reais de muitos trabalhadores ingleses quase não subiram nas primeiras décadas da industrialização. As cidades eram insalubres. Os ganhos gerais demoraram gerações, o que ajuda a compreender quem partia máquinas.",
+   "sources": [
+    {
+     "title": "Spinning their Wheels: A Reply to Jane Humphries and Benjamin Schneider",
+     "author": "Robert C. Allen",
+     "year": 2018,
+     "url": "https://ora.ox.ac.uk/objects/uuid:563fc182-60d8-4e75-a14d-b38570f07829/files/sk06988017"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Segundo Allen, porque não se espalharam logo as primeiras máquinas inglesas a países com salários baixos?",
+     "options": [
+      "Porque era proibido exportá-las",
+      "Porque ali poupar trabalho valia menos do que o custo da máquina e do combustível",
+      "Porque os outros países não tinham engenheiros",
+      "Porque as máquinas só funcionavam com frio"
+     ],
+     "answer": 1,
+     "explanation": "A decisão era económica. Com trabalho barato e energia cara, a máquina dava prejuízo."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que os recibos das fiandeiras são tão importantes neste debate?",
+     "answer": "Porque a hipótese de Allen depende de o trabalho ser caro. Se as fiandeiras ganhavam muito pouco, havia menos motivo para inventar máquinas que as substituíssem. Os recibos permitem testar isso, embora falte saber as horas trabalhadas.",
+     "explanation": "Uma hipótese útil diz onde a podemos apanhar em falso."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Hipótese de Allen",
+     "back": "Trabalho caro e carvão barato tornavam lucrativas, em Inglaterra, máquinas que não compensavam noutros sítios."
+    },
+    {
+     "id": "f2",
+     "front": "As duas vantagens apontadas por Pomeranz",
+     "back": "Carvão acessível e recursos das colónias."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-30",
+   "date": "2027-03-30",
+   "day": 89,
+   "title": "Ver uma cidade debaixo da floresta",
+   "theme": "História das civilizações",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como o lidar vê através das árvores",
+    "Mostrar como um instrumento novo muda perguntas antigas"
+   ],
+   "concept": "Durante um século procuraram-se cidades maias a pé. Bastou mudar de instrumento para se perceber que se tinha visto só uma parte.",
+   "explanation": "Um arqueólogo com uma catana demora anos a mapear um vale tropical. As árvores tapam tudo, e podes passar a três metros de uma pirâmide coberta de terra e julgar que é um monte.\n\nO **lidar** muda o jogo. Um avião dispara milhares de milhões de impulsos de laser para baixo e mede quanto tempo demora cada um a voltar. A maioria bate nas folhas. Alguns passam pelas aberturas e tocam no chão. No computador, apagam-se os que ficaram nas árvores. O que sobra é o terreno nu, com estradas, muros, terraços e casas.\n\nEm 2018, uma equipa publicou o resultado de 2100 quilómetros quadrados na Guatemala: mais de 60 mil estruturas, quase todas desconhecidas. Estimou, para as terras baixas maias, entre 7 e 11 milhões de pessoas no auge, entre os anos 650 e 800. Em 2025, com mais dados, outra estimativa subiu para 9,5 a 16 milhões.\n\nAgora o cuidado habitual. O laser vê **estruturas**, não pessoas. Para chegar à população é preciso supor quantas casas estavam ocupadas ao mesmo tempo e quantos viviam em cada uma. É uma estimativa como a de Roma, no dia 13. Os autores dão intervalos, e fazem bem.\n\nO mais importante talvez não seja o número. Viram-se canais, terraços e campos trabalhados à escala de uma região. A velha ideia de cidades isoladas numa selva vazia deu lugar a uma paisagem organizada, com campo e cidade ligados. E a pergunta clássica, porque desapareceram os maias, fica mais exigente. Muitas cidades do sul foram abandonadas nos séculos IX e X, com secas e guerras pelo meio. Os maias não desapareceram: há hoje milhões de pessoas que falam línguas maias.\n\nUm instrumento novo não traz só respostas. Mostra que perguntas estavam mal feitas.",
+   "example": "A luz percorre 300 mil quilómetros por segundo. Se um impulso demora 6,67 milionésimos de segundo a ir e voltar, percorreu 2000 metros, logo o chão está a 1000. Se o do lado demora um pouco menos e indica 994 metros, há ali algo com 6 metros de altura. Repete isto milhares de milhões de vezes e aparece uma cidade.",
+   "application": "Pensa num problema em que andas às voltas com a mesma informação. Que instrumento diferente podias usar? Um registo de uma semana, uma câmara, uma conversa com quem nunca foi ouvido, um gráfico em vez de uma lista. Muda o instrumento antes de aumentares o esforço.",
+   "extra": "O mesmo método revelou redes urbanas antigas à volta de Angkor, no Camboja, e povoações com praças e estradas na Amazónia.",
+   "sources": [
+    {
+     "title": "Lasers reveal a vast, sophisticated Maya civilization under the Guatemalan jungle",
+     "author": "Universidade Brown",
+     "year": 2018,
+     "url": "https://www.brown.edu/news/2018-09-26/lidar"
+    },
+    {
+     "title": "Ancient Maya population may have topped 16 million, Tulane research shows",
+     "author": "Universidade Tulane",
+     "year": 2025,
+     "url": "https://news.tulane.edu/pr/ancient-maya-population-may-have-topped-16-million-tulane-research-shows"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que mede diretamente o lidar?",
+     "options": [
+      "O número de habitantes de uma cidade",
+      "A idade dos edifícios",
+      "O tipo de culturas agrícolas",
+      "A distância até às superfícies, a partir do tempo de regresso da luz"
+     ],
+     "answer": 3,
+     "explanation": "Tudo o resto, incluindo a população, é inferido depois, com pressupostos adicionais."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que pressupostos são precisos para passar de 60 mil estruturas a um número de habitantes?",
+     "answer": "Quantas eram casas, quantas estavam ocupadas ao mesmo tempo, quantas pessoas viviam em cada uma e se a zona estudada representa o resto. Pequenas mudanças nestes valores alteram muito o total.",
+     "explanation": "É por isso que o resultado se apresenta como intervalo."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Lidar",
+     "back": "Mede distâncias com impulsos de laser. Permite ver o terreno por baixo da vegetação."
+    },
+    {
+     "id": "f2",
+     "front": "Os maias desapareceram?",
+     "back": "Não. Muitas cidades do sul foram abandonadas, mas milhões de pessoas falam hoje línguas maias."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-03-31",
+   "date": "2027-03-31",
+   "day": 90,
+   "title": "Haiti: a liberdade com fatura",
+   "theme": "História das civilizações",
+   "category": "historia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Contar a revolução haitiana e a dívida de 1825",
+    "Ligar as principais ferramentas do mês"
+   ],
+   "concept": "Pessoas escravizadas derrotaram um império e fundaram um país. Depois obrigaram-nas a indemnizar quem as escravizara.",
+   "explanation": "Em 1789, Paris proclamou que os homens nascem livres e iguais. Na sua colónia mais rica, Saint-Domingue, cerca de meio milhão de pessoas escravizadas produzia grande parte do açúcar e do café que a Europa consumia. Morriam tão depressa que era preciso trazer sempre mais.\n\nEm agosto de 1791, revoltaram-se. Em 1793 e 1794, sob essa pressão, a França aboliu a escravatura nas colónias. Um antigo escravo, Toussaint Louverture, tornou-se general e governou a ilha. Em 1802, Napoleão enviou um exército enorme para retomar o controlo. Louverture foi preso e morreu num forte gelado, em França. Mas a resistência e a febre amarela destruíram a expedição. A 1 de janeiro de 1804, nasceu o **Haiti**, o primeiro Estado criado por uma revolta de escravizados que venceu.\n\nAs grandes potências não festejaram. Os Estados Unidos, com milhões de escravos, só o reconheceram em 1862. E em 1825, o rei de França enviou navios de guerra com uma exigência: reconhecia o país em troca de 150 milhões de francos, para compensar os antigos proprietários. O Haiti aceitou, sob ameaça, e pediu emprestado a bancos franceses para pagar. O valor foi depois reduzido, mas entre a dívida e os empréstimos o país pagou durante mais de um século. Calcula-se que tenha pago cerca de 112 milhões de francos.\n\nQuanto da pobreza atual vem daí? Há estimativas, muito diferentes entre si, e outras causas: ditaduras, ocupações, sismos. Mas a ordem das coisas é clara. Pagou-se para começar.\n\nRepara em como a revolução ficou de fora de muitos manuais que falam da francesa e da americana. O historiador haitiano Michel-Rolph Trouillot dizia que era impensável para quem a viu, e que o que é **impensável** se silencia. A última pergunta do mês é essa: quem falta nesta história?",
+   "example": "Imagina que alguém te prende durante anos, foges, e um tribunal manda-te pagar ao raptor o prejuízo de já não te ter. Como não tens dinheiro, ele próprio te empresta, com juros. É difícil não reagir. Agora lê outra vez \"indemnização aos colonos\" e vê o que as palavras escondiam.",
+   "application": "Revisão do mês: escolhe a aula que mais mudou o que pensavas e explica-a a alguém em dois minutos, sem apontamentos. Depois responde: qual das quatro perguntas do dia 6 te teria poupado o erro? Leva essa pergunta contigo para abril.",
+   "extra": "Em 2003, o presidente Jean-Bertrand Aristide pediu à França a devolução de cerca de 21 mil milhões de dólares. Em 2025, duzentos anos depois da exigência, a França anunciou uma comissão de historiadores para estudar o caso.",
+   "sources": [
+    {
+     "title": "Haitian independence debt",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Haitian_independence_debt"
+    },
+    {
+     "title": "Haitian Revolution",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que era compensado pelo pagamento exigido em 1825?",
+     "options": [
+      "Os danos de guerra sofridos pelos haitianos",
+      "As perdas dos antigos proprietários, incluindo as pessoas que tinham escravizado",
+      "A construção de portos e escolas",
+      "A compra de navios franceses"
+     ],
+     "answer": 1,
+     "explanation": "Os antigos colonos eram indemnizados por propriedades, e nesse valor contavam as próprias pessoas que se tinham libertado."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que quer dizer que a revolução haitiana era impensável para muitos contemporâneos?",
+     "answer": "Que contrariava a ideia de que pessoas escravizadas pudessem organizar-se, vencer um exército europeu e fundar um Estado. Em vez de rever essa ideia, muitos ignoraram ou reduziram o acontecimento.",
+     "explanation": "É um caso em que o silêncio das fontes diz algo sobre quem as escreveu."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 22: porque subiram os salários em grande parte da Europa depois da Peste Negra?",
+     "answer": "Porque havia menos trabalhadores para a mesma terra, e quem sobreviveu ganhou poder para negociar, onde as leis e a força não o impediram.",
+     "explanation": "A escassez abre a porta. As instituições decidem quem passa."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 16: o que prova e o que não prova o ADN de uma bactéria num esqueleto?",
+     "answer": "Prova que a pessoa estava infetada. Não prova quantas morreram nem que efeitos teve na sociedade.",
+     "explanation": "Cada prova tem o seu alcance."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Haiti, 1 de janeiro de 1804",
+     "back": "Primeiro Estado nascido de uma revolta de escravizados vitoriosa."
+    },
+    {
+     "id": "f2",
+     "front": "A dívida de 1825",
+     "back": "150 milhões de francos exigidos pela França para indemnizar antigos proprietários, mais tarde reduzidos."
+    }
+   ]
+  }
+ ]
+}

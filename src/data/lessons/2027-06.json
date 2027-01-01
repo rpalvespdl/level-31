@@ -1,0 +1,1932 @@
+{
+ "format": "level31-content",
+ "version": 1,
+ "lessons": [
+  {
+   "id": "l31-2027-06-01",
+   "date": "2027-06-01",
+   "day": 152,
+   "title": "O motor que gira dentro de ti",
+   "theme": "Biologia e corpo humano",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como a célula obtém energia",
+    "Descrever a síntese de ATP como uma barragem"
+   ],
+   "concept": "Cada célula tua tem motores que rodam. A comida que comes serve, em grande parte, para os manter a girar.",
+   "explanation": "Em abril viste centrais que fazem girar uma turbina. Tens milhões de milhões delas no corpo.\n\nUma célula não usa açúcar diretamente, tal como tu não pões petróleo no telemóvel. Usa uma pequena molécula chamada **ATP**, que funciona como uma pilha recarregável. Partes-lhe um pedaço e liberta energia: para contrair um músculo, transportar uma substância, copiar ADN. Depois é preciso carregá-la outra vez.\n\nQuase todo o carregamento acontece nas **mitocôndrias**. O açúcar e a gordura são desmontados aos poucos, e os seus eletrões passam de mão em mão até ao oxigénio que respiras. É para isso que respiras: o oxigénio é o fim da linha dos eletrões. Pelo caminho, a energia serve para empurrar protões para um dos lados de uma membrana.\n\nJá conheces o truque. É uma **barragem**. De um lado acumulam-se protões, que querem voltar. A única passagem fácil é uma proteína com um rotor. Ao passarem, fazem-no girar, e cada volta completa monta três moléculas de ATP. Em 1997, uma equipa japonesa colou-lhe um filamento luminoso e viu-o rodar ao microscópio.\n\nO corpo guarda muito pouco ATP, só para uns segundos de esforço. Por isso o recicla sem parar. Num dia, a quantidade que fazes e gastas é da ordem do **peso do teu corpo**. São sempre as mesmas moléculas, usadas centenas de vezes.\n\nPercebe-se agora porque uns minutos sem oxigénio são tão graves: não é o ar que falta, é a barragem que esvazia. O cianeto mata assim, mesmo com os pulmões cheios.\n\nE as mitocôndrias têm uma origem espantosa. Descendem de **bactérias** que, há mais de mil milhões de anos, passaram a viver dentro de outra célula. Ainda têm ADN próprio. Não és bem um indivíduo. És uma sociedade antiga que se deu bem.",
+   "example": "Um adulto gasta uns 2000 quilocalorias por dia, 8400 quilojoules, e uma parte passa pelo ATP. Se 40% o fizer, são 3360. Cada mole de ATP rende perto de 50 quilojoules na célula: 67 moles. A 0,5 quilos por mole, dão uns 34 quilos por dia, em repouso relativo. Com exercício, muito mais.",
+   "application": "Sobe hoje umas escadas depressa e repara: os primeiros segundos quase não custam, e só depois ofegas. Primeiro gastas a pequena reserva. A respiração acelerada que continua no fim está a repor contas. Põe a mão no peito e pensa no que se está a encher: a barragem.",
+   "extra": "As mitocôndrias vêm quase só da mãe, através do óvulo. Por isso o seu ADN permite seguir linhagens maternas até a uma antepassada comum, que viveu em África há cerca de 150 a 200 mil anos.",
+   "sources": [
+    {
+     "title": "ATP synthase",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/ATP_synthase"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Para que serve, afinal, o oxigénio que respiras?",
+     "options": [
+      "Para arrefecer o sangue",
+      "Para receber os eletrões no fim da cadeia que carrega o ATP",
+      "Para ser transformado em açúcar",
+      "Para encher as células de ar"
+     ],
+     "answer": 1,
+     "explanation": "Sem esse fim de linha, os eletrões param, os protões deixam de ser empurrados e o ATP falta em pouco tempo."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se compara a mitocôndria a uma barragem?",
+     "answer": "Porque usa energia para acumular protões de um lado de uma membrana, como água atrás de um muro. Ao voltarem por um rotor, fazem-no girar, e esse movimento serve para montar ATP.",
+     "explanation": "A comida bombeia, e o rotor aproveita a descida."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "ATP",
+     "back": "A pilha recarregável das células. Gastas e refazes por dia uma massa da ordem do peso do corpo."
+    },
+    {
+     "id": "f2",
+     "front": "Origem das mitocôndrias",
+     "back": "Bactérias que passaram a viver dentro de outra célula há mais de mil milhões de anos."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-02",
+   "date": "2027-06-02",
+   "day": 153,
+   "title": "O médico que pediu aos colegas para lavarem as mãos",
+   "theme": "Biologia e corpo humano",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Reconstruir a descoberta de Semmelweis",
+    "Explicar porque uma boa prova pode não convencer"
+   ],
+   "concept": "Em 1847, um médico reduziu muito as mortes no parto com uma bacia de cloro. Tinha os números. Não chegou para convencer.",
+   "explanation": "O Hospital Geral de Viena tinha duas enfermarias para partos. Na primeira, com médicos e estudantes, morriam quase **10 em cada 100** mulheres. Na segunda, com parteiras, menos de 4. As grávidas sabiam-no e imploravam que não as mandassem para a primeira.\n\nIgnaz Semmelweis, um médico húngaro com menos de trinta anos, chegou em 1846 e fez o que se faz com uma boa avaria: comparou. O ar era o mesmo. A comida, igual. A lotação, pior na segunda. O que mudava? Os estudantes vinham muitas vezes da **sala de autópsias**.\n\nA pista decisiva foi triste. Um colega e amigo, Jakob Kolletschka, foi ferido pela faca de um aluno durante uma autópsia e morreu com sinais iguais aos das mães. Se um corte levava a doença, também as mãos a podiam levar. Em maio de 1847, Semmelweis mandou todos lavarem-nas numa solução de cloro. Em 1848, a mortalidade da primeira enfermaria desceu para pouco mais de 1 em 100, igual à da outra.\n\nFim feliz? Não. O contrato não foi renovado, e a ideia espalhou-se mal durante décadas. A versão habitual culpa colegas cegos e vaidosos. Houve disso: ninguém gosta de ouvir que matou. Mas há mais. Semmelweis falava em \"partículas de cadáver\" e não conseguia dizer **como** agiam, porque ainda não se aceitava que micróbios causassem doenças. Demorou mais de dez anos a publicar. E insultava quem duvidava. Morreu num asilo em 1865.\n\nPouco depois, Pasteur, Koch e Lister deram a explicação que faltava, e lavar as mãos passou a parecer óbvio.\n\nLeva daqui duas coisas. Uma causa pode ser descoberta **antes** do mecanismo, e já serve para salvar vidas. E ter razão não basta: é preciso publicar, explicar e deixar aos outros uma forma de mudar sem se humilharem.",
+   "example": "Duas máquinas iguais fazem o mesmo produto. A primeira tem 10% de defeitos, a segunda 4%. Listas tudo o que é diferente e sobra o turno que vem de outra secção com luvas usadas. Mandas trocar as luvas, e os defeitos caem para 1%. Ainda não sabes que resíduo era. Continuas a trocar as luvas enquanto o procuras.",
+   "application": "Lava as mãos com sabão durante uns 20 segundos nos momentos que contam: antes de comer ou cozinhar, depois da casa de banho, depois de tratar de alguém doente. E se tiveres uma boa ideia que ninguém segue, pergunta: já escrevi a prova? Dei-lhes uma saída digna?",
+   "extra": "O escocês Alexander Gordon, em 1795, e o americano Oliver Wendell Holmes, em 1843, já tinham escrito que médicos e parteiras levavam a febre de uma mulher para outra. Também foram mal recebidos.",
+   "sources": [
+    {
+     "title": "Ignaz Phillip Semmelweis' studies of death in childbirth",
+     "author": "Irvine Loudon, Journal of the Royal Society of Medicine",
+     "year": 2013,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que comparação deu a Semmelweis a pista principal?",
+     "options": [
+      "Entre mulheres ricas e pobres",
+      "Entre Viena e Londres",
+      "Entre verão e inverno",
+      "Entre duas enfermarias parecidas, uma com estudantes que faziam autópsias e outra com parteiras"
+     ],
+     "answer": 3,
+     "explanation": "Quase tudo era igual, exceto quem assistia e de onde vinha. Uma boa comparação elimina o resto."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque resistiram os colegas, além da vaidade?",
+     "answer": "Porque Semmelweis não tinha um mecanismo aceite para explicar o efeito, demorou anos a publicar os dados e atacava quem duvidava. A teoria dos germes, que daria sentido aos resultados, só se impôs depois.",
+     "explanation": "A prova convence melhor quando vem com explicação e com respeito."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Semmelweis, 1847",
+     "back": "Lavar as mãos com cloro reduziu as mortes no parto de cerca de 10 para pouco mais de 1 em 100."
+    },
+    {
+     "id": "f2",
+     "front": "Causa antes do mecanismo",
+     "back": "Pode saber-se que algo funciona, e usá-lo, antes de saber como funciona."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-03",
+   "date": "2027-06-03",
+   "day": 154,
+   "title": "O comprimido que não tem nada dentro",
+   "theme": "Biologia e corpo humano",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir efeito placebo de melhoria natural",
+    "Explicar o efeito nocebo"
+   ],
+   "concept": "Esperar melhorar pode aliviar sintomas. Esperar piorar pode provocá-los. Nenhuma das duas coisas encolhe um tumor.",
+   "explanation": "Tomas um comprimido de açúcar e a dor de cabeça passa. Foi o **placebo**? Talvez. Ou talvez passasse de qualquer modo.\n\nEste é o primeiro cuidado. Procuras ajuda quando estás pior, e a seguir ao pior vem quase sempre algo melhor. Quem melhora dentro de um estudo com placebo inclui essas pessoas todas. Para medir o efeito da expectativa é preciso comparar com um grupo que não recebeu **nada**. Quando se faz isso, o efeito encolhe. Mantém-se mais claro no que se **sente**: dor, náusea, cansaço, ansiedade. Não há boas provas de que cure infeções ou cancros.\n\nEntão é imaginação? Também não. Quando se espera alívio, o cérebro pode libertar substâncias parecidas com a morfina, e um medicamento que as bloqueia reduz o efeito. É uma mudança real na forma como a dor é processada.\n\nMais interessante é o irmão gémeo, o **nocebo**. Num estudo, homens que tomavam um medicamento para o coração, o atenolol, tiveram problemas sexuais em 31% dos casos quando foram avisados dessa possibilidade, e em 16% quando não foram. Em ensaios clínicos, perto de um quinto dos adultos que tomam placebo queixa-se de efeitos secundários. De um comprimido sem nada. Mas aqui vale o mesmo cuidado: parte dessas queixas apareceria de qualquer maneira.\n\nIsto cria um dilema. O doente tem o direito de saber. E saber pode fazer-lhe mal. Uma saída é a forma: \"noventa em cada cem pessoas não sentem isto\" é tão verdadeiro como \"dez em cada cem sentem\".\n\nDuas conclusões erradas a evitar. A primeira: \"então a tua dor é da tua cabeça\". Toda a dor é real para quem a tem. A segunda: \"então basta pensar positivo\". Quem deixa um tratamento que funciona por confiança num que não funciona arrisca a vida. O placebo é uma boa razão para médicos com tempo e bons modos, **a acompanhar** a medicina que resulta.",
+   "example": "Cem pessoas constipadas tomam um chá \"milagroso\". Ao fim de sete dias, noventa estão bem. Impressionante? Outras cem não tomaram nada, e ao fim de sete dias estão bem oitenta e nove. O chá, na melhor hipótese, ajudou uma. Sem o segundo grupo, terias comprado uma caixa.",
+   "application": "Quando alguém te disser \"tomei isto e resultou\", pergunta com simpatia: e quem não tomou? Se começares um tratamento e sentires um efeito novo, anota-o com a data e fala com o teu médico ou farmacêutico. Não pares sozinho. E, ao dar más notícias, junta sempre o número dos que ficam bem.",
+   "extra": "Os placebos têm modas. Em alguns estudos, uma injeção falsa alivia mais do que um comprimido falso, e um comprimido caro mais do que um barato.",
+   "sources": [
+    {
+     "title": "Placebo and Nocebo Effects",
+     "author": "Luana Colloca e Arthur Barsky, New England Journal of Medicine",
+     "year": 2020,
+     "url": "https://media.helixcenter.org/nejmra1907805.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Para saber quanto se deve à expectativa, com quem se deve comparar o grupo do placebo?",
+     "options": [
+      "Com um grupo semelhante que não recebeu nada",
+      "Com pessoas saudáveis",
+      "Com quem tomou uma dose dupla de placebo",
+      "Com o próprio grupo no pior dia"
+     ],
+     "answer": 0,
+     "explanation": "Só assim se desconta quem melhoraria de qualquer maneira."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que é o nocebo e que dilema cria a quem informa um doente?",
+     "answer": "É o aparecimento ou agravamento de sintomas por se esperar que aconteçam. Quem informa tem de ser verdadeiro sobre os riscos, mas a informação pode aumentar as queixas. A forma de a dar conta.",
+     "explanation": "Dizer quantos não têm o efeito também é verdade."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Placebo",
+     "back": "Melhora sobretudo sintomas sentidos, como a dor. Não há boas provas de que cure infeções ou tumores."
+    },
+    {
+     "id": "f2",
+     "front": "Nocebo",
+     "back": "Sintomas causados pela expectativa de os ter."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-04",
+   "date": "2027-06-04",
+   "day": 155,
+   "title": "A tesoura que as bactérias inventaram",
+   "theme": "Biologia e corpo humano",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como funciona a CRISPR",
+    "Distinguir corrigir um doente de alterar descendentes"
+   ],
+   "concept": "As bactérias guardam retratos dos vírus que as atacaram e cortam os que voltam. Aprendemos a mudar o retrato, e com isso a escolher onde cortar.",
+   "explanation": "As bactérias também têm gripes. Há vírus especializados nelas. As que sobrevivem guardam no próprio ADN um pedaço do atacante, como uma fotografia na portaria. Se ele voltar, uma proteína com a fotografia na mão procura-o e corta-o.\n\nA esses arquivos chamou-se **CRISPR**. Foram estudados durante anos por quem queria perceber bactérias, e não curar pessoas. Em 2012, Emmanuelle Charpentier e Jennifer Doudna mostraram que podiam trocar a fotografia. Dás à proteína Cas9 uma pequena sequência-guia, e ela corta o ADN no ponto correspondente. Receberam o Nobel em 2020.\n\nCortar é só metade. A célula repara o corte e, ao fazê-lo à pressa, costuma estragar o gene. Serve para **desligar**. Para escrever uma correção é mais difícil, e há versões recentes que trocam uma letra sem partir a cadeia.\n\nO primeiro tratamento foi aprovado no fim de 2023, contra a **anemia falciforme**, uma doença que deforma os glóbulos vermelhos e causa crises de dor terríveis. A ideia é engenhosa. Não se corrige o gene avariado. Desliga-se um travão, e o corpo volta a produzir a hemoglobina que fazia antes de nascer, e que funciona. No ensaio principal, 29 de 30 doentes ficaram pelo menos um ano sem crises graves.\n\nE o preço? Mais de dois milhões de dólares nos Estados Unidos, quimioterapia e semanas de hospital. A maior parte dos doentes vive em África, longe disto.\n\nHá uma linha que quase toda a gente traça. Alterar células do sangue de um adulto que aceitou o risco morre com ele. Alterar um **embrião** passa a todos os seus descendentes, que ninguém pode consultar. Em 2018, um cientista chinês anunciou bebés editados. Foi condenado pelos colegas e preso. A técnica continua a poder errar o sítio do corte.",
+   "example": "Pensa num livro de 3 mil milhões de letras e numa ordem: \"vai à frase que diz ...GATTACA... e risca-a\". Se a frase tiver só 7 letras, aparece por acaso umas 180 mil vezes, porque há 16 mil combinações de 7 letras. Com 20 letras há um bilião. Por isso as guias têm cerca de 20: chega, quase sempre, para um só sítio.",
+   "application": "Quando leres \"cientistas curam doença com CRISPR\", procura quatro respostas: em células, em ratos ou em pessoas? Quantas? Durante quanto tempo? Quem o pode pagar? Pensa depois onde traçarias a linha entre corrigir uma doença e melhorar uma pessoa, e tenta escrevê-la numa frase.",
+   "extra": "Um dos primeiros a perceber para que serviam estas sequências foi o espanhol Francisco Mojica, que as estudava em micróbios das salinas de Alicante. A revista a que enviou o artigo recusou-o.",
+   "sources": [
+    {
+     "title": "FDA approves first gene-editing treatments for human illness",
+     "author": "NPR",
+     "year": 2023,
+     "url": "https://www.npr.org/sections/health-shots/2023/12/08/1217123089/fda-approves-first-gene-editing-treatments-for-human-illness"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que indica à proteína Cas9 onde deve cortar?",
+     "options": [
+      "A temperatura da célula",
+      "O tamanho do cromossoma",
+      "Uma sequência-guia que corresponde ao ponto escolhido do ADN",
+      "Um íman exterior"
+     ],
+     "answer": 2,
+     "explanation": "Muda-se a guia, e muda-se o alvo. É isso que torna a técnica tão flexível."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se distingue editar células de um adulto doente de editar um embrião?",
+     "answer": "Porque no adulto a alteração fica nele e ele pode dar consentimento. Num embrião passa para todas as células e para os descendentes, que não podem consentir nem escapar aos erros.",
+     "explanation": "A técnica é a mesma. Muda quem arrisca."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "CRISPR-Cas9",
+     "back": "Sistema de defesa de bactérias adaptado para cortar o ADN num ponto escolhido por uma guia."
+    },
+    {
+     "id": "f2",
+     "front": "Primeiro tratamento CRISPR aprovado",
+     "back": "No fim de 2023, contra a anemia falciforme. Reativa a hemoglobina fetal."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-05",
+   "date": "2027-06-05",
+   "day": 156,
+   "title": "\"Aumenta o risco em 18%\": de quanto para quanto?",
+   "theme": "Biologia e corpo humano",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Converter risco relativo em risco absoluto",
+    "Distinguir certeza de tamanho do efeito"
+   ],
+   "concept": "Um risco que duplica pode continuar minúsculo. Nunca aceites uma percentagem de aumento sem perguntar pelo ponto de partida.",
+   "explanation": "Outubro de 2015. \"Fiambre causa cancro, diz a OMS, como o tabaco.\" Muita gente ficou a olhar para a sandes.\n\nOs números eram estes: cada 50 gramas diários de carne processada, umas duas fatias, estão associados a mais **18%** de risco de cancro do intestino. Dezoito por cento de quê? É a pergunta que o título não fez.\n\nA organização britânica Cancer Research UK fez as contas. Em cada 1000 pessoas que comem muito pouca carne processada, cerca de 56 terão este cancro ao longo da vida. Nas que comem mais, cerca de 66. São **mais 10 em 1000**. Não é zero, e para quem a come todos os dias pode valer a pena mudar. Também não é uma sentença.\n\nO primeiro número chama-se **risco relativo**: a comparação. O segundo vem do **risco absoluto**: quantas pessoas em mil, e a diferença entre os dois casos. Os títulos adoram o primeiro porque é maior. Os anúncios também: \"reduz o risco para metade\" pode ser de 2 para 1 em cada mil.\n\nE \"como o tabaco\"? A agência da OMS tem uma lista de coisas que causam cancro em humanos **com certeza**. A carne processada está nela, ao lado do tabaco e do álcool. A lista mede a força das **provas**, e não a do **veneno**. Uma pistola de água e um canhão disparam ambos, com toda a certeza. No Reino Unido, na mesma altura, atribuíam-se ao tabaco perto de um em cada cinco cancros, e à carne vermelha e processada, juntas, uns três em cem.\n\nTrês perguntas para qualquer notícia de saúde.\n\n**Quanto era antes, em cada mil pessoas?**\n**Quanto passa a ser?**\n**Durante quanto tempo**: um ano ou uma vida?\n\nSe a notícia não responder, ainda não te disse nada sobre o tamanho. Só te disse a direção.",
+   "example": "Um medicamento \"corta em 50%\" os enfartes. No grupo A, de risco baixo, passam de 2 para 1 em cada 1000: é preciso tratar mil pessoas para evitar um. No grupo B, de risco alto, passam de 200 para 100: evitam-se cem. A percentagem é a mesma. O benefício é cem vezes maior.",
+   "application": "Procura hoje uma notícia com \"aumenta\" ou \"reduz o risco\" e tenta reescrever o título em pessoas por mil. Se não encontrares o risco de partida, escreve \"não diz\". Leva a mesma pergunta às tuas consultas: \"em cada cem pessoas como eu, quantas beneficiam?\" É uma pergunta que os bons médicos apreciam.",
+   "extra": "Quem estuda carne e cancro observa pessoas durante anos, mas não as sorteia. Quem come mais carne processada pode fumar mais ou mexer-se menos. Os investigadores tentam descontar isso, com sucesso razoável, e nunca perfeito.",
+   "sources": [
+    {
+     "title": "Processed meat and cancer: what you need to know",
+     "author": "Cancer Research UK",
+     "year": 2015,
+     "url": "https://news.cancerresearchuk.org/2015/10/26/processed-meat-and-cancer-what-you-need-to-know/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Um risco passa de 1 para 2 em cada 10 000 pessoas. Qual é a descrição mais útil?",
+     "options": [
+      "Aumenta 100%, é gravíssimo",
+      "Mais 1 pessoa em cada 10 000",
+      "Não há qualquer aumento",
+      "Aumenta 2%"
+     ],
+     "answer": 1,
+     "explanation": "O aumento relativo é de 100%, o que é verdade, mas esconde que continua muito raro."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque estão o tabaco e a carne processada na mesma lista, se o perigo é tão diferente?",
+     "answer": "Porque a lista agrupa segundo a certeza das provas de que causam cancro, e não segundo a quantidade de cancros que causam.",
+     "explanation": "Certeza e tamanho são duas perguntas."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Risco relativo e absoluto",
+     "back": "O relativo compara dois grupos. O absoluto diz quantas pessoas em cada mil, e a diferença mostra quantas a mais ou a menos."
+    },
+    {
+     "id": "f2",
+     "front": "Carne processada, Reino Unido",
+     "back": "Cerca de 56 contra 66 cancros do intestino por 1000 pessoas ao longo da vida."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-06",
+   "date": "2027-06-06",
+   "day": 157,
+   "title": "Um vírus está vivo?",
+   "theme": "Biologia e corpo humano",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Testar definições de vida com casos difíceis",
+    "Decidir quando uma definição é útil"
+   ],
+   "concept": "Toda a gente reconhece um ser vivo. Ninguém conseguiu escrever uma definição que apanhe todos e mais nenhum.",
+   "explanation": "O que têm em comum um carvalho, tu e uma bactéria? Tentemos uma lista: alimenta-se, cresce, reproduz-se, reage ao meio.\n\nO **fogo** alimenta-se, cresce, espalha-se e reage ao vento. A **mula** não se reproduz. Uma semente encontrada numa fortaleza antiga, com quase dois mil anos, não fez nada durante todo esse tempo e depois deu uma palmeira. Esteve viva? Parada, diríamos. Mas em que se distingue uma semente parada de uma pedra, antes de germinar?\n\nA NASA, que precisa de saber o que procurar noutros planetas, usa uma fórmula: um sistema químico autossustentado **capaz de evolução darwiniana**. É elegante. Só que um indivíduo não evolui, evoluem as populações. O último exemplar de uma espécie não poderia estar vivo.\n\nAgora o caso mais famoso. Um **vírus** é um conjunto de instruções numa caixa. Fora de uma célula não come, não respira, não faz nada. Lá dentro, toma conta da fábrica e sai em milhares de cópias, que evoluem depressa. Uns dizem que não está vivo. Outros, que está. Outros ainda, que a partícula é como uma semente, e que o vírus só vive dentro da célula infetada. Nenhum destes grupos desconhece um facto que os outros saibam. **Discordam da palavra.**\n\nSerá então uma discussão vazia? Alguns filósofos acham que sim: a natureza não é obrigada a ter fronteiras onde temos palavras. Outros respondem que ainda não sabemos o suficiente. Antes de se conhecer a molécula, também se discutia o que era \"água\" pelo sabor e pela cor. Só conhecemos **um** tipo de vida, todo aparentado. É difícil definir a partir de um exemplo.\n\nEnquanto esperas, há um bom critério: para que quero a definição? Para uma sonda em Marte, serve uma. Para decidir quando uma pessoa morreu, precisas de outra, e aí o cuidado tem de ser muito maior.",
+   "example": "Define \"cadeira\": tem quatro pernas e serve para sentar. Um banco de três pernas? Um cavalo? Uma pedra lisa no monte? Não concluis que as cadeiras não existem. Concluis que a palavra tem um centro claro e uma orla de nevoeiro. Os problemas vêm de tratar a orla como se fosse o centro.",
+   "application": "Revisão da semana: escreve a tua definição de vida numa frase. Testa-a com o fogo, a mula, uma semente, um vírus e um programa de computador que se copia e muda. Vê qual te incomoda mais e corrige a frase uma vez. Guarda as duas versões e a razão da mudança.",
+   "extra": "Há vírus gigantes, descobertos em 2003 dentro de amibas, maiores do que algumas bactérias e com centenas de genes. Durante anos julgou-se que o primeiro era uma bactéria.",
+   "sources": [
+    {
+     "title": "Life",
+     "author": "Carlos Mariscal, Stanford Encyclopedia of Philosophy",
+     "year": 2021,
+     "url": "https://plato.stanford.edu/archives/sum2025/entries/life/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque continuam os cientistas a discordar sobre se um vírus está vivo?",
+     "options": [
+      "Porque ninguém sabe de que é feito",
+      "Porque os vírus não têm genes",
+      "Porque conhecem os mesmos factos, mas usam critérios diferentes para a palavra vida",
+      "Porque nunca foi visto nenhum"
+     ],
+     "answer": 2,
+     "explanation": "É uma divergência sobre onde traçar a fronteira, e não sobre o que o vírus faz."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que dificuldade tem a definição da NASA com um indivíduo isolado?",
+     "answer": "A evolução acontece em populações, ao longo de gerações. Um indivíduo não evolui, e um animal estéril ou o último da espécie ficaria fora, embora ninguém diga que não está vivo.",
+     "explanation": "Uma definição pode ser útil sem ser perfeita."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 1: de onde vem a energia que faz girar o motor do ATP?",
+     "answer": "Da passagem de protões acumulados de um lado de uma membrana, empurrados com a energia retirada da comida.",
+     "explanation": "Como a água atrás de uma barragem."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 3: porque não chega ver que muitos melhoraram com um placebo?",
+     "answer": "Porque parte melhoraria sem nada. É preciso comparar com um grupo sem tratamento.",
+     "explanation": "A mesma lógica das duas enfermarias de Viena."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Definição de vida usada pela NASA",
+     "back": "Sistema químico autossustentado capaz de evolução darwiniana."
+    },
+    {
+     "id": "f2",
+     "front": "Vírus: vivo ou não?",
+     "back": "Os factos são conhecidos. A discordância é sobre o critério."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-07",
+   "date": "2027-06-07",
+   "day": 158,
+   "title": "O orçamento secreto do corpo",
+   "theme": "Biologia e corpo humano",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever em que gasta o corpo a energia",
+    "Corrigir a ideia de que o metabolismo cai aos 30"
+   ],
+   "concept": "Mesmo parado, gastas a maior parte da energia do dia. E, ao contrário do que se diz, o teu metabolismo não abranda aos trinta.",
+   "explanation": "Se o teu corpo fosse uma empresa, que conta seria a mais cara? O exercício? Não. A **manutenção**. Deitado, sem fazer nada, um adulto gasta cerca de dois terços do que gasta num dia normal. O fígado, o cérebro, o coração e os rins pesam menos de 6% do corpo e levam mais de metade dessa conta.\n\nDurante muito tempo adivinhou-se o resto. Hoje mede-se com uma água especial, com átomos que se podem seguir, que mostra quanto alguém gasta na sua vida real, ao longo de semanas. Em 2021, uma equipa juntou medições de mais de **6400 pessoas** de 29 países, dos 8 dias aos 95 anos.\n\nDesconta-se o tamanho, porque um corpo maior gasta mais, e aparecem quatro idades. Um bebé de um ano gasta quase **50% mais** do que um adulto, para o seu tamanho. Depois desce devagar até aos 20. Dos **20 aos 60 fica estável**. Só a partir daí volta a cair, cerca de 0,7% ao ano. Nada de especial acontece aos trinta, nem aos quarenta, nem com a menopausa.\n\nEntão porque engorda tanta gente nessa idade? A resposta não está nesta medição. Mudam os horários, o sono, a comida, os músculos. O que se pode dizer é que \"o meu metabolismo avariou\" raramente é a explicação.\n\nHá uma ideia mais discutida. Alguns investigadores acham que o corpo **compensa**: se fazes muito exercício, poupa noutras contas, e o total sobe menos do que esperavas. Outros acham que a compensação é pequena. De uma forma ou de outra, o exercício tem razões muito melhores do que gastar calorias: coração, músculo, humor, sono.\n\nPensa como um gestor. Um orçamento que já é quase todo fixo não se muda com um corte simbólico. Muda-se com hábitos que durem.",
+   "example": "Um adulto gasta 2400 quilocalorias por dia: 1600 parado, 240 a digerir e 560 a mexer-se. Junta uma corrida de meia hora, 300 a mais. Se não houver compensação, sobe para 2700, ou 12%. Se o corpo poupar um terço, sobe para 2600. Um bolo com 400 desfaz as duas contas. E a corrida continua a valer a pena.",
+   "application": "Repara hoje nos momentos em que gastas sem dar por isso: estar de pé, subir escadas, carregar compras. Escolhe um que possas repetir todos os dias sem decidir. Se pensas mudar o peso por razões de saúde, fala com o teu médico de família. Dietas drásticas têm riscos que uma conta não mostra.",
+   "extra": "Há espécies que resolveram o problema da fome ao contrário. Um urso em hibernação baixa muito o consumo e acorda com quase todo o músculo, algo que os médicos gostariam de saber imitar em doentes acamados.",
+   "sources": [
+    {
+     "title": "Daily energy expenditure through the human life course",
+     "author": "Herman Pontzer e colegas, Science",
+     "year": 2021,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8370708"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Descontado o tamanho do corpo, o que acontece ao gasto de energia entre os 20 e os 60 anos?",
+     "options": [
+      "Cai a pique aos 30",
+      "Mantém-se estável",
+      "Duplica com a idade",
+      "Sobe até aos 40 e depois cai"
+     ],
+     "answer": 1,
+     "explanation": "A descida medida começa por volta dos 60, cerca de 0,7% ao ano."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é a energia gasta com exercício, sozinha, um argumento fraco para o fazer?",
+     "answer": "Porque representa uma parte pequena do total, é facilmente anulada pela comida e pode ser em parte compensada pelo corpo. Os benefícios para o coração, os músculos e o humor são muito mais sólidos.",
+     "explanation": "Fazer pelas razões certas ajuda a continuar."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Maior gasto de energia do corpo",
+     "back": "A manutenção em repouso: cerca de dois terços do total num adulto pouco ativo."
+    },
+    {
+     "id": "f2",
+     "front": "Metabolismo dos 20 aos 60",
+     "back": "Estável, descontando o tamanho e a composição do corpo."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-08",
+   "date": "2027-06-08",
+   "day": 159,
+   "title": "A evolução numa noite",
+   "theme": "Biologia e corpo humano",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a resistência a antibióticos por seleção",
+    "Corrigir a ideia de que as bactérias se habituam"
+   ],
+   "concept": "O antibiótico não ensina as bactérias a resistir. Mata as outras. Ficam as que, por acaso, já podiam.",
+   "explanation": "Uma bactéria pode dividir-se de vinte em vinte minutos. Ao fim de um dia sem limites, seriam mais do que as estrelas da galáxia. A cada cópia há pequenos erros. Quase todos são inúteis ou maus. Mas entre milhares de milhões de bactérias, é provável que uma já tenha, por acaso, um defeito que a torna **imune** a um medicamento que nunca viu.\n\nAgora entra o antibiótico. Morrem quase todas. A rara fica, sem concorrência e com a mesa posta. No dia seguinte, a população é filha dela.\n\nLê outra vez: ninguém se adaptou. **Os indivíduos não mudaram, mudou quem ficou.** É a seleção natural de Darwin, sem fósseis e sem esperar. O antibiótico não cria a resistência, revela-a e espalha-a. E as bactérias têm um atalho que nós não temos: passam genes umas às outras, mesmo entre espécies, como quem empresta uma ferramenta.\n\nO tamanho do problema? Estima-se que, em 2021, **1,14 milhões** de mortes se deveram diretamente a infeções resistentes. Sem mudanças, podem ser 39 milhões até 2050. São modelos, com margens largas, mas a direção é clara. Uma operação à anca ou uma quimioterapia dependem de antibióticos que funcionem.\n\nO que acelera a seleção? Usá-los quando não servem. Não fazem **nada** contra vírus, ou seja, contra constipações e gripes. Usá-los em massa em animais saudáveis. E esgotos, hospitais sem higiene, países onde se vendem falsificados.\n\nO que a trava? Vacinas, água limpa, mãos lavadas: cada infeção evitada é um antibiótico poupado. E tomar só com receita, na dose e durante os dias que o médico indicou. Durante anos disse-se \"quanto mais tempo, melhor\". Hoje sabe-se que, em muitas infeções, tratamentos mais curtos chegam. Mas quem decide isso é ele, e não o facto de já te sentires bem.",
+   "example": "Num campo há 1 000 000 de ervas, e 10 são imunes ao herbicida. Pulverizas: sobram 10. Cada uma dá 100 sementes por ano. No ano seguinte são 1000, depois 100 mil, e ao fim de três anos seriam 10 milhões, mais do que o campo leva, todas imunes. O herbicida funcionou na perfeição, uma vez.",
+   "application": "Procura em casa restos de antibióticos. Não os guardes para a próxima nem os dês a ninguém: entrega-os na farmácia. Na próxima constipação, se te apetecer pedir um, pergunta antes ao médico: \"é bacteriano?\" E verifica se tens as vacinas em dia.",
+   "extra": "Em 1945, no discurso do Nobel, Alexander Fleming avisou: quem tomasse penicilina a menos podia educar os micróbios a resistir-lhe. A penicilina ainda mal chegara às farmácias.",
+   "sources": [
+    {
+     "title": "Antibiotic resistance has claimed at least one million lives each year since 1990",
+     "author": "Universidade de Oxford",
+     "year": 2024,
+     "url": "https://www.ox.ac.uk/news/2024-09-17-antibiotic-resistance-has-claimed-least-one-million-lives-each-year-1990"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Como surge uma população de bactérias resistentes durante um tratamento?",
+     "options": [
+      "O corpo da pessoa habitua-se ao medicamento",
+      "Cada bactéria aprende aos poucos a defender-se",
+      "O antibiótico transforma-se em alimento",
+      "Sobrevivem e multiplicam-se as que já tinham, por acaso, uma variação que resiste"
+     ],
+     "answer": 3,
+     "explanation": "Não há aprendizagem individual. A mudança é na composição da população."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque ajudam as vacinas a combater a resistência aos antibióticos?",
+     "answer": "Porque evitam infeções, e com isso reduzem o número de vezes que se usam antibióticos. Vacinas contra vírus também ajudam, ao evitar complicações bacterianas e receitas desnecessárias.",
+     "explanation": "Cada uso a menos é menos seleção."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Resistência a antibióticos",
+     "back": "O medicamento mata as sensíveis. Multiplicam-se as que já resistiam."
+    },
+    {
+     "id": "f2",
+     "front": "Antibióticos e vírus",
+     "back": "Não têm efeito. Não servem para constipações nem gripes."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-09",
+   "date": "2027-06-09",
+   "day": 160,
+   "title": "A única doença humana que apagámos",
+   "theme": "Biologia e corpo humano",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Contar a erradicação da varíola",
+    "Explicar porque foi possível nesta doença"
+   ],
+   "concept": "A varíola matou centenas de milhões de pessoas. Hoje só existe em dois laboratórios. É talvez a maior obra coletiva da humanidade.",
+   "explanation": "Matava perto de três em cada dez doentes e deixava muitos dos outros cegos ou marcados. Só no século XX, estima-se que tenha morto cerca de 300 milhões. Hoje não morre ninguém de **varíola**.\n\nA primeira defesa era arriscada. Na China, na Índia e em África, séculos antes, introduzia-se na pele ou no nariz um pouco de matéria de uma ferida. Dava uma doença quase sempre mais leve. Quase.\n\nEm 1796, o médico inglês Edward Jenner testou uma ideia que corria nos campos: quem ordenhava vacas e apanhava a varíola delas ficava protegido. Pegou em matéria de uma ferida da leiteira Sarah Nelmes e pô-la no braço de James Phipps, de 8 anos, filho do seu jardineiro. Semanas depois, expôs o rapaz à varíola humana. Não adoeceu. Hoje, uma experiência assim seria um crime. \"Vacina\" vem de **vaca**.\n\nPassaram quase 200 anos. Em 1967, no meio da Guerra Fria, a Organização Mundial da Saúde lançou uma campanha intensiva, apoiada por americanos e soviéticos. Vacinar toda a gente não chegava. Uma mudança decisiva foi a **vigilância**: encontrar cada caso, isolá-lo e vacinar quem estava à volta, como quem corta o mato em redor de um incêndio. Milhares de pessoas foram de aldeia em aldeia com uma fotografia de uma criança doente.\n\nO último caso natural foi um cozinheiro de hospital na Somália, Ali Maow Maalin, em 1977. Sobreviveu. Em maio de **1980**, declarou-se o fim.\n\nPorque só esta? Teve sorte connosco: não vivia em animais, via-se na cara, e uma vacina protegia por muitos anos. A poliomielite está quase, mas muitos infetados não têm sintomas. E houve quem não quisesse, quem fugisse e quem fosse forçado. Mesmo as grandes vitórias têm páginas difíceis.",
+   "example": "Um doente contagia 5 pessoas, e cada uma outras 5: ao fim de 4 passos são 625 novos casos. Encontras o primeiro cedo e vacinas os 50 à volta. O fogo não tem por onde passar. Não foi preciso vacinar a cidade. Foi preciso saber, nesse dia, onde estava o doente.",
+   "application": "Procura o teu boletim de vacinas e vê o que está em dia. Há doses para adultos, como a do tétano, que muita gente esquece: pergunta no centro de saúde. Aplica depois a ideia do anel a um problema de trabalho: em vez de tratar tudo por igual, encontra o foco e protege o que lhe está encostado.",
+   "extra": "A varíola não é a única doença erradicada, se contarmos os animais. A peste bovina, que matava manadas inteiras e causou fomes, foi declarada extinta em 2011.",
+   "sources": [
+    {
+     "title": "History of Smallpox",
+     "author": "Centers for Disease Control and Prevention",
+     "url": "https://www.cdc.gov/smallpox/about/history.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que característica da varíola ajudou a eliminá-la?",
+     "options": [
+      "Só infetava humanos e os doentes eram fáceis de reconhecer",
+      "Era causada por uma bactéria sensível à penicilina",
+      "Só existia num continente",
+      "Desaparecia sozinha no inverno"
+     ],
+     "answer": 0,
+     "explanation": "Sem animais onde se esconder e com casos visíveis, foi possível cercá-la."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque foi a vigilância com vacinação à volta de cada caso mais eficaz do que vacinar às cegas?",
+     "answer": "Porque concentrava os recursos onde a doença podia espalhar-se. Proteger quem estava em contacto com o doente cortava as cadeias de contágio, mesmo que muita gente mais longe não estivesse vacinada.",
+     "explanation": "Encontrar depressa o caso era o passo mais importante."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Fim da varíola",
+     "back": "Último caso natural em 1977. Erradicação declarada em maio de 1980."
+    },
+    {
+     "id": "f2",
+     "front": "Vacinação em anel",
+     "back": "Encontrar o caso, isolar e vacinar quem está à volta."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-10",
+   "date": "2027-06-10",
+   "day": 161,
+   "title": "A dor não mede o estrago",
+   "theme": "Biologia e corpo humano",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir dor de lesão",
+    "Explicar o que influencia a dor"
+   ],
+   "concept": "A dor é um alarme, e não um medidor. Pode tocar sem incêndio e pode calar-se durante um.",
+   "explanation": "Soldados feridos com gravidade já contaram que só sentiram dor horas mais tarde, em segurança. Um corte de papel, pelo contrário, pode estragar uma tarde. Se a dor medisse o estrago, isto não fazia sentido.\n\nA associação internacional que estuda a dor define-a como uma experiência **sensorial e emocional** desagradável, associada, ou semelhante à associada, a uma lesão real ou possível. Cada palavra foi discutida. E acrescenta: a dor e a atividade dos nervos que detetam perigo são coisas **diferentes**.\n\nHá sensores na pele e nos órgãos que avisam de calor, pressão ou químicos. O aviso sobe pela medula, que o pode abafar ou amplificar, e o cérebro junta o resto: onde estou, o que isto significa, o que aconteceu da última vez, se estou seguro. Só então há dor. Por isso esfregar uma canelada alivia, e a mesma picada dói mais a quem está com medo.\n\nIsto não quer dizer que a dor seja inventada. **É sempre real para quem a sente**, e a definição pede que se respeite o que a pessoa diz.\n\nO lado mais útil é a dor que fica. Uma dor recente costuma proteger-te: não ponhas o pé no chão. Mas em algumas pessoas o alarme torna-se demasiado sensível e toca muito depois de o tecido ter sarado, como um detetor de fumo que dispara com torradas. Dói a sério, e já não informa bem. Nesses casos, o tratamento costuma juntar movimento gradual, sono, compreensão do que se passa e, às vezes, medicamentos.\n\nUm aviso, porque o contrário também mata. Dor no peito, dor de cabeça súbita e violentíssima ou perda súbita de força são para **ligar já 112**. Dor com febre alta é para ligar no próprio dia ao SNS 24 (808 24 24 24) ou ir ao médico. Um alarme pode falhar. Não se desliga sem ver.",
+   "example": "Duas pessoas põem a mão em água gelada. À primeira dizem que é um teste inofensivo. À segunda, que uma dor forte indica problemas de circulação. A água está igual. A segunda tira a mão muito mais cedo e diz que dói mais. O sinal da pele era o mesmo. O significado, não.",
+   "application": "Se tens uma dor antiga, experimenta durante uma semana anotar três coisas por dia: quanto dói, como dormiste e o que fizeste. Leva o registo a um profissional de saúde. Costuma mostrar padrões que a memória esconde. E com quem se queixa, troca \"não pode ser assim tanto\" por \"o que te ajuda?\".",
+   "extra": "Há pessoas que nascem sem sentir dor. Parece uma bênção, e é um perigo: partem ossos, queimam-se e não dão conta de infeções. Precisam de aprender a vigiar o corpo como quem inspeciona uma máquina.",
+   "sources": [
+    {
+     "title": "The revised IASP definition of pain",
+     "author": "Srinivasa Raja e colegas, Pain",
+     "year": 2020,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7680716"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que significa dizer que dor e lesão são coisas diferentes?",
+     "options": [
+      "Que a dor é inventada",
+      "Que só as lesões graves doem",
+      "Que pode haver lesão com pouca dor e dor forte com pouca ou nenhuma lesão",
+      "Que a dor não tem nada a ver com o corpo"
+     ],
+     "answer": 2,
+     "explanation": "O cérebro combina os sinais do corpo com contexto, memória e perigo sentido. A dor é real nos dois casos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode uma dor persistir depois de o tecido ter sarado?",
+     "answer": "Porque o sistema que deteta e processa o perigo pode ficar mais sensível e continuar a dar alarme com estímulos normais. A dor é real, mas já não indica bem o estado do tecido.",
+     "explanation": "Exige avaliação profissional, e não resignação."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Dor",
+     "back": "Experiência sensorial e emocional associada, ou semelhante à associada, a uma lesão real ou possível."
+    },
+    {
+     "id": "f2",
+     "front": "Dor de alarme sensível",
+     "back": "Dor real que continua depois da cura do tecido, por o sistema de alarme ter ficado demasiado sensível."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-11",
+   "date": "2027-06-11",
+   "day": 162,
+   "title": "Uma receita que se apaga sozinha",
+   "theme": "Biologia e corpo humano",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que faz uma vacina de ARN mensageiro",
+    "Reconhecer o valor da investigação sem moda"
+   ],
+   "concept": "Em vez de levar ao corpo um pedaço do vírus, leva-se a receita. As células cozinham-no, o sistema imunitário aprende, e a receita desfaz-se.",
+   "explanation": "O teu ADN é um livro de receitas guardado numa biblioteca, o núcleo da célula. Nunca sai de lá. Quando é preciso uma proteína, faz-se uma cópia de uma página, o **ARN mensageiro**, que vai à cozinha, é lida algumas vezes e destruída ao fim de horas ou dias.\n\nA ideia da vacina é simples de dizer: entregar uma página escrita por nós. As células fazem durante pouco tempo uma proteína do vírus, inofensiva sozinha. O sistema imunitário vê-a, estranha-a e treina. Quando o vírus verdadeiro aparecer, já conhece a cara.\n\nDemorou trinta anos a resultar. O primeiro obstáculo era o próprio corpo: ARN vindo de fora é sinal de vírus, e provocava uma inflamação forte. Katalin **Karikó**, bioquímica húngara, passou anos na Universidade da Pensilvânia sem conseguir financiamento nem lugar estável. Com o imunologista Drew **Weissman**, descobriu que trocar uma das letras do ARN por uma versão ligeiramente diferente evitava o alarme. Publicaram em 2005. Quase ninguém reparou. Receberam o Nobel em 2023.\n\nO segundo obstáculo era a entrega. A receita desfaz-se facilmente e não entra nas células. A solução foi embrulhá-la em bolinhas de gordura minúsculas.\n\nEm 2020, as duas peças estavam prontas quando fizeram falta. \"Feitas à pressa\", ouviu-se. A pressa foi na produção e nos ensaios em paralelo, com dezenas de milhares de voluntários. A ciência tinha décadas.\n\nMuda o teu ADN? Não: não entra no núcleo nem traz ferramentas para isso. Tem riscos? Todas as vacinas têm. Nestas, viram-se casos raros de inflamação do coração, sobretudo em homens jovens e quase sempre ligeiros. Pesam-se contra os da doença, que variam com a idade e a saúde.\n\nEstudam-se agora receitas para outras doenças, incluindo cancros. Muitas não vão resultar.",
+   "example": "Queres que uma aldeia reconheça um ladrão. Podes trazer o ladrão amarrado, que é a vacina clássica com o vírus enfraquecido. Podes trazer só o chapéu dele, que é uma proteína. Ou podes mandar por carta o molde do chapéu, para o costureiro da terra fazer uns quantos. A carta arde ao fim do dia. A aldeia lembra-se.",
+   "application": "Pergunta a ti mesmo que competência ou ideia antiga tens parada porque ninguém a valoriza. Escreve numa linha o que teria de acontecer para ser útil. Não é preciso trinta anos de teimosia, mas uma hora por mês mantém a porta aberta. Dúvidas sobre vacinas para ti? O médico de família é a pessoa certa.",
+   "extra": "A vantagem maior é a velocidade de mudar o texto. Para outra variante, reescreve-se a página e o resto da fábrica fica igual.",
+   "sources": [
+    {
+     "title": "The perfect storm",
+     "author": "Marissa Locke Rottinghaus, ASBMB Today",
+     "year": 2023,
+     "url": "https://asbmb.org/asbmb-today/science/120623/the-perfect-storm"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que problema resolveu a descoberta de Karikó e Weissman?",
+     "options": [
+      "Como introduzir ADN no núcleo",
+      "A forte reação inflamatória do corpo ao ARN vindo de fora",
+      "Como cultivar vírus em ovos",
+      "Como conservar vacinas sem frio"
+     ],
+     "answer": 1,
+     "explanation": "Trocar uma letra por uma versão modificada evitou o alarme e aumentou a proteína produzida."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não altera o ARN mensageiro o ADN de quem recebe a vacina?",
+     "answer": "Porque atua fora do núcleo, onde é lido para fazer proteína, e se degrada em pouco tempo. Não entra na biblioteca onde está o ADN nem traz as ferramentas para o reescrever.",
+     "explanation": "É uma cópia de trabalho, e não uma edição do livro."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Vacina de ARN mensageiro",
+     "back": "Leva a receita de uma proteína do vírus. As células fazem-na e o sistema imunitário aprende."
+    },
+    {
+     "id": "f2",
+     "front": "Karikó e Weissman",
+     "back": "Nobel de 2023. Modificar o ARN evitou a inflamação. Artigo de 2005."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-12",
+   "date": "2027-06-12",
+   "day": 163,
+   "title": "O órgão que podes fazer crescer",
+   "theme": "Biologia e corpo humano",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Conhecer as recomendações de atividade física",
+    "Aplicar o princípio da sobrecarga progressiva"
+   ],
+   "concept": "O músculo é dos poucos órgãos que respondem ao que lhe pedes em qualquer idade. O segredo é pedir um pouco mais do que ontem.",
+   "explanation": "Passa seis semanas com uma perna engessada e vê-la-ás encolher. O corpo não guarda o que não usa, porque músculo é caro. Também é ao contrário: se lhe pedires mais do que o habitual, constrói.\n\nPorque te devia interessar? Não é pela praia. O músculo levanta-te da cadeira, segura as articulações, guarda açúcar do sangue e evita quedas. A partir de certa idade vamos perdendo força, e perdê-la é, em boa parte, perder **autonomia**: abrir um frasco, subir para o autocarro. A boa notícia tem provas. Num estudo de 1990, pessoas de perto de 90 anos, a viver num lar, mais do que duplicaram a força das pernas em oito semanas de treino vigiado.\n\nO que recomenda a Organização Mundial da Saúde a adultos? Por semana, **150 a 300 minutos** de atividade moderada, em que consegues falar mas não cantar, ou metade disso se for intensa. E, em **dois ou mais dias**, exercícios de força para os principais grupos musculares. A partir dos 65, juntar equilíbrio. E uma frase que vale por todas: **alguma atividade é melhor do que nenhuma**.\n\nPara a força, três ideias.\n\n**Progressão.** Se hoje fazes 8 repetições com esforço, tenta 9 na próxima semana. Quando chegares a 12, aumenta um pouco a carga.\n**Movimentos grandes.** Sentar e levantar, empurrar, puxar, pegar em algo do chão, carregar.\n**Descanso.** O músculo cresce depois. Dois dias por semana já fazem muita diferença.\n\nO erro comum é começar como quem se vinga. Dor aguda numa articulação não é bom sinal, e aqui conta mais a regularidade do que o heroísmo.\n\nSe tens uma doença do coração, estás grávida, tomas medicação ou não te mexes há muito tempo, fala antes com um profissional de saúde. E uma dor no peito durante o esforço é para parar e ligar 112.",
+   "example": "Levanta-te de uma cadeira sem usar as mãos, 3 séries de 6, duas vezes por semana. Somas uma repetição por série em cada semana. Na primeira semana são 36. Na sétima, 3 séries de 12, duas vezes: 72. Duplicaste sem nunca teres um dia difícil. Depois, uma mochila com alguns livros.",
+   "application": "Marca já dois momentos de dez minutos na próxima semana. Num sítio seguro, faz levantar da cadeira, flexões contra uma parede e remar com uma garrafa de água cheia. Escreve quantas fizeste. Na semana seguinte, mais uma de cada. Se faltares um dia, retoma no próximo, sem compensar.",
+   "extra": "Os primeiros ganhos quase não são músculo. São o cérebro a aprender a usar melhor as fibras que já lá estavam. Por isso a força sobe nas primeiras semanas antes de o espelho notar.",
+   "sources": [
+    {
+     "title": "WHO guidelines on physical activity and sedentary behaviour: recommendations",
+     "author": "Organização Mundial da Saúde",
+     "year": 2020,
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK566048/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que faz um músculo continuar a ganhar força?",
+     "options": [
+      "Repetir sempre exatamente o mesmo",
+      "Treinar até à dor todos os dias",
+      "Aumentar aos poucos o que lhe é pedido, com descanso",
+      "Só a alimentação"
+     ],
+     "answer": 2,
+     "explanation": "O corpo adapta-se ao que é habitual. Sem um pequeno aumento, não tem razão para construir mais."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se relaciona a força muscular com a autonomia na velhice?",
+     "answer": "Porque tarefas básicas, como levantar-se, subir escadas, carregar ou evitar uma queda, exigem um mínimo de força. Quem desce abaixo dele passa a depender de outros. O treino pode recuperar parte, mesmo tarde.",
+     "explanation": "Conta a reserva que se leva para a velhice."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Atividade física recomendada a adultos (OMS)",
+     "back": "150 a 300 minutos moderados por semana e força em 2 ou mais dias. Alguma é melhor do que nenhuma."
+    },
+    {
+     "id": "f2",
+     "front": "Sobrecarga progressiva",
+     "back": "Pedir ao músculo um pouco mais do que o habitual e dar-lhe descanso."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-13",
+   "date": "2027-06-13",
+   "day": 164,
+   "title": "Quem decide o que é uma doença?",
+   "theme": "Biologia e corpo humano",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Contrastar duas ideias de doença",
+    "Usar casos históricos como aviso"
+   ],
+   "concept": "Chamar doença a algo dá direito a ajuda e tira, às vezes, o direito a ser como se é. A palavra é científica e também é um juízo.",
+   "explanation": "Em 1851, um médico do sul dos Estados Unidos descreveu uma nova doença mental, a **drapetomania**. O sintoma: escravos com um desejo irresistível de fugir. Tinha nome grego e tratamento, que incluía o chicote.\n\nRimos com horror. Mas até 1973 a psiquiatria americana classificava a homossexualidade como perturbação. A União Soviética internou dissidentes com diagnósticos à medida. Em cada caso, a palavra \"doença\" escondeu uma opinião.\n\nHá duas respostas. O **naturalismo** diz: foram erros científicos. Cada órgão tem uma função, moldada pela evolução. Doença é quando essa função falha de um modo que prejudica. Um coração que não bombeia está doente em qualquer cultura. Querer fugir da escravatura não é a falha de nada.\n\nO **normativismo** desconfia. Muita coisa que falha não nos incomoda, e muita que nos incomoda não é falha. A infertilidade procurada chama-se contraceção. Ter tensão alta é passar de um número que uma comissão escolheu, e que já mudou. Chamamos doença ao que **valorizamos evitar**.\n\nO mais razoável talvez seja precisar de ambos: um facto sobre o corpo e um juízo sobre o que é viver bem. O perigo está em esconder o segundo atrás do primeiro.\n\nAgora complica. Muitas pessoas surdas não se consideram doentes, mas um grupo com uma língua. Quem defende o modelo social da deficiência diz que quem incapacita são muitas vezes as **escadas**, e não as pernas. Outros, com dores ou perdas, respondem que não há rampa que lhes resolva a vida. Ambos falam da sua experiência.\n\nE há o movimento contrário: quem luta para que o seu sofrimento **receba** um nome, porque sem ele não há baixa, nem comparticipação, nem quem acredite. O diagnóstico pode prender e pode libertar. Pergunta sempre a quem serve.",
+   "example": "O valor que define diabetes passa de 140 para 126. No dia seguinte, um milhão de pessoas acorda doente, sem que nada lhes tenha mudado no corpo. Uma parte ganha: é tratada a tempo. Outra só ganha uma preocupação. O número era preciso. Onde o pôr foi uma decisão sobre ganhos e custos.",
+   "application": "Revisão da semana: escolhe uma característica que já ouviste tratar como problema, a timidez, a tristeza depois de uma perda, a velhice. Escreve o que se ganha e o que se perde em chamar-lhe doença. Isto é uma reflexão, e não uma razão para recusar ajuda: quem sofre merece-a, com ou sem nome.",
+   "extra": "A Organização Mundial da Saúde definiu saúde, em 1948, como completo bem-estar físico, mental e social. É generosa e tem um problema: por ela, quase ninguém está saudável numa segunda-feira.",
+   "sources": [
+    {
+     "title": "Concepts of Disease and Health",
+     "author": "Dominic Murphy, Stanford Encyclopedia of Philosophy",
+     "year": 2020,
+     "url": "https://plato.stanford.edu/archives/spr2023/entries/health-disease/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Como explicaria um naturalista o erro da drapetomania?",
+     "options": [
+      "Não havia nenhuma função do corpo ou da mente a falhar",
+      "Era uma doença que depois desapareceu",
+      "O nome grego estava mal formado",
+      "A doença depende apenas da opinião da época"
+     ],
+     "answer": 0,
+     "explanation": "Para o naturalismo, doença exige uma falha de função. A última resposta seria a de um normativista radical."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se diz que um diagnóstico pode prender e libertar?",
+     "answer": "Pode prender quando transforma uma diferença ou uma recusa legítima em defeito a corrigir. Pode libertar quando dá nome a um sofrimento, abre acesso a tratamento e faz com que os outros acreditem.",
+     "explanation": "Pergunta a quem serve em cada caso."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 8: porque é errado dizer que as bactérias se habituam ao antibiótico?",
+     "answer": "Porque não são os indivíduos que mudam. Morrem os sensíveis e multiplicam-se os que já resistiam por acaso.",
+     "explanation": "É seleção, e não aprendizagem."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 10: a dor é uma medida do estrago?",
+     "answer": "Não. É um alarme que combina sinais do corpo, contexto e memória. Pode haver muito estrago com pouca dor, e o contrário.",
+     "explanation": "É real em todos os casos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Naturalismo e normativismo sobre a doença",
+     "back": "O primeiro vê uma falha objetiva de função. O segundo, um juízo sobre o que queremos evitar."
+    },
+    {
+     "id": "f2",
+     "front": "Drapetomania",
+     "back": "Falsa doença inventada para classificar a fuga de escravos. Aviso contra juízos disfarçados de diagnóstico."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-14",
+   "date": "2027-06-14",
+   "day": 165,
+   "title": "O medicamento que ninguém quer vender",
+   "theme": "Biologia e corpo humano",
+   "category": "economia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque falham os antibióticos no mercado",
+    "Comparar formas de pagar inovação"
+   ],
+   "concept": "Um bom antibiótico novo deve ficar na prateleira. É ótimo para todos e ruinoso para quem o inventou.",
+   "explanation": "Imagina que inventas um extintor extraordinário, e que o conselho de todos é: usem-no o menos possível. É a situação de quem faz um **antibiótico** novo. Na aula do dia 8 viste porquê. Quanto mais se usa, mais depressa deixa de servir. Os médicos guardam-no, e bem, para quando mais nada resultar.\n\nUma empresa ganha dinheiro por caixa vendida. Um comprimido para o colesterol toma-se durante trinta anos. Um antibiótico, durante uma semana, e se for bom, quase nunca. A americana **Achaogen** conseguiu a aprovação de um em 2018. Meses depois, faliu. Muitas grandes farmacêuticas saíram desta área.\n\nÉ uma falha de mercado com três camadas. O benefício é de todos: a tua operação é mais segura porque existe um último recurso, mesmo que não o tomes. É uma **externalidade positiva**. O preço é baixo, por hábito. E o consumo destrói o próprio produto.\n\nComo pagar por algo que queres ter e não usar? Como pagas aos **bombeiros**. Não pagas por incêndio, pagas para que existam. O Reino Unido testou-o em 2022: uma espécie de assinatura, até dez milhões de libras por ano por antibiótico, **qualquer que seja a quantidade usada**. Depois tornou o sistema permanente e aumentou os valores. Outros países experimentam versões próprias.\n\nQuem critica faz boas perguntas. Quanto vale um seguro contra algo incerto? Não estaremos a pagar demais a empresas ricas? E se se desse o dinheiro diretamente a laboratórios públicos? Há quem defenda pagar no início, com subsídios, e quem prefira pagar no fim, só se resultar. Provavelmente fazem falta ambos.\n\nE nada disto serve se, noutro lado, o antibiótico antigo nem sequer chega. Em muitos países, morre-se mais por **falta** deles do que por excesso.",
+   "example": "Desenvolver um antibiótico custa, suponhamos, mil milhões. A 1000 euros por tratamento e 20 mil doentes por ano, entram 20 milhões. Em dez anos, 200. Prejuízo de 800. Para compensar vendendo, seria preciso usá-lo cinco vezes mais, que é o que não queremos. Dez países a pagar 10 milhões por ano, sem contar caixas, dão mil milhões em dez anos.",
+   "application": "Procura algo que valorizas por existir e que quase não usas: o seguro, a biblioteca, um amigo com quem falas pouco, o suplente da equipa. Como o pagas? Se só pagas quando usas, um dia não estará lá. Escolhe uma forma pequena de o sustentar este mês.",
+   "extra": "Entre 1940 e 1960 descobriu-se uma grande parte dos tipos de antibióticos que ainda usamos, muitos em bactérias do solo. Muito do que chegou depois são variações.",
+   "sources": [
+    {
+     "title": "Bridging the fair share gap for antibacterial innovation",
+     "author": "Marissa Goh e colegas, eClinicalMedicine",
+     "year": 2025,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12452676"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque pode um antibiótico excelente arruinar quem o desenvolveu?",
+     "options": [
+      "Porque é proibido vendê-lo",
+      "Porque os doentes não o querem",
+      "Porque se copia em casa",
+      "Porque deve ser usado o menos possível, e a empresa só ganha por caixa vendida"
+     ],
+     "answer": 3,
+     "explanation": "O interesse de todos é guardá-lo. O modelo de pagamento premeia o contrário."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Em que se parece a assinatura britânica com o modo de pagar aos bombeiros?",
+     "answer": "Em ambos se paga pela disponibilidade, e não pelo número de vezes que se usa. Assim, quem fornece não tem interesse em que se use mais, e o serviço existe quando faz falta.",
+     "explanation": "Separa a receita da quantidade."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Pagar por assinatura um antibiótico",
+     "back": "Valor fixo por ano para o ter disponível, qualquer que seja a quantidade usada."
+    },
+    {
+     "id": "f2",
+     "front": "Externalidade positiva",
+     "back": "Benefício que chega a quem não paga nem usa, como a segurança de haver um último recurso."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-15",
+   "date": "2027-06-15",
+   "day": 166,
+   "title": "Os trinta e nove biliões que vivem contigo",
+   "theme": "Biologia e corpo humano",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Corrigir o mito dos dez para um",
+    "Avaliar promessas sobre a flora intestinal"
+   ],
+   "concept": "Tens mais ou menos tantas bactérias como células humanas. Ajudam-te todos os dias, e sabe-se menos sobre como as comandar do que os anúncios dizem.",
+   "explanation": "\"Tens dez vezes mais bactérias do que células.\" A frase esteve em livros, palestras e artigos científicos durante quarenta anos. Vinha de uma estimativa rápida dos anos 1970, que ninguém voltou a fazer.\n\nEm 2016, três investigadores refizeram-na com cuidado: quase **39 biliões** de bactérias e 30 biliões de células humanas, quase todas glóbulos vermelhos. Um para um, mais coisa menos coisa. Pesam uns 200 gramas, e não dois quilos. Um número repetido por muita gente continua a ser um só número.\n\nA maior parte vive no intestino grosso. O que fazem? Digerem fibras que não consegues digerir e produzem ácidos que alimentam a parede do intestino. Fabricam algumas vitaminas. Ocupam o espaço, o que dificulta a entrada a micróbios perigosos. E educam o sistema imunitário. É uma **troca**: dás casa e comida.\n\nVê-se a sua importância quando faltam. Depois de antibióticos fortes, uma bactéria chamada *Clostridioides difficile* pode tomar conta do intestino. Em casos que voltam repetidamente, transferir fezes tratadas de uma pessoa saudável resulta muitas vezes. É medicina séria, feita em hospitais. **Nunca** se faz em casa.\n\nAgora o travão. Lês que a flora explica a obesidade, a depressão, o autismo. Em ratos há resultados notáveis. Em pessoas, sobretudo **associações**: quem está doente come, dorme e medica-se de outra maneira, e isso também muda as bactérias. O que é causa e o que é consequência? Na maioria dos casos, ainda não se sabe.\n\nE os iogurtes e cápsulas? Alguns ajudam em situações concretas. Para uma pessoa saudável, as provas são fracas. Os testes que prometem ler a tua flora e dar-te uma dieta estão à frente da ciência. O conselho com melhor apoio é aborrecido: **mais plantas variadas**, com fibra.",
+   "example": "Um estudo encontra menos de uma certa bactéria em pessoas deprimidas. Hipótese A: a falta causa depressão. B: deprimidas, comem menos fibra, e a bactéria passa fome. C: tomam um medicamento que a mata. As três dão o mesmo gráfico. Para escolher, é preciso mudar uma coisa de cada vez.",
+   "application": "Conta quantas plantas diferentes comeste na última semana: legumes, fruta, leguminosas, cereais integrais, frutos secos. Junta duas novas na próxima, devagar, porque a fibra a mais de repente dá gases. Se tens uma doença intestinal, pergunta primeiro a quem te acompanha.",
+   "extra": "Um bebé recebe as primeiras bactérias ao nascer e depois com o leite. O leite materno tem açúcares que o bebé não digere. Alimentam as bactérias dele.",
+   "sources": [
+    {
+     "title": "Scientists Bust Myth That Our Bodies Have More Bacteria Than Human Cells",
+     "author": "Nature, em Scientific American",
+     "year": 2016,
+     "url": "https://www.scientificamerican.com/article/scientists-bust-myth-that-our-bodies-have-more-bacteria-than-human-cells/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque não prova uma diferença nas bactérias de doentes que elas causam a doença?",
+     "options": [
+      "Porque as bactérias não se podem contar",
+      "Porque a doença, a dieta ou os medicamentos podem ter causado a diferença",
+      "Porque todas as pessoas têm as mesmas bactérias",
+      "Porque só os ratos têm bactérias"
+     ],
+     "answer": 1,
+     "explanation": "Uma associação admite vários sentidos. É preciso uma experiência para os separar."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que lição dá a história do dez para um sobre factos muito repetidos?",
+     "answer": "Que a repetição não é confirmação. Todas as citações vinham da mesma estimativa grosseira, e bastou refazer as contas para a corrigir. Convém procurar a origem do número.",
+     "explanation": "Conta as fontes independentes, e não as repetições."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Bactérias e células humanas",
+     "back": "Cerca de 39 para 30 biliões: perto de um para um, e não dez para um."
+    },
+    {
+     "id": "f2",
+     "front": "O que fazem as bactérias do intestino?",
+     "back": "Digerem fibras, produzem compostos úteis, ocupam espaço e treinam o sistema imunitário."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-16",
+   "date": "2027-06-16",
+   "day": 167,
+   "title": "O bolor, o polícia e o melão",
+   "theme": "Biologia e corpo humano",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Contar a passagem da descoberta ao medicamento",
+    "Reconhecer o trabalho invisível de uma invenção"
+   ],
+   "concept": "Fleming descobriu a penicilina em 1928. Durante doze anos, não salvou quase ninguém. Faltava a parte de que se fala menos.",
+   "explanation": "Setembro de 1928. Alexander Fleming volta de férias ao laboratório desarrumado, em Londres. Numa placa com bactérias nasceu um bolor, e à volta dele há um anel limpo. Alguma coisa ali as mata. Chama-lhe **penicilina**, publica e, sem conseguir purificá-la, passa a outros assuntos.\n\nA história costuma acabar aqui, com a sorte e o génio. É onde começa o trabalho.\n\nDez anos depois, em Oxford, Howard Florey e Ernst Chain leram o artigo antigo. O problema era terrível: a substância desfazia-se ao ser tocada. O bioquímico Norman **Heatley** resolveu-o com engenho e sem dinheiro. Cultivou o bolor em arrastadeiras de hospital e mandou fazer vasilhas parecidas. Em 1940, ratos infetados que receberam penicilina viveram. Os outros morreram.\n\nO primeiro doente grave foi Albert Alexander, um polícia com uma infeção que lhe tomara a cara. Melhorou em dias. A penicilina era tão pouca que a recuperavam da **urina** dele para lha dar outra vez. Acabou. Ele morreu, em março de 1941.\n\nCom a Inglaterra em guerra, Florey e Heatley foram procurar ajuda à América. Em Peoria, no Illinois, um laboratório agrícola aprendeu a cultivar o bolor em grandes tanques. Procuraram-se bolores melhores em todo o mundo. O melhor apareceu num **melão** do mercado da terra. Dava muitas vezes mais.\n\nEm 1942, a produção de meses chegava para poucos doentes. Em 1944, no desembarque da Normandia, havia para os feridos.\n\nO Nobel de 1945 foi para Fleming, Florey e Chain. Heatley ficou de fora, e o prémio nunca foi dividido por mais de três. Recebeu décadas depois um doutoramento honorário de Oxford.\n\nEntre \"funciona numa placa\" e \"há na farmácia\" vai um vale enorme. Quem o atravessa são pessoas que fazem vasilhas.",
+   "example": "Uma ideia rende 1 grama por 1000 litros. Trocas a estirpe: 20 vezes mais. Melhoras o alimento: 5 vezes. Passas de garrafas para tanques: 10 vezes. Nenhum destes passos parece uma descoberta. Juntos: 20 × 5 × 10 = 1000. O que tratava um doente passa a tratar mil.",
+   "application": "Escolhe uma ideia tua que \"funciona numa placa\". Escreve os três obstáculos até alguém a poder usar: quantidade, preço, conservação, instruções? Trabalha no mais aborrecido durante uma hora esta semana. E agradece a alguém cujo trabalho faz com que o teu funcione e que nunca aparece na fotografia.",
+   "extra": "Conta-se que quem encontrou o melão foi Mary Hunt, uma assistente a quem chamaram \"Moldy Mary\". O nome dela tornou-se lenda. Os registos são menos claros sobre quem o trouxe.",
+   "sources": [
+    {
+     "title": "The real story behind penicillin",
+     "author": "Howard Markel, PBS NewsHour",
+     "year": 2013,
+     "url": "https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual foi o principal obstáculo entre a descoberta de Fleming e o uso em doentes?",
+     "options": [
+      "Provar que o bolor existia",
+      "Obter penicilina pura e em quantidade suficiente",
+      "Convencer os doentes",
+      "Encontrar bactérias para testar"
+     ],
+     "answer": 1,
+     "explanation": "A substância era instável e o bolor dava muito pouca. Foi preciso purificação, novas estirpes e tanques."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é enganador resumir a penicilina a um acaso feliz?",
+     "answer": "Porque o acaso só deu a observação. Foram precisos doze anos, uma equipa, métodos de purificação, ensaios, estirpes melhores e produção industrial para que curasse pessoas.",
+     "explanation": "A sorte abriu a porta. Outros atravessaram-na."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Penicilina: de 1928 a 1944",
+     "back": "Fleming observou. Florey, Chain, Heatley e a indústria americana tornaram-na um medicamento."
+    },
+    {
+     "id": "f2",
+     "front": "Albert Alexander, 1941",
+     "back": "Um dos primeiros doentes tratados. Melhorou e morreu quando a penicilina acabou."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-17",
+   "date": "2027-06-17",
+   "day": 168,
+   "title": "Porque continuas a comer sem fome",
+   "theme": "Biologia e corpo humano",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever um ensaio controlado sobre alimentos",
+    "Explicar o papel do ambiente no que comemos"
+   ],
+   "concept": "Vinte pessoas podiam comer o que quisessem. Com uma ementa comeram 500 calorias a mais por dia, sem dar por isso. A diferença estava na comida.",
+   "explanation": "A fome não é um depósito a bater no fundo. É uma conversa. O estômago avisa que está esticado, o intestino liberta hormonas quando chega comida, a gordura do corpo envia sinais mais lentos, e o cérebro junta tudo com a hora, o cheiro e quem está à mesa. O aviso de \"já chega\" demora **uns vinte minutos** a chegar por inteiro. Come-se muito em vinte minutos.\n\nEm 2019, Kevin Hall fez algo raro em nutrição: uma experiência a sério. Vinte adultos viveram um mês num hospital. Durante duas semanas, comeram sobretudo produtos **ultraprocessados**. Noutras duas, comida pouco processada. As refeições oferecidas tinham as mesmas calorias, açúcar, gordura, sal e fibra. Cada um comia à vontade.\n\nCom os ultraprocessados, comeram cerca de **500 quilocalorias a mais por dia** e ganharam perto de um quilo. Com os outros, perderam o mesmo. E não disseram que uma ementa era mais saborosa do que a outra.\n\nPorquê? Há pistas, e não certezas. Comeram mais depressa: comida macia pede menos mastigação. Tem mais calorias por garfada. E podiam estar a comer mais para obter a proteína que lhes faltava. O estudo é pequeno e curto, e \"ultraprocessado\" é uma categoria larga, onde cabem pão de forma e refrigerantes. Ainda se discute o que nela faz mal.\n\nA lição mais sólida é outra. Aquelas pessoas não perderam a força de vontade à segunda-feira. **Mudou o que tinham à frente.** Culpamos o carácter por coisas que o ambiente decide.\n\nÉ também uma questão de dinheiro e de tempo: cozinhar custa ambos.\n\nSe comer te traz angústia, culpa constante ou perda de controlo, isto não se resolve com truques. Um médico ou psicólogo pode ajudar, e há tratamento.",
+   "example": "Dois pratos com 600 quilocalorias. Um de lentilhas, legumes e arroz: 450 gramas, vinte minutos a mastigar. O outro, um hambúrguer de cadeia com refrigerante: 350 gramas, sete minutos. Aos dez minutos, no segundo caso, ainda não há sinal de saciedade e a sobremesa está à vista. O corpo respondeu bem à informação que tinha.",
+   "application": "Não mudes a força de vontade, muda a cozinha. Põe à vista o que queres comer mais e guarda no alto o que queres comer menos. Numa refeição desta semana, demora mais dez minutos e repara no momento em que deixas de ter fome, que chega antes de ficares cheio.",
+   "extra": "A mesma equipa testou outras ementas depois. Fizeram-no porque um resultado surpreendente numa experiência pequena é um começo, e não um fim.",
+   "sources": [
+    {
+     "title": "NIH study finds heavily processed foods cause overeating and weight gain",
+     "author": "National Institutes of Health",
+     "year": 2019,
+     "url": "https://www.nih.gov/news-events/news-releases/nih-study-finds-heavily-processed-foods-cause-overeating-weight-gain"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que torna este estudo mais forte do que um inquérito sobre hábitos alimentares?",
+     "options": [
+      "Teve milhões de participantes",
+      "Durou dez anos",
+      "Só incluiu nutricionistas",
+      "As mesmas pessoas passaram pelas duas ementas, por ordem sorteada, com a comida medida"
+     ],
+     "answer": 3,
+     "explanation": "Assim a diferença pode ser atribuída à ementa. Continua a ser pequeno e curto, e isso limita as conclusões."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é injusto atribuir o excesso de comida só à falta de vontade?",
+     "answer": "Porque as mesmas pessoas comeram mais ou menos conforme a comida disponível, sem se aperceberem. Velocidade, densidade de calorias, preço, tempo e o que está à vista influenciam muito.",
+     "explanation": "Mudar o ambiente costuma ser mais eficaz do que ralhar."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Ensaio de Kevin Hall, 2019",
+     "back": "Com ultraprocessados, 20 adultos comeram cerca de 500 kcal a mais por dia."
+    },
+    {
+     "id": "f2",
+     "front": "Saciedade",
+     "back": "Conversa entre estômago, hormonas e cérebro, que chega com atraso."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-18",
+   "date": "2027-06-18",
+   "day": 169,
+   "title": "O origami que demorou cinquenta anos",
+   "theme": "Biologia e corpo humano",
+   "category": "tecnologia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o problema do enrolamento das proteínas",
+    "Avaliar o que a AlphaFold resolve e não resolve"
+   ],
+   "concept": "Uma proteína é um fio que se dobra sozinho numa forma. A forma decide o que faz. Prever essa forma parecia impossível, e em 2020 deixou de o ser.",
+   "explanation": "O teu corpo funciona com dezenas de milhares de proteínas diferentes. Uma transporta oxigénio, outra corta açúcar, outra puxa o músculo. São todas feitas do mesmo modo: um fio de peças, com 20 tipos possíveis, como letras numa frase. Depois o fio **dobra-se** e fica com uma forma. É a forma que trabalha, como numa chave.\n\nLemos as letras com facilidade. A forma tinha de ser descoberta com cristais e raios X, uma a uma, às vezes em anos. Não dava para calcular? Em 1969, Cyrus Levinthal mostrou o tamanho do problema: um fio de apenas 100 peças pode ter 10 elevado a **47** formas. Experimentando todas, não chegava a idade do universo. E a célula dobra-o em milésimos de segundo.\n\nA partir de 1994, houve um concurso de dois em dois anos. Davam-se as letras de proteínas cuja forma ninguém ainda publicara, e comparava-se. Durante anos, o acerto andou pelos 40%. Em 2020, um programa da DeepMind, a **AlphaFold2**, acertou quase tão bem como as experiências.\n\nO truque não foi simular a física. Foi aprender com exemplos e com uma pista da evolução: se duas peças distantes no fio mudam sempre juntas em muitas espécies, é provável que se **toquem**. Os autores receberam parte do Nobel da Química de 2024. A outra parte foi para David Baker, que faz o inverso: inventa proteínas que nunca existiram.\n\nHá hoje previsões para cerca de 200 milhões. Um passo que ocupava um doutoramento demora minutos.\n\nO que **não** resolveu? As proteínas mexem-se, e a previsão é uma fotografia. Algumas nunca têm forma fixa. O programa diz quão confiante está, e há que ler esse número. E conhecer a fechadura não faz logo um medicamento: é preciso que chegue lá, não faça mal e resulte em pessoas. Isso continua a demorar anos.",
+   "example": "Um fio tem as peças 5 e 80 muito longe uma da outra. Em mil espécies, quando a 5 é positiva, a 80 é negativa, e quando uma troca, a outra também. Porquê, se estão longe? Porque, com o fio dobrado, ficam encostadas e atraem-se. Quem muda uma sem mudar a outra estraga a chave, e não deixa descendentes.",
+   "application": "Procura na internet a base de dados pública da AlphaFold e escreve \"hemoglobin\". Roda a molécula com o dedo e repara nas cores, que mostram a confiança. É uma boa pergunta para levar a qualquer previsão, de um programa ou de uma pessoa: de que partes tens pouca certeza?",
+   "extra": "Quando uma proteína se dobra mal, pode colar-se a outras. Isso está ligado a doenças como a de Alzheimer e a das vacas loucas. Nesta última, a forma errada pode até transmitir-se de um animal a outro.",
+   "sources": [
+    {
+     "title": "They have revealed proteins' secrets through computing and artificial intelligence",
+     "author": "Real Academia das Ciências da Suécia",
+     "year": 2024,
+     "url": "https://kva.se/app/uploads/2024/10/pop_ke_en_24.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que pista da evolução ajuda a prever a forma de uma proteína?",
+     "options": [
+      "Peças que mudam em conjunto em muitas espécies devem estar encostadas",
+      "As proteínas mais antigas são sempre redondas",
+      "Todas as espécies têm as mesmas proteínas",
+      "As proteínas maiores são mais recentes"
+     ],
+     "answer": 0,
+     "explanation": "Se uma mudança só é tolerada com outra, as duas interagem, mesmo que estejam longe no fio."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não chega conhecer a forma de uma proteína para ter um medicamento?",
+     "answer": "Porque é preciso encontrar uma molécula que se ligue bem, chegue ao sítio certo do corpo, não seja tóxica e melhore de facto a doença em ensaios com pessoas. A forma acelera só o primeiro passo.",
+     "explanation": "E a previsão é uma imagem parada de algo que se mexe."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Enrolamento das proteínas",
+     "back": "Um fio de aminoácidos dobra-se numa forma, e a forma decide a função."
+    },
+    {
+     "id": "f2",
+     "front": "AlphaFold2, 2020",
+     "back": "Prevê a forma a partir da sequência com precisão próxima da experimental. Indica a sua confiança."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-19",
+   "date": "2027-06-19",
+   "day": 170,
+   "title": "Os minutos em que só estás tu",
+   "theme": "Biologia e corpo humano",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Reconhecer uma paragem cardíaca",
+    "Saber os três passos até chegar ajuda"
+   ],
+   "concept": "Quem cai sem reagir e sem respirar normalmente precisa das tuas mãos antes de precisar de um médico. Qualquer tentativa é melhor do que nenhuma.",
+   "explanation": "Uma pessoa cai à tua frente. Não responde. A ambulância demora dez minutos. O que acontece nesses dez minutos depende de ti.\n\nQuando o coração para, o sangue ainda tem oxigénio, mas ninguém o empurra. O cérebro aguenta poucos minutos. As **compressões** no peito não costumam pôr o coração a bater. Fazem o trabalho dele, mal mas o bastante, até chegar um choque elétrico e uma equipa.\n\n**Um: verifica e liga.** Vê se é seguro. Abana os ombros e chama alto. Se não responde, liga **112** em alta voz. Quem atende guia-te passo a passo.\n\n**Dois: vê se respira normalmente.** Olha para o peito até 10 segundos. Atenção à armadilha: nos primeiros minutos, muitos fazem ruídos, suspiros ou bocas de peixe. **Isso não é respirar.** Se não responde e não respira normalmente, trata como paragem.\n\n**Três: comprime.** Põe a base da mão no centro do peito, a outra por cima, braços esticados. Empurra **forte e depressa**: 5 a 6 centímetros, 100 a 120 vezes por minuto, deixando o peito subir. É o ritmo da canção \"Stayin' Alive\". Se não tens formação, faz só isto, sem parar. Troca com alguém de dois em dois minutos, porque cansa muito.\n\nSe houver um **desfibrilhador**, manda buscá-lo e liga-o. Ele fala e só dá choque se for preciso. Enquanto analisa e dá o choque, ninguém toca na pessoa. Logo a seguir, recomeça as compressões. Não podes dá-lo por engano.\n\n\"E se eu piorar?\" Quem está em paragem não pode ficar pior. Podes partir uma costela, e as costelas curam-se. O medo de errar custa mais vidas do que os erros.\n\nCom crianças e afogados, as insuflações contam mais. Segue o 112. E isto é uma leitura, e não um curso. Um curso de Suporte Básico de Vida leva poucas horas, com um boneco e alguém a corrigir-te. É das melhores tardes que podes gastar.",
+   "example": "Um homem cai no ginásio. A Ana ajoelha-se, vê que não reage nem respira normalmente e diz: \"tu, de azul, liga 112 em alta voz; tu, vai buscar o desfibrilhador\". Aponta a cada um. Se dissesse \"alguém ligue\", todos esperariam por outro. Conta em voz alta até 30, recomeça e, aos dois minutos, troca. O aparelho chega ao quarto minuto.",
+   "application": "Faz hoje três coisas: procura onde está o desfibrilhador mais próximo do trabalho e de casa; ensaia com uma almofada o ritmo de 110 por minuto durante um minuto, com uma música; procura a data do próximo curso de Suporte Básico de Vida perto de ti e inscreve-te.",
+   "extra": "O 112 funciona em toda a União Europeia. A primeira coisa a dizer é onde estás: se a chamada cair, já podem mandar ajuda.",
+   "sources": [
+    {
+     "title": "Adult basic life support Guidelines",
+     "author": "Resuscitation Council UK",
+     "year": 2025,
+     "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Uma pessoa não responde e faz suspiros ruidosos e espaçados. O que deves fazer?",
+     "options": [
+      "Esperar, porque está a respirar",
+      "Dar-lhe água",
+      "Ligar 112 e começar compressões, porque isso não é respiração normal",
+      "Sentá-la e deixá-la descansar"
+     ],
+     "answer": 2,
+     "explanation": "Os suspiros agónicos são sinal frequente de paragem cardíaca nos primeiros minutos. Confundi-los com respiração atrasa a ajuda."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Para que servem as compressões, se raramente fazem o coração voltar a bater?",
+     "answer": "Para empurrar sangue com oxigénio até ao cérebro e ao próprio coração, enquanto não chega o desfibrilhador e a equipa médica. Ganham tempo e aumentam as hipóteses de o choque resultar.",
+     "explanation": "Por isso interessa parar o menos possível."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Paragem cardíaca: três passos",
+     "back": "Não responde: liga 112. Não respira normalmente: comprime. Há desfibrilhador: liga-o e segue as instruções."
+    },
+    {
+     "id": "f2",
+     "front": "Compressões em adultos",
+     "back": "Centro do peito, 5 a 6 cm, 100 a 120 por minuto, com o mínimo de pausas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-20",
+   "date": "2027-06-20",
+   "day": 171,
+   "title": "Genes egoístas, animais generosos",
+   "theme": "Biologia e corpo humano",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a regra de Hamilton",
+    "Separar origem evolutiva de motivo e de valor"
+   ],
+   "concept": "A seleção natural premeia quem deixa cópias. Mesmo assim, há animais que se sacrificam. A conta bate certa quando se contam genes, e não indivíduos.",
+   "explanation": "Uma abelha pica-te e morre. Uma obreira passa a vida a criar irmãs e não tem filhas. Darwin viu aqui uma dificuldade que chegou a achar fatal para a sua teoria. Se só passam à frente as características de quem se reproduz, como sobrevive o sacrifício?\n\nMuda a unidade de conta. Metade das variantes dos teus genes está também em cada irmão teu. Se morresses para salvar três, os teus genes ficavam a ganhar. Em 1964, William **Hamilton** escreveu a regra: a ajuda pode espalhar-se quando o benefício para quem recebe, multiplicado pelo parentesco, é maior do que o custo. Conta-se que outro biólogo, Haldane, brincava no bar: daria a vida por dois irmãos ou oito primos.\n\nE entre estranhos? Os morcegos-vampiros morrem ao fim de poucas noites sem sangue. Os que comeram regurgitam para quem voltou de barriga vazia, e tendem a ajudar quem já os ajudou. É a sombra do futuro de maio, com asas.\n\nRichard Dawkins chamou-lhe, em 1976, **o gene egoísta**, e o título enganou meio mundo. Um gene não quer nada. \"Egoísta\" quer dizer só que ficam os que se copiam. E eles copiam-se, muitas vezes, fazendo **animais que cooperam**.\n\nEntão, no fundo, somos todos interesseiros? Repara no salto. A biologia define altruísmo pelo **resultado**, em descendentes. Nós falamos do **motivo**. Uma mãe que ama um filho não está a fazer contas de parentesco. A evolução pode explicar porque existe o amor. Não o transforma em cálculo, tal como explicar o gosto pelo açúcar não faz com que o doce seja falso.\n\nE há um segundo salto, ainda pior: \"é natural, logo é bom\". A natureza também seleciona parasitas e infanticídio. O que **devemos** fazer não está escrito nos genes. Está em aberto, e essa é a parte interessante.",
+   "example": "Uma ave dá um grito de alarme. Arrisca perder o equivalente a 0,2 crias e salva 3 vizinhas, no valor de 0,3 crias cada: 0,9 ao todo. Se forem irmãs, com parentesco 0,5, vale 0,45, mais do que 0,2: o hábito espalha-se. Se forem primas, 0,125 × 0,9 = 0,11, menos do que 0,2. Melhor calar-se.",
+   "application": "Revisão da semana: apanha uma frase do tipo \"é natural que...\" e divide-a em três: aconteceu assim na evolução? Sinto-o assim? Devo agir assim? Responde a cada uma em separado. Quase todas as más discussões sobre a natureza humana confundem duas delas.",
+   "extra": "Há peixes grandes que esperam que o peixe limpador acabe o serviço antes de fugirem de um predador. Um bom cliente vale um risco.",
+   "sources": [
+    {
+     "title": "Biological Altruism",
+     "author": "Samir Okasha, Stanford Encyclopedia of Philosophy",
+     "year": 2013,
+     "url": "https://plato.stanford.edu/entries/altruism-biological/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Segundo a regra de Hamilton, quando se pode espalhar um comportamento de ajuda entre parentes?",
+     "options": [
+      "Sempre que o animal é inteligente",
+      "Quando o benefício vezes o parentesco é maior do que o custo",
+      "Quando ninguém o vê",
+      "Só entre pais e filhos"
+     ],
+     "answer": 1,
+     "explanation": "Uma cópia do gene pode estar em quem é ajudado. Quanto mais próximo o parente, maior a probabilidade."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não se segue da evolução que o amor de uma mãe seja interesseiro?",
+     "answer": "Porque a evolução explica a origem do sentimento, contada em descendentes, e não o motivo de quem o sente. A mãe quer bem ao filho, e não calcula cópias de genes. São dois níveis de explicação.",
+     "explanation": "Altruísmo biológico e psicológico são conceitos diferentes."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 14: porque se propõe pagar antibióticos por assinatura?",
+     "answer": "Para que a empresa receba por os ter disponíveis, e não pela quantidade vendida, já que convém usá-los pouco.",
+     "explanation": "Alinha o interesse de quem vende com o de todos."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 19: que respiração engana quem assiste a uma paragem cardíaca?",
+     "answer": "Os suspiros agónicos, ruidosos e espaçados. Não são respiração normal, e devem começar-se as compressões.",
+     "explanation": "Vale a pena sabê-lo de cor."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Regra de Hamilton",
+     "back": "A ajuda pode evoluir se parentesco × benefício for maior do que o custo."
+    },
+    {
+     "id": "f2",
+     "front": "Três perguntas diferentes",
+     "back": "Como evoluiu? Porque o faço? É bom fazê-lo?"
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-21",
+   "date": "2027-06-21",
+   "day": 172,
+   "title": "Quando procurar doenças faz mal",
+   "theme": "Biologia e corpo humano",
+   "category": "economia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o sobrediagnóstico",
+    "Calcular o que significa um teste positivo"
+   ],
+   "concept": "Encontrar um cancro cedo parece sempre bom. Mas há cancros que nunca fariam mal a ninguém, e tratá-los faz.",
+   "explanation": "Por volta de 2000, médicos na Coreia do Sul começaram a oferecer, com outros rastreios, uma ecografia barata à **tiroide**. Encontraram muito cancro. Entre 1999 e 2009, os casos conhecidos passaram de cerca de 6 para 47 por cem mil pessoas. Era uma epidemia?\n\nOlha para o outro número. As **mortes** por cancro da tiroide ficaram iguais. Se a doença tivesse mesmo aumentado, teriam subido. Se o rastreio salvasse, teriam descido. Nem uma coisa nem outra. Estavam a encontrar tumores minúsculos que muitas pessoas têm, com os quais envelhecem e morrem de outra coisa.\n\nChama-se **sobrediagnóstico**. O diagnóstico está certo, e mesmo assim não ajuda. Quase todos foram operados. Ficaram, muitas vezes, a tomar hormonas para sempre, e alguns com lesões na voz. Em 2014, um grupo de médicos pediu publicamente que se parasse. Num ano, as operações caíram **35%**.\n\nPorque é tão difícil de ver? Porque cada pessoa operada conclui: \"salvaram-me\". Ninguém sabe que foi tratado a mais. E as estatísticas ajudam à ilusão. Se te descobrirem um cancro cinco anos mais cedo e morreres no mesmo dia, \"viveste mais cinco anos com cancro\". A sobrevivência melhora sem ninguém ter ganho um dia. O que conta é se **morre menos gente**.\n\nEntão, nada de rastreios? Seria o erro contrário, e pior. Alguns estão bem provados, como o do **colo do útero** e o do **cólon e reto**, e o da mama reduz mortes, com alguns excessos que se discutem. A diferença está nas provas, na idade e na doença. Por isso há programas públicos com regras, e por isso não se fazem exames \"a tudo, só para ver\".\n\nSe tens sintomas, isto não se aplica: aí não é rastreio, é ir ao médico. E se te convocarem para um programa nacional, pergunta o que quiseres e, em princípio, vai.",
+   "example": "Um teste acerta em 90% dos doentes e dá falso alarme em 5% dos saudáveis. A doença atinge 1 em cada 200. Em 10 000 pessoas há 50 doentes: 45 dão positivo. Dos 9950 saudáveis, 498 também. De 543 positivos, só 45 estão doentes: 8%. O teste é bom. Procurava-se é onde havia pouco para encontrar.",
+   "application": "Antes de um exame que ninguém te receitou, faz três perguntas a um médico: que doença procura, quantas pessoas como eu beneficiam em cada mil, e o que acontece se der positivo sem ser grave? Vê também se tens em dia os rastreios recomendados para a tua idade. Esses merecem o tempo.",
+   "extra": "Autópsias feitas a pessoas que morreram de outras causas mostram que muitas tinham, sem o saber, pequenos cancros da tiroide ou da próstata.",
+   "sources": [
+    {
+     "title": "Association between screening and the thyroid cancer 'epidemic' in South Korea",
+     "author": "Park e colegas, The BMJ",
+     "year": 2016,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5130923"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que indicava que os novos casos na Coreia eram sobretudo sobrediagnóstico?",
+     "options": [
+      "Os casos subiram muito, mas as mortes não mudaram",
+      "As mortes subiram com os casos",
+      "Os aparelhos estavam avariados",
+      "Os doentes não tinham tiroide"
+     ],
+     "answer": 0,
+     "explanation": "Mais diagnósticos sem mudança nas mortes sugere que se encontraram tumores que não iriam causar dano."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode a sobrevivência a cinco anos melhorar sem que ninguém viva mais?",
+     "answer": "Porque um diagnóstico mais cedo faz começar a contagem antes, mesmo que a morte ocorra no mesmo dia. Também entram casos inofensivos, que sobrevivem sempre. É preciso olhar para a mortalidade.",
+     "explanation": "Mudou o início do relógio, e não o fim."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Sobrediagnóstico",
+     "back": "Encontrar uma doença verdadeira que nunca viria a causar dano, e tratá-la."
+    },
+    {
+     "id": "f2",
+     "front": "O que prova que um rastreio ajuda?",
+     "back": "Menos mortes, e não mais casos encontrados ou mais anos com diagnóstico."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-22",
+   "date": "2027-06-22",
+   "day": 173,
+   "title": "Que idade tem o teu corpo?",
+   "theme": "Biologia e corpo humano",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Comparar a renovação de diferentes tecidos",
+    "Corrigir o mito dos sete anos"
+   ],
+   "concept": "Trocas 330 mil milhões de células por dia. Mas partes de ti são as mesmas desde antes de nasceres.",
+   "explanation": "\"O corpo renova-se todo de sete em sete anos.\" É bonito, e falso. A verdade é mais estranha.\n\nEm 2021, Ron Sender e Ron Milo fizeram a conta. Um adulto substitui cerca de **330 mil milhões** de células por dia, perto de 1% do total. Quase quatro milhões por segundo. No tempo de leres esta frase, foram uns vinte milhões.\n\nMas nem todas correm ao mesmo ritmo. A parede do **intestino** dura uns dias, porque está em contacto com ácido, comida e micróbios. Um glóbulo vermelho faz quilómetros durante uns 120 dias e é reciclado. A pele visível troca-se em semanas: uma parte do pó de casa já foi pele tua. As células de gordura vivem uns doze anos. As do músculo, décadas.\n\nE outras quase não se trocam. A maioria dos **neurónios** do teu córtex formou-se antes de nasceres. O centro da lente do teu olho também: vês o mundo através de um material com a tua idade exata. O esmalte dos dentes não volta.\n\nComo se soube? Com bombas. Os testes nucleares dos anos 1950 e 1960 aumentaram muito o carbono-14 no ar, que depois foi descendo. As plantas absorveram-no, e nós comemo-lo. O ADN de cada célula guarda a marca **do ano em que se formou**, como um carimbo. A pior invenção do século serviu para datar células.\n\nPorque não se renova tudo? Porque cada cópia é um risco. Um erro no sítio errado pode dar cancro, e os tecidos que mais se dividem tendem a ter mais cancros, embora com exceções, como o intestino delgado. E porque algumas células valem pelo que **guardam**. Trocar um neurónio seria como trocar uma página escrita por uma em branco.\n\nÉs então a mesma pessoa que há dez anos? Em fevereiro fizeste essa pergunta. A biologia não responde, mas estraga a resposta fácil: não é a matéria que te mantém o mesmo. É o padrão.",
+   "example": "Pensa numa cidade antiga. O asfalto refaz-se de poucos em poucos anos, os vidros partem-se e trocam-se, as pessoas mudam. A catedral tem as mesmas pedras. Ninguém diz que a cidade tem três anos por causa do asfalto, nem oitocentos por causa da catedral. A idade depende do sítio para onde apontas.",
+   "application": "Hoje, ao lavares as mãos, pensa que estás a cuidar de um tecido que se refaz sozinho em semanas. Ao pores óculos de sol ou lavares os dentes, estás a cuidar de um que não se refaz. Escolhe um cuidado para uma das partes insubstituíveis, olhos, dentes ou ouvidos, e começa esta semana.",
+   "extra": "O fígado é um caso à parte. Se lhe retirarem mais de metade, volta a crescer em meses até perto do tamanho original. Por isso é possível dar parte dele em vida.",
+   "sources": [
+    {
+     "title": "Our Bodies Replace Billions of Cells Every Day",
+     "author": "Scientific American",
+     "year": 2021,
+     "url": "https://www.scientificamerican.com/article/our-bodies-replace-billions-of-cells-every-day/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual destas afirmações é mais correta?",
+     "options": [
+      "O corpo renova-se todo de sete em sete anos",
+      "Nenhuma célula é substituída em adulto",
+      "Só o cérebro se renova",
+      "Cada tecido tem o seu ritmo: dias no intestino, quase nunca em muitos neurónios"
+     ],
+     "answer": 3,
+     "explanation": "A renovação total e simultânea não existe. Há células com dias e outras com a tua idade."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não seria bom que todos os tecidos se renovassem depressa?",
+     "answer": "Porque cada divisão pode introduzir erros no ADN e aumentar o risco de cancro, e porque algumas células, como os neurónios, guardam ligações que se perderiam na troca.",
+     "explanation": "A renovação tem um preço."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Renovação celular",
+     "back": "Cerca de 330 mil milhões de células por dia, sobretudo sangue e intestino."
+    },
+    {
+     "id": "f2",
+     "front": "Como se datam células humanas?",
+     "back": "Pelo carbono-14 dos testes nucleares, que ficou no ADN do ano em que se formaram."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-23",
+   "date": "2027-06-23",
+   "day": 174,
+   "title": "O mapa que não convenceu ninguém",
+   "theme": "Biologia e corpo humano",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Reconstruir a investigação de John Snow",
+    "Separar o mito do que aconteceu"
+   ],
+   "concept": "Em 1854, um médico seguiu a cólera até uma bomba de água. O manípulo foi retirado, a epidemia acabou, e uma coisa não causou bem a outra.",
+   "explanation": "No fim de agosto de 1854, a cólera rebentou no bairro de Soho, em Londres. Em cerca de dez dias morreram perto de **500 pessoas**, a poucas ruas umas das outras. Fugia quem podia.\n\nQuase toda a gente culpava o **miasma**, o ar podre. Fazia sentido: os bairros doentes cheiravam mal. O médico John **Snow** achava há anos que a doença se bebia. Conhecia bem os gases, porque era anestesista, e não via neles aquele comportamento.\n\nFoi de porta em porta perguntar de onde vinha a água. Quase todas as mortes estavam perto da bomba de Broad Street. Mas foram as **exceções** que o convenceram. Numa cervejaria ao lado, ninguém morreu: os trabalhadores bebiam cerveja. Uma viúva que vivia longe morreu: gostava do sabor daquela água e mandava-a buscar.\n\nA 7 de setembro, falou com as autoridades da paróquia. No dia seguinte, tiraram o manípulo à bomba. E a epidemia acabou. É aqui que nascem os quadros heroicos. O próprio Snow escreveu que os casos já vinham a **descer**, em parte porque tanta gente fugira. E o famoso mapa foi desenhado meses **depois**, para explicar, e não para descobrir.\n\nConvenceu? Pouco. A comissão oficial manteve o miasma. Quem deu a peça que faltava foi um padre, Henry **Whitehead**, que começou por querer provar que Snow estava errado. Encontrou uma bebé doente na casa ao lado da bomba, dias antes do surto. A água das fraldas ia para uma fossa com tijolos desfeitos, a menos de um metro do poço.\n\nSnow morreu em 1858, sem ser reconhecido. Curiosamente, Londres salvou-se em parte pela razão errada: contra o mau cheiro, construiu uma enorme rede de esgotos que limpou também a água.\n\nGuarda isto: a melhor prova veio dos casos que **não encaixavam**, e o melhor aliado foi um adversário honesto.",
+   "example": "Num refeitório, 40 pessoas adoecem. Trinta e oito comeram a salada. Suspeitas dela, mas quase toda a gente comeu salada. Olha para as exceções: os dois doentes que não a comeram provaram o molho com pão. E dez que comeram salada sem molho estão bem. Não era a alface.",
+   "application": "Escolhe um problema que se repete, em casa ou no trabalho, e marca-o num mapa ou num calendário durante duas semanas. Depois ignora o grosso e procura as duas exceções mais estranhas: quem devia ter o problema e não tem, e o contrário. E pede a quem discorda de ti para tentar derrubar a tua explicação.",
+   "extra": "Snow fez uma segunda investigação, maior e mais forte: comparou milhares de casas servidas por duas companhias de água na mesma rua. A que captava o Tamisa depois dos esgotos tinha muito mais mortes.",
+   "sources": [
+    {
+     "title": "Broad Street Pump Outbreak",
+     "author": "Ralph Frerichs, UCLA Fielding School of Public Health",
+     "url": "https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_f.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque foram importantes os trabalhadores da cervejaria?",
+     "options": [
+      "Porque adoeceram primeiro",
+      "Porque trabalhavam junto à bomba e não adoeceram, já que não bebiam dela",
+      "Porque construíram a bomba",
+      "Porque tinham um mapa"
+     ],
+     "answer": 1,
+     "explanation": "Respiravam o mesmo ar. A diferença estava no que bebiam. É uma exceção que separa as duas hipóteses."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é incorreto dizer que retirar o manípulo acabou com a epidemia?",
+     "answer": "Porque os casos já estavam a diminuir antes, em parte porque muitos habitantes tinham fugido. A medida era certa e pode ter evitado novo surto, mas não explica sozinha o fim.",
+     "explanation": "Depois de não quer dizer por causa de."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "John Snow, Soho, 1854",
+     "back": "Ligou a cólera à água da bomba de Broad Street, com casos e exceções."
+    },
+    {
+     "id": "f2",
+     "front": "Henry Whitehead",
+     "back": "Padre que quis refutar Snow e acabou por encontrar a origem provável do surto."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-24",
+   "date": "2027-06-24",
+   "day": 175,
+   "title": "Sozinho não é o mesmo que só",
+   "theme": "Biologia e corpo humano",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir solidão de isolamento",
+    "Ler com cuidado a ligação entre laços e saúde"
+   ],
+   "concept": "Estar sozinho é um facto. Sentir solidão é um alarme, como a fome. Ambos se ligam à saúde, e nenhum se resolve com uma frase feita.",
+   "explanation": "Podes passar um domingo inteiro sem falar com ninguém e estar ótimo. Podes estar num jantar com vinte pessoas e sentir-te invisível. A Organização Mundial da Saúde separa as duas coisas. **Isolamento** é ter poucos contactos. **Solidão** é a dor que nasce da distância entre as relações que tens e as que querias.\n\nAlguns investigadores comparam-na à fome. É desagradável de propósito: empurra-te para os outros, porque, para um primata, ficar fora do grupo era perigoso. O problema é quando dura. Quem está só há muito tempo pode começar a ver ameaças onde não há, a interpretar um silêncio como recusa e a afastar-se antes que o afastem. A solidão **alimenta-se a si própria**.\n\nE a saúde? Um trabalho de 2010 juntou 148 estudos, com mais de 300 mil pessoas. As que tinham laços mais fortes tinham cerca de 50% mais hipóteses de estar vivas no fim do estudo. Em 2025, a OMS estimou que uma em cada seis pessoas no mundo sente solidão, com valores altos entre os **jovens**, e não só nos velhos.\n\nJá sabes o que perguntar. É causa? Quem está doente sai menos, e a doença pode vir primeiro. Quem é pobre tem mais doença e menos tempo. Os estudos tentam descontar isso, e a ligação mantém-se, mas é observação, e não experiência. A frase \"faz tão mal como 15 cigarros\" mede mal as coisas e assusta bem. É mais seguro dizer: **importa muito, e não sabemos exatamente quanto**.\n\nO que ajuda? Conhecer mais gente nem sempre. Resulta melhor mudar a forma de interpretar, com apoio, e fazer coisas **regulares** com as mesmas pessoas: um coro, uma equipa, uma horta. A amizade precisa sobretudo de repetição.\n\nSe a solidão vem com desespero, não a leves sozinho. Fala com alguém de confiança, com um médico, ou liga para o SNS 24 (808 24 24 24). Se pensas em suicídio, liga 1411, a linha nacional de prevenção. Em perigo imediato, 112.",
+   "example": "Mandas mensagem a um amigo, e ele não responde. Leitura A: anda ocupado. Leitura B: já não quer saber. Quem está bem escolhe A e volta a tentar na sexta. Quem está só há meses escolhe B e não tenta mais. O amigo, que tinha o telemóvel avariado, conclui que tu desapareceste. A segunda história tornou-se verdadeira.",
+   "application": "Escreve o nome de duas pessoas com quem gostavas de falar mais. A uma, manda hoje uma mensagem concreta, com dia e hora, em vez de \"temos de combinar\". À outra, propõe algo que se repita: uma caminhada na primeira quinta do mês. O que se repete não precisa de ser decidido.",
+   "extra": "Um estudo americano estimou que são precisas umas 50 horas juntos para passar de conhecido a amigo ocasional, e mais de 200 para um amigo próximo. É uma medida grosseira, e explica porque custa fazer amigos em adulto.",
+   "sources": [
+    {
+     "title": "Social connection linked to improved health and reduced risk of early death",
+     "author": "Organização Mundial da Saúde",
+     "year": 2025,
+     "url": "https://who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual é a diferença entre solidão e isolamento?",
+     "options": [
+      "Não há diferença",
+      "A solidão só atinge idosos",
+      "A solidão é a sensação de faltar ligação; o isolamento é ter poucos contactos",
+      "O isolamento é uma escolha e a solidão uma doença"
+     ],
+     "answer": 2,
+     "explanation": "Uma é sentida, o outro conta-se. Podem existir em separado."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não se pode concluir com segurança que a solidão causa, por si só, mais mortes?",
+     "answer": "Porque os estudos observam pessoas e não as sorteiam. A doença, a pobreza ou a depressão podem causar tanto o isolamento como a morte. Descontá-las reduz a dúvida, sem a eliminar.",
+     "explanation": "A ligação é consistente. O tamanho do efeito causal é incerto."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Solidão",
+     "back": "Dor causada pela distância entre as relações que se têm e as que se queriam."
+    },
+    {
+     "id": "f2",
+     "front": "O que ajuda a criar laços?",
+     "back": "Atividades regulares com as mesmas pessoas, mais do que conhecer muita gente uma vez."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-25",
+   "date": "2027-06-25",
+   "day": 176,
+   "title": "O veneno do lagarto e a caneta da balança",
+   "theme": "Biologia e corpo humano",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como atuam os medicamentos GLP-1",
+    "Avaliar benefícios, limites e incertezas"
+   ],
+   "concept": "Uma hormona do intestino diz ao cérebro que já comeste. Dura dois minutos. Uma cópia que dura uma semana mudou o tratamento da obesidade.",
+   "explanation": "Quando comes, o intestino liberta uma hormona chamada **GLP-1**. Pede ao pâncreas mais insulina, abranda o esvaziar do estômago e avisa o cérebro: já chega. Funciona muito bem e desaparece em cerca de dois minutos. Como medicamento, era inútil.\n\nUma pista veio de um lagarto do deserto americano, o **monstro-de-gila**. Nos anos 1990, o médico John Eng encontrou-lhe na saliva venenosa uma substância parecida com a GLP-1 e muito mais resistente. Deu origem a um medicamento para a diabetes, em 2005. Depois, químicos modificaram a própria hormona humana para se agarrar a uma proteína do sangue. Uma dessas versões, a **semaglutida**, injeta-se uma vez por semana.\n\nNotou-se que quem a tomava comia menos. Num ensaio com quase duas mil pessoas com obesidade, perderam em média **14,9%** do peso em 68 semanas, contra 2,4% com placebo. Em pessoas com doença do coração, outro ensaio mostrou menos enfartes e AVC.\n\nAgora o verso. Náuseas e vómitos são comuns, e há efeitos raros e sérios. Perde-se também músculo. Quando se para, o peso **volta** em grande parte: um ano depois, as pessoas tinham recuperado cerca de dois terços. Isto sugere tratamento prolongado, como o da tensão alta, e há menos dados sobre dezenas de anos. É caro, e a procura já deixou diabéticos sem o seu medicamento.\n\nE mexeu com uma ideia. Se uma hormona muda tanto o apetite, então ter fome a mais **não era preguiça**. Mas também não se segue que a resposta para uma sociedade seja uma injeção: o que está nas lojas continua lá.\n\nSão medicamentos com **receita e acompanhamento**. Os que se vendem na internet ou em ginásios podem ser falsos ou estar mal doseados, e já mandaram gente para o hospital.",
+   "example": "Uma pessoa com 110 quilos perde 15%: fica com 93,5. Para, e recupera dois terços do que perdeu, 11 quilos. Volta a 104,5. Foi inútil? Talvez não: a tensão e o açúcar melhoraram durante um tempo. Mas quem decidiu a contar com 93,5 para sempre decidiu com a informação errada.",
+   "application": "Quando ouvires falar de um medicamento \"milagroso\", faz quatro perguntas: comparado com quê, durante quanto tempo, o que acontece ao parar, quem ficou de fora do estudo? Se achas que pode ser para ti, leva-as ao teu médico. E repara como falas do peso dos outros. A biologia pesa mais do que parece.",
+   "extra": "O monstro-de-gila come poucas vezes por ano e armazena gordura na cauda. Uma das pistas para os medicamentos que ajudam milhões de pessoas a comer menos veio de um animal que quase nunca come.",
+   "sources": [
+    {
+     "title": "Clinical Insight on Semaglutide for Chronic Weight Management in Adults",
+     "author": "Ariana Chao e colegas, Drug Design, Development and Therapy",
+     "year": 2022,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9807016/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que aconteceu, em média, um ano depois de parar a semaglutida?",
+     "options": [
+      "O peso continuou a descer",
+      "O peso manteve-se",
+      "As pessoas ficaram com menos peso do que nunca",
+      "Voltou cerca de dois terços do peso perdido"
+     ],
+     "answer": 3,
+     "explanation": "O medicamento atua enquanto se toma. Por isso se compara com o tratamento de outras doenças crónicas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque era inútil como medicamento a hormona natural GLP-1?",
+     "answer": "Porque o corpo a destrói em cerca de dois minutos. Só se tornou prática quando se criaram versões que resistem à degradação e circulam durante dias.",
+     "explanation": "A pista de uma versão resistente veio de um lagarto."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "GLP-1",
+     "back": "Hormona do intestino que estimula a insulina, abranda o estômago e reduz o apetite."
+    },
+    {
+     "id": "f2",
+     "front": "Semaglutida: ensaio principal",
+     "back": "Perda média de 14,9% do peso em 68 semanas. Grande parte volta quando se para."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-26",
+   "date": "2027-06-26",
+   "day": 177,
+   "title": "O asterisco nas análises",
+   "theme": "Biologia e corpo humano",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Interpretar um valor de referência",
+    "Preparar uma conversa com o médico"
+   ],
+   "concept": "Um valor fora do intervalo não quer dizer doença. Em vinte análises a uma pessoa saudável, o mais provável é que uma venha assinalada.",
+   "explanation": "Abres o envelope das análises e procuras logo o que está a negrito. Um asterisco. O coração acelera. Antes de ires à internet, convém saber de onde veio esse asterisco.\n\nO laboratório mede muitas pessoas saudáveis e fica com o intervalo onde caem **95%** delas. É o intervalo de referência. Repara no que isto implica: 5% das pessoas saudáveis ficam de fora **por definição**. Uma em cada vinte.\n\nSe fizeres vinte análises independentes, a probabilidade de todas virem dentro é 0,95 elevado a 20, ou 36%. Ou seja, numa pessoa saudável há **64%** de hipóteses de haver pelo menos um asterisco. Na realidade as análises andam ligadas umas às outras, e o número é um pouco menor. A ideia mantém-se.\n\nO contrário também acontece. Um valor pode estar dentro do intervalo e ser estranho **para ti**. Se andaste sempre em 40 e agora tens 95, dentro do limite de 100, algo mudou. Por isso contam mais três coisas do que o asterisco.\n\n**Quanto se afasta.** Um pouco acima é diferente do triplo.\n**Para onde vai.** Compara com as tuas análises antigas.\n**Com que companhia.** Um valor isolado diz menos do que vários no mesmo sentido, ou um valor com sintomas.\n\nHá ainda causas banais: teres comido, treinado na véspera, estado desidratado ou constipado, um medicamento, o próprio laboratório. Muitas vezes, o passo certo é repetir.\n\nAlguns limites, como o do colesterol ou o do açúcar, não vêm desta conta. São fixados por **risco**, e aí o intervalo não é \"o normal\", é o desejável.\n\nDuas regras para acabar. Não ignores um valor muito alterado nem um laboratório que telefona: isso é para o próprio dia. E não te trates a partir de um papel. O papel é uma pergunta. A resposta precisa de alguém que te conheça.",
+   "example": "A Marta tem as plaquetas a 140 mil, com limite mínimo de 150 mil. O Rogério tem 142 mil. Ambos com asterisco. A Marta tinha 260 mil há um ano e anda cansada: há algo a investigar. O Rogério tem perto de 142 mil há dez anos, sem queixas. O médico quis saber a história dos dois antes de decidir, e decidiu coisas diferentes.",
+   "application": "Junta as tuas análises dos últimos anos numa folha: data, três ou quatro valores que se repetem, uma linha por ano. Leva-a à próxima consulta com uma pergunta escrita: \"o que mudou e o que faríamos de diferente por causa disto?\" Vale mais do que uma noite de pesquisas.",
+   "extra": "Uma revisão de 2017 sobre hemogramas pedidos por rotina concluiu que até 11% dos resultados vinham alterados, mas menos de 1% obrigava a mudar alguma coisa no tratamento.",
+   "sources": [
+    {
+     "title": "Issues with reference ranges, Part 2",
+     "author": "Seb Bacon, Bennett Institute, Universidade de Oxford",
+     "year": 2019,
+     "url": "https://www.bennett.ox.ac.uk/blog/2019/10/openpathology-issues-with-reference-ranges-part-2/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que significa, em geral, um valor ligeiramente fora do intervalo de referência?",
+     "options": [
+      "Que pode ser uma variação normal e deve ser visto com a história da pessoa",
+      "Que há de certeza uma doença",
+      "Que o laboratório errou",
+      "Que é preciso mudar de medicação sozinho"
+     ],
+     "answer": 0,
+     "explanation": "Cerca de 5% das pessoas saudáveis ficam fora. Contam o desvio, a tendência, os sintomas e os outros valores."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Como pode um valor dentro do intervalo merecer atenção?",
+     "answer": "Se for muito diferente dos valores habituais daquela pessoa. O intervalo descreve uma população, e cada um costuma variar numa faixa mais estreita. Uma mudança grande pode ser sinal, mesmo sem asterisco.",
+     "explanation": "Por isso vale a pena guardar análises antigas."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Intervalo de referência",
+     "back": "Costuma conter 95% das pessoas saudáveis. Por definição, 5% ficam fora."
+    },
+    {
+     "id": "f2",
+     "front": "Ler um resultado alterado",
+     "back": "Quanto se afasta, para onde vai, com que companhia. E falar com o médico."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-27",
+   "date": "2027-06-27",
+   "day": 178,
+   "title": "Porque envelhecemos, e se devíamos deixar de o fazer",
+   "theme": "Biologia e corpo humano",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque a evolução não evita a velhice",
+    "Discutir o prolongamento da vida"
+   ],
+   "concept": "Não envelhecemos por estar escrito que se deve morrer. Envelhecemos, em boa parte, porque a evolução não teve razões para cuidar do que vem depois.",
+   "explanation": "Um rato vive dois ou três anos. Um morcego do mesmo tamanho pode viver trinta. Se o corpo se gastasse apenas como um sapato, porquê tanta diferença?\n\nNos anos 1950, Peter Medawar olhou para o problema pela morte. Na natureza, quase ninguém chega a velho: há predadores, frio, fome. Um defeito que só se note aos 80 anos **não é castigado**, porque quem o tem já deixou filhos ou já foi comido. A seleção vê mal ao longe. É como uma empresa que só avalia os primeiros dois anos de uma máquina.\n\nGeorge Williams acrescentou uma hipótese mais escura: alguns genes podem ajudar em novo e **prejudicar** em velho, e mesmo assim espalhar-se. Outros falam de orçamento: o que se gasta em filhos não se gasta em reparações. Estas ideias explicam o morcego: quem voa foge, vive mais, e compensa-lhe cuidar do corpo. As provas são boas em alguns casos e fracas noutros. Não há consenso sobre o que o envelhecimento **é** por dentro.\n\nAgora a parte que não é biologia. Se é um efeito colateral, e não um destino, devíamos tentar pará-lo?\n\n**A favor**: ninguém defende o Alzheimer ou a cegueira. Se cada doença da velhice merece ser tratada, porque não a causa comum? **Contra**: uma vida ganha forma por ter fim. Tiranos com 200 anos? Lugares para os novos? E quem pagaria? É provável que fosse só para alguns.\n\nRepara que se misturam duas perguntas. Viver **melhor** até ao fim, com quase toda a gente de acordo. E viver **muito mais**, onde a discórdia é séria. Bernard Williams, filósofo, achava que uma vida sem fim acabaria em tédio. Outros respondem que gostavam de ter tido a oportunidade de verificar.\n\nPor agora, quem te vender juventude em frasco está a vender o frasco.",
+   "example": "Uma peça nova custa 100 e dura vinte anos. Outra custa 60 e dura oito. Se os carros da tua cidade são roubados, em média, ao fim de cinco, qual montas? A de 60. Não é descuido. Num sítio sem ladrões, montarias a outra. É a diferença entre o rato e o morcego.",
+   "application": "Revisão da semana: imagina que tinhas garantidos mais 30 anos com saúde. Escreve três coisas que farias de outra maneira. Depois pergunta qual delas podias começar agora, sem a garantia. É frequente que pelo menos uma não dependa de tempo, mas de decisão.",
+   "extra": "Um tubarão-da-gronelândia pode viver mais de 250 anos, talvez muito mais. Os maiores que nadam hoje podem ter nascido antes da máquina a vapor de Watt.",
+   "sources": [
+    {
+     "title": "Evolution of ageing",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Evolution_of_aging"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Segundo Medawar, porque não elimina a seleção natural defeitos que só surgem na velhice?",
+     "options": [
+      "Porque a velhice é útil à espécie",
+      "Porque os genes não influenciam a velhice",
+      "Porque, na natureza, poucos lá chegam e já deixaram descendentes",
+      "Porque os animais velhos se escondem"
+     ],
+     "answer": 2,
+     "explanation": "A força da seleção diminui com a idade. O que acontece tarde quase não afeta o número de cópias deixadas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que duas perguntas convém separar no debate sobre prolongar a vida?",
+     "answer": "Se devemos viver com mais saúde até ao fim e se devemos viver muito mais tempo. A primeira tem amplo acordo. A segunda levanta questões de sentido, justiça e sociedade.",
+     "explanation": "Muitos argumentos contra a segunda não se aplicam à primeira."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 21: o que é o sobrediagnóstico?",
+     "answer": "Encontrar uma doença verdadeira que nunca viria a causar dano, o que leva a tratamentos desnecessários.",
+     "explanation": "Sinal típico: mais casos e as mesmas mortes."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 23: porque foram decisivas as exceções na investigação de Snow?",
+     "answer": "Porque separavam as hipóteses. Trabalhadores perto da bomba que não bebiam água não adoeceram, e uma mulher distante que a bebia morreu.",
+     "explanation": "O grosso dos casos servia as duas explicações."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Sombra da seleção",
+     "back": "A seleção natural atua pouco sobre o que acontece depois da idade em que se costuma morrer na natureza."
+    },
+    {
+     "id": "f2",
+     "front": "Porque vive um morcego mais do que um rato?",
+     "back": "Tem menos predadores, e por isso a evolução favoreceu mais investimento em reparar o corpo."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-28",
+   "date": "2027-06-28",
+   "day": 179,
+   "title": "Quanto vale um abutre?",
+   "theme": "Biologia e corpo humano",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar um serviço de ecossistema com um caso medido",
+    "Avaliar os limites de pôr preço à natureza"
+   ],
+   "concept": "Um analgésico para vacas quase extinguiu os abutres da Índia. Depois começaram a morrer mais pessoas. Só se deu pelo seu trabalho quando faltou.",
+   "explanation": "A Índia tem centenas de milhões de vacas e búfalos, e muita gente não come vaca, por religião. Quando morriam, os donos deixavam-nos à saída da aldeia. Em menos de uma hora, um bando de **abutres** deixava os ossos limpos. Era um serviço sanitário gratuito, com dezenas de milhões de funcionários. Ninguém lhes agradecia: são feios e lembram a morte.\n\nNos anos 1990 começaram a cair das árvores. Em poucos anos, desapareceram mais de **95%**. O mistério durou uma década, até se descobrir a causa: o diclofenac, um analgésico barato, passou a ser dado ao gado. Ao abutre que come o animal tratado, param-lhe os rins.\n\nAs carcaças ficaram. Apodreceram, foram atiradas à água, atraíram ratos e **cães** vadios, que transmitem raiva.\n\nDois economistas, Eyal Frank e Anant Sudarshan, viram ali uma experiência acidental. Compararam distritos onde antes havia muitos abutres com distritos onde quase não havia. Até ao medicamento, a mortalidade humana evoluía de forma parecida. Depois, nos primeiros, subiu mais de **4%**. Pelas contas deles, são cerca de meio milhão de mortes em cinco anos. É uma estimativa, com hipóteses que se podem discutir. A direção é difícil de ignorar.\n\nChama-se a isto **serviço de ecossistema**: trabalho que a natureza faz e que não vem em nenhuma fatura. Polinizar, filtrar água, segurar encostas. Porque é grátis, não aparece nas decisões. É uma externalidade, vista do outro lado.\n\nConvém pôr-lhe um preço? Ajuda: numa reunião, o que não tem número vale zero. Tem um perigo: o que acontece ao bicho que não serve para nada? Muita gente acha que uma espécie vale **por si**, e não pelo que nos poupa. As duas razões podem viver juntas.\n\nA Índia proibiu o uso veterinário do diclofenac em 2006. Os abutres criam uma cria por ano, no máximo. Vão demorar.",
+   "example": "Uma aldeia tem 100 carcaças por ano. Os abutres tratam-nas por zero. Sem eles, uma incineradora custa 50 por carcaça: 5000 por ano, e só se alguém a pagar. O medicamento poupava aos criadores 1000. No papel, um lucro de 1000. Na realidade, uma perda de 4000, que ninguém somou porque estava noutra coluna.",
+   "application": "Olha à tua volta e procura um \"abutre\": alguém ou algo pouco apreciado cujo trabalho só notarias se parasse. Quem limpa, quem regista, uma linha de árvores, uma vala. Escreve o que aconteceria ao fim de um mês sem ele. Depois dá-lhe o reconhecimento, ou o orçamento, que lhe falta.",
+   "extra": "O diclofenac é um anti-inflamatório comum também em pessoas, para quem é um medicamento útil. O mesmo composto pode ser banal para uma espécie e mortal para outra.",
+   "sources": [
+    {
+     "title": "The Social Costs of Keystone Species Collapse: Evidence from the Decline of Vultures in India",
+     "author": "Eyal Frank e Anant Sudarshan, Universidade de Chicago",
+     "year": 2024,
+     "url": "https://bfi.uchicago.edu/insight/research-summary/the-social-costs-of-keystone-species-collapse-evidence-from-the-decline-of-vultures-in-india/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Como estimaram os investigadores o efeito nas pessoas?",
+     "options": [
+      "Perguntaram aos criadores de gado",
+      "Contaram os abutres em jardins zoológicos",
+      "Compararam a Índia com o Brasil",
+      "Compararam distritos bons e maus para abutres, antes e depois do medicamento"
+     ],
+     "answer": 3,
+     "explanation": "Se os dois grupos evoluíam de forma parecida antes, a diferença que surge depois aponta para a perda dos abutres."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que vantagem e que risco há em pôr um preço nos serviços da natureza?",
+     "answer": "Vantagem: passam a contar em decisões onde o que não tem número é ignorado. Risco: sugerir que só merece proteção o que nos é útil ou rentável, esquecendo o valor próprio das espécies.",
+     "explanation": "São duas razões que se podem somar."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Serviço de ecossistema",
+     "back": "Trabalho útil feito pela natureza que não aparece em nenhuma fatura."
+    },
+    {
+     "id": "f2",
+     "front": "Abutres da Índia",
+     "back": "Queda de mais de 95% por causa do diclofenac dado ao gado, seguida de mais mortes humanas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-29",
+   "date": "2027-06-29",
+   "day": 180,
+   "title": "O corpo mal desenhado",
+   "theme": "Biologia e corpo humano",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque a evolução deixa defeitos",
+    "Usar a história para compreender uma estrutura"
+   ],
+   "concept": "A evolução não projeta, remenda. O teu corpo está cheio de soluções que nenhum engenheiro escolheria e que funcionam bem o suficiente.",
+   "explanation": "Um engenheiro que apresentasse o corpo humano numa reunião teria perguntas difíceis. Porque passa a comida pelo mesmo sítio que o ar? Porque tem o olho os cabos à frente do sensor?\n\nVamos ao olho. Na tua retina, a luz atravessa nervos e vasos antes de chegar às células que a detetam. E o feixe de saída tem de furar a retina: é o ponto cego que encontraste em fevereiro. No **polvo**, os fios saem por trás. Não há ponto cego.\n\nPorquê? Porque a evolução nunca começa do zero. Só pode alterar o que já existe, e **cada passo tem de funcionar**. Não se fecha a loja para obras. Os antepassados dos vertebrados tinham as células voltadas para um lado, e, a partir daí, melhorar era mais fácil do que virar tudo.\n\nO melhor exemplo está no pescoço. Um nervo que comanda a laringe sai do cérebro, desce ao **peito**, dá a volta a uma artéria junto ao coração e volta a subir. Num peixe, o caminho era direto. Quando os pescoços cresceram, ficou preso, e esticou. Na girafa, faz um desvio de uns quatro metros para chegar a um sítio a poucos centímetros.\n\nMas pode a evolução fazer uma coisa boa como um olho? Darwin admitiu que parecia absurdo. Dan Nilsson e Susanne Pelger calcularam, em 1994, um caminho com pequenos passos, cada um a ver um pouco melhor: de uma mancha sensível à luz a um olho com lente. Mesmo com hipóteses pessimistas, bastavam umas centenas de milhares de gerações. E há animais vivos **em quase todas as etapas**.\n\nCuidado, porém, com o \"mal desenhado\". Algumas coisas tomadas por defeitos tinham função: há indícios de que certas células da retina conduzem a luz, e o apêndice pode ter utilidade. A lição não é que somos um desastre. É que somos uma **história**, e lê-se melhor assim.",
+   "example": "Uma aldeia tem um caminho de cabras. Vira estrada, depois avenida. Hoje, com semáforos e autocarros, continua a fazer uma curva absurda à volta de uma pedra que já lá não está. Ninguém a desenharia assim. Mas nunca houve um dia em que fosse possível fechar a cidade para a endireitar.",
+   "application": "Encontra um \"nervo da girafa\" no teu trabalho: um passo que só existe porque um dia fez sentido. Descobre a razão original antes de o cortar. Se já não existir, vê se consegues mudá-lo com o sistema a funcionar. Se ainda existir, ficaste a saber para que servia.",
+   "extra": "Os olhos evoluíram muitas vezes em separado. As vieiras têm dezenas, azuis, ao longo da borda da concha, e usam um espelho em vez de uma lente para formar a imagem.",
+   "sources": [
+    {
+     "title": "A pessimistic estimate of the time required for an eye to evolve",
+     "author": "Dan-E. Nilsson e Susanne Pelger",
+     "year": 1994,
+     "url": "https://lup.lub.lu.se/record/1728468"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque mantém a evolução estruturas como o desvio do nervo da laringe?",
+     "options": [
+      "Porque o desvio melhora a voz",
+      "Porque só modifica o que já existe, em passos que têm de funcionar, sem poder recomeçar",
+      "Porque os genes nunca mudam",
+      "Porque ninguém ainda reparou no erro"
+     ],
+     "answer": 1,
+     "explanation": "Encurtar o nervo exigiria uma reorganização que não se faz por pequenos passos viáveis."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque convém ter cuidado antes de chamar defeito ou resto inútil a uma parte do corpo?",
+     "answer": "Porque pode ter uma função que ainda não se conhece ou uma vantagem que compensa o custo. Várias estruturas consideradas inúteis revelaram utilidade.",
+     "explanation": "Antes de cortar, perceber para que serve."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Evolução como remendo",
+     "back": "Altera o que existe, passo a passo, com cada passo a funcionar. Não projeta de raiz."
+    },
+    {
+     "id": "f2",
+     "front": "Nervo laríngeo da girafa",
+     "back": "Desce ao peito e volta a subir, um desvio de cerca de quatro metros, por herança de antepassados semelhantes a peixes."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-06-30",
+   "date": "2027-06-30",
+   "day": 181,
+   "title": "Quatro pessoas e uma escada",
+   "theme": "Biologia e corpo humano",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Reavaliar o papel de Rosalind Franklin",
+    "Ligar as ideias do mês"
+   ],
+   "concept": "A estrutura do ADN foi publicada em 1953. A história que se conta sobre Rosalind Franklin já foi injusta duas vezes, em sentidos contrários.",
+   "explanation": "Abril de 1953. Um artigo com pouco mais de uma página, na revista Nature, propõe que o ADN é uma escada torcida. Os degraus são pares: A com T, C com G. Quase no fim, há uma frase famosa pela modéstia: não escapou aos autores que isto sugere **como se copia**. Abre-se o fecho, e cada metade diz como refazer a outra. Era o segredo da hereditariedade.\n\nJames Watson e Francis Crick, em Cambridge, não fizeram as experiências. Construíram modelos. Os dados vinham sobretudo de Londres, de Maurice Wilkins e de **Rosalind Franklin**, que obtinha as melhores imagens de raios X. Watson viu uma delas, a fotografia 51, sem que Franklin o soubesse. Também lhes chegou um relatório com medições dela.\n\nPrimeira versão, a do livro de Watson, de 1968: Franklin era uma mulher difícil que não percebia o que tinha. Foi uma caricatura cruel, escrita quando ela já não se podia defender. Morreu em 1958, com 37 anos. O Nobel, em 1962, foi para os três homens. Ela já tinha morrido, e o prémio quase nunca se dava a mortos.\n\nSegunda versão, em reação: roubaram-lhe a descoberta, que estava toda numa fotografia. Repara que **também a diminui**. Continua a supor que não a compreendeu.\n\nEm 2023, Matthew Cobb e Nathaniel Comfort encontraram documentos esquecidos e propuseram uma terceira: Franklin foi **um membro igual de um grupo de quatro**. Sabia o que os dados mostravam e chegara sozinha a boa parte da estrutura. Os outros usaram o trabalho dela sem lho dizerem com clareza, e isso esteve mal.\n\nFechas assim o mês. Viste motores que giram, bactérias que vivem contigo, fotografias que uma célula guarda de um inimigo. Tudo escrito com quatro letras. E viste, em Semmelweis, na penicilina, em Snow, que a ciência é feita por pessoas, com o que isso tem de bom e de mau.",
+   "example": "Uma cadeia diz A-T-G-C-C. A outra tem de dizer T-A-C-G-G. Rasga a primeira: com a segunda e a regra dos pares, escreve-la de novo sem erro. É como um recibo em duplicado que permite refazer o original. A forma da molécula **é** a explicação da cópia. Por isso, ver a forma foi perceber a vida.",
+   "application": "Revisão do mês: escolhe a aula que mais mudou o que pensavas sobre o teu corpo e explica-a a alguém em dois minutos. Depois pensa num trabalho de equipa teu: quem deu os dados, quem fez o modelo, quem ficou com o nome? Há um agradecimento que ainda vais a tempo de fazer.",
+   "extra": "Franklin passou os últimos anos a estudar vírus, com resultados que os colegas consideraram brilhantes. Um deles, Aaron Klug, que continuou esse caminho, recebeu o Nobel em 1982.",
+   "sources": [
+    {
+     "title": "Rosalind Franklin's contribution to the discovery of DNA structure highlighted",
+     "author": "Universidade de Manchester",
+     "year": 2023,
+     "url": "https://www.manchester.ac.uk/about/news/rosalind-franklins-contribution-to-the-discovery-of-dna-structure-highlighted/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque sugere a estrutura em pares a forma como o ADN se copia?",
+     "options": [
+      "Porque cada metade indica exatamente como refazer a outra",
+      "Porque é muito comprida",
+      "Porque se desfaz com facilidade",
+      "Porque tem quatro cores"
+     ],
+     "answer": 0,
+     "explanation": "A emparelha com T e C com G. Separadas as cadeias, cada uma serve de molde."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque também diminui Franklin a versão de que lhe roubaram uma fotografia que explicava tudo?",
+     "answer": "Porque a reduz a quem tirou uma imagem sem a compreender, e reduz a descoberta a um instante. Os documentos mostram que ela interpretava os dados e avançou muito na estrutura, como membro igual do grupo.",
+     "explanation": "Fazer justiça é ser rigoroso, e não inverter a lenda."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 26: porque pode uma pessoa saudável ter um valor fora do intervalo de referência?",
+     "answer": "Porque o intervalo contém 95% dos saudáveis, e por definição 5% ficam fora. Em muitas análises, é provável que uma saia.",
+     "explanation": "Contam a tendência, o tamanho do desvio e os sintomas."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 28: o que é um serviço de ecossistema?",
+     "answer": "Trabalho útil feito pela natureza, como a limpeza de carcaças pelos abutres, que não aparece em nenhuma fatura.",
+     "explanation": "Só se nota, muitas vezes, quando falta."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Estrutura do ADN, 1953",
+     "back": "Dupla hélice com pares A-T e C-G. Cada cadeia é o molde da outra."
+    },
+    {
+     "id": "f2",
+     "front": "Rosalind Franklin",
+     "back": "Obteve dados decisivos e interpretou-os. Hoje é vista como um dos quatro que resolveram a estrutura."
+    }
+   ]
+  }
+ ]
+}

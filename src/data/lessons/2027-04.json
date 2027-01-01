@@ -1,0 +1,1940 @@
+{
+ "format": "level31-content",
+ "version": 1,
+ "lessons": [
+  {
+   "id": "l31-2027-04-01",
+   "date": "2027-04-01",
+   "day": 91,
+   "title": "O que gasta mesmo energia em tua casa",
+   "theme": "Energia e engenharia",
+   "category": "psicologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Reconhecer o erro habitual ao estimar consumos",
+    "Distinguir gestos visíveis de gestos eficazes"
+   ],
+   "concept": "Julgamos o consumo pelo que se vê e se ouve. Aquecer, arrefecer e mover pesa muito mais do que quase tudo o resto.",
+   "explanation": "Pergunta a dez pessoas como poupar energia. A maioria dirá: apagar as luzes. É uma boa ação e quase nunca é a mais importante.\n\nEm 2010, Shahzeen Attari e colegas perguntaram a 505 americanos quanto gastavam vários aparelhos. As respostas ficaram, em média, quase três vezes abaixo da realidade. O erro não era igual para tudo. Nos aparelhos pequenos, acertavam mais ou menos. Nos grandes, falhavam por muito. Achavam que um ar condicionado central gastava pouco mais do que um de janela, quando gastava três vezes e meia mais.\n\nPorquê? Porque usamos **sinais errados**. A luz vê-se, e por isso parece gastar. A televisão tem movimento. Já o termoacumulador está calado num armário a aquecer água dia e noite, e ninguém pensa nele. Aquecer água é, em muitas casas, um dos maiores consumos.\n\nHá uma regra física simples que corrige grande parte do erro: **mudar a temperatura** e **mover massa** custam muito; dar luz, som e informação custa pouco. Uma lâmpada LED de 10 watts pode estar ligada 200 horas com a energia de um forno de 2000 watts numa hora.\n\nO estudo encontrou outra confusão. Mais de metade das pessoas apontou como melhor medida **fazer menos**: apagar, desligar, conduzir menos. Só uma em cada oito ou nove falou em **fazer com melhor equipamento**. No entanto, um gesto precisa de ser repetido para sempre, e uma substituição faz-se uma vez.\n\nNenhuma das vias é má. O problema é psicológico: depois de apagarmos três lâmpadas, sentimos que já cumprimos, e o termoacumulador continua. Uma boa consciência também pode gastar energia.\n\nEste mês vai dar-te números para substituir as impressões. Começa por desconfiar das que tens.",
+   "example": "Um duche de 60 litros, aquecendo a água 25 graus, precisa de cerca de 1,7 quilowatt-hora. Uma lâmpada LED de 10 watts consumiria isso em 170 horas, ou seja, uma semana inteira acesa. Encurtar o duche um terço poupa mais do que apagar essa lâmpada durante dois dias.",
+   "application": "Sem procurares nada, ordena cinco coisas da tua casa da que gasta mais num ano para a que gasta menos. Guarda a lista. No sábado vais aprender a calcular, e poderás corrigi-la. Repara desde já em qual te deu mais dúvidas: costuma ser a mais silenciosa.",
+   "extra": "O mesmo erro aparece com a água. Imaginamos torneiras a correr e esquecemos o que está escondido, como uma fuga lenta no autoclismo ou a rega.",
+   "sources": [
+    {
+     "title": "Public perceptions of energy consumption and savings",
+     "author": "Shahzeen Z. Attari, Michael L. DeKay, Cliff I. Davidson e Wändi Bruine de Bruin",
+     "year": 2010,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2941272"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Sem saberes os números, qual destes aparelhos é mais provável que gaste mais energia por hora de uso?",
+     "options": [
+      "Um rádio com o volume alto",
+      "Um candeeiro LED muito brilhante",
+      "Um pequeno aquecedor silencioso",
+      "Um ecrã com imagens rápidas"
+     ],
+     "answer": 2,
+     "explanation": "O aquecedor muda a temperatura do ar. Luz, som e imagem precisam de muito menos, apesar de se notarem mais."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que substituir um equipamento pode valer mais do que um bom hábito?",
+     "answer": "Porque se faz uma vez e o efeito dura, sem depender de memória nem de vontade. O hábito tem de ser repetido sempre. Claro que só compensa se o equipamento gastar muito e for bastante usado.",
+     "explanation": "Lembra-te do compromisso prévio, em fevereiro."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O que gasta mais numa casa?",
+     "back": "Mudar temperaturas e mover massa. Luz, som e informação gastam pouco."
+    },
+    {
+     "id": "f2",
+     "front": "Erro típico ao estimar consumos",
+     "back": "Subestimar muito os aparelhos grandes e silenciosos."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-02",
+   "date": "2027-04-02",
+   "day": 92,
+   "title": "Quase toda a eletricidade nasce de uma coisa a rodar",
+   "theme": "Energia e engenharia",
+   "category": "tecnologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Descrever como um gerador produz corrente",
+    "Comparar centrais pelo que faz girar o eixo"
+   ],
+   "concept": "Carvão, urânio, água e vento são maneiras diferentes de fazer girar o mesmo tipo de máquina.",
+   "explanation": "O que têm em comum uma central nuclear e uma chaleira? Mais do que parece. Ambas fervem água. Na central, o vapor empurra as pás de uma turbina, a turbina faz rodar um eixo e o eixo faz rodar um **gerador**.\n\nEm 1831, Michael Faraday percebeu que mover um íman junto de um fio provoca nele uma corrente elétrica. Chama-se **indução**, e é o truque central do nosso mundo. Um gerador é isso em grande: um íman que roda dentro de bobinas de cobre. Enquanto alguém ou alguma coisa o fizer girar, sai eletricidade.\n\nAssim, muitas centrais que imaginamos opostas são parentes próximas. Queimar carvão, queimar biomassa ou partir núcleos de urânio são três maneiras de aquecer água. Numa central a gás moderna, os gases quentes fazem girar uma primeira turbina, e o calor que sobra ainda ferve água para uma segunda. Numa barragem, a água dispensa o fogo e empurra diretamente. No vento, é o ar.\n\nA grande exceção é o **painel solar**. Não há nada a rodar. A luz arranca eletrões no silício e cria a corrente sem peças móveis. É um dos motivos para durar décadas com pouca manutenção, e para se poder pôr um no telhado e mil num campo com a mesma tecnologia. À fotovoltaica falta, porém, uma coisa: não traz consigo toneladas de metal a girar. No dia 9 verás porque é que isso importa.\n\nUm gerador não é uma fonte de energia. Só converte. Se ligares mais aparelhos, o eixo fica mais difícil de rodar, e tens de lhe dar mais vapor, água ou vento. Podes senti-lo num velho dínamo de bicicleta: com a luz acesa, pedala-se com mais esforço.\n\nA lâmpada que acendes trava, um pouco, uma turbina a centenas de quilómetros.",
+   "example": "Pega numa cadeia: carvão, chama, vapor, turbina, gerador, linha, chaleira, água quente. Começaste por ferver água numa central para ferver água em tua casa. Em cada passo perde-se alguma coisa, e o maior corte está entre o vapor e a turbina. Terça-feira veremos porque não se pode evitar.",
+   "application": "Escolhe um aparelho que uses e percorre a cadeia ao contrário, até à origem mais provável da energia. Em quantos passos há algo a rodar? Se conseguires explicar cada passagem sem dizeres \"e depois acontece\", já percebeste. Onde ficares parado é o que vale a pena ir ler.",
+   "extra": "O motor elétrico é o mesmo aparelho usado ao contrário: metes corrente e sai rotação. É por isso que um carro elétrico recupera energia quando trava. O motor passa a gerador.",
+   "sources": [
+    {
+     "title": "How electricity is generated",
+     "author": "U.S. Energy Information Administration",
+     "year": 2023,
+     "url": "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual destas formas de produzir eletricidade não precisa de um gerador a rodar?",
+     "options": [
+      "Nuclear",
+      "Hidroelétrica",
+      "Biomassa",
+      "Solar fotovoltaica"
+     ],
+     "answer": 3,
+     "explanation": "No painel, a luz põe os eletrões em movimento diretamente. As outras três fazem girar um eixo."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Explica porque um gerador não cria energia.",
+     "answer": "Porque só transforma o movimento que recebe em eletricidade. Se se pede mais corrente, o eixo opõe mais resistência e é preciso fornecer-lhe mais energia mecânica, vinda de vapor, água, vento ou músculos.",
+     "explanation": "O dínamo da bicicleta é a melhor prova."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Indução eletromagnética",
+     "back": "Um íman em movimento junto de um fio provoca nele uma corrente. É a base dos geradores."
+    },
+    {
+     "id": "f2",
+     "front": "Carvão, biomassa e nuclear: o que partilham?",
+     "back": "Aquecem água para fazer girar uma turbina a vapor."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-03",
+   "date": "2027-04-03",
+   "day": 93,
+   "title": "Quilowatts e quilowatts-hora: lê a tua fatura",
+   "theme": "Energia e engenharia",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir potência de energia",
+    "Calcular o custo de um aparelho"
+   ],
+   "concept": "Potência é a rapidez com que se gasta. Energia é quanto se gastou no fim. Confundi-las custa dinheiro e discussões.",
+   "explanation": "Quase toda a confusão sobre eletricidade desaparece com uma torneira. O **caudal** é a rapidez com que a água sai. Os **litros no balde** são o que saiu. Uma torneira muito aberta durante um minuto pode encher menos do que um fio de água toda a noite.\n\nNa eletricidade, o caudal chama-se **potência** e mede-se em watts ou quilowatts, kW. O balde chama-se **energia** e mede-se em quilowatts-hora, kWh. A conta é uma multiplicação: potência vezes tempo. Um aquecedor de 1 kW ligado uma hora gasta 1 kWh. Uma televisão de 100 watts precisa de dez horas para gastar o mesmo.\n\nRepara no nome: quilowatt-hora, e não quilowatt **por** hora. Não se divide nada. Quando uma notícia escreve \"gasta 5 quilowatts por hora\", é provável que o autor não saiba qual das duas coisas quer dizer.\n\nA tua fatura separa as duas ideias. A **potência contratada**, em kVA, é a largura do cano: quantos aparelhos podem funcionar ao mesmo tempo. Pagas por dia, uses ou não. A **energia consumida**, em kWh, é o que passou pelo contador. Se o quadro dispara quando ligas o forno e a máquina de lavar ao mesmo tempo, o problema está na potência, e não na energia. Se a conta é alta sem nada disparar, é o contrário.\n\nPara saberes quanto custa um aparelho num ano, precisas de três números: watts, horas por dia e preço do kWh. Watts vezes horas vezes 365, a dividir por 1000, dá os kWh. Multiplica pelo preço da tua fatura.\n\nCuidado com um pormenor. Os aparelhos com termóstato, como o frigorífico, não trabalham sempre. Para esses, a etiqueta energética, que já traz os kWh por ano, vale mais do que a potência da chapa.",
+   "example": "Um equipamento em espera gasta 5 watts, 24 horas por dia. Num ano são 5 × 24 × 365 = 43 800 watts-hora, ou 43,8 kWh. A 0,20 euros, custa 8,76 euros. Um forno de 2 kW, usado 3 horas por semana, gasta 2 × 3 × 52 = 312 kWh: cerca de 62 euros.",
+   "application": "Recupera a lista que fizeste no dia 1 e calcula os kWh anuais das cinco coisas, com o preço da tua fatura. A ordem mudou? Depois procura a potência contratada e soma os aparelhos que usas mesmo em simultâneo. Podes estar a pagar um cano largo de mais. Não mexas no quadro: para isso, chama um eletricista.",
+   "extra": "A mesma distinção existe nas baterias. Os kWh dizem que distância fazes. Os kW do carregador dizem quanto tempo esperas.",
+   "sources": [
+    {
+     "title": "Kilowatt-hour",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kilowatt-hour"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Um aparelho de 50 W está ligado 10 horas por dia. Quanta energia gasta em 30 dias?",
+     "options": [
+      "15 kWh",
+      "1,5 kWh",
+      "150 kWh",
+      "500 kWh"
+     ],
+     "answer": 0,
+     "explanation": "50 × 10 × 30 = 15 000 watts-hora, ou seja, 15 kWh."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O teu quadro dispara quando ligas dois aparelhos, mas a conta mensal é baixa. O que está em causa, potência ou energia?",
+     "answer": "A potência. Os dois juntos pedem mais, num dado instante, do que o contratado ou do que o circuito permite. A energia é a soma ao longo do tempo e pode ser pequena.",
+     "explanation": "Se acontecer com frequência ou houver aquecimento de tomadas, deve ser visto por um eletricista."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "kW ou kWh?",
+     "back": "kW é a rapidez com que se gasta. kWh é o total gasto: potência vezes tempo."
+    },
+    {
+     "id": "f2",
+     "front": "Custo anual de um aparelho",
+     "back": "Watts × horas por dia × 365 ÷ 1000 × preço do kWh."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-04",
+   "date": "2027-04-04",
+   "day": 94,
+   "title": "Ninguém sabe o que é a energia",
+   "theme": "Energia e engenharia",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a conservação como contabilidade",
+    "Distinguir saber usar um conceito de saber o que uma coisa é"
+   ],
+   "concept": "A energia é um número que se conserva em todas as transformações. A ciência pode dominar um conceito sem dizer de que é feito.",
+   "explanation": "Energia é \"a capacidade de realizar trabalho\". Decoraste isto na escola, e soa a resposta. Pergunta então o que é trabalho, e dirão que é energia transferida. Deste a volta ao quarteirão.\n\nRichard Feynman, um dos grandes físicos do século XX, dizia aos alunos que hoje, em física, **não sabemos o que é a energia**. E contava uma história para mostrar o que sabemos.\n\nUm menino tem 28 blocos indestrutíveis. Todas as noites, a mãe conta-os. Um dia há 27; o outro está debaixo do tapete. Noutro, há 25, e a caixa dos brinquedos está fechada. O menino não a deixa abrir. A mãe pesa a caixa, sabe quanto pesa vazia e calcula quantos blocos lá estão. Mais tarde, a água da banheira está turva, e ela mede a altura da água. A regra fica cada vez mais comprida, mas a soma dá sempre 28.\n\nA energia é assim, com uma diferença espantosa: **não há blocos**. Só existem as fórmulas. Uma para o movimento, outra para a altura, outra para o calor, outra para a luz, para a química, para a massa. Somas tudo antes, somas tudo depois, e o número é o mesmo. Ninguém viu a coisa que está a ser contada.\n\nIsto incomoda? A alguns filósofos, sim. Um **realista** dirá que, se a contabilidade nunca falha, é porque existe algo por trás. Um **instrumentalista** dirá que o conceito é uma ferramenta excelente, e que perguntar o que é \"de verdade\" não acrescenta nada.\n\nHá uma lição para quem gosta de definições. Compreender uma ideia nem sempre é ter uma frase bonita. É saber prever o que acontece quando a usas. Muita gente define energia sem conseguir dizer porque arrefece um café.\n\nE há um teste contra charlatães: quando alguém fala de energia sem um número que se conserve, está a usar outra palavra.",
+   "example": "Deixas cair uma bola de um metro. Ressalta a 70 centímetros. Onde está a energia que falta? Antes da física, dirias que se gastou. Agora procuras: a bola aqueceu um pouco, o chão também, e ouviste um som. A contabilidade obriga-te a ir ver debaixo do tapete.",
+   "application": "Revisão da semana: escolhe três palavras que uses com segurança, como inflação, motivação ou algoritmo. Para cada uma, em vez de uma definição, escreve uma previsão que consigas fazer com ela. Se não te ocorrer nenhuma, conheces a palavra e ainda não a ideia.",
+   "extra": "Em 1918, a matemática Emmy Noether publicou uma razão profunda para a conservação: a energia conserva-se porque as leis da física não mudam com o passar do tempo.",
+   "sources": [
+    {
+     "title": "The Feynman Lectures on Physics, capítulo 4: Conservation of Energy (excerto)",
+     "author": "Richard P. Feynman",
+     "url": "https://www.physics.brocku.ca/Courses/1P23_Harroun/Heat/feynman_energy.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual é a principal diferença entre os blocos da história e a energia?",
+     "options": [
+      "Os blocos podem ser destruídos",
+      "Na energia não há objetos a contar, só fórmulas cuja soma se mantém",
+      "A energia só existe em máquinas",
+      "A soma da energia muda de dia para dia"
+     ],
+     "answer": 1,
+     "explanation": "A comparação serve para mostrar a conservação. Falha no ponto em que se imaginam pedacinhos de energia."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Alguém vende uma pulseira que \"equilibra a tua energia\". Que pergunta farias com a aula de hoje?",
+     "answer": "Que grandeza é essa, como se mede e entre que formas se transforma? Se não houver um número antes e depois, a palavra está a ser usada sem o sentido da física.",
+     "explanation": "Pedir uma medida é mais eficaz do que discutir crenças."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 3: qual é a diferença entre 2 kW e 2 kWh?",
+     "answer": "2 kW é uma potência, a rapidez do consumo. 2 kWh é uma quantidade de energia, por exemplo 2 kW durante uma hora.",
+     "explanation": "Caudal e balde."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 2: o que faz uma central nuclear com o calor que produz?",
+     "answer": "Aquece água para formar vapor, que faz girar uma turbina ligada a um gerador.",
+     "explanation": "O primeiro passo é diferente do carvão. O resto é muito parecido."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Conservação da energia",
+     "back": "A soma de todas as formas de energia mantém-se em qualquer transformação."
+    },
+    {
+     "id": "f2",
+     "front": "Realista e instrumentalista",
+     "back": "O primeiro diz que o conceito refere algo que existe. O segundo, que é uma ferramenta útil para prever."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-05",
+   "date": "2027-04-05",
+   "day": 95,
+   "title": "Porque é que o gás decide o preço do sol",
+   "theme": "Energia e engenharia",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a ordem de mérito",
+    "Avaliar porque todos recebem o preço da última central"
+   ],
+   "concept": "Num mercado de eletricidade, o preço de cada hora é o da última central necessária. As mais baratas recebem-no também.",
+   "explanation": "Imagina uma aldeia que precisa de 100 pães esta manhã. Um padeiro faz 60 a um cêntimo cada, porque tem moinho próprio. Outro faz 30 a 20 cêntimos. O último faz os que quiseres a 90. A que preço se vende o pão? A 90, porque sem o terceiro padeiro faltavam dez pães, e ninguém vende mais barato do que o vizinho está a conseguir.\n\nÉ assim que funciona o mercado diário de eletricidade na Europa. Para cada período do dia, as centrais dizem a que preço aceitam produzir. Ordenam-se da mais barata para a mais cara: é a **ordem de mérito**. Vento e sol ficam à frente, porque depois de construídos quase não gastam nada para produzir mais. Seguem-se o nuclear e, no fim, as que queimam combustível. A última que for precisa define o preço, e todas as chamadas recebem esse valor.\n\nPor isso, em 2022, o gás produziu cerca de 19% da eletricidade da União Europeia, mas marcou o preço em mais de metade das horas. Quando o gás disparou, a eletricidade de um parque eólico subiu também, embora o vento custasse o mesmo.\n\nParece injusto. Porque não pagar a cada um o que pede? Porque então todos pediriam mais. O dono do parque eólico tentaria adivinhar o preço da última central e pedia quase isso. Com o preço único, compensa pedir o custo verdadeiro e assim ser chamado.\n\nA diferença entre o preço e o custo serve para pagar a construção, que no vento e no sol é quase toda a despesa. Quando o gás sobe muito, essa diferença torna-se enorme, e foi por isso que vários países criaram limites ou taxas extraordinárias.\n\nE há a outra face. Em horas de muito sol e vento, a central mais cara nem é chamada, e o preço cai para zero ou abaixo.",
+   "example": "Procura: 100. Vento oferece 50 a 0 euros, nuclear 30 a 10, gás 40 a 120. Precisas de 20 do gás, e o preço é 120 para todos. No dia seguinte há mais vento, 75. Com o nuclear, chega a 105. O gás fica de fora, e o preço cai para 10. Bastaram mais 25 de vento para o preço descer doze vezes.",
+   "application": "Se tens uma tarifa que varia com a hora, consulta os preços de amanhã e vê a que horas são mais baixos. Consegues explicar porquê com sol, vento e consumo? Se não tens, pensa no que podias mudar de hora sem esforço. A flexibilidade é uma forma de vender, mesmo sem produzir nada.",
+   "extra": "Muitas casas não sentem estas variações porque o fornecedor compra a prazo e mistura preços. Pagas estabilidade, um pouco como num seguro.",
+   "sources": [
+    {
+     "title": "The Merit Order and Price-Setting Dynamics in European Electricity Markets",
+     "author": "Andrea Gasparella, Derck Koolen e Andreas Zucker, Comissão Europeia, JRC",
+     "year": 2023,
+     "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC134300/JRC134300_01.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Num dado período, foram chamados vento, nuclear e, por último, gás. Que preço recebe o parque eólico?",
+     "options": [
+      "O seu próprio custo",
+      "A média dos três",
+      "O preço pedido pela central a gás",
+      "Zero, porque o vento é grátis"
+     ],
+     "answer": 2,
+     "explanation": "Todas as centrais chamadas recebem o preço da última necessária, neste caso o gás."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que aconteceria se cada central recebesse apenas o preço que pediu?",
+     "answer": "Cada uma tentaria adivinhar o preço da última e pedir perto disso, em vez do seu custo real. Os preços podiam não descer, e perdia-se a certeza de chamar primeiro as mais baratas.",
+     "explanation": "Uma regra de pagamento muda o comportamento de quem oferece."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Ordem de mérito",
+     "back": "Centrais ordenadas da mais barata para a mais cara. A última necessária define o preço."
+    },
+    {
+     "id": "f2",
+     "front": "Gás na UE em 2022",
+     "back": "Cerca de 19% da produção, mas marcou o preço em mais de metade das horas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-06",
+   "date": "2027-04-06",
+   "day": 96,
+   "title": "O limite que nenhum engenheiro consegue passar",
+   "theme": "Energia e engenharia",
+   "category": "ciencia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque um motor térmico tem de rejeitar calor",
+    "Calcular o limite de Carnot"
+   ],
+   "concept": "Para tirar trabalho do calor, é preciso deixá-lo passar do quente para o frio. Uma parte tem sempre de chegar ao lado frio.",
+   "explanation": "As torres que deitam vapor junto a algumas centrais parecem desperdício. Porque não aproveitar esse calor para fazer mais eletricidade? A resposta foi dada em 1824 por um engenheiro francês de 28 anos, Sadi Carnot, antes de se perceber sequer o que era o calor.\n\nPensa numa roda de água. Não basta haver água: é preciso que caia. Uma lagoa enorme, toda ao mesmo nível, não faz girar nada. Com o calor é parecido. O oceano tem uma quantidade gigantesca de energia térmica, e um navio não consegue usá-la para andar, porque não tem para onde a deixar \"cair\". Um motor térmico vive da **diferença de temperatura**. Tira calor de um lado quente, transforma uma parte em movimento e **tem de entregar o resto a um lado frio**.\n\nCarnot descobriu que há um limite para a parte aproveitada, e que não depende do combustível nem do engenho. Depende só das duas temperaturas. A fração máxima é a diferença entre as duas a dividir pela mais quente, medidas em kelvin, ou seja, graus Celsius mais 273.\n\nEste limite é uma lei, e não um defeito. A um motor bem feito, aproximas-te; a um perfeito, chegarias com uma lentidão infinita, sem produzir nada de útil. É por isso que uma boa central a gás anda à volta dos 60% e um motor a gasolina, em condições reais, aproveita bastante menos.\n\nHá duas saídas honestas. Subir a temperatura quente, e daí a corrida a metais que aguentem turbinas a mais de mil graus. Ou aproveitar o calor rejeitado para aquecer casas ou fábricas, em vez de o tratar como lixo.\n\nE há uma terceira: não passar pelo calor. Um painel solar, uma roda de água ou um motor elétrico não são motores térmicos. Não têm este teto, embora tenham outros.",
+   "example": "Vapor a 600 °C são 873 kelvin. Um rio a 20 °C são 293. A diferença é 580. Dividida por 873, dá 0,66. Mesmo uma máquina ideal deitaria fora um terço. Se a fonte for água a 90 °C, 363 kelvin, o limite cai para 70 ÷ 363, cerca de 19%. O calor morno vale pouco para fazer movimento, embora seja ótimo para um banho.",
+   "application": "Procura à tua volta calor rejeitado: atrás do frigorífico, no motor do carro, num computador. Pergunta de cada vez a que temperatura está. Se for morno, não sonhes com eletricidade; pensa em aquecer. Combinar a qualidade da energia com a tarefa poupa mais do que procurar uma máquina milagrosa.",
+   "extra": "É esta a segunda lei da termodinâmica em roupa de trabalho. A primeira diz que não podes ganhar energia do nada. A segunda diz que nem sequer empatas.",
+   "sources": [
+    {
+     "title": "Carnot cycle",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Carnot_cycle"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Um inventor promete um motor que tira calor do mar e o transforma todo em eletricidade, sem mais nada. Onde está o erro?",
+     "options": [
+      "O mar não tem energia térmica",
+      "Falta um lado mais frio que receba parte do calor",
+      "A água salgada estraga o motor",
+      "O motor seria demasiado rápido"
+     ],
+     "answer": 1,
+     "explanation": "Há muita energia no mar, mas sem diferença de temperatura não há trabalho. Onde existe diferença, por exemplo entre a superfície e o fundo, já se pode aproveitar uma pequena parte."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se procura aumentar a temperatura das turbinas?",
+     "answer": "Porque o limite de eficiência depende da distância entre a temperatura quente e a fria. Como a fria é a do ambiente, a forma prática de subir o limite é aquecer mais o lado quente, o que exige materiais resistentes.",
+     "explanation": "A resposta fica completa com a razão e a dificuldade."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Limite de Carnot",
+     "back": "(T quente − T fria) ÷ T quente, em kelvin. É a fração máxima de calor que pode virar trabalho."
+    },
+    {
+     "id": "f2",
+     "front": "Porque precisa um motor térmico de um lado frio?",
+     "back": "Porque só há trabalho quando o calor passa de quente para frio, e uma parte tem de lá chegar."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-07",
+   "date": "2027-04-07",
+   "day": 97,
+   "title": "Watt não inventou a máquina a vapor",
+   "theme": "Energia e engenharia",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o desperdício da máquina de Newcomen",
+    "Mostrar como um melhoramento pode mudar mais do que uma invenção"
+   ],
+   "concept": "A máquina já trabalhava há meio século. Watt viu onde se perdia o calor e tirou a perda do sítio.",
+   "explanation": "Conta-se que James Watt, em criança, viu a tampa de uma chaleira a saltar e inventou a máquina a vapor. É encantador e falso. Quando Watt nasceu, em 1736, já havia dezenas de máquinas a vapor nas minas inglesas.\n\nEram de Thomas Newcomen, um comerciante de ferragens. Enchia-se um cilindro de vapor. Depois lançava-se lá dentro água fria, o vapor condensava, criava-se um vazio e a pressão do ar empurrava o pistão. Tirava água das minas dia e noite. E devorava carvão, o que não incomodava muito quem o tinha à porta.\n\nWatt era fabricante de instrumentos na Universidade de Glasgow. Deram-lhe um modelo para reparar, e ele fez uma pergunta que ninguém respondera com números: **para onde vai o vapor?** Mediu, e percebeu. Em cada ciclo, a água fria arrefecia o cilindro inteiro. No ciclo seguinte, a maior parte do vapor servia só para o voltar a aquecer.\n\nO dilema parecia sem saída. O cilindro tinha de estar quente para não desperdiçar vapor e frio para o condensar. Em 1765, num passeio, encontrou a solução: **separar as funções**. O vapor condensaria noutro recipiente, sempre frio, ligado ao cilindro, sempre quente. O consumo de carvão desceu muito, para perto de um quarto face às máquinas mais antigas.\n\nEntre a ideia e o negócio passaram dez anos, dívidas e um sócio, Matthew Boulton, com dinheiro, oficinas e paciência. A patente, de 1769, foi prolongada até 1800. Alguns historiadores acham que atrasou melhorias de outros; outros, que sem ela ninguém teria investido.\n\nCom menos carvão, a máquina podia trabalhar longe da mina. Mais tarde fez rodar eixos, e entrou nas fábricas. A mudança não veio de uma força nova. Veio de se ter visto uma perda que estava à frente de todos.",
+   "example": "Uma cozinha usa a mesma panela para cozer massa e depois para fazer gelado, aquecendo-a e arrefecendo-a de cada vez. O cozinheiro compra um fogão mais potente. Watt teria comprado uma segunda panela. Quando uma peça tem de cumprir duas exigências contrárias, pergunta se tem mesmo de ser uma só peça.",
+   "application": "Encontra no teu dia uma coisa que alterna entre dois estados e perde tempo na passagem: uma mesa que serve para trabalhar e para comer, uma reunião que serve para informar e para decidir. Experimenta separar as duas funções durante uma semana. Mede o que ganhaste, como Watt.",
+   "extra": "Para vender máquinas, Watt comparava-as com cavalos, que os clientes conheciam. Daí veio o cavalo-vapor. Mais tarde, a unidade de potência recebeu o nome dele: é o watt do dia 3.",
+   "sources": [
+    {
+     "title": "Watt Steam Engine",
+     "author": "Mark Cartwright, World History Encyclopedia",
+     "year": 2023,
+     "url": "https://www.worldhistory.org/Watt_Steam_Engine"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual foi a ideia decisiva de Watt?",
+     "options": [
+      "Condensar o vapor num recipiente separado, mantendo o cilindro quente",
+      "Usar vapor em vez de água",
+      "Substituir o carvão por madeira",
+      "Ligar a máquina a um cavalo"
+     ],
+     "answer": 0,
+     "explanation": "Assim deixou de se gastar vapor a reaquecer o cilindro em cada ciclo."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que o desperdício da máquina de Newcomen não impediu o seu sucesso nas minas de carvão, mas o limitou noutros sítios?",
+     "answer": "Porque nas minas o combustível estava ali e era quase gratuito. Longe delas, o transporte tornava-o caro, e uma máquina gastadora deixava de compensar.",
+     "explanation": "É a lógica dos preços que viste em março, na aula sobre a Revolução Industrial."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Condensador separado",
+     "back": "Ideia de Watt em 1765: arrefecer o vapor noutro recipiente e manter o cilindro quente."
+    },
+    {
+     "id": "f2",
+     "front": "Quando uma peça tem duas exigências contrárias",
+     "back": "Pergunta se as funções podem ser separadas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-08",
+   "date": "2027-04-08",
+   "day": 98,
+   "title": "Challenger: o perigo que se tornou normal",
+   "theme": "Energia e engenharia",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Definir normalização do desvio",
+    "Reconhecer o momento em que se inverte o ónus da prova"
+   ],
+   "concept": "Cada vez que um risco não acaba mal, parece mais pequeno. Os grandes acidentes crescem dentro de rotinas razoáveis.",
+   "explanation": "A 28 de janeiro de 1986, o vaivém Challenger desfez-se 73 segundos depois do lançamento. Morreram as sete pessoas a bordo. A causa técnica foi uma junta de borracha, um O-ring, que não vedou um foguetão auxiliar numa manhã gelada.\n\nNa véspera, engenheiros da empresa que fabricava os foguetões recomendaram não lançar abaixo de cerca de 12 graus. Estariam perto de zero. Foram contrariados. A explicação óbvia é má: gestores gananciosos calaram engenheiros corajosos. A socióloga Diane Vaughan passou anos nos documentos e encontrou uma coisa mais perturbadora. Ninguém tinha quebrado as regras.\n\nAs juntas mostravam sinais de queimadura havia vários voos. No projeto original, isso não devia acontecer nunca. Da primeira vez, estudaram o caso, aplicaram uma correção e concluíram que havia margem. O vaivém voltou inteiro. Da segunda, o desvio já tinha um precedente. Pouco a pouco, um defeito passou a ser um **comportamento esperado**. Vaughan chamou-lhe **normalização do desvio**.\n\nRepara na lógica. \"Já aconteceu e correu bem\" soa a experiência. Mas um risco de um em vinte também corre bem quase sempre. O sucesso não provava segurança; provava apenas que ainda não tinha calhado.\n\nNa última conversa, houve uma inversão silenciosa. O costume era provar que era seguro voar. Naquela noite, pediu-se aos engenheiros que provassem que **não** era. Com dados incompletos, não conseguiram. O **ónus da prova** tinha mudado de lado, e quase ninguém reparou.\n\nOs quadros que levaram também não ajudaram. Eram treze, e nenhum cruzava a temperatura com os danos nas juntas. Faltava ainda olhar para os voos em que nada acontecera. Quando se juntam todos, o padrão é muito mais claro.\n\nEm 2003, o vaivém Columbia perdeu-se por causa de outro desvio que se tinha tornado habitual.",
+   "example": "Uma máquina tem uma proteção que encrava. Um dia, alguém tira-a para acabar um turno. Não acontece nada. No mês seguinte, está encostada à parede. Um ano depois, um novato pergunta para que serve aquela peça. Ninguém decidiu trabalhar sem proteção. Foi-se decidindo, um dia de cada vez.",
+   "application": "Procura um \"sempre foi assim\" que contraria uma regra ou um manual. Não acuses ninguém. Pergunta só: se isto aparecesse hoje pela primeira vez, aceitávamos? E numa decisão de risco, repara em quem tem de provar o quê. Se te pedirem para provar que é perigoso, diz em voz alta que a pergunta mudou.",
+   "extra": "Há uma fraqueza no nosso conhecimento do caso: sabendo o fim, tudo parece evidente. As pessoas daquela sala tinham dezenas de alertas, e só um se tornou história.",
+   "sources": [
+    {
+     "title": "How the Challenger Disaster Became a Case Study of the 'Normalization of Deviance'",
+     "author": "Paul Hond, Columbia Magazine",
+     "year": 2025,
+     "url": "https://magazine.columbia.edu/article/challenger-disaster-normalization-deviance"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual destas frases mostra melhor a normalização do desvio?",
+     "options": [
+      "\"Não temos dinheiro para mais inspeções.\"",
+      "\"Este alarme toca sempre, não ligues.\"",
+      "\"O manual está em inglês.\"",
+      "\"Nunca vi um equipamento destes.\""
+     ],
+     "answer": 1,
+     "explanation": "Um sinal que devia parar o trabalho passou a fazer parte do cenário, porque até ali não houve consequências."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que uma série de voos bem-sucedidos não provava que as juntas eram seguras?",
+     "answer": "Porque um risco pequeno ou moderado resulta bem na maior parte das vezes. Vários êxitos são compatíveis com um perigo real, sobretudo se as condições, como o frio, mudarem.",
+     "explanation": "Faz a conta: com um risco de 1 em 20, a probabilidade de dez êxitos seguidos ainda é de cerca de 60%."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Normalização do desvio",
+     "back": "Aceitar pouco a pouco como normal um sinal que devia ser alarme, porque nada correu mal até então."
+    },
+    {
+     "id": "f2",
+     "front": "Ónus da prova em segurança",
+     "back": "Deve provar-se que é seguro avançar, e não que é perigoso."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-09",
+   "date": "2027-04-09",
+   "day": 99,
+   "title": "Cinquenta batidas por segundo",
+   "theme": "Energia e engenharia",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que indica a frequência da rede",
+    "Descrever o papel da inércia e das reservas"
+   ],
+   "concept": "Numa rede elétrica, produção e consumo têm de ser iguais em cada instante. A frequência é o ponteiro que mostra se o são.",
+   "explanation": "Quando ligas uma chaleira, a eletricidade que usas está a ser produzida **agora**. As linhas não guardam nada. Alguém, em algum sítio, tem de produzir mais no mesmo segundo. Como é que a rede sabe, se não lhe telefonaste?\n\nSente-o no ritmo. De Portugal à Turquia, os geradores ligados à rede europeia rodam em passo certo, como uma orquestra gigante, a **50 hertz**: a corrente muda de sentido e volta cinquenta vezes por segundo. Se o consumo sobe, os eixos ficam mais pesados e abrandam um pouco. Se desce, aceleram. Por isso, a frequência diz a todos, sem uma palavra, se há energia a menos ou a mais.\n\nOs desvios normais são minúsculos. A partir de 0,02 hertz, entram reservas automáticas, que atuam em menos de 30 segundos. Em poucos minutos, outras substituem-nas, e o ritmo volta ao normal. A rede continental está preparada para perder, de repente, 3000 megawatts, como duas ou três grandes centrais.\n\nE nos primeiros segundos, antes de alguém reagir? É aí que ajuda a **inércia**. Os rotores das centrais tradicionais são centenas de toneladas a girar. Quando falta potência, continuam embalados e entregam parte desse movimento. Dão tempo.\n\nPainéis solares e baterias ligam-se por eletrónica e não trazem essa massa. É uma dificuldade real, com soluções reais: baterias que reagem em frações de segundo, volantes de inércia, conversores programados para imitar um gerador. A dificuldade está em instalá-las a tempo e em pagar por um serviço que antes vinha de graça.\n\nSe nada chegar, a rede desliga zonas inteiras de propósito para salvar o resto. É como um navio que fecha compartimentos. Quando nem isso resulta, há um apagão. No dia 28 vais ver um de perto.",
+   "example": "Seis amigos pedalam numa bicicleta de seis lugares, a um ritmo certo. Um deixa de pedalar. A bicicleta não para logo, porque vem embalada: é a inércia. Mas abranda, e os outros sentem-no nos pés sem ninguém falar. Fazem mais força, e o ritmo volta. Se dois desistirem numa subida, talvez já não chegue.",
+   "application": "Num grupo ou processo teu, que sinal faz de frequência? Algo que toda a gente sinta e que mostre desequilíbrio antes da crise: o tamanho da fila, os dias de atraso, as horas extra. Escolhe um só, põe-no à vista e combina o que se faz quando sair da faixa normal.",
+   "extra": "Em 2018, um diferendo entre a Sérvia e o Kosovo deixou a rede europeia ligeiramente abaixo do ritmo durante semanas. Os relógios que contam os ciclos da rede atrasaram-se cerca de seis minutos por toda a Europa.",
+   "sources": [
+    {
+     "title": "System frequency",
+     "author": "Bundesnetzagentur, SMARD",
+     "url": "https://www.smard.de/page/en/wiki-article/5884/211056/system-frequency"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "A frequência da rede desce de 50,00 para 49,95 Hz. O que está a acontecer?",
+     "options": [
+      "Há mais produção do que consumo",
+      "Os relógios estão adiantados",
+      "A tensão em casa duplicou",
+      "Há mais consumo do que produção"
+     ],
+     "answer": 3,
+     "explanation": "Os geradores estão a ser travados por uma carga maior do que a potência que recebem."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que faz a inércia pela rede e o que não faz?",
+     "answer": "Abranda a mudança de ritmo nos primeiros segundos, dando tempo às reservas. Não resolve o desequilíbrio: se não chegar mais produção ou não se cortar consumo, a frequência continua a cair.",
+     "explanation": "Dá tempo, mas não dá energia sem fim."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Frequência da rede",
+     "back": "50 Hz na Europa. Desce quando falta produção e sobe quando sobra."
+    },
+    {
+     "id": "f2",
+     "front": "Inércia numa rede elétrica",
+     "back": "Grandes rotores a girar que resistem às mudanças de ritmo e dão tempo às reservas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-10",
+   "date": "2027-04-10",
+   "day": 100,
+   "title": "Para onde foge o calor de uma casa",
+   "theme": "Energia e engenharia",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Usar o valor U para calcular perdas",
+    "Decidir por onde começar a isolar"
+   ],
+   "concept": "O calor atravessa paredes ao ritmo que elas deixarem. Uma multiplicação mostra onde o dinheiro se perde.",
+   "explanation": "Um aquecedor não aquece uma casa. Compensa o que ela perde. Se a casa perdesse pouco, chegavam as pessoas, o forno e o sol. Por isso, antes de perguntar que aparelho comprar, pergunta por onde foge o calor.\n\nHá uma medida para isso, o **valor U**. Diz quantos watts atravessam um metro quadrado por cada grau de diferença entre dentro e fora. Quanto menor, melhor. Uma janela de vidro simples anda pelos 5 ou 6. Uma janela dupla vulgar, à volta de 3, e uma muito boa, perto de 1. Uma parede sem isolamento, cerca de 2. Bem isolada, 0,15. É dez vezes menos, ou mais.\n\nA conta é uma multiplicação: **U × área × diferença de temperatura**. Com três números, tens os watts que estão a sair naquele instante.\n\nE o ar? O calor também foge por frestas, e aí a conta é mais difícil. Uma casa mal vedada pode perder por elas uma parte grande do que aquece. Vedar caixilhos e portas é barato, e costuma ser a primeira medida. Mas é preciso manter alguma ventilação, porque respirar, cozinhar e tomar duche produzem humidade. Se ela não sair, aparece bolor. E se há aparelhos de combustão, como esquentadores ou lareiras, as entradas de ar são uma questão de vida ou morte: não as tapes, e pede a um técnico que as verifique.\n\nA ordem habitual, da melhor relação entre custo e efeito para a pior, costuma ser vedar, cobertura, paredes, janelas, e só depois um aparelho novo e mais pequeno. Não é uma lei: depende da tua casa, e a conta diz-te.\n\nO isolamento funciona nos dois sentidos. Uma casa que perde pouco calor no inverno também demora mais a aquecer no verão, desde que lhe tapes o sol pelo lado de fora.",
+   "example": "Sala com 20 m² de parede exterior, U de 2, 20 graus dentro e 5 fora. Perde 2 × 20 × 15 = 600 watts, um pequeno aquecedor sempre ligado. Isolada, com U de 0,15, perde 45. A janela de 2 m², de vidro simples, perde 5,7 × 2 × 15 = 171 watts. Por metro quadrado é pior do que a parede. No total, a parede manda.",
+   "application": "Num dia frio, passa a mão junto das janelas, portas e tomadas das paredes exteriores e anota onde sentes ar. Depois faz a conta do exemplo para uma divisão tua, com valores aproximados. Decide uma medida barata para esta semana. Se fores mudar algo que envolva gás ou ventilação, fala primeiro com um técnico.",
+   "extra": "Uma manta não aquece: abranda a perda do calor que tu produzes, uns cem watts em repouso. O isolamento de uma casa faz exatamente o mesmo, sem pesar nos ombros.",
+   "sources": [
+    {
+     "title": "Thermal transmittance",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Thermal_transmittance"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Uma parede de 10 m² tem U igual a 1. Dentro estão 20 °C e fora 10 °C. Quanto calor perde?",
+     "options": [
+      "10 watts",
+      "1000 watts",
+      "100 watts",
+      "200 watts"
+     ],
+     "answer": 2,
+     "explanation": "1 × 10 × 10 = 100 watts, enquanto se mantiver a diferença."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode ser um erro comprar um aquecedor potente antes de vedar e isolar?",
+     "answer": "Porque se paga para compensar uma perda que podia ser reduzida para sempre. Depois de isolar, bastaria um aparelho mais pequeno e barato, que gasta menos todos os anos.",
+     "explanation": "A ordem das decisões altera o tamanho da segunda."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Valor U",
+     "back": "Watts que atravessam 1 m² por cada grau de diferença. Quanto menor, melhor isola."
+    },
+    {
+     "id": "f2",
+     "front": "Perda de calor por uma parede",
+     "back": "U × área × diferença de temperatura."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-11",
+   "date": "2027-04-11",
+   "day": 101,
+   "title": "Quantas mortes tem uma lâmpada acesa?",
+   "theme": "Energia e engenharia",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Comparar riscos com uma medida comum",
+    "Discutir o que uma medida comum deixa de fora"
+   ],
+   "concept": "Todas as fontes de energia matam. Compará-las por unidade de energia ajuda a decidir, mas não decide por nós.",
+   "explanation": "É desagradável perguntar quantas pessoas morrem por cada fonte de energia. Não perguntar é pior, porque escolhemos na mesma, às cegas.\n\nHannah Ritchie reuniu estudos numa medida comum: mortes por terawatt-hora, mais ou menos o que 150 mil europeus gastam num ano. Com carvão, cerca de 25 mortes, quase todas por poluição do ar. Com petróleo, 18. Gás, 3. Hidroelétrica, 1,3, dominada por um único desastre numa barragem chinesa em 1975. Vento, nuclear e solar ficam todos em poucas centésimas. As diferenças entre estes três são tão pequenas que cabem na incerteza.\n\nSurpreende muita gente que o nuclear esteja no fundo da lista, mesmo contando Chernobil e Fukushima. Um acidente nuclear tem data, nome e imagens. A poluição mata devagar, em camas de hospital, sem um culpado à vista. É a **atenção** a fazer de estatística: conta mais o que se vê e se recorda.\n\nEntão a conta resolve? Não inteiramente. Repara no que uma média esconde.\n\n**Quem?** Uma morte de um mineiro que aceitou o risco por um salário vale o mesmo que a de uma criança que vive a sotavento de uma chaminé? **Quando?** Resíduos que duram milhares de anos pesam sobre quem não foi consultado, e o carbono também. **Como?** Há quem aceite melhor muitos riscos pequenos do que um raro e catastrófico que esvazia uma região. Será irracional, ou será uma preferência legítima?\n\nUm **utilitarista** soma as consequências e escolhe o menor total. Quem pensa em **justiça** pergunta também como se distribuem e quem deu consentimento.\n\nO número não substitui a discussão. Mas muda-lhe o ponto de partida. Depois de o conheceres, já não podes dizer que fechar uma central é seguro sem dizer o que vai produzir em vez dela.",
+   "example": "Uma vila discute se fecha uma central nuclear. O abaixo-assinado fala de segurança. Ninguém menciona que, durante dez anos, a eletricidade virá de carvão. Com 1 terawatt-hora por ano, isso são cerca de 250 mortes por poluição, espalhadas por milhares de quilómetros, sem ninguém para as fotografar.",
+   "application": "Revisão da semana: escolhe um medo teu e uma coisa que fazes todos os dias sem pensar, como conduzir. Procura os dois riscos na mesma unidade, por exemplo mortes por mil milhões de quilómetros. Depois pergunta o que o número não apanha: controlo, escolha, quem mais fica exposto. As duas partes contam.",
+   "extra": "Os valores do carvão vêm de centrais europeias, com filtros. A autora estima que a média mundial seja várias vezes maior. As contas não incluem os efeitos futuros das alterações climáticas.",
+   "sources": [
+    {
+     "title": "What are the safest and cleanest sources of energy?",
+     "author": "Hannah Ritchie, Our World in Data",
+     "year": 2020,
+     "url": "https://ourworldindata.org/safest-sources-of-energy"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque se dividem as mortes pela energia produzida, em vez de comparar totais?",
+     "options": [
+      "Porque os totais são secretos",
+      "Porque fontes muito usadas teriam mais mortes só por produzirem mais",
+      "Porque assim o carvão parece melhor",
+      "Porque a energia é igual em todos os países"
+     ],
+     "answer": 1,
+     "explanation": "A divisão permite comparar o risco de obter a mesma quantidade. Sem isso, a dimensão confunde-se com o perigo."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Dá um argumento sério para não escolher apenas pela menor taxa de mortes.",
+     "answer": "A distribuição pode ser injusta, os riscos podem ser impostos a quem não consentiu ou a gerações futuras, e pode ser legítimo querer evitar catástrofes raras. Há também efeitos que a taxa não conta, como o clima.",
+     "explanation": "O número informa, mas não contém todos os valores."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 8: o que é a normalização do desvio?",
+     "answer": "É aceitar aos poucos, como normal, um sinal que devia ser alarme, só porque ainda não correu mal.",
+     "explanation": "Ter corrido bem não prova que era seguro."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 6: o que é preciso, além de calor, para fazer trabalhar um motor térmico?",
+     "answer": "Uma diferença de temperatura: um lado frio que receba parte do calor.",
+     "explanation": "Tal como a água precisa de cair para mover a roda."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Mortes por TWh, ordem de grandeza",
+     "back": "Carvão 25, petróleo 18, gás 3. Vento, nuclear e solar, poucas centésimas."
+    },
+    {
+     "id": "f2",
+     "front": "O que uma média de risco esconde",
+     "back": "Quem suporta o risco, quando, e se consentiu."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-12",
+   "date": "2027-04-12",
+   "day": 102,
+   "title": "O megawatt mais barato pode sair caro",
+   "theme": "Energia e engenharia",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Interpretar o custo nivelado e os seus limites",
+    "Usar o fator de capacidade"
+   ],
+   "concept": "Custo e valor são coisas diferentes. Um quilowatt-hora às três da tarde de agosto não vale o mesmo que um às oito da noite de janeiro.",
+   "explanation": "\"O solar é a eletricidade mais barata da história.\" Verdade ou propaganda? Depende do que entra na palavra barata.\n\nO número mais citado chama-se **custo nivelado**, ou LCOE. Soma tudo o que se gasta numa central ao longo da vida, construção, juros, combustível, manutenção, e divide pela energia que ela vai produzir. É uma boa medida para comparar centrais parecidas. E mostra que, em muitos sítios, novos parques solares e eólicos produzem mais barato do que novas centrais a gás ou carvão.\n\nPrimeiro cuidado: um megawatt não é igual a outro. Uma central de 100 MW que trabalhasse sempre produziria 876 mil megawatts-hora por ano. A fração que produz de facto é o **fator de capacidade**. No solar anda pelos 10 a 25%, no vento em terra pelos 25 a 45%, no nuclear pode passar dos 80%. Comparar potências instaladas é comparar baldes sem ver se estão debaixo da torneira.\n\nSegundo cuidado: o **momento**. O custo nivelado trata todos os quilowatts-hora como iguais. Não são. Os painéis de uma região produzem quase todos à mesma hora. Os primeiros vendem quando a eletricidade está cara. Quando há muitos, o preço do meio-dia afunda-se, precisamente porque há muitos. Quanto mais solar, menos vale o próximo painel, se nada mais mudar.\n\nÉ como abrir a décima gelataria na mesma praia. Cada uma pode fazer gelado barato e, mesmo assim, não ter a quem o vender.\n\nA saída é mudar o resto: baterias que levem o meio-dia para a noite, linhas que o levem para outra região, consumos que se desloquem. Tudo isso custa e deve entrar na conta. Com esse trabalho feito, as renováveis continuam muitas vezes a ganhar. Mas ganha o **sistema**, e não o painel sozinho.",
+   "example": "Duas centrais de 100 MW. A solar, com fator de 18%, produz 100 × 8760 × 0,18 = 157 680 MWh por ano. A nuclear, com 90%, produz 788 400, cinco vezes mais. Uma notícia que diga \"abriu uma central solar do tamanho de uma nuclear\" pode estar certa na potência e errada na energia.",
+   "application": "Aplica a pergunta \"vale quando?\" a outra compra. Um passe de ginásio barato que só serve às 15 horas. Um armazém barato a 40 quilómetros. Escreve o preço por uso real, e não o anunciado. Muitas pechinchas têm um custo nivelado ótimo e um valor péssimo.",
+   "extra": "Os juros pesam muito em centrais que gastam quase tudo no início. O mesmo parque solar pode produzir bastante mais caro num país onde pedir dinheiro emprestado é difícil, mesmo com mais sol.",
+   "sources": [
+    {
+     "title": "INSIDER: Not All Electricity Is Equal: Uses and Misuses of Levelized Cost of Electricity (LCOE)",
+     "author": "Laura Malaguzzi Valeri, World Resources Institute",
+     "year": 2019,
+     "url": "https://www.wri.org/insights/insider-not-all-electricity-equal-uses-and-misuses-levelized-cost-electricity-lcoe"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque tende a cair o valor da eletricidade solar de uma região quando se instala muito mais solar?",
+     "options": [
+      "Porque todos produzem às mesmas horas e o preço dessas horas desce",
+      "Porque os painéis novos são piores",
+      "Porque o Sol dá menos energia",
+      "Porque aumenta o fator de capacidade"
+     ],
+     "answer": 0,
+     "explanation": "A abundância simultânea baixa o preço no momento em que todos querem vender."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Uma central custa menos por kWh do que outra. Que duas perguntas faltam antes de a escolher?",
+     "answer": "Quando produz, em relação ao consumo, e que custos extra traz ao sistema, como armazenamento, linhas ou reservas. Também conta onde fica e a poluição que causa.",
+     "explanation": "Custo por unidade não é o mesmo que valor por unidade."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Custo nivelado (LCOE)",
+     "back": "Custo total da central ao longo da vida, dividido pela energia que produz. Ignora quando e onde."
+    },
+    {
+     "id": "f2",
+     "front": "Fator de capacidade",
+     "back": "Energia produzida a dividir pela que produziria a trabalhar sempre no máximo."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-13",
+   "date": "2027-04-13",
+   "day": 103,
+   "title": "O cubo do vento",
+   "theme": "Energia e engenharia",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Usar a relação cúbica entre vento e potência",
+    "Explicar o limite de Betz"
+   ],
+   "concept": "O dobro do vento traz oito vezes mais potência. E nenhuma turbina a pode apanhar toda, porque o ar tem de sair.",
+   "explanation": "Porque se fazem turbinas mais altas do que catedrais? Porque o vento é mais forte lá em cima, e um pouco mais de vento vale imenso.\n\nVamos ver porquê. A energia de movimento cresce com o **quadrado** da velocidade: ar com o dobro da velocidade traz quatro vezes mais energia por quilo. Mas ar mais rápido significa também que passa mais ar pela turbina em cada segundo, o dobro. Quatro vezes dois são oito. A potência do vento cresce com o **cubo** da velocidade.\n\nAs consequências são enormes. Passar de 6 para 8 metros por segundo é um aumento de um terço no vento e de 137% na potência. Escolher bem o sítio vale mais do que quase qualquer melhoria na máquina. Também explica o lado difícil: quando o vento desce para metade, a potência cai para um oitavo. E quando é de tempestade, a turbina tem de se proteger, virando as pás para o deixar passar.\n\nO tamanho também manda. A área varrida cresce com o quadrado do comprimento das pás. Pás com o dobro do comprimento apanham quatro vezes mais vento.\n\nDá para apanhar tudo? Imagina uma turbina que parasse completamente o ar. O ar parado ficaria ali, a tapar o caminho, e o vento seguinte desviava-se. Para o vento entrar, o ar **tem de sair** com alguma velocidade. Em 1919, o físico Albert Betz calculou o melhor compromisso. O ar deve sair com um terço da velocidade a que chegou, e o máximo que se aproveita é 59,3%.\n\nAs boas turbinas atuais chegam a cerca de 45 ou 50% em condições ideais. Estão já perto do teto. Quem te prometer uma turbina de telhado revolucionária que ultrapassa Betz está a vender outra coisa. O progresso vem de torres mais altas, pás maiores e melhores sítios.",
+   "example": "Uma turbina com 100 metros de diâmetro varre cerca de 7850 metros quadrados. Com vento de 8 metros por segundo, passam por ali perto de 2,5 megawatts. O limite de Betz permite aproveitar 1,5. Uma máquina real fica à volta de 1,1. Se o vento cair para 4 metros por segundo, divide tudo por oito.",
+   "application": "Procura no teu trabalho uma relação que não seja proporcional. Conduzir 20% mais depressa aumenta em 44% a energia de um embate. Duplicar o diâmetro de um tubo quadruplica a área. Quando algo cresce ao quadrado ou ao cubo, uma pequena mudança na causa merece mais atenção do que uma grande noutro lado.",
+   "extra": "O vento médio engana. Um sítio com vento constante de 6 metros por segundo dá menos energia do que outro que alterna entre 2 e 10, com a mesma média, porque o cubo premeia os picos.",
+   "sources": [
+    {
+     "title": "Wind Turbines – Betz Law Explained",
+     "author": "Climate Challenges, Universidade da Colúmbia Britânica",
+     "url": "https://c21.phas.ubc.ca/article/wind-turbines-betz-law-explained/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O vento passa de 5 para 10 metros por segundo. A potência disponível no vento fica:",
+     "options": [
+      "Duas vezes maior",
+      "Quatro vezes maior",
+      "Oito vezes maior",
+      "Dez vezes maior"
+     ],
+     "answer": 2,
+     "explanation": "Depende do cubo da velocidade: 2 × 2 × 2 = 8. A turbina pode não a aproveitar toda, por limites de segurança."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não pode uma turbina aproveitar toda a energia do vento?",
+     "answer": "Porque para isso teria de parar o ar por completo. O ar parado bloqueava a passagem e o vento contornava a turbina. Parte da energia tem de ficar no ar que sai.",
+     "explanation": "É uma imposição do escoamento, e não um defeito de fabrico."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Potência do vento",
+     "back": "Cresce com o cubo da velocidade e com a área varrida pelas pás."
+    },
+    {
+     "id": "f2",
+     "front": "Limite de Betz",
+     "back": "No máximo, 59,3% da potência do vento, com o ar a sair a um terço da velocidade."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-14",
+   "date": "2027-04-14",
+   "day": 104,
+   "title": "A guerra das correntes",
+   "theme": "Energia e engenharia",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque se transporta eletricidade em alta tensão",
+    "Separar a disputa técnica da campanha de medo"
+   ],
+   "concept": "A corrente alternada ganhou porque se deixava transformar. A melhor técnica de uma época depende das peças que existem nessa época.",
+   "explanation": "Nova Iorque, anos 1880. Thomas Edison ilumina ruas e escritórios com corrente **contínua**, que anda sempre no mesmo sentido. Funciona bem e tem um problema de distância: a cerca de 1,5 quilómetros da central, já quase não chega. Seria precisa uma central em cada bairro.\n\nA razão é uma conta simples. A potência é tensão vezes corrente. As perdas nos fios crescem com o **quadrado da corrente**. Se subires a tensão dez vezes, a corrente desce dez vezes e as perdas descem cem. Para transportar longe, convém uma tensão enorme. Para usar em casa, convém uma baixa.\n\nEra preciso converter uma na outra. Com corrente **alternada**, que inverte o sentido muitas vezes por segundo, há um aparelho simples que o faz: o **transformador**, duas bobinas à volta de um núcleo de ferro, sem peças móveis. Com a contínua, não havia nada parecido. George Westinghouse apostou na alternada e comprou patentes de Nikola Tesla para um motor que a usava.\n\nEdison tinha muito a perder. A tensão alta era perigosa, e os acidentes nas ruas, reais. Mas a campanha foi mais longe: demonstrações públicas em que se eletrocutavam animais, e um esforço para associar o rival à cadeira elétrica. Medo verdadeiro ao serviço de um negócio.\n\nEm 1893, Westinghouse iluminou a Exposição de Chicago por um preço bem mais baixo do que o concorrente. Em novembro de 1896, a eletricidade do Niágara chegou a Buffalo, a mais de 30 quilómetros. A disputa estava decidida. A empresa que Edison fundara, já sem ele a mandar, também tinha mudado para a alternada.\n\nMas a história tem um epílogo. Hoje, a eletrónica converte tensões contínuas com facilidade. Painéis, baterias, computadores e as maiores linhas submarinas usam corrente contínua. Edison não tinha razão em 1890. Talvez tenha tido cem anos cedo demais.",
+   "example": "Queres enviar 100 quilowatts por uma linha com 1 ohm de resistência. A 1000 volts, a corrente é de 100 amperes, e perdes 100 × 100 × 1 = 10 quilowatts, 10%. A 10 mil volts, são 10 amperes, e perdes 100 watts, 0,1%. A mesma linha, a mesma potência, cem vezes menos perda.",
+   "application": "Numa discussão técnica recente, separa numa folha os factos, os riscos reais e os interesses de quem fala. Um risco pode ser verdadeiro e estar a ser usado. E antes de rejeitares uma ideia que \"já foi tentada e falhou\", pergunta que peça faltava na altura e se já existe.",
+   "extra": "Uma história muito repetida diz que Edison eletrocutou a elefanta Topsy para vencer esta guerra. Topsy morreu em 1903, anos depois de a disputa acabar e de Edison se ter afastado dela.",
+   "sources": [
+    {
+     "title": "The War of the Currents: AC vs. DC Power",
+     "author": "Allison Lantero, U.S. Department of Energy",
+     "year": 2014,
+     "url": "https://www.energy.gov/articles/war-currents-ac-vs-dc-power?mod=article_inline"
+    },
+    {
+     "title": "War of the currents",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/War_of_the_currents"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque se transporta eletricidade a longa distância com tensões muito altas?",
+     "options": [
+      "Porque os eletrões andam mais depressa",
+      "Porque é mais seguro para as aves",
+      "Porque só a corrente alternada suporta alta tensão",
+      "Porque a corrente necessária é menor e as perdas caem com o seu quadrado"
+     ],
+     "answer": 3,
+     "explanation": "Para a mesma potência, mais tensão significa menos corrente, e portanto muito menos aquecimento dos fios."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque perdeu a corrente contínua no século XIX e voltou agora?",
+     "answer": "Na altura, não havia forma simples de lhe mudar a tensão, e o transformador só funciona com alternada. Hoje, a eletrónica de potência faz essa conversão, e muitas fontes e aparelhos já são de corrente contínua.",
+     "explanation": "A vantagem de uma técnica depende do que existe à volta dela."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Perdas numa linha",
+     "back": "Crescem com o quadrado da corrente. Subir a tensão reduz a corrente e as perdas."
+    },
+    {
+     "id": "f2",
+     "front": "Porque ganhou a corrente alternada?",
+     "back": "O transformador permitia subir e descer a tensão facilmente."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-15",
+   "date": "2027-04-15",
+   "day": 105,
+   "title": "Poupar para gastar mais?",
+   "theme": "Energia e engenharia",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o efeito de ricochete",
+    "Avaliar a afirmação de que a eficiência é inútil"
+   ],
+   "concept": "Quando algo fica mais barato de usar, usamos mais. Isso come parte da poupança, mas raramente toda.",
+   "explanation": "Trocas as lâmpadas por LED. Como gastam pouco, deixas a da varanda acesa toda a noite. Compras um carro que gasta metade e passas a ir de carro ao café. A poupança existe, e uma parte escapou pela porta das traseiras. Chama-se **efeito de ricochete**.\n\nEm 1865, o economista William Stanley Jevons reparou que as máquinas a vapor tinham ficado mais eficientes e que a Inglaterra queimava cada vez mais carvão. Concluiu que a eficiência aumentava o consumo. É o **paradoxo de Jevons**, e há quem o cite para dizer que poupar energia não serve de nada.\n\nVamos com calma. O ricochete tem partes. A **direta**: usas mais o aparelho porque cada uso custa menos. A **indireta**: gastas noutra coisa o dinheiro que poupaste, e essa coisa também precisou de energia. O economista Severin Borenstein calculou-as para carros e iluminação. Em casos típicos, perde-se entre 10 e 40% da poupança. É muito para ignorar, e fica longe de a anular.\n\nPorquê o limite? Porque ninguém quer luz sem fim. Quando a casa está bem iluminada, mais barata não te faz acender mais. O ricochete é grande onde havia **desejo por satisfazer**: uma família que passava frio aquece mais a casa depois de a isolar. Gasta quase o mesmo e vive melhor. Chamar a isso fracasso é estranho.\n\nJevons estava certo no seu caso porque a máquina a vapor não era uma lâmpada. Mais eficiente, passou a servir para comboios, navios e fábricas que antes não existiam. Quando a eficiência **abre usos novos**, o consumo total pode mesmo subir.\n\nA pergunta útil não é se há ricochete. É o que acontece ao que se poupa. Se quiseres que o total desça, tens de decidir o destino da poupança antes de ela aparecer.",
+   "example": "Um carro gastava 8 litros aos 100 e passa a gastar 4. Com 10 mil quilómetros, a previsão é poupar 400 litros. Mas agora fazes 11 500. Gastas 460 em vez de 800: poupaste 340. O ricochete foi de 60 litros em 400, 15%. A frase \"a eficiência não serve\" está errada, e a frase \"poupei metade\" também.",
+   "application": "Pega numa poupança recente, de tempo, dinheiro ou energia. Para onde foi? Se não souberes, foi para o ricochete. Decide hoje um destino para a próxima: uma transferência automática, uma hora marcada para outra coisa. O que se liberta sem dono é ocupado por quem chegar primeiro.",
+   "extra": "Acontece com o tempo. O correio eletrónico tornou cada mensagem quase gratuita. Escreves cada uma muito mais depressa do que uma carta e passas mais tempo do que nunca a tratar de mensagens.",
+   "sources": [
+    {
+     "title": "A Microeconomic Framework for Evaluating Energy Efficiency Rebound and Some Implications",
+     "author": "Severin Borenstein",
+     "year": 2014,
+     "url": "https://escholarship.org/content/qt6w18306n/qt6w18306n.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Uma melhoria devia poupar 100 unidades de energia, mas só poupou 75. O efeito de ricochete foi de:",
+     "options": [
+      "75%",
+      "25%",
+      "125%",
+      "0%"
+     ],
+     "answer": 1,
+     "explanation": "Perderam-se 25 das 100 previstas. Só acima de 100% haveria aumento do consumo total."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Em que situação é mais provável que a eficiência aumente o consumo total?",
+     "answer": "Quando havia muita necessidade por satisfazer ou quando o custo menor abre usos novos em grande escala, como aconteceu com a máquina a vapor. Em usos já saciados, como a iluminação de uma casa, é improvável.",
+     "explanation": "Uma boa resposta distingue os dois casos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Efeito de ricochete",
+     "back": "Parte da poupança de energia perdida porque o uso ficou mais barato."
+    },
+    {
+     "id": "f2",
+     "front": "Paradoxo de Jevons",
+     "back": "A eficiência leva a consumir mais no total. Pode acontecer, mas não é a regra em carros e lâmpadas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-16",
+   "date": "2027-04-16",
+   "day": 106,
+   "title": "A cadeira de baloiço dos iões",
+   "theme": "Energia e engenharia",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como funciona uma bateria de iões de lítio",
+    "Dizer porque envelhece e porque pode arder"
+   ],
+   "concept": "Uma bateria não guarda eletricidade. Guarda iões num lado onde estão desconfortáveis, e cobra trabalho por os deixar voltar.",
+   "explanation": "O lítio é um metal inquieto. Cada átomo larga um eletrão à primeira oportunidade. É isso que o torna ótimo para baterias e perigoso num copo de água.\n\nUma bateria de iões de lítio tem dois lados, os **elétrodos**, e entre eles um líquido que deixa passar iões, mas não eletrões. Quando a carregas, empurras os iões de lítio para um dos lados, quase sempre grafite, onde se arrumam entre camadas de carbono, como livros numa estante. Preferiam estar do outro lado. Quando ligas o telemóvel, voltam pelo líquido. Os eletrões não podem ir por ali e têm de dar a volta pelo circuito exterior. **Essa volta é a corrente** que usas.\n\nO segredo está na estante. Os iões entram e saem sem destruir o material, por isso pode repetir-se milhares de vezes. Não há uma reação que gaste a bateria toda, há um vaivém.\n\nChegar aqui demorou vinte anos e três pessoas que partilharam o Nobel de 2019. Stanley Whittingham fez a primeira, nos anos 1970, com lítio metálico. Era potente e pegava fogo: ao carregar, cresciam agulhas de lítio que ligavam os dois lados. John Goodenough encontrou um material que quase duplicou a tensão, para cerca de 4 volts. Akira Yoshino eliminou o lítio metálico e fez, em 1985, uma versão segura o bastante para vender. Chegou às lojas em 1991.\n\nPorque envelhecem? A cada ciclo, alguns iões ficam presos em reações laterais. Calor e carga máxima durante muito tempo aceleram isso. Por isso, manter a bateria longe do calor e entre os 20 e os 80%, quando não precisas de mais, costuma prolongar-lhe a vida.\n\nE porque ardem, raramente? Se um dano juntar os dois lados, o calor alimenta reações que libertam mais calor. Uma bateria inchada, furada ou muito quente não se usa nem se carrega.",
+   "example": "Imagina uma sala dividida por uma parede com uma porta estreita só para crianças. Empurras todas para o lado frio. Querem voltar para o quente, mas os pais, que as acompanham, só podem ir pela rua. Pões um moinho na rua e aproveitas a passagem dos pais. Quando já voltaram todos, a bateria está vazia.",
+   "application": "Vê nas definições do telemóvel ou do portátil se há uma opção para limitar a carga a 80 ou 85% e ativa-a, se o usas quase sempre perto de uma tomada. Procura também aparelhos velhos esquecidos numa gaveta: se algum estiver inchado, não o carregues, não o apertes nem o fures. Afasta-o do que possa arder e pergunta a uma loja ou ao centro de recolha como o entregar em mão. Não o deites no pilhão.",
+   "extra": "Há várias receitas. As de fosfato de ferro guardam um pouco menos por quilo, mas são mais estáveis, duram mais e dispensam cobalto e níquel. São comuns em carros mais acessíveis e em baterias fixas.",
+   "sources": [
+    {
+     "title": "They developed the world's most powerful battery",
+     "author": "Real Academia das Ciências da Suécia",
+     "year": 2019,
+     "url": "https://www.kva.se/app/uploads/2019/10/popkeen19.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Durante a descarga, porque passam os eletrões pelo circuito exterior?",
+     "options": [
+      "Porque são atraídos pela tomada",
+      "Porque o circuito é mais curto",
+      "Porque são mais lentos do que os iões",
+      "Porque o líquido interior deixa passar iões, mas não eletrões"
+     ],
+     "answer": 3,
+     "explanation": "A separação dos dois caminhos é o que obriga os eletrões a fazer trabalho útil pelo caminho."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que vantagem trouxe guardar os iões em materiais com camadas, em vez de usar lítio metálico?",
+     "answer": "Os iões entram e saem sem destruir a estrutura, o que permite muitos ciclos, e evita-se em grande parte o crescimento de agulhas de lítio que provocavam curtos-circuitos e incêndios.",
+     "explanation": "Duração e segurança são as duas partes da resposta."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Bateria de iões de lítio",
+     "back": "Os iões vão e vêm entre dois elétrodos pelo interior. Os eletrões dão a volta pelo circuito."
+    },
+    {
+     "id": "f2",
+     "front": "O que mais envelhece uma bateria de lítio?",
+     "back": "Calor e muito tempo com a carga no máximo."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-17",
+   "date": "2027-04-17",
+   "day": 107,
+   "title": "Encontrar uma avaria sem adivinhar",
+   "theme": "Energia e engenharia",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Usar a divisão ao meio para localizar uma falha",
+    "Distinguir a causa imediata da causa de fundo"
+   ],
+   "concept": "Diagnosticar é eliminar possibilidades. O melhor teste é o que corta as hipóteses ao meio, e não o que confirma o palpite.",
+   "explanation": "O equipamento não funciona. O principiante troca a peça que da última vez era a culpada. O experiente pergunta: **até onde funciona?**\n\nImagina um sinal que passa por dezasseis etapas até ao fim. Podes testá-las uma a uma, e gastas em média oito testes. Ou medes a meio. Se na oitava o sinal estiver bom, a avaria está depois; se não, está antes. Com um teste, eliminaste metade. Mais três, e chegaste. É a **divisão ao meio**, e funciona em circuitos, tubagens, folhas de cálculo e programas.\n\nTrês cuidados tornam o método fiável. Primeiro, **confirma a queixa**: vê tu o que falha, em que condições. Muitas avarias são interruptores desligados. Segundo, **muda uma coisa de cada vez**. Se trocares três peças e passar a funcionar, não sabes qual era, nem se foi só uma ligação que mexeste sem querer. Terceiro, **toma notas**. Às duas da manhã, vais repetir um teste que já fizeste.\n\nE se a falha for intermitente? Não procures a peça, procura o padrão. Acontece com calor, com vibração, depois de quanto tempo? Provocar a avaria é metade da reparação.\n\nEncontraste um fusível queimado. Acabou? Ainda não. O fusível é a **causa imediata**. Porque queimou? Porque o motor puxava corrente a mais. Porquê? Porque um rolamento estava gripado. Porquê? Porque ninguém o lubrificou. Porquê? Porque não estava em nenhum plano. Se parares no fusível, voltas para a semana.\n\nEsta cadeia chama-se **cinco porquês** e vem da Toyota. Tem uma limitação que convém saber: sugere uma única linha de causas, e os problemas reais têm várias. Em cada passo pergunta também: o que mais teve de ser verdade para isto acontecer?\n\nAntes de testares qualquer coisa ligada à corrente, ao gás ou sob pressão, desliga, confirma que está sem energia e respeita o que não estás habilitado a fazer.",
+   "example": "Uma folha de cálculo com 64 linhas dá um total errado. Soma a primeira metade e compara com o papel: certa. O erro está nas últimas 32. Repetes: 16, 8, 4, 2, 1. Em seis verificações tens a linha. Um número com a vírgula no sítio errado. Agora o porquê: quem o copiou, de onde, e porque foi preciso copiar?",
+   "application": "Na próxima avaria, por pequena que seja, escreve antes de mexer: o que devia acontecer, o que acontece, o ponto do meio onde vou testar. Só depois pega na ferramenta. No fim, acrescenta dois porquês à causa que encontraste. Trinta segundos de escrita poupam muitas peças trocadas à toa.",
+   "extra": "Os programadores têm um comando que faz isto sozinho. Dizes que uma versão antiga funcionava e que a de hoje falha, e ele testa a do meio, até apontar a alteração culpada. Chama-se git bisect.",
+   "sources": [
+    {
+     "title": "Five whys",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Five_whys"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Um sinal atravessa 32 etapas e uma está avariada. Com a divisão ao meio, quantos testes bastam para a localizar?",
+     "options": [
+      "5",
+      "16",
+      "31",
+      "8"
+     ],
+     "answer": 0,
+     "explanation": "32, 16, 8, 4, 2, 1: cinco cortes ao meio."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não se devem trocar três peças ao mesmo tempo, mesmo que o equipamento volte a funcionar?",
+     "answer": "Porque não ficas a saber qual era a culpada, nem se bastou mexer numa ligação. A avaria pode voltar, e deitaste fora peças boas. Perdes a aprendizagem.",
+     "explanation": "Em emergência pode ser razoável, desde que depois se investigue."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Divisão ao meio",
+     "back": "Testar no ponto central para eliminar metade das hipóteses em cada passo."
+    },
+    {
+     "id": "f2",
+     "front": "Causa imediata ou de fundo?",
+     "back": "A primeira é o que falhou. A segunda é o que permitiu que falhasse."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-18",
+   "date": "2027-04-18",
+   "day": 108,
+   "title": "O arranha-céus que foi reforçado em segredo",
+   "theme": "Energia e engenharia",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Discutir o dever de admitir um erro",
+    "Avaliar um exemplo moral quando os factos mudam"
+   ],
+   "concept": "Admitir um erro que pode matar é um dever. Escondê-lo de quem está em risco é outra questão, e o caso famoso mistura as duas.",
+   "explanation": "Em 1978, o Citicorp Center era um dos edifícios mais altos de Nova Iorque, com 59 andares apoiados em colunas a meio de cada fachada, e não nos cantos. Uma igreja ocupava uma das esquinas. Já estava cheio de gente quando o engenheiro responsável, William LeMessurier, voltou às contas, depois de perguntas de um estudante.\n\nRefez os cálculos para vento a bater nos cantos. As forças em algumas peças eram bem maiores do que supusera. E soube que as ligações tinham sido aparafusadas, em vez de soldadas, para poupar. Concluiu que uma tempestade invulgar poderia derrubar o prédio.\n\nPodia calar-se. Preferiu avisar os donos, e soldadores reforçaram as ligações durante a noite, enquanto um furacão se aproximava e, por sorte, se desviava. Contada em 1995, a história tornou-se uma lição em cursos de engenharia: um homem que arriscou a carreira para salvar vidas.\n\nAgora olha outra vez. Ninguém avisou quem trabalhava no edifício, nem os vizinhos. As autoridades da cidade sabiam e prepararam um plano de evacuação, que também não foi divulgado. Um comunicado falou de obras de rotina. Os jornais estavam em greve, e a verdade só se soube dezassete anos depois. Foi prudência para evitar pânico, ou proteger a reputação de todos? Quem corria o risco **tinha o direito de saber**?\n\nHá uma última reviravolta. Em 2019, especialistas do NIST refizeram a análise com métodos modernos e concluíram que, se o edifício resistia ao vento de frente, provavelmente também resistia ao dos cantos. O reforço talvez não fosse necessário.\n\nIsso torna errada a decisão? Não. Uma decisão julga-se pelo que se sabia **na altura**, e não pelo que se veio a saber. Mas ensina a desconfiar de histórias exemplares demasiado arrumadas, incluindo as de heróis. O dever de agir continua de pé, e o segredo continua por justificar.",
+   "example": "Um técnico descobre que, há um mês, montou mal uma peça em doze máquinas. Nada falhou. Opção A: corrigi-las discretamente na próxima revisão. Opção B: avisar hoje quem as usa. A opção A parece responsável, porque resolve. Pergunta então aos doze utilizadores qual das duas escolheriam.",
+   "application": "Revisão da semana: pensa num erro teu, pequeno, que ainda ninguém notou e que afeta outra pessoa. Escreve a mensagem para a informar em três frases: o que aconteceu, o que implica, o que já fizeste. Se fizer sentido, envia-a. Admitir erros pequenos treina para o dia em que o erro for grande.",
+   "extra": "Durante anos, pensou-se que as perguntas tinham vindo de Diane Hartley, que só soube do caso ao ver um documentário. Mais tarde, Lee DeCarolis disse ter sido ele a telefonar. A identidade e o papel exato das perguntas continuam em discussão.",
+   "sources": [
+    {
+     "title": "Blown Away: Revisiting a Famous Engineering Case",
+     "author": "Dat Duthinh, NIST",
+     "year": 2019,
+     "url": "https://www.nist.gov/blogs/taking-measure/blown-away-revisiting-famous-engineering-case"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "A análise de 2019 sugere que o reforço talvez não fosse preciso. Que efeito tem isso no juízo sobre a decisão de 1978?",
+     "options": [
+      "Mostra que LeMessurier devia ter ficado calado",
+      "Prova que o edifício nunca teve erros",
+      "Não a torna errada, porque uma decisão se avalia com a informação então disponível",
+      "Torna o segredo aceitável"
+     ],
+     "answer": 2,
+     "explanation": "Com um risco sério e plausível, agir era correto. Confundir a qualidade da decisão com o resultado é um erro comum."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que argumentos há a favor e contra manter o segredo em 1978?",
+     "answer": "A favor: evitar pânico e uma evacuação caótica, sabendo que havia um plano para a tempestade. Contra: as pessoas expostas não puderam decidir por si, e o silêncio protegia também a reputação de empresas e técnicos.",
+     "explanation": "Procura o interesse de quem decidiu calar."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 13: o que acontece à potência do vento quando a velocidade duplica?",
+     "answer": "Fica oito vezes maior, porque depende do cubo da velocidade.",
+     "explanation": "É por isso que o vento forte domina o projeto de torres e de turbinas."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 15: o que é o efeito de ricochete?",
+     "answer": "É a parte da poupança que se perde porque a melhoria torna o uso mais barato e usamos mais.",
+     "explanation": "Em casos típicos, reduz a poupança sem a eliminar."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Avaliar uma decisão",
+     "back": "Pelo que se podia saber na altura, e não pelo resultado."
+    },
+    {
+     "id": "f2",
+     "front": "Caso Citicorp, 1978",
+     "back": "Reforço secreto de um arranha-céus. Exemplo de responsabilidade e também de um silêncio discutível."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-19",
+   "date": "2027-04-19",
+   "day": 109,
+   "title": "O depósito que vale por uma tonelada de baterias",
+   "theme": "Energia e engenharia",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Comparar combustíveis pela densidade de energia",
+    "Explicar porque uns transportes são fáceis de eletrificar e outros não"
+   ],
+   "concept": "O petróleo não ganhou por ser barato. Ganhou porque cabe muita energia em pouco peso e se transporta num balde.",
+   "explanation": "Quando enches o depósito, passam-te pela mão 50 litros em cerca de dois minutos. São 475 quilowatts-hora. Durante esses dois minutos, a mangueira entrega energia a um ritmo de 14 megawatts, o consumo médio de dezenas de milhares de casas. Nenhum carregador se aproxima.\n\nÉ a **densidade de energia** que explica boa parte do século XX. Um quilo de gasolina tem cerca de 46 megajoules. Um quilo de bateria de lítio, menos de 1. São cinquenta ou mais vezes de diferença. Além disso, a gasolina é líquida: bombeia-se, guarda-se meses num depósito próprio, atravessa oceanos em navios. O petróleo tornou-se um mercado mundial porque era fácil de mover, e o gás demorou muito mais por ser difícil.\n\nEntão os carros elétricos não deviam funcionar. Funcionam, porque a conta não acaba aí. O motor a gasolina aproveita talvez um quarto da energia, e o elétrico cerca de nove décimos. A vantagem de cinquenta desce para perto de quinze. Num carro, umas centenas de quilos a mais são aceitáveis. Quase todas as viagens são curtas, e a tomada está em casa.\n\nNum avião de longo curso, não. O avião tem de levantar o próprio combustível, e a bateria pesaria mais do que ele pode carregar. E há um detalhe cruel: o combustível gasta-se e o avião fica mais leve; a bateria pesa o mesmo do princípio ao fim. Para aviões e navios de longo curso, procuram-se combustíveis líquidos feitos sem petróleo, ainda caros.\n\nO **hidrogénio** parece a solução: por quilo, tem quase o triplo da energia da gasolina. Mas é um gás levíssimo. Mesmo líquido, a 253 graus negativos, ocupa cerca de quatro vezes mais espaço para a mesma energia.\n\nA lição económica é geral. Não se substitui uma coisa pelo seu nome, \"energia\". Substitui-se cada **serviço** que ela presta, um a um, com respostas diferentes.",
+   "example": "Um carro precisa de 80 quilowatts-hora nas rodas para uma viagem longa. Com gasolina e 25% de aproveitamento, leva 320 kWh, uns 25 quilos. Com bateria e 90%, leva 89 kWh. A 0,17 kWh por quilo, são cerca de 520 quilos. Vinte vezes mais peso. Num carro, aceita-se; numa mochila ou num avião, não.",
+   "application": "Pega numa coisa que queiras substituir na tua vida, uma ferramenta, um hábito, um fornecedor, e lista os três serviços que ela presta. O café, por exemplo, é estimulante, pausa e conversa. Quem substitui só o primeiro falha. Encontra uma resposta para cada um.",
+   "extra": "O urânio joga noutro campeonato. Num quilo há milhões de vezes mais energia do que num quilo de carvão, e por isso uma central é abastecida de meses a meses, e não todos os dias com comboios.",
+   "sources": [
+    {
+     "title": "Energy density",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Energy_density"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é mais difícil eletrificar um avião intercontinental do que um carro citadino?",
+     "options": [
+      "Porque os aviões não têm motores elétricos possíveis",
+      "Porque a eletricidade não funciona em altitude",
+      "Porque o combustível de avião é grátis",
+      "Porque o peso das baterias por unidade de energia é muito maior e o avião tem de o levantar"
+     ],
+     "answer": 3,
+     "explanation": "O que decide é a energia por quilo. No carro, o peso extra tolera-se e as distâncias são curtas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O hidrogénio tem muito mais energia por quilo do que a gasolina. Porque não resolve logo o problema?",
+     "answer": "Porque ocupa muito espaço, mesmo comprimido ou líquido, e exige tanques pesados ou temperaturas muito baixas. Além disso, tem de ser produzido, com perdas, a partir de outra energia.",
+     "explanation": "Por quilo e por litro são perguntas diferentes."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Densidade de energia",
+     "back": "Gasolina: cerca de 46 MJ por kg. Bateria de lítio: menos de 1."
+    },
+    {
+     "id": "f2",
+     "front": "O que se substitui numa transição?",
+     "back": "Cada serviço que a energia presta, e não a energia em geral."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-20",
+   "date": "2027-04-20",
+   "day": 110,
+   "title": "Porque parte uma coisa que já aguentou mil vezes",
+   "theme": "Energia e engenharia",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a fadiga dos materiais",
+    "Reconhecer onde se concentram as tensões"
+   ],
+   "concept": "Uma carga que um metal suporta com folga pode parti-lo, se for repetida. A fissura cresce em silêncio, a partir de um canto.",
+   "explanation": "Dobra um clipe. Não parte. Desdobra e volta a dobrar umas vinte vezes, e fica com dois pedaços. Nunca fizeste mais força do que da primeira vez. O que mudou foi a memória do metal.\n\nChama-se **fadiga**. Cada ciclo de carga pode fazer crescer um pouco uma fissura minúscula, num defeito ou num ângulo. Nada se vê. Até que a parte sã já não chega para a carga normal, e tudo cede de uma vez.\n\nO exemplo que mudou a aviação foi o De Havilland Comet, o primeiro avião comercial a jato, britânico, elegante e rápido. Entre 1953 e 1954, três desfizeram-se em voo; em dois deles, a causa foi a cabina. Voando muito alto, a fuselagem enchia como um balão em cada viagem e esvaziava ao aterrar. Para perceberem, os investigadores meteram um avião inteiro num tanque de água e simularam voo após voo. Cedeu ao fim de cerca de três mil ciclos, somando os que já tinha voado, junto ao canto de uma abertura. Esperavam-se dez mil.\n\nO canto é a segunda parte da lição. As forças percorrem uma chapa como a água de um rio. Um furo ou um ângulo apertado obriga-as a desviar-se, e apertam-se ali. É a **concentração de tensões**. Num canto vivo, podem ser várias vezes maiores do que no resto da chapa. Por isso, as janelas dos aviões são arredondadas. É também por isso que se faz um pequeno furo na ponta de uma fissura para a travar.\n\nOs testes iniciais tinham enganado. A mesma fuselagem de ensaio fora antes sujeita a uma pressão muito alta, que, sem ninguém o saber, tornou os cantos mais resistentes. O protótipo testado **já não era igual** aos aviões que transportavam pessoas.\n\nDesde então, projeta-se a contar que as fissuras vão existir e inspeciona-se a tempo de as apanhar.",
+   "example": "Um saco de batatas fritas não abre a puxar pelo meio. Faz um pequeno corte na borda e abre com dois dedos. A força é a mesma, mas agora concentra-se na ponta do corte. Fabricantes usam-no de propósito. Num avião ou numa ponte, essa ponta é o inimigo.",
+   "application": "Procura em casa ou no trabalho objetos que partem sempre no mesmo sítio: o cabo do carregador, a asa de um balde. É quase sempre onde algo rígido encontra algo flexível, ou num canto vivo. Vê se podes suavizar a passagem. E não ignores uma fissura pequena numa escada ou num gancho: retira-os de uso.",
+   "extra": "O aço, abaixo de uma certa carga, pode aguentar um número praticamente ilimitado de ciclos. O alumínio não tem um limite tão claro, e por isso as peças de avião têm uma vida contada em voos.",
+   "sources": [
+    {
+     "title": "De Havilland DH-106 Comet 1, G-ALYV",
+     "author": "Federal Aviation Administration, Lessons Learned",
+     "url": "https://www.faa.gov/lessonslearned/transportairplane/accidents/G-ALYV"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque têm as janelas dos aviões cantos arredondados?",
+     "options": [
+      "Para reduzir a concentração de tensões que faz nascer fissuras",
+      "Para deixar entrar mais luz",
+      "Para tornar o avião mais leve",
+      "Porque o vidro reto é mais caro"
+     ],
+     "answer": 0,
+     "explanation": "Um canto apertado multiplica localmente as forças de cada ciclo de pressão. A curva distribui-as."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque foi enganador o primeiro ensaio de fadiga do Comet?",
+     "answer": "Porque a fuselagem testada tinha sido antes sujeita a uma pressão muito elevada, que reforçou as zonas críticas. Já não representava os aviões de série e resistiu a muito mais ciclos do que eles.",
+     "explanation": "Um teste só vale para o que se parece com o que foi testado."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Fadiga de um material",
+     "back": "Rotura por cargas repetidas, cada uma suportável, que fazem crescer uma fissura."
+    },
+    {
+     "id": "f2",
+     "front": "Concentração de tensões",
+     "back": "Furos e cantos apertados multiplicam as forças naquele ponto."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-21",
+   "date": "2027-04-21",
+   "day": 111,
+   "title": "Pão feito de ar, e o que veio com ele",
+   "theme": "Energia e engenharia",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a importância do processo Haber-Bosch",
+    "Avaliar uma invenção com usos opostos"
+   ],
+   "concept": "Uma reação química alimenta perto de metade da humanidade. O mesmo homem que a descobriu dirigiu a guerra química.",
+   "explanation": "Estás rodeado de azoto: é quase quatro quintos do ar. As plantas precisam dele para crescer e não o conseguem apanhar, porque os seus átomos andam aos pares, agarrados com muita força. No início do século XX, o mundo alimentava os campos com estrume, plantas leguminosas e salitre do Chile, que se ia esgotar. Alguns químicos previam fomes.\n\nEntre 1908 e 1909, em Karlsruhe, Fritz Haber conseguiu partir esses pares e juntá-los a hidrogénio, para fazer **amoníaco**, a base dos adubos. Precisava de uma pressão duzentas vezes superior à da atmosfera, centenas de graus e um bom catalisador. Carl Bosch transformou a experiência de bancada numa fábrica, o que foi quase outra invenção: as paredes de aço rebentavam, até ele as desenhar em duas camadas.\n\nO resultado é difícil de imaginar. Estima-se que perto de **metade da população mundial** come graças a adubos feitos assim. É provável que uma boa parte do azoto do teu corpo tenha passado por uma dessas fábricas.\n\nAgora a outra face. O amoníaco serve também para explosivos, e ajudou a Alemanha a continuar a Primeira Guerra Mundial apesar do bloqueio. Haber, patriota convicto, organizou os primeiros grandes ataques com cloro, em Ypres, em 1915. Recebeu o Nobel da Química de 1918, entre protestos. Em 1933, quando o regime nazi o obrigou a despedir colegas judeus, demitiu-se, sendo ele próprio de origem judaica, e deixou o país que servira. Morreu no ano seguinte. Um pesticida desenvolvido no seu instituto deu mais tarde origem ao gás usado nos campos de extermínio, onde morreram familiares seus.\n\nE o processo continua a cobrar. O hidrogénio vem quase todo de combustíveis fósseis, sobretudo gás natural e também carvão, com muito CO₂. O adubo em excesso escorre para rios e mares e sufoca-os.\n\nNão há uma soma que resolva este homem. Há uma pergunta que fica para quem inventa: que mãos vão pegar nisto?",
+   "example": "Um campo dá 3 toneladas de trigo por hectare sem adubo e 6 com ele. Para a mesma colheita sem adubo, precisarias do dobro da terra. Onde a irias buscar? A florestas e pastagens. Mas se um agricultor puser 200 quilos onde bastavam 140, os outros 60 vão para o rio ou para o ar, e pagou-os.",
+   "application": "Pega numa ferramenta que admires e escreve dois usos bons e dois maus, todos realistas. Depois pergunta o que reduz os maus sem perder os bons: uma regra, um limite, um registo, um preço. No caso do adubo, medir o solo antes de adubar faz parte da resposta.",
+   "extra": "Há bactérias que fazem este trabalho à temperatura ambiente, nas raízes de favas, ervilhas e trevos. Copiá-las numa fábrica, com pouca energia, continua a ser um sonho da química.",
+   "sources": [
+    {
+     "title": "How many people does synthetic fertilizer feed?",
+     "author": "Hannah Ritchie, Our World in Data",
+     "year": 2017,
+     "url": "https://ourworldindata.org/how-many-people-does-synthetic-fertilizer-feed"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque não conseguem as plantas aproveitar diretamente o azoto do ar?",
+     "options": [
+      "Porque há pouco azoto na atmosfera",
+      "Porque o azoto é venenoso",
+      "Porque os seus átomos estão ligados aos pares com muita força",
+      "Porque só existe a grande altitude"
+     ],
+     "answer": 2,
+     "explanation": "Abunda, mas numa forma que quase nenhum ser vivo consegue quebrar. O processo de Haber fá-lo com pressão, calor e catalisador."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se diz que Bosch fez quase outra invenção?",
+     "answer": "Porque produzir em grande escala, com pressões e temperaturas enormes, exigiu resolver problemas novos de materiais e de engenharia que não existiam no laboratório. Sem isso, a descoberta não teria alimentado ninguém.",
+     "explanation": "Descobrir e tornar possível são dois trabalhos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Processo Haber-Bosch",
+     "back": "Junta azoto do ar e hidrogénio para fazer amoníaco, a base dos adubos."
+    },
+    {
+     "id": "f2",
+     "front": "Quantas pessoas alimenta?",
+     "back": "Segundo várias estimativas, perto de metade da humanidade."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-22",
+   "date": "2027-04-22",
+   "day": 112,
+   "title": "A luz que dizia fechada",
+   "theme": "Energia e engenharia",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o papel da interface em Three Mile Island",
+    "Distinguir um comando enviado de um estado confirmado"
+   ],
+   "concept": "Muitos erros humanos são respostas sensatas a informação enganadora. Antes de culpar quem carregou no botão, olha para o painel.",
+   "explanation": "Quatro da manhã de 28 de março de 1979, central nuclear de Three Mile Island, na Pensilvânia. Uma falha no circuito de água faz parar o reator, como previsto. Uma válvula abre para aliviar a pressão, como previsto. Devia fechar segundos depois. Ficou presa, aberta.\n\nNo painel, uma luz dizia aos operadores que estava fechada. Não era bem mentira. A luz indicava que tinha sido **enviada a ordem** de fechar. Ninguém lhes disse que não indicava se a válvula **obedecera**. Durante mais de duas horas, a água que arrefecia o núcleo saiu por ali.\n\nEntretanto, tocavam mais de cem alarmes ao mesmo tempo. Imagina procurar uma conversa importante num estádio. Um instrumento sugeria que havia água a mais no sistema, e a formação dizia-lhes que isso era perigoso. Então reduziram a água de emergência. Era a pior coisa possível, e fazia todo o sentido com o que viam. Parte do núcleo derreteu.\n\nO edifício de contenção resistiu. A dose média recebida por quem vivia à volta foi muito pequena, menos do que a de uma radiografia ao tórax. O abalo na confiança foi enorme.\n\nA primeira reação foi falar de **erro humano**. Mas um erro que quase qualquer pessoa competente faria naquela cadeira é um defeito da cadeira. O psicólogo Don Norman, que participou nos estudos sobre a sala de controlo, defende que dizer erro humano devia ser o começo da investigação, e não a conclusão.\n\nO que se mudou? Treino em simuladores realistas, procedimentos baseados em sintomas em vez de adivinhar o acidente, painéis repensados. E uma regra simples para quem desenha: mostra o **estado real**, e não a intenção.\n\nTens a mesma armadilha no telemóvel. \"Enviado\" não quer dizer recebido, e \"recebido\" não quer dizer compreendido.",
+   "example": "Pedes a um colega, por mensagem, que feche uma torneira de segurança. Ele responde com um polegar. Quer dizer \"li\", \"vou já\" ou \"está fechada\"? Três horas depois, cada um tinha a sua resposta. Em aviação, repete-se a instrução e confirma-se o resultado: \"torneira 3 fechada, verificada no local\".",
+   "application": "Hoje, encontra um indicador em que confias e pergunta o que mede mesmo: a ordem ou o resultado? O visto na lista, a luz do alarme, o \"guardado\" num programa. Se for só a ordem, arranja uma forma de confirmar o estado nas coisas em que falhar tem consequências.",
+   "extra": "Um excesso de alarmes é tão perigoso como a falta deles. Em hospitais, onde muitos tocam sem necessidade, os profissionais aprendem a ignorá-los. É a normalização do dia 8 com som.",
+   "sources": [
+    {
+     "title": "Backgrounder on the Three Mile Island Accident",
+     "author": "U.S. Nuclear Regulatory Commission",
+     "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/3mile-isle.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que indicava de facto a luz da válvula?",
+     "options": [
+      "Que a válvula estava fechada",
+      "Que tinha sido dada a ordem de fechar",
+      "Que a pressão era normal",
+      "Que o núcleo estava coberto"
+     ],
+     "answer": 1,
+     "explanation": "A diferença entre ordem e estado escondeu a fuga durante mais de duas horas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é mais útil perguntar porque fez sentido aquela decisão do que quem errou?",
+     "answer": "Porque revela as informações, a formação e o desenho que levaram a ela. Se outra pessoa competente faria o mesmo, trocar de pessoa não evita a repetição. Mudar o painel ou o treino, sim.",
+     "explanation": "Compara com a lista de verificação de fevereiro: também desenha à volta das falhas previsíveis."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Lição do painel de Three Mile Island",
+     "back": "Mostrar o estado real, e não apenas a ordem enviada."
+    },
+    {
+     "id": "f2",
+     "front": "Erro humano",
+     "back": "Deve ser o começo de uma investigação, e não a conclusão."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-23",
+   "date": "2027-04-23",
+   "day": 113,
+   "title": "Como se segura uma reação nuclear",
+   "theme": "Energia e engenharia",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a reação em cadeia e o moderador",
+    "Distinguir um reator de uma bomba"
+   ],
+   "concept": "Um reator mantém a reação exatamente no equilíbrio. Consegue-o porque uma pequena parte dos neutrões chega atrasada.",
+   "explanation": "Um neutrão bate num núcleo de urânio. O núcleo parte-se, liberta calor e solta dois ou três neutrões. Se cada um partir outro núcleo, tens uma avalanche. Se nenhum o fizer, apaga-se. Um reator vive no fio entre as duas coisas: em média, **exatamente um** neutrão de cada fissão provoca a seguinte.\n\nParece equilibrar um lápis na ponta. Como se consegue?\n\nPrimeiro, o combustível é fraco de propósito. O urânio de uma central tem cerca de 3 a 5% do tipo que se parte facilmente. Numa bomba, passa dos 80%. Uma central pode ter acidentes gravíssimos, mas **não pode explodir como uma bomba atómica**.\n\nSegundo, os neutrões nascem demasiado rápidos. Para resultarem, têm de ser abrandados por um **moderador**, quase sempre água. Isto dá uma segurança elegante: se a água ferve e desaparece, os neutrões deixam de abrandar, e a reação enfraquece sozinha. Em Chernobil, o desenho era outro, com grafite, e em certas condições fazia o contrário: menos água, mais reação.\n\nTerceiro, barras que absorvem neutrões entram e saem para afinar o ritmo. E aqui está a sorte da humanidade. Quase todos os neutrões aparecem de imediato, mas menos de 1% nasce uns segundos **depois**. Sem esses atrasados, a reação mudaria depressa de mais para qualquer mecanismo a acompanhar.\n\nE desligar? As barras descem e a reação para em segundos. O calor, não. Os fragmentos continuam a desintegrar-se: no instante da paragem, ainda libertam cerca de 6,5% da potência, e 0,4% um dia depois. É preciso continuar a arrefecer. Foi isso, e não uma explosão nuclear, que falhou em Fukushima.\n\nFicam os resíduos. São poucos em volume e perigosos durante muito tempo. O nuclear produz cerca de 9% da eletricidade do mundo, com muito pouco carbono.",
+   "example": "Um reator de 3000 megawatts térmicos é desligado. Nesse instante, ainda aquece com 6,5%, ou seja, 195 megawatts. Uma hora depois, 1,5%: 45 megawatts, 22 mil chaleiras ligadas. Uma semana depois, 6. Desligar é o começo do arrefecimento, e não o fim do trabalho.",
+   "application": "Pensa num sistema teu que não para quando carregas em \"parar\": um forno, uma dívida, uma equipa habituada a um ritmo. Que \"calor residual\" continua, e quem trata dele? Quando fechares algo, um projeto ou uma máquina, planeia o que tem de continuar ligado depois.",
+   "extra": "Há cerca de dois mil milhões de anos, em Oklo, no atual Gabão, um depósito de urânio funcionou como reator natural, com água do subsolo a servir de moderador, durante centenas de milhares de anos.",
+   "sources": [
+    {
+     "title": "Nuclear Power Reactors",
+     "author": "World Nuclear Association",
+     "url": "https://world-nuclear.org/information-library/nuclear-power-reactors/overview/nuclear-power-reactors"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Num reator arrefecido e moderado a água, o que tende a acontecer se a água se transformar em vapor?",
+     "options": [
+      "A reação acelera sem limite",
+      "O reator explode como uma bomba",
+      "O urânio fica mais enriquecido",
+      "A reação enfraquece, porque há menos moderador a abrandar os neutrões"
+     ],
+     "answer": 3,
+     "explanation": "É uma segurança do próprio desenho. Não elimina o outro problema: sem água, o combustível deixa de ser arrefecido."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é preciso arrefecer um reator depois de desligado?",
+     "answer": "Porque os fragmentos das fissões continuam a desintegrar-se e a libertar calor durante muito tempo. Sem arrefecimento, esse calor basta para danificar ou derreter o combustível.",
+     "explanation": "A reação em cadeia para depressa. O calor residual não."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Moderador",
+     "back": "Material, quase sempre água, que abranda os neutrões para manter a reação."
+    },
+    {
+     "id": "f2",
+     "front": "Calor residual",
+     "back": "Calor que o combustível continua a libertar depois de parada a reação: cerca de 6,5% no início."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-24",
+   "date": "2027-04-24",
+   "day": 114,
+   "title": "Margem: a engenharia de não saber tudo",
+   "theme": "Energia e engenharia",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Usar um coeficiente de segurança",
+    "Escolher uma margem conforme a incerteza e as consequências"
+   ],
+   "concept": "A margem não é desperdício nem medo. É o preço de admitir que as contas têm erros e o mundo tem surpresas.",
+   "explanation": "Uma corda parte com 1000 quilos. Quanto pendurarias nela? Se respondeste 1000, tens confiança a mais na corda, na balança e em ti.\n\nOs engenheiros dividem a carga que faz falhar pela carga prevista. Chama-se **coeficiente de segurança**. Se a corda parte com 1000 e só lhe pões 200, o coeficiente é 5. A folga cobre o que não sabes: um nó, que a enfraquece bastante; um puxão, que pode duplicar a força; o sol e a idade; um defeito de fabrico; alguém que se esqueceu e pendurou mais um saco.\n\nQue margem escolher? Depende de quatro perguntas. **Quão bem conheces a carga?** **Quão bem conheces o material?** **O que acontece se falhar?** **Quanto custa a folga?** Num edifício, usa-se à volta de 2 para muitas peças: as cargas são conhecidas e há outras peças para ajudar. Num recipiente sob pressão, 3,5 a 4. Num avião, muitas vezes só 1,5, porque cada quilo extra se paga em todos os voos. Os aviões não são por isso menos seguros. **Trocam margem por conhecimento**: testes, inspeções, registos de cada peça.\n\nEis a ideia mais útil da aula. Há duas maneiras de lidar com a incerteza: engrossar ou saber mais. Quem não quer inspecionar tem de engrossar.\n\nA margem tem dois inimigos. O primeiro é quem a **gasta sem saber**: \"isto aguenta sempre mais do que diz\". Cada um conta com a folga, e ela já foi usada três vezes. O segundo é a margem **escondida**: se cada pessoa de uma cadeia acrescenta 20% sem o dizer, o prazo final fica absurdo e ninguém sabe porquê.\n\nPor isso, escreve a margem à vista: previsão, folga e motivo.\n\nPara cargas suspensas e trabalhos em altura, usa sempre equipamento certificado e as tabelas do fabricante. Isto é uma aula, não uma autorização.",
+   "example": "Num ensaio de fábrica, um guincho para materiais cede aos 600 quilos. Coeficiente pretendido: 4. Carga máxima: 150. Agora o detalhe: o material é içado aos solavancos, o que pode duplicar a força. Descontas para 75. Quem lê \"600\" e carrega 400 acha que tem folga. Já a perdeu toda no primeiro solavanco.",
+   "application": "Pega na tua próxima estimativa de tempo ou de dinheiro. Escreve o valor mais provável, a folga e o motivo, em três linhas separadas. Depois responde: podia reduzir a folga sabendo mais, por exemplo perguntando ou testando antes? Se uma hora de teste te poupa um dia de margem, faz o teste.",
+   "extra": "Quando a carga e a resistência variam, um coeficiente médio de 2 pode esconder um risco alto. As normas modernas aplicam fatores separados às cargas e aos materiais, calculados com probabilidades.",
+   "sources": [
+    {
+     "title": "Factor of safety",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Factor_of_safety"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque podem os aviões usar coeficientes de segurança mais baixos do que muitos recipientes sob pressão?",
+     "options": [
+      "Porque voam pouco tempo",
+      "Porque compensam a menor margem com testes, inspeções e controlo de cada peça",
+      "Porque o ar os suporta",
+      "Porque uma falha não é grave"
+     ],
+     "answer": 1,
+     "explanation": "Menos incerteza permite menos margem. O peso extra teria um custo em todos os voos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é perigoso dizer \"isto aguenta mais do que o que está escrito\"?",
+     "answer": "Porque a folga existe para cobrir desgaste, choques, defeitos e erros de cálculo. Quem a usa como capacidade normal fica sem proteção quando uma dessas coisas acontecer, e outros podem estar a contar com a mesma folga.",
+     "explanation": "É a normalização do desvio aplicada à margem."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Coeficiente de segurança",
+     "back": "Carga que faz falhar a dividir pela carga prevista."
+    },
+    {
+     "id": "f2",
+     "front": "Duas maneiras de lidar com a incerteza",
+     "back": "Aumentar a margem ou aumentar o conhecimento."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-25",
+   "date": "2027-04-25",
+   "day": 115,
+   "title": "As máquinas têm política?",
+   "theme": "Energia e engenharia",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Expor o argumento de Winner",
+    "Testar um exemplo famoso contra os factos"
+   ],
+   "concept": "Escolher uma tecnologia é às vezes escolher uma maneira de viver em conjunto. É mais fácil afirmá-lo do que prová-lo.",
+   "explanation": "\"A tecnologia é neutra. Depende do uso que lhe damos.\" Já o ouviste, e talvez o tenhas dito. Um martelo prega um prego ou parte um vidro. Será sempre assim?\n\nEm 1980, Langdon Winner escreveu um ensaio famoso para o negar. Contou que Robert Moses, o poderoso urbanista de Nova Iorque, mandara fazer viadutos muito baixos nas estradas para as praias de Long Island. Os autocarros não passavam. Quem andava de autocarro? Os pobres e os negros. O preconceito ficava em **betão**, e continuaria a funcionar sozinho muito depois de o autor desaparecer.\n\nÉ um exemplo poderoso. É também contestado. Outros investigadores lembraram que os autocarros já estavam proibidos naquelas vias por lei, que pontes baixas eram comuns nesse tipo de estrada e que havia outros caminhos para as praias. O racismo de Moses está documentado por outras fontes. Que aquelas pontes tenham sido feitas por esse motivo é muito menos certo.\n\nO argumento cai? Não por inteiro. Winner tem outros. Uma máquina de apanhar tomate, criada com dinheiro público na Califórnia, custava tanto que só servia a grandes explorações: em poucos anos, os produtores passaram de cerca de 4000 para 600. Ninguém planeou expulsar os pequenos. **O desenho fê-lo.** E distingue um segundo caso: tecnologias que **pedem** certa organização. Uma arma nuclear exige vigilância e hierarquia, seja qual for o regime.\n\nUm exemplo mais simples: um degrau à porta. Ninguém quis excluir quem anda de cadeira de rodas. Exclui todos os dias.\n\nPodemos então corrigir a frase do início. Muitas tecnologias admitem vários usos, mas não todos com a mesma facilidade. Tornam umas coisas simples e outras difíceis. Quem as desenha distribui essa facilidade, quer o saiba, quer não.",
+   "example": "Compara duas redes elétricas com a mesma potência. Numa, três grandes centrais, uma empresa e engenheiros longe daqui. Noutra, milhares de telhados, baterias e uma cooperativa. Nenhuma garante justiça: na segunda, quem não tem telhado pode ficar a pagar a rede dos outros. Mas as perguntas políticas que cada uma levanta são diferentes.",
+   "application": "Revisão da semana: escolhe um objeto ou uma aplicação e completa duas frases: \"isto torna fácil...\" e \"isto torna difícil...\". Depois pergunta para quem. Se fores tu a desenhar algo, um formulário, um horário, uma oficina, faz o exercício antes de o fechares. Mudar um desenho no papel custa pouco.",
+   "extra": "O caso das pontes tem uma ironia. Um ensaio sobre como os objetos levam ideias escondidas tornou-se conhecido por um exemplo que quase ninguém foi verificar.",
+   "sources": [
+    {
+     "title": "Do Artifacts Have Politics?",
+     "author": "Langdon Winner",
+     "year": 1980,
+     "url": "https://faculty.cc.gatech.edu/~beki/cs4001/Winner.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Se a história das pontes de Moses for falsa, o que acontece à tese de Winner?",
+     "options": [
+      "Fica provada",
+      "Perde um exemplo, mas tem de ser avaliada pelos outros argumentos",
+      "Fica completamente refutada",
+      "Passa a aplicar-se só a pontes"
+     ],
+     "answer": 1,
+     "explanation": "Um mau exemplo enfraquece quem o usa, mas uma tese geral não depende de um único caso. É preciso olhar para os restantes."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que diferença há entre uma tecnologia usada de forma injusta e uma tecnologia cujo desenho produz injustiça?",
+     "answer": "No primeiro caso, o mesmo objeto podia ser usado de outro modo sem o alterar. No segundo, o efeito acontece mesmo sem má intenção, por causa da forma, do preço ou das condições que exige, e só muda se mudar o desenho.",
+     "explanation": "O degrau à porta é um bom teste."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 22: o que indicava a luz da válvula em Three Mile Island?",
+     "answer": "Que a ordem de fechar tinha sido dada, e não que a válvula estava fechada.",
+     "explanation": "Um painel também torna umas coisas fáceis de ver e outras difíceis."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 20: o que é a fadiga de um material?",
+     "answer": "A rotura provocada por cargas repetidas, cada uma suportável, que fazem crescer uma fissura.",
+     "explanation": "Começa muitas vezes num canto ou num furo."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Tese de Winner",
+     "back": "O desenho de uma tecnologia pode favorecer certas formas de poder e de organização."
+    },
+    {
+     "id": "f2",
+     "front": "Teste para um objeto",
+     "back": "O que torna fácil, o que torna difícil, e para quem?"
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-26",
+   "date": "2027-04-26",
+   "day": 116,
+   "title": "Porque é que as grandes obras derrapam sempre",
+   "theme": "Energia e engenharia",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o viés otimista e a deturpação estratégica",
+    "Estimar com uma classe de referência"
+   ],
+   "concept": "Quem planeia olha para o seu projeto e vê o que tem de especial. Para acertar, convém olhar para os outros e ver o que têm em comum.",
+   "explanation": "A Ópera de Sydney devia custar 7 milhões de dólares e demorar seis anos. Custou 102 e demorou catorze. Uma exceção pitoresca? O investigador Bent Flyvbjerg passou décadas a recolher dados sobre grandes projetos e chegou a uma regra a que chama lei de ferro: **acima do orçamento, fora do prazo, uma vez e outra**. Nove em cada dez custam mais do que o previsto. Nos caminhos de ferro, a média é 45% a mais, com metade dos passageiros prometidos.\n\nSe fosse apenas azar, uns ficariam mais caros e outros mais baratos. Quando o erro vai quase sempre para o mesmo lado, há uma causa.\n\nA primeira é psicológica. O **viés otimista**: imaginamos o plano a correr bem, passo a passo, e esquecemos o que nunca imaginámos. A segunda é menos inocente: a **deturpação estratégica**. Quem quer a obra aprovada sabe que o valor verdadeiro a mataria. Entre vários projetos, ganha o que promete mais por menos, ou seja, o mais mal calculado. Flyvbjerg chama-lhe a sobrevivência do menos apto.\n\nDepois, é tarde. \"Já gastámos tanto\" é um argumento fraco e quase imbatível.\n\nHá um remédio que funciona. Chama-se **classe de referência**. Em vez de construíres a estimativa por dentro, tarefa a tarefa, perguntas: quanto custaram e demoraram trinta projetos parecidos? Partes daí e só depois ajustas, com boas razões.\n\nHá também um remédio no desenho. As obras que melhor cumprem são muitas vezes as que **repetem um módulo**: parques solares, eólicos. O centésimo painel monta-se melhor do que o primeiro. Uma central nuclear ou uma barragem, feita uma de cada vez, à medida, aprende pouco.\n\nPensar devagar e construir depressa: é barato mudar um plano e caríssimo mudar um túnel.",
+   "example": "Queres remodelar a cozinha. Por dentro: 5 dias de demolição, 10 de obra, 5 de acabamentos, 20 no total. Por fora: perguntas a seis conhecidos quanto previram e quanto demorou. Em média, demorou 1,8 vezes o previsto. A tua melhor previsão passa a 36 dias, por muito especial que te pareça o teu empreiteiro.",
+   "application": "Pega num projeto teu e procura três parecidos, teus ou de outros. Escreve o previsto e o real. Calcula a razão média e multiplica a tua estimativa por ela. Se o resultado te parecer exagerado, repara que é provável que os outros também tenham pensado que o caso deles era diferente.",
+   "extra": "Há quem defenda o contrário: se soubéssemos o custo verdadeiro, nunca faríamos obras que depois amamos. É possível. Mas nessa conta não aparecem as pontes que não se fizeram porque o dinheiro já tinha ido para outra.",
+   "sources": [
+    {
+     "title": "What You Should Know about Megaprojects and Why: An Overview",
+     "author": "Bent Flyvbjerg",
+     "year": 2014,
+     "url": "https://arxiv.org/pdf/1409.0003.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que indica que as derrapagens não se devem apenas ao azar?",
+     "options": [
+      "Acontecerem em muitos países",
+      "Serem quase sempre no mesmo sentido, para mais caro e mais tarde",
+      "Haver projetos muito grandes",
+      "Custarem dinheiro público"
+     ],
+     "answer": 1,
+     "explanation": "O acaso erraria para os dois lados. Um desvio constante aponta para uma causa que empurra as previsões."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que é estimar por classe de referência e que erro corrige?",
+     "answer": "É começar pelos resultados reais de projetos semelhantes, em vez de somar as etapas imaginadas do nosso. Corrige a tendência para esquecer o imprevisto e para nos julgarmos um caso especial.",
+     "explanation": "Só no fim se ajusta ao que o projeto tem mesmo de diferente."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Lei de ferro dos megaprojetos",
+     "back": "Acima do orçamento, fora do prazo, uma vez e outra. Cerca de nove em dez excedem o custo."
+    },
+    {
+     "id": "f2",
+     "front": "Classe de referência",
+     "back": "Partir do que custaram e demoraram projetos parecidos, e só depois ajustar."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-27",
+   "date": "2027-04-27",
+   "day": 117,
+   "title": "A máquina que dá quatro e gasta um",
+   "theme": "Energia e engenharia",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como uma bomba de calor supera 100%",
+    "Relacionar a eficiência com a diferença de temperatura"
+   ],
+   "concept": "É mais barato mudar o calor de sítio do que o fabricar. Uma bomba de calor vai buscá-lo mesmo ao ar frio.",
+   "explanation": "Um vendedor diz que o aparelho dele dá 4 quilowatts-hora de calor por cada um de eletricidade. Burla? A energia não se cria, e aprendeste isso no dia 4. Mas ele tem razão. Os outros três vieram de fora.\n\nUm aquecedor elétrico **transforma** eletricidade em calor: um para um, e nunca mais do que isso. Uma **bomba de calor** usa a eletricidade para **transportar** calor de um sítio para outro. Já tens uma na cozinha. O frigorífico tira calor da comida e larga-o nas costas. Uma bomba de calor é um frigorífico que quer arrefecer a rua e aquecer a sala.\n\nComo se tira calor do ar frio? O ar a 5 graus parece-te frio, mas está a 278 kelvin: tem imensa energia. Precisas só de algo ainda mais frio, para onde ela passe sozinha. É o papel de um fluido que ferve a temperaturas muito baixas. Lá fora, evapora e absorve calor do ar. Um compressor aperta esse vapor, e apertar um gás aquece-o, como notas numa bomba de bicicleta. Já quente, passa por dentro de casa, larga o calor e volta a líquido. Depois expande-se, arrefece e recomeça.\n\nO número de quilowatts-hora entregues por cada um gasto chama-se **COP**. Um aparelho doméstico típico anda por 4 em condições favoráveis. Baixa quando a **diferença** entre fora e dentro aumenta, porque há que subir o calor por uma escada mais alta. É Carnot ao contrário.\n\nDaí duas consequências práticas. Funciona melhor em climas amenos. E prefere aquecer pouco e muito tempo: chão radiante ou radiadores grandes a 35 graus são muito melhores do que radiadores pequenos a 65. Numa casa que perde muito calor, primeiro isola-se.\n\nA ironia final: mesmo queimando gás numa central para produzir a eletricidade, pode chegar mais calor a casa do que queimando-o numa caldeira.",
+   "example": "Queimas 100 unidades de gás numa boa caldeira e recebes cerca de 90 de calor. Ou queima-las numa central com 50% de rendimento: 50 de eletricidade. Tira 5 de perdas na rede, ficam 45. Uma bomba com COP de 3,5 entrega 45 × 3,5 = 157. É o mesmo gás e quase o dobro do calor.",
+   "application": "Procura na etiqueta do teu ar condicionado ou da máquina de secar se é uma bomba de calor. Muitos ares condicionados também aquecem, e quase sempre gastam muito menos do que um aquecedor elétrico. Se tens um, compara os dois no próximo dia frio, com a conta do dia 3.",
+   "extra": "Se o ar exterior estiver frio e húmido, forma-se gelo na unidade de fora. O aparelho inverte o ciclo por uns minutos para o derreter. O vapor que sai de lá é normal, e não uma avaria.",
+   "sources": [
+    {
+     "title": "How a heat pump works, The Future of Heat Pumps",
+     "author": "Agência Internacional de Energia",
+     "year": 2022,
+     "url": "https://iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Uma bomba de calor entrega 4 kWh de calor gastando 1 kWh de eletricidade. De onde vêm os outros 3?",
+     "options": [
+      "Do ar exterior, de onde o calor foi transportado",
+      "São criados pelo compressor",
+      "Da água da rede",
+      "De um erro de medição"
+     ],
+     "answer": 0,
+     "explanation": "A máquina move calor que já existia. A soma continua certa, e a lei da conservação não é violada."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque convém ter radiadores grandes e mornos com uma bomba de calor?",
+     "answer": "Porque o rendimento desce quando a diferença de temperatura aumenta. Superfícies grandes entregam o mesmo calor a temperatura mais baixa, e a máquina trabalha com menos esforço.",
+     "explanation": "É a mesma diferença de temperaturas que limitava os motores do dia 6."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Bomba de calor",
+     "back": "Usa eletricidade para mover calor de fora para dentro. Entrega cerca de 3 a 4 vezes o que gasta."
+    },
+    {
+     "id": "f2",
+     "front": "COP",
+     "back": "Calor entregue a dividir pela eletricidade gasta. Baixa quando a diferença de temperatura aumenta."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-28",
+   "date": "2027-04-28",
+   "day": 118,
+   "title": "O dia em que a península se apagou",
+   "theme": "Energia e engenharia",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Reconstruir o apagão ibérico de 2025",
+    "Distinguir causa única de cadeia de falhas"
+   ],
+   "concept": "A 28 de abril de 2025, faltou a eletricidade em Portugal continental e na Espanha peninsular, em segundos. Não foi uma peça. Foi um sistema que não segurou a tensão.",
+   "explanation": "Faz hoje dois anos. Às 11h33 de Portugal continental, a rede ibérica desfez-se em menos de 90 segundos. Pararam metros, semáforos, multibancos e bombas de água. Dezenas de milhões de pessoas ficaram sem luz, e muitas voltaram ao rádio de pilhas. Houve mortes, algumas causadas por geradores usados dentro de casa.\n\nNas primeiras horas, circularam explicações firmes: ciberataque, fenómeno atmosférico raro, renováveis a mais. O relatório final dos peritos europeus, de março de 2026, conta outra história, e começa numa grandeza de que se fala pouco.\n\nNo dia 9 viste a **frequência**, igual em toda a rede. Há outra, a **tensão**, que varia de sítio para sítio e pode subir quando há pouco consumo e muitas linhas pouco carregadas. Alguém tem de a segurar em cada região, absorvendo o excesso.\n\nNaquela manhã, houve oscilações e a tensão começou a subir no sul de Espanha. Muitas centrais renováveis estavam reguladas para uma resposta fixa, que não ajudava a baixá-la. Várias centrais convencionais, que deviam ajudar, ajudaram menos do que o esperado. Alguns equipamentos que a baixariam eram ligados à mão. Então começaram a desligar-se produtores, para se protegerem do excesso. Cada um que saía fazia **subir mais** a tensão. E o seguinte desligava-se. É uma cascata.\n\nA **inércia** resolvia? Segundo o relatório, mesmo com muito mais inércia, não se teria evitado a separação. Um dirigente europeu resumiu: o problema não é a energia renovável, é o controlo da tensão, seja qual for o tipo de produção.\n\nRecomeçar foi outra façanha. Uma central normal precisa de eletricidade para arrancar. Em Portugal, só duas, uma barragem e uma a gás, estavam preparadas para o fazer do zero. Ligaram-se ilhas de luz, uma a uma. Às 23h22, a rede estava reposta.",
+   "example": "Uma sala cheia, calor a mais. Cada pessoa com sensibilidade ao calor sai, mas ao sair desliga a ventoinha que trazia. A sala aquece mais, e sai a seguinte. Cada decisão protege quem a toma. Juntas, esvaziam a sala. O remédio não é proibir as pessoas de sair: é ter ventoinhas que não dependam de cada uma.",
+   "application": "Prepara o básico para 24 horas sem eletricidade: água, lanterna, rádio a pilhas, bateria carregada, algum dinheiro e números de telefone em papel. Nunca uses um gerador, um grelhador ou um fogareiro a carvão dentro de casa, na garagem, numa varanda fechada ou perto de janelas: o monóxido de carbono mata sem cheiro. E nunca ligues um gerador a uma tomada da casa. Na próxima crise, aponta as explicações do primeiro dia e volta a lê-las um ano depois.",
+   "extra": "Os peritos identificaram uma quinzena de fatores e fizeram mais de vinte recomendações. Uma é testar, de três em três anos, a capacidade de arrancar do zero. Um plano nunca ensaiado é só um documento.",
+   "sources": [
+    {
+     "title": "Anatomy of a Blackout: Findings from the Spain-Portugal Grid Collapse Final Report",
+     "author": "Aaron Larson, POWER",
+     "year": 2026,
+     "url": "https://www.powermag.com/anatomy-of-a-blackout-findings-from-the-spain-portugal-grid-collapse-final-report/"
+    },
+    {
+     "title": "2025 Iberian Peninsula blackout",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2025_Iberian_Peninsula_blackout"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Segundo o relatório final, qual foi o problema central?",
+     "options": [
+      "Um ciberataque",
+      "A falta de vento",
+      "O controlo insuficiente da tensão, com várias falhas ligadas",
+      "Um incêndio numa linha francesa"
+     ],
+     "answer": 2,
+     "explanation": "Não houve um ponto único. A tensão subiu, e as proteções foram desligando produtores em cascata."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Explica porque cada central que se desligava piorava a situação.",
+     "answer": "Porque, naquele estado da rede, a sua saída fazia subir ainda mais a tensão, o que levava outras a desligarem-se para se protegerem. É um ciclo que se reforça.",
+     "explanation": "Cada proteção funcionou para a sua central e falhou para o conjunto."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Apagão ibérico, 28 de abril de 2025",
+     "back": "Colapso em menos de 90 segundos, por falhas em cadeia no controlo da tensão."
+    },
+    {
+     "id": "f2",
+     "front": "Arranque autónomo",
+     "back": "Capacidade de uma central arrancar sem receber eletricidade da rede."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-29",
+   "date": "2027-04-29",
+   "day": 119,
+   "title": "Quem quer uma turbina ao lado de casa?",
+   "theme": "Energia e engenharia",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir oposição ao resultado de oposição ao processo",
+    "Desenhar uma consulta mais justa"
+   ],
+   "concept": "As pessoas aceitam muitas vezes um resultado de que não gostam, se o processo for justo. Raramente perdoam uma decisão que já estava tomada.",
+   "explanation": "Todos querem energia limpa, desde que seja noutro sítio. Há até uma sigla para isto, NIMBY, \"não no meu quintal\". Explica tudo com uma palavra: egoísmo. E, como muitas explicações que resolvem tudo, explica mal.\n\nEm 2016, um estudo inquiriu 1705 pessoas que viviam a menos de oito quilómetros de turbinas eólicas nos Estados Unidos. Surpresa: 57% tinham uma atitude positiva e só 8% negativa. A oposição ruidosa existe, mas não representa a média dos vizinhos.\n\nMais interessante é o que separava uns dos outros. **Ouvir** as turbinas dentro de casa contava, e muito. Achar que combinavam com a paisagem, também. E um dos fatores mais fortes não tinha nada a ver com turbinas: a sensação de que o **processo de planeamento tinha sido justo**.\n\nOs psicólogos chamam-lhe **justiça processual**. Queremos três coisas de quem decide: que nos ouça, que explique com que critérios, e que trate todos da mesma forma. Quem as recebe aceita melhor até uma decisão contra si. Quem não as recebe luta contra a decisão mesmo que ela lhe convenha, porque já não discute a turbina, discute o respeito.\n\nPensa no modo habitual. Uma empresa escolhe o sítio, fecha o projeto e convoca uma sessão \"de esclarecimento\". O nome diz tudo: parte-se do princípio de que o problema é a ignorância do outro. As pessoas percebem que só podem aplaudir ou protestar, e protestam.\n\nCuidado com uma leitura cínica: usar uma escuta fingida para acalmar as pessoas. Costuma ser descoberta, e estraga também a consulta seguinte. Ouvir só vale se alguma coisa **puder mudar**.\n\nE atenção à causa e ao efeito. É um inquérito: talvez quem já gosta das turbinas ache o processo mais justo. O estudo mostra a ligação, não prova o sentido.",
+   "example": "Duas chefias mudam o horário de uma equipa. A primeira envia um email na sexta-feira. A segunda diz: \"temos de cobrir as noites, há três formas, vejam os prós e contras, decidimos na quinta com estes critérios\". O horário final é o mesmo. Na primeira equipa fala-se dele durante um ano.",
+   "application": "Na próxima decisão tua que afete outros, antes de anunciares, escreve o que ainda está em aberto e o que não está. Diz as duas coisas com franqueza. \"Isto já está decidido, aquilo não\" gera mais confiança do que fingir que tudo se discute. Depois, mostra o que mudou por causa do que ouviste.",
+   "extra": "O dinheiro pode ajudar e pode ofender. Uma compensação apresentada depois do conflito soa a suborno. Uma parte dos lucros, combinada de início com toda a comunidade, soa a parceria.",
+   "sources": [
+    {
+     "title": "Attitudes of U.S. Wind Turbine Neighbors: Analysis of a Nationwide Survey",
+     "author": "Ben Hoen, Jeremy Firestone, Joseph Rand e colegas",
+     "year": 2019,
+     "url": "https://nrel.gov/docs/fy19osti/74815.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que é a justiça processual?",
+     "options": [
+      "Dividir os lucros em partes iguais",
+      "Decidir sempre por votação",
+      "Fazer cumprir a lei nos tribunais",
+      "Sentir que se foi ouvido, com critérios claros e tratamento igual"
+     ],
+     "answer": 3,
+     "explanation": "Refere-se à forma como se decide. Pode existir mesmo quando o resultado nos desagrada."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não prova o inquérito que um processo justo faz as pessoas gostarem mais das turbinas?",
+     "answer": "Porque mede as duas coisas ao mesmo tempo. Quem já gostava das turbinas pode ter achado o processo mais justo, ou uma terceira causa pode influenciar ambas. Para provar o sentido, seria preciso comparar antes e depois ou fazer uma experiência.",
+     "explanation": "Correlação e causa, outra vez."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Justiça processual",
+     "back": "Ser ouvido, conhecer os critérios e receber tratamento igual."
+    },
+    {
+     "id": "f2",
+     "front": "Vizinhos de turbinas nos EUA",
+     "back": "Cerca de 57% positivos e 8% negativos, num raio de oito quilómetros."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-04-30",
+   "date": "2027-04-30",
+   "day": 120,
+   "title": "Onde estamos na maior obra da história",
+   "theme": "Energia e engenharia",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Situar a transição energética com números",
+    "Ligar as ideias do mês"
+   ],
+   "concept": "A eletricidade está a ficar limpa mais depressa do que se previa. Mas a eletricidade é só cerca de um quarto da energia que usamos.",
+   "explanation": "Depois de um mês de peças, vamos ver a máquina inteira.\n\nEm 2025, quase 43% da eletricidade do mundo veio de fontes com pouco carbono. As renováveis, com 33,8%, ultrapassaram por pouco o carvão, com 33%. O solar chegou aos 8,7%, a par do vento e do nuclear, quando há vinte anos quase não existia. O consumo subiu 2,8%, e as fontes limpas cobriram todo o aumento: a produção fóssil desceu ligeiramente. É uma notícia boa e modesta. As emissões não caem por se construir muito, caem quando se queima menos.\n\nAgora o outro lado. A eletricidade é apenas cerca de **23% da energia** que chega aos utilizadores finais. O resto é gasolina, gasóleo, gás em caldeiras, carvão em altos-fornos. Limpar a eletricidade sem eletrificar o resto resolve só uma parte.\n\nO plano geral cabe em quatro verbos. **Limpar** a eletricidade. **Eletrificar** o que se consegue, carros, aquecimento e muita indústria, o que tem um bónus: motores elétricos e bombas de calor precisam de muito menos energia para o mesmo serviço. **Ligar e guardar**, com linhas e baterias, para mover energia no espaço e no tempo. E **reinventar** o que não se deixa eletrificar bem: aviões de longo curso, aço, cimento, adubo.\n\nO que trava? Já não é sobretudo o preço dos painéis. São as linhas que demoram dez anos a aprovar, o controlo da tensão, o dinheiro caro nos países pobres, a confiança dos vizinhos, os trabalhadores das minas que perguntam o que vai ser deles. Engenharia, economia, psicologia e política, ao mesmo tempo. Foi por isso que passaste o mês entre todas.\n\nAs transições antigas, da lenha para o carvão e do carvão para o petróleo, foram em grande parte **somas**: usou-se o novo sem deixar o velho. Desta vez, é preciso **substituir**. É isso que a torna diferente.",
+   "example": "Um país usa 100 unidades de energia final: 25 de eletricidade e 75 de combustíveis. Se limpar só a eletricidade, trata de 25. Se passar metade dos combustíveis, 37,5, para aparelhos elétricos três vezes mais eficientes, precisa de mais 12,5 de eletricidade. O total desce para 75, com o mesmo conforto.",
+   "application": "Revisão do mês: escreve quatro frases, uma para cada verbo, limpar, eletrificar, ligar, reinventar, com um exemplo do sítio onde vives ou trabalhas. Depois volta à lista do dia 1. Que decisão, uma só, mudaria mais o teu consumo no próximo ano? Marca uma data para a estudar.",
+   "extra": "Os totais de \"energia\" enganam. Numa central a carvão contam-se três unidades de calor para uma de eletricidade; no vento, conta-se só a eletricidade. Substituir fósseis faz descer o total sem ninguém perder nada.",
+   "sources": [
+    {
+     "title": "Global Electricity Review 2026",
+     "author": "Ember",
+     "year": 2026,
+     "url": "https://ember-energy.org/app/uploads/2026/04/Global-Electricity-Review-2026.pdf"
+    },
+    {
+     "title": "Electrification",
+     "author": "Agência Internacional de Energia",
+     "year": 2026,
+     "url": "https://www.iea.org/reports/electrification-2026"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque não basta limpar toda a eletricidade para acabar com as emissões da energia?",
+     "options": [
+      "Porque a eletricidade é só cerca de um quarto da energia final, e o resto vem sobretudo de combustíveis",
+      "Porque a eletricidade limpa emite tanto como o carvão",
+      "Porque os painéis não funcionam de noite",
+      "Porque o consumo vai descer"
+     ],
+     "answer": 0,
+     "explanation": "É preciso também passar para a eletricidade, ou para combustíveis limpos, o que hoje se queima diretamente."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode descer a energia total ao eletrificar, sem se perder conforto?",
+     "answer": "Porque motores elétricos e bombas de calor prestam o mesmo serviço com muito menos energia do que motores a combustão e caldeiras, que perdem grande parte em calor.",
+     "explanation": "Junta as aulas dos dias 6, 19 e 27."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 28: qual foi o papel da tensão no apagão ibérico?",
+     "answer": "A tensão subiu sem ser controlada. As centrais desligaram-se para se protegerem, o que a fez subir ainda mais, em cascata.",
+     "explanation": "Não confundas com a frequência, que é igual em toda a rede."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 24: que duas maneiras há de lidar com a incerteza num projeto?",
+     "answer": "Aumentar a margem ou aumentar o conhecimento, com testes e inspeções.",
+     "explanation": "Quem não inspeciona tem de engrossar."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Eletricidade na energia final do mundo",
+     "back": "Cerca de 23% em 2025."
+    },
+    {
+     "id": "f2",
+     "front": "Os quatro verbos da transição",
+     "back": "Limpar, eletrificar, ligar e guardar, reinventar."
+    }
+   ]
+  }
+ ]
+}

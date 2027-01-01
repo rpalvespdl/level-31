@@ -1,0 +1,2028 @@
+{
+ "format": "level31-content",
+ "version": 1,
+ "lessons": [
+  {
+   "id": "l31-2027-10-01",
+   "date": "2027-10-01",
+   "day": 274,
+   "title": "Trinta e três perguntas",
+   "theme": "Computação e tecnologia",
+   "category": "tecnologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que é um bit",
+    "Perceber porque os computadores usam só dois sinais"
+   ],
+   "concept": "Com trinta e três perguntas de sim ou não, bem escolhidas, encontras qualquer pessoa do planeta. É tudo o que um computador sabe fazer: responder sim ou não, muito depressa.",
+   "explanation": "Pensa num número de 1 a 100. Eu pergunto: é maior do que 50? Seja qual for a resposta, sobra metade. É maior do que 25? Outra metade. Ao fim de **sete** perguntas, sei o número.\n\nCada resposta de sim ou não é um **bit**. É a porção mais pequena de informação: a que corta as possibilidades **ao meio**. E a força está em como cresce. Uma pergunta separa 2 casos. Duas, 4. Dez, 1024. Vinte, mais de um milhão. **Trinta e três** dão uns 8600 milhões, mais do que as pessoas que há no mundo.\n\nUm computador guarda tudo assim, em sins e nãos, que se escrevem 1 e 0. Uma letra são 8 bits, em muitos casos. Uma fotografia são pontinhos, e cada um tem números para o vermelho, o verde e o azul. Uma canção é a altura da onda, medida dezenas de milhares de vezes por segundo.\n\nPorquê só dois sinais, e não dez, como nos dedos? Porque a eletricidade **treme**. Se dez valores tivessem de caber num fio, uma pequena perturbação transformava um 6 num 7. Com dois, \"há corrente\" ou \"quase não há\", o erro tem de ser enorme para trocar um pelo outro. E um sinal um pouco sujo pode ser **limpo** a cada passo: se está perto de 1, volta a ser 1. É por isso que a cópia da cópia da cópia de um ficheiro é igual ao original, e a fotocópia da fotocópia não.\n\nVale a pena parar aqui. O bit não sabe o que significa. Os mesmos oito sinais podem ser uma letra, um tom de cinzento ou parte de um salário. **O sentido está no acordo** entre quem escreve e quem lê. Quando um ficheiro abre cheio de símbolos estranhos, os dados podem estar perfeitos. O que falhou foi o acordo.\n\nEste mês é sobre o que se consegue construir com isto. E sobre o que não se consegue.",
+   "example": "Escreve 13 em sins e nãos. Tens quatro caixas, que valem 8, 4, 2 e 1. Cabe um 8 em 13? Sim, sobram 5. Um 4? Sim, sobra 1. Um 2? Não. Um 1? Sim. Fica 1101. Experimenta com o 6: dá 0110. Com quatro caixas chegas ao 15. Com mais uma, ao 31. Cada caixa nova dobra o que consegues dizer.",
+   "application": "Joga com alguém: um pensa num animal e o outro só faz perguntas de sim ou não. Tenta que cada pergunta corte o que resta **ao meio**. \"É um gato?\" elimina um só. \"Vive na água?\" elimina muitos. Uma boa pergunta é aquela cuja resposta não consegues adivinhar.",
+   "extra": "Com os dez dedos, cada um dobrado ou esticado, contas até 1023. Dez dedos são dez bits.",
+   "sources": [],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que é um bit?",
+     "options": [
+      "Um tipo de ficheiro",
+      "A resposta a uma pergunta de sim ou não",
+      "Uma peça de metal dentro do computador",
+      "Um número entre 1 e 10"
+     ],
+     "answer": 1,
+     "explanation": "Um bit escolhe entre duas possibilidades. Cada bit a mais dobra o número de casos que se podem distinguir."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que usar só dois sinais torna os computadores fiáveis?",
+     "answer": "Porque os dois valores estão muito afastados. Uma pequena perturbação não chega para trocar um pelo outro, e o sinal pode ser limpo em cada passo. Com dez valores, erros pequenos já trocavam números.",
+     "explanation": "É por isso que as cópias digitais podem ser exatas."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Bit",
+     "back": "A resposta a um sim ou não. Cada um dobra o que se consegue distinguir."
+    },
+    {
+     "id": "f2",
+     "front": "33 bits",
+     "back": "Dão cerca de 8600 milhões de casos: chegam para distinguir todas as pessoas do mundo."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-02",
+   "date": "2027-10-02",
+   "day": 275,
+   "title": "Onde é que eu guardei aquilo?",
+   "theme": "Computação e tecnologia",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Decidir quando compensa arrumar",
+    "Dar nomes que se encontram sozinhos"
+   ],
+   "concept": "Arrumar tudo é tão mau como não arrumar nada. Os computadores tiveram de resolver isto há décadas, e a solução deles serve para gavetas, ficheiros e papéis.",
+   "explanation": "Procurar uma palavra num dicionário demora segundos, porque está por ordem: abres a meio, vês para que lado fica, repetes. São as perguntas de sim ou não de ontem. Num monte de papéis sem ordem, tens de ver **um a um**.\n\nEntão arruma-se tudo? Não. **Pôr por ordem custa**, e paga-se antes. Se tens 500 papéis e procuras um por ano, ordená-los é trabalho deitado fora. Os programadores fazem esta conta: quantas vezes vou procurar, e quanto me custa cada uma? Só arruma bem quem sabe **o que vai procurar**.\n\nPara o resto há um truque barato. Os computadores têm pouca memória rápida e muita lenta. O que fica na rápida? Uma regra simples funciona muito bem: fica **o que se usou há menos tempo**. O que usaste ontem é o mais provável de usares amanhã.\n\nEm papel faz-se assim: uma só pilha. Usaste, volta para **cima**. Ao fim de um mês, o que importa está nos primeiros centímetros e o fundo é arquivo. Parece desleixo, e é um método. Demonstrou-se, para listas, que esta regra nunca trabalha mais do que cerca do **dobro** da melhor arrumação que se pudesse fazer sabendo o futuro.\n\nNos ficheiros, o segredo é o **nome**. Uma pesquisa encontra o que lá estiver escrito, e não o que tinhas na cabeça. Três hábitos:\n\n- **Data primeiro, ao contrário**: ano-mês-dia. *2027-10-02*. Assim, a ordem alfabética é a ordem do tempo.\n- **Duas ou três palavras** que tu procurarias daqui a um ano: *fatura-frigorifico*, e não *scan0047*.\n- **Um sítio** para tudo o que é do mesmo tipo, com poucas pastas. Cinco níveis de pastas são cinco decisões, e cinco sítios para errar.\n\n\"Versão final\", \"final 2\" e \"final mesmo\" dizem todas a mesma coisa: faltava a data.\n\nArrumar não é uma virtude. É um **investimento**: umas vezes rende, outras não.",
+   "example": "Uma família tem 300 recibos numa caixa. Precisa de um de dois em dois anos, para uma garantia. Ordenar: 3 horas. Procurar na caixa: 20 minutos. Em dez anos, 5 procuras são 1 hora e 40. Não compensa ordenar. Compensa outra coisa: um envelope só para **garantias**. São 15 recibos, e procurar passa a um minuto. Separar o que se procura do que não se procura vale mais do que pôr tudo por ordem.",
+   "application": "Escolhe os últimos dez ficheiros que gravaste e muda-lhes o nome: data ao contrário e duas palavras de procura. Demora cinco minutos. Os antigos, deixa. Se um dia abrires um, muda-lhe o nome nessa altura. Os que nunca abrires não mereciam o trabalho.",
+   "extra": "O método de pôr a data como ano-mês-dia é uma norma internacional, a ISO 8601. Também acaba com outra confusão: 03/04 é três de abril em Lisboa e quatro de março em Nova Iorque.",
+   "sources": [],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Quando compensa pôr uma coleção por ordem?",
+     "options": [
+      "Sempre, porque a ordem é melhor",
+      "Nunca, porque há pesquisa",
+      "Quando a coleção é antiga",
+      "Quando se vai procurar nela muitas vezes"
+     ],
+     "answer": 3,
+     "explanation": "Ordenar paga-se antes. Só se recupera se as procuras forem muitas ou muito caras."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque funciona bem pôr em cima da pilha o que se acabou de usar?",
+     "answer": "Porque o que se usou há pouco costuma voltar a ser preciso em breve. A pilha arruma-se sozinha pelo uso, sem trabalho extra.",
+     "explanation": "Os computadores usam a mesma ideia para decidir o que fica na memória rápida."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Ordenar ou procurar",
+     "back": "Ordenar custa antes, procurar custa depois. Compara as duas contas."
+    },
+    {
+     "id": "f2",
+     "front": "Nome de um ficheiro",
+     "back": "Ano-mês-dia e duas palavras que procurarias daqui a um ano."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-03",
+   "date": "2027-10-03",
+   "day": 276,
+   "title": "O jogo de Alan Turing",
+   "theme": "Computação e tecnologia",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o jogo da imitação",
+    "Discutir o que prova passar no teste"
+   ],
+   "concept": "As máquinas podem pensar? Turing achou a pergunta tão confusa que a trocou por um jogo. Setenta e cinco anos depois, há máquinas que o ganham. E a discussão não acabou.",
+   "explanation": "Em 1950, Alan **Turing** propôs um jogo. Conversas por escrito com dois desconhecidos. Um é uma pessoa e o outro é uma máquina. Tens de descobrir qual é qual. A máquina faz tudo para te enganar.\n\nPorquê isto, em vez de perguntar diretamente se a máquina **pensa**? Porque ninguém sabia dizer o que é pensar, e a discussão perdia-se nas palavras. O jogo dá uma coisa que se pode **ver**.\n\nTuring previu que, uns cinquenta anos mais tarde, uma pessoa comum não acertaria mais de 70% das vezes ao fim de cinco minutos. Falhou no calendário. Mas em 2025, dois investigadores da Universidade da Califórnia fizeram a experiência com um modelo de linguagem a quem pediram que fizesse de humano. Foi tomado por humano em **73%** das conversas. Mais vezes do que as próprias pessoas.\n\nEntão pensa? Vê as respostas.\n\n**\"É só imitação.\"** É a ideia do quarto chinês, que viste em julho: manipular símbolos não é compreender.\n\n**\"Não sente nada.\"** Turing já a esperava. Como sabes que as **outras pessoas** sentem? Nunca estiveste dentro de ninguém. Dás-lhes crédito pela maneira como se comportam. Porque não à máquina?\n\n**\"O teste mede a coisa errada.\"** Mede se consegue **enganar**. Pode-se passar à custa de erros de propósito e conversa fiada, e uma inteligência estranha, mas verdadeira, podia falhar.\n\nHoje, o jogo parece menos um exame às máquinas e mais um exame **a nós**. Mostra o pouco que precisamos para ver alguém do outro lado.\n\nO que faria mudar a tua opinião? Se a resposta for \"nada\", então não é uma opinião sobre máquinas. É uma definição: decidiste que pensar é coisa de gente. Pode ser uma boa definição. Mas convém saber que a escolheste.",
+   "example": "Um júri prova dois vinhos às cegas. Um deles foi feito em laboratório, sem uvas. Ninguém distingue. É vinho? Para quem o bebe, talvez. Para quem vende uvas, nunca. Para a lei, não. Os três sabem exatamente os mesmos factos. O desacordo é sobre o que conta na palavra \"vinho\".",
+   "application": "Se falasses por escrito com alguém e quisesses saber se é uma pessoa, que perguntarias? Escreve três perguntas. Depois pergunta-te se a tua avó, ou um estrangeiro cansado, passavam. É provável que uma das tuas perguntas meça cultura, e não pensamento.",
+   "extra": "Na mesma experiência incluiu-se um programa dos anos 1960, de que vamos falar na quinta-feira. Ganhou 23% das vezes. Houve quem desconfiasse que era humano por ser tão mau.",
+   "sources": [
+    {
+     "title": "The Turing Test",
+     "author": "Graham Oppy e David Dowe, Stanford Encyclopedia of Philosophy",
+     "year": 2021,
+     "url": "https://plato.stanford.edu/entries/turing-test/"
+    },
+    {
+     "title": "Large Language Models Pass the Turing Test",
+     "author": "Cameron R. Jones e Benjamin K. Bergen, arXiv",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2503.23674v1"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque trocou Turing a pergunta \"as máquinas pensam?\" por um jogo?",
+     "options": [
+      "Porque as palavras eram vagas, e o jogo dá um resultado que se pode observar",
+      "Porque já sabia que a resposta era não",
+      "Porque queria vender jogos",
+      "Porque a máquina dele já ganhava"
+     ],
+     "answer": 0,
+     "explanation": "O jogo não define o pensamento. Dá uma situação concreta para discutir."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Qual é uma boa objeção a dizer que passar no teste prova que a máquina pensa?",
+     "answer": "O teste mede se consegue enganar uma pessoa numa conversa curta. Isso pode fazer-se imitando, sem compreender. E uma mente diferente da nossa podia pensar e falhar.",
+     "explanation": "Turing responderia que também julgamos as pessoas pelo que fazem."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 1: quantos casos distinguem dez perguntas de sim ou não?",
+     "answer": "Mil e vinte e quatro. Cada pergunta dobra os casos: 2, 4, 8, até 1024.",
+     "explanation": "É 2 multiplicado por si próprio dez vezes."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 2: porque não compensa sempre pôr tudo por ordem?",
+     "answer": "Porque ordenar custa trabalho antes de se ganhar alguma coisa. Se se procurar poucas vezes, gasta-se mais a arrumar do que se poupa a encontrar.",
+     "explanation": "Separar o que se procura muito do que quase não se procura costuma chegar."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Jogo da imitação, 1950",
+     "back": "Conversar por escrito e tentar descobrir qual dos dois é a máquina."
+    },
+    {
+     "id": "f2",
+     "front": "Estudo de 2025",
+     "back": "Um modelo com uma personagem humana foi tomado por humano em 73% das conversas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-04",
+   "date": "2027-10-04",
+   "day": 277,
+   "title": "Computadores em todo o lado, menos nos números",
+   "theme": "Computação e tecnologia",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o paradoxo da produtividade",
+    "Ver porque uma tecnologia demora a render"
+   ],
+   "concept": "Em 1900, as fábricas já podiam ter eletricidade. Muitas trocaram a máquina a vapor por um motor e quase nada mudou. Faltava mudar a fábrica.",
+   "explanation": "Em 1987, o economista Robert **Solow** escreveu uma frase que ficou: vemos os computadores em todo o lado, **menos nas estatísticas da produtividade**. As empresas gastavam fortunas em máquinas, e a produção por hora crescia devagar.\n\nO historiador Paul **David** achou que já tinha visto aquilo. Foi estudar os **motores elétricos**.\n\nUma fábrica do século XIX tinha uma grande máquina a vapor. Dela saía um eixo comprido no teto, com correias a descer para cada máquina. Tudo rodava ao mesmo tempo, ou nada rodava. O edifício era alto e apertado, para os eixos serem curtos.\n\nVeio a eletricidade. O que fizeram muitos donos? Tiraram o vapor, puseram **um motor grande** no mesmo sítio e deixaram o resto. Poupavam algum carvão e pouco mais. Em 1899, menos de 5% da força nas fábricas americanas era elétrica. Só nos anos 1920 passou de metade, **quatro décadas** depois da primeira central.\n\nO salto deu-se quando alguém fez outra pergunta: se cada máquina pode ter o **seu** motor, para que servem os eixos? Sem eles, a fábrica pode ter um só piso, janelas no teto e as máquinas pela **ordem do trabalho**. Uma avaria já não para tudo. A produtividade disparou.\n\nA lição: uma tecnologia geral rende pouco enquanto se encaixa no sítio da anterior. O ganho vem de **reorganizar** à volta dela, e isso custa tempo, dinheiro, edifícios velhos ainda bons e gente que tem de aprender.\n\nCom os computadores aconteceu parecido. A produtividade americana acelerou por volta de 1995 e voltou a abrandar uns dez anos depois. Há quem espere o mesmo da inteligência artificial. **É uma analogia, e não uma lei.** Algumas novidades demoram a render. Outras nunca renderam, e delas ninguém escreveu a história.",
+   "example": "Um restaurante compra tablets para os empregados. Continuam a ir à mesa, tomar nota, ir à cozinha dizer. Ganham dois minutos. Outro restaurante pergunta o que já não é preciso. O pedido chega sozinho à cozinha, e um empregado passa a servir mais mesas e a conversar com quem quer conversa. O aparelho é igual. Um comprou um bloco caro, e o outro mudou de trabalho.",
+   "application": "Escolhe uma ferramenta digital que uses para fazer **o mesmo de antes**: uma folha de cálculo que imprimes, um grupo de mensagens que repete a reunião. Pergunta: se isto tivesse existido sempre, o que é que nunca teríamos inventado? É por aí que está o ganho.",
+   "extra": "Solow recebeu o Nobel nesse mesmo ano de 1987, por ter mostrado que o crescimento vem sobretudo de se produzir melhor, e não só de juntar mais máquinas.",
+   "sources": [
+    {
+     "title": "The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox",
+     "author": "Paul A. David, American Economic Review",
+     "year": 1990,
+     "url": "https://gwern.net/doc/economics/automation/1990-david.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque renderam pouco os primeiros motores elétricos nas fábricas?",
+     "options": [
+      "Porque avariavam todos os dias",
+      "Porque a eletricidade era proibida",
+      "Porque substituíam o vapor sem mudar a organização da fábrica",
+      "Porque os operários se recusavam a usá-los"
+     ],
+     "answer": 2,
+     "explanation": "O ganho grande veio quando cada máquina teve o seu motor e a fábrica foi redesenhada."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é perigoso concluir que toda a tecnologia nova só precisa de tempo?",
+     "answer": "Porque só nos lembramos das que acabaram por render. Muitas nunca o fizeram. A demora é compatível com um sucesso futuro e também com um fracasso.",
+     "explanation": "É o viés da sobrevivência, de setembro."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Paradoxo da produtividade",
+     "back": "Computadores em todo o lado, menos nas estatísticas da produtividade (Solow, 1987)."
+    },
+    {
+     "id": "f2",
+     "front": "Lição dos motores",
+     "back": "O ganho vem de reorganizar, e não de trocar a peça."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-05",
+   "date": "2027-10-05",
+   "day": 278,
+   "title": "Quanto cabe numa frase",
+   "theme": "Computação e tecnologia",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que é redundância",
+    "Perceber como se comprime um ficheiro"
+   ],
+   "concept": "Cnsgs lr st frs, mbr lh fltm tds s vgs? Se conseguiste, é porque uma parte das letras não te dizia nada de novo.",
+   "explanation": "Conseguiste ler? \"Consegues ler esta frase, embora lhe faltem todas as vogais.\" Se leste, é porque as vogais eram, em boa parte, **previsíveis**.\n\nClaude **Shannon** fez disto uma ciência. A sua ideia: informação é **surpresa**. Se te digo que amanhã nasce o sol, não te dei nada. Se te digo que neva em agosto, dei-te muito. Quanto mais previsível é uma mensagem, menos informação leva.\n\nE como se mede? Em 1951 pôs uma pessoa a **adivinhar** um texto em inglês, letra a letra. Acertou à primeira em **69%**. Depois de um \"q\" vem quase sempre um \"u\". Depois de \"bom di\", já sabes. Shannon calculou que cada letra do inglês leva à volta de **um bit**, quando ao acaso precisaria de quase cinco. Cerca de três quartos do texto são **redundância**.\n\nÉ assim que os ficheiros encolhem. Há duas maneiras.\n\n**Sem perdas.** Em vez de repetir, descreve. \"AAAAAAAAAA\" passa a \"10 A\". Dá-se um código curto ao que é frequente e um comprido ao que é raro. No fim, recupera-se tudo, bit por bit. É o que faz um ficheiro zip.\n\n**Com perdas.** Deita-se fora o que os teus olhos ou ouvidos não notam. Uma fotografia guarda bem as formas e mal as pequenas diferenças de cor. Encolhe muito mais, mas o que saiu não volta. Se gravares dez vezes por cima, vê-se.\n\nDaqui saem dois limites. O primeiro: **não se pode comprimir para sempre**. Um zip de um zip não encolhe, porque já não sobra repetição. O segundo: o puro **acaso** não se comprime. Não há frase mais curta do que ele próprio.\n\nE a redundância não é desperdício. É ela que te deixa perceber alguém numa sala barulhenta ou ler um recado molhado. Quem tira tudo o que sobra poupa espaço e perde **segurança**. Na sexta-feira da semana que vem vais ver como se volta a pôr.",
+   "example": "Duas mensagens com 20 sinais: \"ABABABABABABABABABAB\" e \"BAABBABBBABAABABBAAB\". A primeira diz-se em três palavras: \"dez vezes AB\". A segunda não tem atalho: para a contares a alguém ao telefone, tens de a ler toda. A primeira parece mais cheia de regras. É por isso mesmo que leva menos informação.",
+   "application": "Escreve um recado como se cada palavra custasse um euro. Corta tudo o que o outro **adivinhava**. Depois relê e pergunta: se uma palavra se perdesse, ainda se percebia? Volta a pôr só a redundância que protege o essencial, como a hora escrita duas vezes.",
+   "extra": "Nas línguas acontece sozinho: as palavras mais usadas tendem a ser as mais curtas. \"De\", \"que\", \"a\". É um bom código, e ninguém o desenhou.",
+   "sources": [
+    {
+     "title": "Prediction and Entropy of Printed English",
+     "author": "Claude E. Shannon, Bell System Technical Journal",
+     "year": 1951,
+     "url": "https://sites.socsci.uci.edu/~rfutrell/teaching/itl-davis/readings/shannon1951prediction.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Para Shannon, que mensagem leva mais informação?",
+     "options": [
+      "A mais comprida",
+      "A que confirma o que já se sabia",
+      "A que está escrita com mais regras",
+      "A que menos se podia prever"
+     ],
+     "answer": 3,
+     "explanation": "Informação mede surpresa. Uma mensagem longa mas previsível pode dizer muito pouco."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não encolhe um ficheiro que já foi comprimido?",
+     "answer": "Porque a compressão funciona a tirar repetição e previsibilidade. Depois da primeira vez, o que resta parece acaso, e o acaso não tem descrição mais curta.",
+     "explanation": "Se se pudesse comprimir sempre, qualquer livro cabia num bit."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Informação",
+     "back": "Mede-se pela surpresa. O que já se esperava quase não informa."
+    },
+    {
+     "id": "f2",
+     "front": "Com e sem perdas",
+     "back": "Sem perdas recupera tudo. Com perdas encolhe mais e não volta atrás."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-06",
+   "date": "2027-10-06",
+   "day": 279,
+   "title": "O programa para uma máquina que não existia",
+   "theme": "Computação e tecnologia",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Contar o papel de Ada Lovelace e Charles Babbage",
+    "Tratar com cuidado a pergunta \"quem foi o primeiro\""
+   ],
+   "concept": "Em 1843, uma mulher de 27 anos publicou instruções para uma máquina de rodas dentadas que nunca seria construída. E percebeu melhor do que o inventor para que servia.",
+   "explanation": "No século XIX, \"computador\" era uma **profissão**: gente que fazia contas à mão, com erros. Charles **Babbage** queria uma máquina que as fizesse. Começou uma, não a acabou, e imaginou outra muito maior: a **máquina analítica**. Teria um armazém para números, um moinho para calcular e **cartões perfurados**, como os dos teares, para dizer o que fazer. Podia escolher o passo seguinte conforme o resultado. Era, em metal e vapor, o desenho de um computador.\n\nUm engenheiro italiano, Luigi Menabrea, escreveu sobre ela em francês. Ada **Lovelace** traduziu o artigo e juntou-lhe **notas**, que ficaram mais compridas do que o texto. Na última descreve, passo a passo, como a máquina calcularia uma série de números difíceis, os de Bernoulli. São 25 operações, com partes que se repetem dentro de outras. Costuma chamar-se o primeiro programa.\n\nFoi mesmo? Discute-se há décadas. Babbage tinha escrito sequências antes, sem as publicar. Trocaram cartas, e não é fácil dizer quem fez que parte. O dela era mais complexo do que tudo o que se publicara. \"**O primeiro**\" é muitas vezes uma má pergunta: as invenções raramente têm um só dia.\n\nHá outra coisa em que quase ninguém a acompanhava. Babbage pensava em **números**. Ela notou que a máquina mexia em símbolos, e que os números podiam **representar** outras coisas. Se as relações entre os sons se pudessem escrever assim, disse, a máquina poderia compor música.\n\nE avisou para o exagero: a máquina não tem pretensões de **criar** nada. Faz o que soubermos mandar-lhe fazer. Turing respondeu-lhe um século depois, no artigo do jogo da imitação: as máquinas surpreendiam-no muitas vezes.\n\nA máquina analítica nunca foi feita. Faltou dinheiro, e a Babbage faltou paciência para acabar coisas.",
+   "example": "Uma receita diz: \"bate as claras até ficarem firmes\". Tem uma repetição (bate) e uma condição (até). Um programa é isto, sem o cozinheiro. A diferença é que tu sabes o que é \"firme\". A máquina analítica precisava de um número: bate e mede, e se for menor do que 8, volta atrás. Escrever programas é quase todo este trabalho de dizer o que é \"firme\".",
+   "application": "Escolhe uma tarefa que faças sem pensar, como fazer café ou atar os sapatos. Escreve-a com repetições e condições: \"enquanto… faz\", \"se… então\". Repara em que momento escreveste uma palavra que só um humano percebe. Foi aí que a máquina parou.",
+   "extra": "Encontrou-se um erro no programa publicado: numa das linhas, uma divisão está ao contrário. Pode ter sido do tipógrafo. Se foi o primeiro programa publicado, já trazia o primeiro erro.",
+   "sources": [
+    {
+     "title": "What Did Ada Lovelace's Program Actually Do?",
+     "author": "Two-Bit History",
+     "year": 2018,
+     "url": "https://twobithistory.org/2018/08/18/ada-lovelace-note-g.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que ideia de Ada Lovelace ia além de fazer contas?",
+     "options": [
+      "Que a máquina devia funcionar a eletricidade",
+      "Que os números podiam representar outras coisas, como sons",
+      "Que a máquina ia ter sentimentos",
+      "Que os cartões eram desnecessários"
+     ],
+     "answer": 1,
+     "explanation": "Se uma coisa se pode descrever com símbolos e regras, a máquina pode trabalhá-la. É a base de quase tudo o que hoje se faz."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é difícil responder se foi ela a escrever o primeiro programa?",
+     "answer": "Porque Babbage tinha escrito sequências antes, sem as publicar, e os dois trabalharam em conjunto. Depende também do que se chama programa. O dela foi o mais complexo publicado até ali.",
+     "explanation": "Dizer isto não lhe tira mérito. Troca um título por um retrato melhor."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Máquina analítica",
+     "back": "Projeto de Babbage com memória, cálculo e cartões perfurados. Nunca foi construída."
+    },
+    {
+     "id": "f2",
+     "front": "Lovelace, 1843",
+     "back": "Notas com um programa para os números de Bernoulli e a ideia de tratar símbolos, e não só contas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-07",
+   "date": "2027-10-07",
+   "day": 280,
+   "title": "Importa-se de sair? Estou a falar com o programa",
+   "theme": "Computação e tecnologia",
+   "category": "psicologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Descrever o efeito ELIZA",
+    "Reconhecer quando atribuímos mente a uma máquina"
+   ],
+   "concept": "Um programa de 200 linhas devolvia perguntas. A secretária do inventor, que o vira construí-lo, pediu-lhe que saísse da sala: queria ficar a sós com o programa.",
+   "explanation": "Entre 1964 e 1966, Joseph **Weizenbaum**, do MIT, escreveu um programa chamado **ELIZA**. Fazia de psicoterapeuta. O truque era quase nenhum: procurava palavras-chave e devolvia a frase em pergunta. \"Estou triste com a minha mãe.\" \"Fale-me mais da sua família.\" Se não encontrasse nada, dizia \"continue\".\n\nEscolheu um terapeuta por preguiça inteligente. É das poucas conversas em que uma pessoa pode **não saber nada** e responder só com perguntas, sem que pareça mal.\n\nWeizenbaum queria mostrar como a conversa com uma máquina era superficial. Aconteceu-lhe o contrário. As pessoas abriam-se. A sua **secretária**, que o tinha visto escrever o programa durante meses, pediu-lhe um dia que saísse da sala. Queria estar sozinha com o programa.\n\nChama-se hoje **efeito ELIZA**: basta um sinal de linguagem para vermos **alguém**. Não é estupidez. Durante toda a nossa história, só falava quem tinha mente. O cérebro usa um atalho excelente, que agora encontra uma situação para que não foi feito. Também damos nomes a carros e ralhamos com impressoras.\n\nRepara que **saber não chega**. Ela sabia. Continuamos a ver as duas linhas de uma ilusão com tamanhos diferentes depois de as medir.\n\nWeizenbaum ficou assustado e passou o resto da vida a avisar. O receio não era que as máquinas pensassem. Era que nós nos **contentássemos**: que se entregasse a máquinas o que pede cuidado de uma pessoa.\n\nOs programas de hoje são incomparavelmente melhores, e por isso o efeito é mais forte. Há quem se sinta menos só ao falar com eles, e isso pode ser verdade e útil. Também há quem troque o difícil, que são as pessoas, pelo fácil, que concorda sempre.\n\nUma pergunta ajuda: **o que está do outro lado perde alguma coisa se eu me for embora?**",
+   "example": "— Ninguém me ouve.\n— Porque diz que ninguém o ouve?\n— O meu irmão nunca liga.\n— Fale-me mais do seu irmão.\n— Acho que é culpa minha.\n— Porque acha que é culpa sua?\n\nNenhuma resposta traz informação nova. Foi o outro que fez o trabalho todo. E, mesmo assim, pode sair dali com uma ideia que não tinha.",
+   "application": "Da próxima vez que uma máquina te responder com simpatia, repara no momento em que lhe agradeces ou te sentes compreendido. Não precisas de o travar. Diz só para ti: isto é o efeito. E pergunta se há uma pessoa a quem gostavas de contar a mesma coisa.",
+   "extra": "O nome vem de Eliza Doolittle, a florista de *Pigmalião*, a peça de Bernard Shaw, que aprende a falar como uma senhora. O que muda nela, para os outros, é a maneira de falar.",
+   "sources": [
+    {
+     "title": "Why People Demanded Privacy to Confide in the World's First Chatbot",
+     "author": "Oscar Schwartz, IEEE Spectrum",
+     "year": 2019,
+     "url": "https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que é o efeito ELIZA?",
+     "options": [
+      "Uma falha que apaga conversas",
+      "A capacidade de um programa sentir tristeza",
+      "A tendência para vermos compreensão numa máquina que só manipula palavras",
+      "O medo de falar com computadores"
+     ],
+     "answer": 2,
+     "explanation": "Bastam sinais simples de linguagem. Saber como funciona não faz desaparecer a impressão."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque escolheu Weizenbaum imitar um psicoterapeuta?",
+     "answer": "Porque é uma conversa em que se pode responder com perguntas, sem mostrar conhecimento do mundo. O programa parecia atento sem perceber nada.",
+     "explanation": "O contexto fazia metade do trabalho. O utilizador fazia a outra."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Efeito ELIZA",
+     "back": "Ver uma mente onde só há palavras bem devolvidas."
+    },
+    {
+     "id": "f2",
+     "front": "ELIZA, 1964–1966",
+     "back": "Programa de Weizenbaum que devolvia as frases em forma de pergunta."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-08",
+   "date": "2027-10-08",
+   "day": 281,
+   "title": "Combinar um segredo em voz alta",
+   "theme": "Computação e tecnologia",
+   "category": "tecnologia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a troca de chaves",
+    "Distinguir cifrar de saber com quem se fala"
+   ],
+   "concept": "Dois desconhecidos numa sala cheia, sem segredos entre eles, falam alto e acabam com uma palavra-passe que mais ninguém conhece. Parece impossível. Acontece sempre que abres um site.",
+   "explanation": "Para trocar mensagens secretas precisas de uma **chave** igual dos dois lados. Durante milénios, houve um problema: como a entregas? Se tens um canal seguro para a enviar, usavas esse canal para a mensagem. Reis mandavam estafetas. A internet não pode.\n\nEm 1976, Whitfield **Diffie** e Martin **Hellman** publicaram uma saída. A imagem é com **tintas**.\n\nA Ana e o Bruno combinam em voz alta uma cor: **amarelo**. Toda a gente ouve. Cada um escolhe em segredo outra cor e mistura-a. A Ana mostra a sua mistura, o Bruno mostra a dele. A seguir, cada um junta **a sua cor secreta** à mistura que recebeu. Ficam os dois com amarelo, mais a cor da Ana, mais a do Bruno. **A mesma cor.** Quem ouviu viu o amarelo e as duas misturas, mas não consegue \"desmisturar\".\n\nEm vez de tintas usam-se números, e uma conta que é **fácil numa direção e dificílima na outra**. Multiplicar um número por si próprio muitas vezes e guardar só o resto de uma divisão é um instante. Descobrir, a partir do resto, quantas vezes se multiplicou pode demorar mais do que a idade do universo, com os métodos que se conhecem. O segredo está aí: não na conta, que é pública, mas no tempo.\n\nRepara nas palavras: \"que se conhecem\". Ninguém **provou** que não há atalho. E um computador quântico grande teria um. Ainda não existe, mas já se estão a trocar as contas por outras.\n\nHá uma falha que nada disto tapa. A Ana combinou um segredo com **alguém**. E se for um impostor a fingir que é o Bruno? O canal é secreto, só que é com o ladrão. Por isso há **certificados**: uma entidade confirma que aquele endereço pertence a quem o usa.\n\nO cadeado do navegador diz isso: ninguém no caminho lê a conversa, e o endereço é mesmo aquele. **Não diz que o site é honesto.** Um burlão também tem cadeado. E alguns navegadores, como o Chrome, já nem o mostram: avisam só quando a ligação **não** é segura.",
+   "example": "Com números pequenos. Público: 5 e 23. A Ana escolhe 4: calcula 5×5×5×5 = 625, divide por 23, sobra **4**. O Bruno escolhe 3: 125, sobram **10**. Trocam o 4 e o 10 em voz alta. A Ana faz 10 quatro vezes: 10 000, sobram **18**. O Bruno faz 4×4×4 = 64, sobram **18**. O segredo é 18. Com números de 600 algarismos, ninguém o adivinha.",
+   "application": "Antes de pôr dados num site, faz duas perguntas em vez de uma. A ligação é segura? (cadeado, ou nenhum aviso de \"não seguro\") O **endereço** é mesmo o de quem eu penso? Lê-o devagar, sobretudo o fim do nome, antes da barra que vem a seguir: em *banco.exemplo.com/entrar*, quem manda é *exemplo.com*. Em *banco.com.exemplo.net*, manda *exemplo.net*. Na dúvida, escreve tu o endereço.",
+   "extra": "Uns anos antes, nos serviços secretos britânicos, James Ellis, Clifford Cocks e Malcolm Williamson tinham chegado a ideias semelhantes. Era segredo de Estado, e só se soube em 1997.",
+   "sources": [
+    {
+     "title": "Diffie–Hellman key exchange",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que garante o cadeado do navegador?",
+     "options": [
+      "Que ninguém no caminho lê a conversa com aquele endereço",
+      "Que a loja é honesta",
+      "Que o computador não tem vírus",
+      "Que o pagamento pode ser devolvido"
+     ],
+     "answer": 0,
+     "explanation": "A ligação é cifrada e o endereço foi confirmado. Um site de burla também pode ter as duas coisas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não consegue quem ouve a conversa descobrir o segredo?",
+     "answer": "Porque só conhece a parte pública e as misturas. Para chegar ao segredo tinha de desfazer uma conta que é fácil de fazer e que ninguém sabe desfazer em tempo útil.",
+     "explanation": "A segurança depende de não se conhecer um atalho. Não está provado que não exista."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Troca de chaves",
+     "back": "Chegar ao mesmo segredo falando em público, com uma conta fácil de fazer e difícil de desfazer."
+    },
+    {
+     "id": "f2",
+     "front": "Cifrar não é identificar",
+     "back": "Um canal secreto com um impostor continua a ser com um impostor."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-09",
+   "date": "2027-10-09",
+   "day": 282,
+   "title": "Vale a pena automatizar?",
+   "theme": "Computação e tecnologia",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Calcular quanto tempo se pode gastar numa automatização",
+    "Contar com os custos escondidos"
+   ],
+   "concept": "Passas três horas a criar uma folha que te poupa dois minutos por mês. Divertiste-te. Tempo, não ganhaste.",
+   "explanation": "Tarefa aborrecida, repetida, sempre igual. O impulso é bom: que a máquina a faça. Mas há uma conta antes.\n\n**tempo poupado = minutos por vez × vezes por ano × anos que vai durar**\n\nUma tarefa de 5 minutos por **semana**, durante cinco anos: 5 × 52 × 5 = 1300 minutos, quase **22 horas**. Tens muita margem. Os mesmos 5 minutos uma vez por **ano**: 25 minutos. Se a solução te levar uma tarde, perdeste.\n\nA frequência manda mais do que o tamanho. Achamos que se deve automatizar o que é **chato**. Compensa automatizar o que é **frequente**.\n\nA conta costuma ser otimista, porque esquece três coisas.\n\n**Montar demora mais do que pensas.** Multiplica por dois ou três, como aprendeste com as obras em abril.\n\n**Vai partir-se.** Uma aplicação muda, um ficheiro troca de nome. Quem conserta és tu, daqui a um ano, sem te lembrares de nada.\n\n**Erra em silêncio.** À mão, reparas que a conta está estranha. A máquina manda o mesmo erro a duzentas pessoas, muito depressa.\n\nDo outro lado da balança há um ganho que a conta também esquece: **menos enganos** e menos esforço de memória. Um pagamento automático não poupa tempo quase nenhum. Poupa multas e uma preocupação. Às vezes é essa a razão certa.\n\nAntes de automatizar, tenta por ordem:\n\n1. **Eliminar.** Alguém lê este relatório?\n2. **Simplificar.** Metade dos passos serve para quê?\n3. **Um modelo ou uma lista**, que já dão 80% do ganho em dez minutos.\n4. **Automatizar**, com um aviso para quando falhar.\n\nSaltar para o quarto é a maneira mais moderna de fazer depressa uma coisa que não era preciso fazer.\n\nE se for para aprender? Então faz, mesmo que a conta dê negativa. Mas põe-no na coluna certa: isso é estudo.",
+   "example": "Uma pessoa envia todas as semanas o mesmo e-mail a 8 colegas, com três números novos. Demora 6 minutos. Opções: um programa que vai buscar os números (8 horas a montar) ou um modelo guardado (5 minutos), que baixa a tarefa para 2. Por ano, o programa poupa 5,2 horas e o modelo 3,5. O programa só passa à frente do modelo depois de uns quatro anos e meio. Se não se partir.",
+   "application": "Durante uma semana, aponta cada tarefa digital que repitas. No fim, multiplica minutos por vezes. Escolhe **só** a primeira da lista e passa-a pelos quatro passos. É provável que pares no primeiro ou no terceiro.",
+   "extra": "Para o telemóvel, há automatizações que demoram um minuto e duram anos: silêncio automático à hora de dormir, cópia automática das fotografias, contas a débito direto com um alerta de valor.",
+   "sources": [],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que faz mais diferença para uma automatização compensar?",
+     "options": [
+      "A tarefa ser aborrecida",
+      "A ferramenta ser moderna",
+      "A tarefa ser difícil",
+      "A tarefa repetir-se muitas vezes"
+     ],
+     "answer": 3,
+     "explanation": "Cinco minutos por semana são quase 22 horas em cinco anos. Cinco minutos por ano são 25 minutos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que perigo novo traz uma automatização que funciona bem quase sempre?",
+     "answer": "Pode errar em silêncio e repetir o erro muitas vezes, porque já ninguém olha. Por isso precisa de um aviso e de uma verificação de vez em quando.",
+     "explanation": "Quanto mais fiável parece, menos se verifica. Volta-se a isto na quinta-feira."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Conta da automatização",
+     "back": "Minutos por vez × vezes por ano × anos. Compara com o tempo de montar, a dobrar."
+    },
+    {
+     "id": "f2",
+     "front": "Quatro passos",
+     "back": "Eliminar, simplificar, usar um modelo, e só depois automatizar."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-10",
+   "date": "2027-10-10",
+   "day": 283,
+   "title": "Não tenho nada a esconder",
+   "theme": "Computação e tecnologia",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Responder ao argumento do \"nada a esconder\"",
+    "Distinguir vigilância de falta de controlo"
+   ],
+   "concept": "É a frase mais usada contra a privacidade. O problema é que responde a uma pergunta que ninguém devia estar a fazer.",
+   "explanation": "\"Podem ver tudo, não tenho nada a esconder.\" Uma resposta rápida é pedir o telemóvel desbloqueado. Ninguém o dá. Mas é uma resposta barata. O jurista Daniel **Solove** propõe uma melhor.\n\nA frase supõe que privacidade serve para **esconder coisas más**. Mas fechas a porta da casa de banho, e não estás a cometer nenhum crime. A privacidade protege também o que é apenas **teu**: uma doença, um luto, uma dúvida, uma ideia ainda mal pensada.\n\nE supõe que o perigo é haver alguém a **olhar**, como no *1984* de Orwell. Solove diz que o retrato mais certo é outro: *O Processo*, de **Kafka**. Um homem é julgado por um tribunal que não lhe diz do que o acusa. O mal não é ser visto. É haver decisões sobre ti, feitas com dados que não conheces, por gente a quem não podes responder.\n\nAssim aparecem problemas que a frase esconde:\n\n- **Juntar.** Um lenço para a cabeça não diz nada. Um livro sobre cancro também não. Os dois, no mesmo dia, dizem.\n- **Mudar de uso.** Deste o dado para uma coisa, e serve para outra. O supermercado sabia o que comias. A seguradora gostava de saber.\n- **Distorcer.** Um registo é um bocado de ti. Compraste um livro sobre venenos para escrever um policial. O registo só tem a primeira parte.\n- **Excluir.** Não sabes o que lá está, e não podes corrigir.\n\nHá bons motivos do outro lado. Dados partilhados ajudam a encontrar doenças e criminosos. A privacidade não é absoluta. Mas a pergunta honesta não é \"tens algo a esconder?\". É **quem decide, com que limites, e quem responde quando corre mal?**\n\nE há isto: \"não tenho nada a esconder\" depende de **quem manda**. A lista de quem pertencia a certa religião era inofensiva em 1930, em vários países da Europa.",
+   "example": "Uma aplicação de corrida mostra o teu percurso aos amigos. Inofensivo. Com três meses de percursos, sabe-se onde moras, a que horas sais e as semanas em que a casa está vazia. Nenhuma corrida revelava isto. E tu nunca decidiste contá-lo. Decidiste noventa vezes contar uma corrida.",
+   "application": "Escolhe um serviço que uses muito e pede-lhe uma cópia dos teus dados. Na União Europeia tens esse direito, e costuma estar nas definições da conta. Procura três coisas que não te lembravas de ter dado. A pergunta deixa de ser teórica.",
+   "extra": "Há dados que nem são teus para dar. Quando ofereces os teus contactos a uma aplicação, deste os números de duzentas pessoas que não foram perguntadas.",
+   "sources": [
+    {
+     "title": "Why Privacy Matters Even if You Have 'Nothing to Hide'",
+     "author": "Daniel J. Solove, The Chronicle of Higher Education",
+     "year": 2011,
+     "url": "https://www.uvm.edu/~dguber/POLS21/articles/solove.htm"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque prefere Solove comparar o problema a Kafka, e não só a Orwell?",
+     "options": [
+      "Porque Kafka era jurista",
+      "Porque o maior mal pode ser haver decisões sobre ti com dados que não vês nem corriges",
+      "Porque a vigilância já não existe",
+      "Porque Orwell defendia a vigilância"
+     ],
+     "answer": 1,
+     "explanation": "Mesmo sem ninguém a espiar, perder o controlo sobre os registos já causa dano."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode juntar dados inofensivos ser um problema?",
+     "answer": "Porque a combinação revela o que nenhum revelava sozinho, como uma doença ou os horários de uma casa vazia. A pessoa consentiu em cada pedaço, e nunca no conjunto.",
+     "explanation": "É por isso que perguntar \"este dado é sensível?\" não chega."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 5: porque é a redundância útil, se ocupa espaço?",
+     "answer": "Porque deixa perceber a mensagem quando uma parte se perde ou se estraga. Tirá-la poupa espaço e deixa a mensagem mais frágil.",
+     "explanation": "Numa sala barulhenta, dá jeito que as palavras se adivinhem."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 8: o cadeado do navegador diz que o site é honesto?",
+     "answer": "Não. Diz que a ligação é cifrada e que o endereço foi confirmado. Um burlão também pode ter um endereço com cadeado.",
+     "explanation": "Lê o endereço com atenção."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "\"Nada a esconder\"",
+     "back": "Supõe que a privacidade só serve para esconder o mal. Protege também o controlo sobre a tua vida."
+    },
+    {
+     "id": "f2",
+     "front": "Quatro problemas",
+     "back": "Juntar, mudar de uso, distorcer e excluir."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-11",
+   "date": "2027-10-11",
+   "day": 284,
+   "title": "Quem ganha com um assistente que sabe tudo",
+   "theme": "Computação e tecnologia",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Ler dois estudos com resultados opostos sobre IA no trabalho",
+    "Desconfiar da impressão de rapidez"
+   ],
+   "concept": "Num centro de atendimento, a inteligência artificial fez subir a produção 15%. Num grupo de programadores experientes, fê-los demorar mais 19%, enquanto juravam que iam mais depressa.",
+   "explanation": "O que faz a inteligência artificial ao trabalho? Dois estudos muito citados parecem contradizer-se. Vale a pena lê-los em conjunto.\n\n**Primeiro.** Uma empresa deu a **5172** operadores de apoio ao cliente um assistente que sugeria respostas durante a conversa. Resolveram mais **15%** de problemas por hora. O interessante é **quem** ganhou: os novos e menos hábeis melhoraram muito, e os melhores quase nada. O assistente tinha aprendido com as conversas dos bons, e passava os seus truques aos outros.\n\n**Segundo.** Em 2025, a organização METR deu a **16** programadores muito experientes tarefas reais nos **seus próprios** projetos. Ao acaso, nuns casos podiam usar IA, noutros não. Com IA demoraram **19% mais**. Esperavam poupar 24%. No fim, ainda achavam que tinham poupado 20%.\n\nFixa este último número. Não mede a máquina. Mede **como nos enganamos** sobre a nossa rapidez. Estar menos cansado parece-se muito com ir mais depressa.\n\nComo podem os dois ser verdade? Um novato numa tarefa comum recebe a ajuda de quem já sabe. Um especialista na sua casa sabe mais do que a ajuda, e gasta tempo a **verificar**.\n\nAgora a cautela, que é a melhor parte. O estudo dos programadores usava ferramentas do início de 2025 e era pequeno. No ano seguinte, a mesma equipa repetiu, com ferramentas novas, e os sinais apontavam para **ganho**. Mas avisou que já não confiava no número: muitos programadores **recusavam** tarefas sem IA, e isso estragava a comparação.\n\nNum assunto que muda todos os anos, um estudo é uma **fotografia com data**. Quando ouvires \"aumenta a produtividade X%\", pergunta: de quem, em que tarefa, em que ano, e medido como? E falta outra pergunta, que nenhum dos dois responde: se se produz mais, **quem fica com a diferença?**",
+   "example": "Dois tradutores recebem um rascunho feito por uma máquina. A tradutora nova corrige-o em 2 horas, em vez das 4 que levaria. O veterano lia o original e escrevia bem à primeira, em 2 horas. Agora lê o rascunho, desconfia, volta ao original e refaz: 2 horas e meia. O patrão, contente com a média, passa a pagar aos dois à página de rascunho.",
+   "application": "Escolhe uma tarefa que faças com ajuda de IA, ou com outra ferramenta. Da próxima vez, prevê o tempo, mede-o com relógio, e na vez seguinte faz sem. Compara com o que sentiste. Duas medidas não provam nada sobre o mundo, mas dizem alguma coisa sobre a tua intuição.",
+   "extra": "Há um efeito que demora a aparecer. Se os principiantes aprendem apoiados numa sugestão, continuam a aprender? No centro de atendimento, quando o sistema falhou por umas horas, quem já o usava há tempo manteve parte do ganho. Mas é um caso só.",
+   "sources": [
+    {
+     "title": "Generative AI at Work",
+     "author": "Erik Brynjolfsson, Danielle Li e Lindsey Raymond, arXiv",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2304.11771"
+    },
+    {
+     "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+     "author": "METR",
+     "year": 2025,
+     "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+    },
+    {
+     "title": "We are Changing our Developer Productivity Experiment Design",
+     "author": "METR",
+     "year": 2026,
+     "url": "https://metr.org/blog/2026-02-24-uplift-update/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que ajuda a explicar que os dois estudos deem resultados opostos?",
+     "options": [
+      "Um deles foi inventado",
+      "A IA só funciona ao telefone",
+      "Num ajudava-se quem sabia pouco em tarefas comuns, e no outro especialistas em trabalho que dominavam",
+      "Os programadores não sabiam usar computadores"
+     ],
+     "answer": 2,
+     "explanation": "O ganho depende de quem recebe a ajuda e do que já sabia fazer sem ela."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que lição independente da IA dá o estudo dos programadores?",
+     "answer": "Que sentir que vamos depressa não é prova de que vamos. Demoraram mais 19% e continuaram convencidos de que tinham poupado 20%. É preciso medir.",
+     "explanation": "Menos esforço confunde-se com menos tempo."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Apoio ao cliente",
+     "back": "Mais 15% de problemas resolvidos por hora, sobretudo entre os menos experientes."
+    },
+    {
+     "id": "f2",
+     "front": "Programadores, início de 2025",
+     "back": "Mais 19% de tempo, com a sensação de menos 20%. Dados posteriores já apontavam para ganho."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-12",
+   "date": "2027-10-12",
+   "day": 285,
+   "title": "O programa que não pode existir",
+   "theme": "Computação e tecnologia",
+   "category": "ciencia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o problema da paragem",
+    "Distinguir difícil de impossível"
+   ],
+   "concept": "Há perguntas claras, com resposta de sim ou não, que nenhum computador poderá responder sempre. Não por falta de velocidade. Por lógica.",
+   "explanation": "O programa encravou. Está a pensar, ou não vai acabar nunca? Era ótimo ter um **inspetor**: dás-lhe qualquer programa, e ele responde \"vai parar\" ou \"nunca para\". Sempre certo.\n\nNão existe, e nunca vai existir. A demonstração cabe em poucas linhas.\n\nSupõe que o inspetor existe. Eu escrevo um programa, chamado **Do Contra**, que faz isto:\n\n1. Pergunta ao inspetor: \"o Do Contra vai parar?\"\n2. Se ele disser que **para**, fica às voltas para sempre.\n3. Se ele disser que **nunca para**, para já.\n\nO que responde o inspetor? Se disser que para, engana-se. Se disser que não para, engana-se. **Qualquer resposta é falsa.** Logo, um inspetor sempre certo não pode existir. A única coisa que supusemos foi ele, e deu um absurdo.\n\nChama-se **problema da paragem**. O caminho foi aberto por Alan **Turing** em 1936, quando ainda não havia computadores. Para provar que há coisas que nenhum método consegue fazer, teve de definir o que é um método. Inventou uma máquina imaginária, com uma fita e regras simples. Essa definição é a base da informática. **Mostrar um limite obrigou a descobrir a coisa.**\n\nAgora, o que **não** quer dizer.\n\nNão quer dizer que nunca se saiba. De muitos programas prova-se que param. O que não há é um método que sirva para **todos**.\n\nNão é questão de esperar por computadores melhores. É como procurar o maior número: não falta potência.\n\nE tem primos. Também não pode haver um antivírus perfeito, que decida sempre se um programa fará mal, nem um corretor que diga sempre se dois programas fazem o mesmo. Por isso as ferramentas reais **escolhem o erro**: umas dão alarmes a mais, outras deixam passar alguma coisa.\n\nHá limites que são desculpas. Este é dos verdadeiros.",
+   "example": "Um programa: \"Começa em 4. O número par é soma de dois primos? 4 = 2 + 2, sim. Passa ao seguinte: 6 = 3 + 3, 8 = 3 + 5… Se encontrares um que não seja, para.\" Vai parar? Ninguém sabe. É uma pergunta de matemática aberta desde 1742. Um inspetor perfeito resolvia-a, e a muitas outras. Dá uma ideia do que estávamos a pedir.",
+   "application": "Usa a ideia quando alguém prometer uma regra que decide **todos** os casos: um filtro que nunca se engana, uma lei sem exceções. Pergunta duas coisas. Em que casos falha? E, já que falha, para que lado prefiro que falhe?",
+   "extra": "A mesma estrutura está numa frase antiga: \"esta frase é falsa\". Se for verdadeira, é falsa. O truque é sempre fazer uma coisa falar **de si própria**.",
+   "sources": [
+    {
+     "title": "Halting problem",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Halting_problem"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que mostra o problema da paragem?",
+     "options": [
+      "Nenhum método decide, para todos os programas, se param ou não",
+      "Todos os programas acabam por parar",
+      "Os computadores atuais são lentos de mais",
+      "Nunca se pode saber se um programa concreto para"
+     ],
+     "answer": 0,
+     "explanation": "Há muitos casos que se conseguem decidir. O impossível é um método único que acerte em todos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Como mostra o programa Do Contra que o inspetor não pode existir?",
+     "answer": "Pergunta ao inspetor o que vai fazer e faz o contrário. Se ele diz que para, continua para sempre. Se diz que não para, para. Qualquer resposta está errada, por isso não há inspetor sempre certo.",
+     "explanation": "É uma prova por absurdo."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Problema da paragem",
+     "back": "Não há método geral que diga, para qualquer programa, se vai parar."
+    },
+    {
+     "id": "f2",
+     "front": "Difícil e impossível",
+     "back": "Difícil espera por melhores máquinas. Impossível por lógica, não."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-13",
+   "date": "2027-10-13",
+   "day": 286,
+   "title": "Não era contra as máquinas",
+   "theme": "Computação e tecnologia",
+   "category": "historia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Contar quem foram os luditas",
+    "Separar uma tecnologia das condições em que chega"
+   ],
+   "concept": "Chama-se ludita a quem tem medo de computadores. Os verdadeiros usavam máquinas todos os dias e sabiam muito bem quais queriam partir.",
+   "explanation": "Nottingham, Inglaterra, março de 1811. Há guerra, a comida está cara e falta trabalho. As tropas dispersam uma multidão que pede salários melhores. Nessa noite, numa aldeia vizinha, homens com martelos entram numa oficina e **partem os teares** de malha.\n\nOs ataques espalham-se pelo norte. As cartas de ameaça vêm assinadas por um tal **General Ludd**, que nunca existiu. Dizia-se que fora um aprendiz que anos antes partira a sua máquina numa fúria. Era um bom chefe: não podia ser preso.\n\nO governo respondeu com milhares de soldados e tornou a destruição de máquinas punível com a **morte**. Houve tiroteios, enforcados e muitos deportados para a Austrália. Em poucos anos, acabou.\n\nO que queriam? O tear de malha tinha mais de **duzentos anos**. Eram operários especializados e viviam das máquinas. Escreviam que atacavam quem as usava de forma **fraudulenta e enganosa**: para fugir às regras do ofício, empregar gente sem aprendizagem, pagar menos e vender meias que se desfaziam. Oficinas que pagavam bem foram muitas vezes deixadas em paz.\n\nPerderam. E a história foi contada por quem ganhou, de forma que a palavra passou a querer dizer medo do progresso.\n\nCostuma responder-se: afinal, tudo correu bem, somos mais ricos. A longo prazo, sim. Mas em Inglaterra os salários reais quase **não subiram durante décadas**, enquanto a produção crescia. Os historiadores discutem quanto tempo. Quem tinha trinta anos em 1811 não viveu no longo prazo.\n\nTambém não os transformes em santos. Queimaram, ameaçaram e mataram um industrial.\n\nFica uma distinção útil para qualquer novidade. Uma pergunta é: **esta máquina funciona?** Outra é: **quem decide como se usa, e quem fica com o ganho?** Os luditas foram acusados de responder mal à primeira. Estavam a fazer a segunda.",
+   "example": "Um armazém compra um programa que diz a cada pessoa que caixa ir buscar. Num, acaba-se com voltas inúteis, e sobra tempo para pausas. Noutro, o mesmo programa mede segundos e avisa quem abranda. No segundo, alguém tapa o sensor com fita-cola. O diretor escreve: \"resistência à tecnologia\". Foi a única coisa que não houve.",
+   "application": "Pensa numa tecnologia de que não gostas, ou numa que te irritou no trabalho. Escreve o que te incomoda e sublinha: é a **ferramenta**, ou é uma regra que veio com ela? Se for a regra, já sabes com quem é a conversa.",
+   "extra": "Os luditas de Yorkshire usavam martelos feitos pela mesma oficina que fabricava algumas das máquinas. Chamavam-lhes \"Grande Enoch\". Diziam: Enoch fê-las, Enoch há de parti-las.",
+   "sources": [
+    {
+     "title": "What the Luddites Really Fought Against",
+     "author": "Richard Conniff, Smithsonian Magazine",
+     "year": 2011,
+     "url": "https://www.smithsonianmag.com/history/what-the-luddites-really-fought-against-264412/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Contra o que lutavam sobretudo os luditas?",
+     "options": [
+      "Contra todas as máquinas, por medo",
+      "Contra a eletricidade",
+      "Contra os estrangeiros",
+      "Contra o uso de máquinas para fugir às regras do ofício e baixar salários"
+     ],
+     "answer": 3,
+     "explanation": "Trabalhavam com teares há gerações. O alvo eram as condições em que alguns patrões os usavam."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não chega dizer \"a longo prazo ficámos mais ricos\" para responder aos luditas?",
+     "answer": "Porque o ganho demorou décadas a chegar à maioria e não compensou quem perdeu o ofício. Que o conjunto melhore não diz quem pagou o caminho.",
+     "explanation": "O argumento é verdadeiro sobre o conjunto e fraco sobre aquelas pessoas."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Luditas, 1811–1816",
+     "back": "Operários especializados que partiam máquinas usadas para baixar salários e qualidade."
+    },
+    {
+     "id": "f2",
+     "front": "Duas perguntas",
+     "back": "A máquina funciona? E quem decide como se usa e fica com o ganho?"
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-14",
+   "date": "2027-10-14",
+   "day": 287,
+   "title": "Quando o piloto automático desiste",
+   "theme": "Computação e tecnologia",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar as ironias da automação",
+    "Preparar-se para o momento em que a máquina falha"
+   ],
+   "concept": "Quanto melhor é a máquina, menos treina a pessoa. E só lhe devolve o comando no pior momento possível.",
+   "explanation": "Um de junho de 2009, sobre o Atlântico, de noite. O gelo entope os sensores de velocidade de um avião da Air France. Sem números de confiança, o piloto automático faz o que deve: **desliga-se**. Em segundos, os pilotos têm de voar à mão, a grande altitude, em turbulência, com instrumentos que se contradizem.\n\nUm deles puxa o nariz para cima. O avião perde sustentação. O alarme de perda soa durante **54 segundos**. A tripulação nunca percebe o que está a acontecer. Morreram as 228 pessoas a bordo.\n\nO avião podia voar. O relatório apontou falhas de equipamento e de desenho, e também isto: os pilotos quase não tinham treino para voar à mão naquelas condições.\n\nA psicóloga Lisanne **Bainbridge** tinha descrito o problema em **1983**, num artigo chamado *As Ironias da Automação*. São três.\n\n**Automatiza-se o fácil e fica para a pessoa o difícil.** Ela só entra quando o caso é tão estranho que a máquina não sabe.\n\n**Perde-se a mão.** Uma competência que não se usa enferruja. Quem vigia durante anos já não sabe fazer.\n\n**Vigiar é insuportável.** Ninguém consegue olhar com atenção para uma coisa que corre sempre bem. O olhar está lá, e a cabeça foi-se embora.\n\nA conclusão dela é contra a intuição: quanto mais automático o sistema, **mais treino** a pessoa precisa.\n\nIsto não é um argumento contra os automatismos. Voar é hoje muito mais seguro do que quando se voava à mão, em boa parte graças a eles. O problema é pensar que, por a máquina fazer 99%, a pessoa se tornou dispensável. Tornou-se **rara e decisiva**.\n\nVale para carros que quase conduzem sozinhos, para o GPS e para quem deixa um programa escrever por si. A pergunta é: **se isto falhar às três da manhã, ainda sei?**",
+   "example": "Dois amigos vivem na mesma cidade há cinco anos. Um usa sempre o GPS. O outro usa-o nos sítios novos e olha para as ruas. Um dia não há rede. O primeiro está a oitocentos metros de casa e não sabe para que lado. Não perdeu o sentido de orientação. Nunca o chegou a treinar.",
+   "application": "Escolhe uma coisa que uma máquina faz por ti e que te faria falta: contas de cabeça, um caminho, um número de telefone importante, estacionar sem câmara. Faz à mão **uma vez por mês**. Não é nostalgia. É um simulacro.",
+   "extra": "As companhias aéreas têm uma resposta para isto: simuladores, onde se treina de propósito o que quase nunca acontece. Depois de 2009, o treino de perdas a grande altitude foi reforçado.",
+   "sources": [
+    {
+     "title": "Ironies of Automation",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ironies_of_Automation"
+    },
+    {
+     "title": "Air France Flight 447 Crash Causes in Part Point to Automation Paradox",
+     "author": "Robert N. Charette, IEEE Spectrum",
+     "year": 2012,
+     "url": "https://spectrum.ieee.org/riskfactor/aerospace/aviation/air-france-flight-447-crash-caused-by-a-combination-of-factors"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque precisa de mais treino quem vigia um sistema muito automático?",
+     "options": [
+      "Porque as máquinas avariam todos os dias",
+      "Porque só intervém nos casos raros e difíceis, com pouca prática recente",
+      "Porque tem de saber programar",
+      "Porque a lei não deixa usar automatismos"
+     ],
+     "answer": 1,
+     "explanation": "A máquina fica com o fácil. À pessoa sobram os casos que ela não resolve, e já sem prática."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não é este um argumento para tirar os automatismos dos aviões?",
+     "answer": "Porque, no conjunto, tornaram os voos mais seguros. O que se pede é desenhá-los a contar com a pessoa e treiná-la para os momentos em que eles desistem.",
+     "explanation": "Um risco novo não anula um ganho maior. Obriga a tratá-lo."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Ironias da automação",
+     "back": "A pessoa fica com o que é difícil, perde a prática e tem de vigiar o que quase nunca falha."
+    },
+    {
+     "id": "f2",
+     "front": "Pergunta às três da manhã",
+     "back": "Se isto falhar agora, ainda sei fazer?"
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-15",
+   "date": "2027-10-15",
+   "day": 288,
+   "title": "Podes rasgar este quadrado",
+   "theme": "Computação e tecnologia",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como um código corrige erros sozinho",
+    "Descrever as partes de um código QR"
+   ],
+   "concept": "Um código QR pode ter quase um terço estragado e continuar a ler-se. Não é magia do telemóvel. É aritmética posta lá de propósito.",
+   "explanation": "Em 1994, a empresa japonesa Denso precisava de seguir milhares de peças de automóvel. O código de barras só levava uns 12 algarismos, e as mãos tinham óleo. O engenheiro Masahiro **Hara** imaginou um quadrado inspirado no jogo do **Go**, com pedras pretas e brancas numa grelha. Cabem até **7000 algarismos**.\n\nOlha para um. Os **três quadrados** grandes nos cantos dizem ao leitor onde está o código e para que lado está virado. Têm uma proporção, 1:1:3:1:1 entre preto e branco, que Hara procurou durante meses por quase não aparecer em papéis e embalagens.\n\nO melhor não se vê. Uma parte dos quadradinhos **não traz a mensagem**. Traz contas sobre ela. Se uma mancha tapar um bocado, o telemóvel usa as contas para **recalcular** o que falta. Conforme o nível escolhido, recupera até cerca de **30%**.\n\nComo é possível? Começa pelo mais simples: repetir. Digo \"sim, sim, sim\". Se ouvires \"sim, não, sim\", sabes que houve um erro e **qual** era. Corrigiste sem me perguntar. Mas triplicar é caro.\n\nHá maneiras mais espertas. Se te der três números e a **soma**, e um deles se apagar, encontras o que falta. Com contas mais elaboradas, corrige-se muito com pouco. É a redundância da semana passada, mas **desenhada**: tira-se a que sobra ao acaso e põe-se a que protege.\n\nUsa-se em toda a parte. As sondas espaciais mandam fotografias com um sinal mais fraco do que uma lâmpada, e chegam limpas. Os algarismos de controlo do NIF, do IBAN ou de um código de barras são uma versão pobre da mesma ideia: não corrigem, mas **avisam** quando te enganas a escrever.\n\nA lição é geral. Não se evita todo o erro. **Constrói-se contando com ele.**",
+   "example": "Quatro algarismos numa grelha de 2 por 2, com a soma de cada linha e coluna:\n\n3  5 | 8\n2  7 | 9\n5 12\n\nAlguém troca o 7 por 1. A segunda linha soma 3, e devia dar 9. A segunda coluna soma 6, e devia dar 12. As duas queixas cruzam-se num só sítio, e faltam 6. Era 7. **Encontraste e corrigiste**, sem ver o original.",
+   "application": "Quando deres uma informação que não pode falhar, junta-lhe uma verificação diferente: \"terça, **dia 19**\", \"o número acaba em 42, e a soma é 31\". Se o outro se enganar numa parte, a outra denuncia. E não leias um código QR colado por cima de outro: a correção de erros não te protege de burlas.",
+   "extra": "Os logótipos no meio de alguns códigos são um abuso simpático: tapam dados verdadeiros, e o código lê-se na mesma porque a correção trata o logótipo como sujidade.",
+   "sources": [
+    {
+     "title": "How a Board Game and Skyscrapers Inspired the Development of the QR Code",
+     "author": "Joanna Goodrich, IEEE Spectrum",
+     "year": 2020,
+     "url": "https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque se lê um código QR com uma parte tapada?",
+     "options": [
+      "Porque o telemóvel procura o código na internet",
+      "Porque todos os códigos são iguais",
+      "Porque leva contas a mais que permitem recalcular o que falta",
+      "Porque a parte tapada está sempre vazia"
+     ],
+     "answer": 2,
+     "explanation": "Uma parte do quadrado é redundância calculada. Serve para reconstruir dados perdidos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Qual é a diferença entre detetar e corrigir um erro?",
+     "answer": "Detetar é saber que algo está errado, como com os algarismos de controlo de um IBAN, e pedir outra vez. Corrigir é ter informação suficiente para descobrir qual era o valor certo.",
+     "explanation": "Corrigir pede mais redundância. Usa-se quando não se pode perguntar de novo."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Correção de erros",
+     "back": "Juntar contas à mensagem para poder reconstruir o que se perder."
+    },
+    {
+     "id": "f2",
+     "front": "Código QR, 1994",
+     "back": "Denso, Masahiro Hara. Recupera até cerca de 30% de estrago."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-16",
+   "date": "2027-10-16",
+   "day": 289,
+   "title": "Pergunta como quem contrata",
+   "theme": "Computação e tecnologia",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Pedir bem a um assistente de IA",
+    "Verificar o que ele diz conforme o risco"
+   ],
+   "concept": "Um advogado entregou ao tribunal seis casos que não existiam. Tinha perguntado ao programa se eram verdadeiros. O programa disse que sim.",
+   "explanation": "Nova Iorque, 2023. Dois advogados entregam um documento com decisões antigas que apoiam o seu cliente. O outro lado não as encontra. O juiz pede cópias. Tinham sido **inventadas** por um assistente de IA, com nomes, datas e citações. Um deles tinha perguntado ao programa se os casos eram reais. Respondeu que sim, e que estavam nas bases de dados habituais. Multa: 5000 dólares.\n\nNão falharam por usar a ferramenta. Falharam por **pedir à testemunha que confirmasse a si própria**.\n\nPensa num assistente destes como num estagiário rápido, culto, cheio de vontade de agradar e que nunca diz \"não sei\" sem lho pedirem. Contratavas uma pessoa assim. Mas mudavas a maneira de pedir.\n\n**Dá contexto.** Para quem é, para que serve, o que já tentaste. \"Escreve um e-mail\" dá um texto de ninguém.\n\n**Mostra um exemplo** do que gostas. Vale mais do que cinco adjetivos.\n\n**Pede o material para verificar**: \"diz-me a frase exata e onde a encontro\". Depois **vai lá ver**. Uma referência só existe quando a abres.\n\n**Pede objeções**, e não aprovação. \"O meu plano é bom?\" recebe um sim. \"Dá-me as três razões mais fortes para falhar\" recebe trabalho.\n\n**Não lhe dês** palavras-passe, dados de saúde de outras pessoas ou documentos que não são teus.\n\nQuanto verificar? Depende de duas coisas: **o que custa estar errado** e **se consegues reparar no erro**. Ideias para um jantar: usa e pronto. Um texto teu, resumido: lê, porque conheces o original. Uma dose de medicamento, um prazo legal, um valor de imposto: nunca sem a fonte oficial ou um profissional.\n\nO perigo maior está no meio: assuntos que **não conheces**, com respostas **bem escritas**. A segurança do tom não muda quando a resposta está errada.",
+   "example": "Pedido fraco: \"Fala-me de caldeiras.\"\n\nPedido bom: \"Vou comprar uma caldeira usada para uma casa com duas pessoas. Tenho até sexta. Não percebo nada disto. Faz-me dez perguntas para pôr ao vendedor, explica porque importa cada uma e diz-me quais só um técnico certificado pode confirmar.\"\n\nO segundo demorou mais um minuto. E a última frase obriga-o a dizer **onde acaba** o que serve para alguma coisa.",
+   "application": "Pega num assunto que **conheças muito bem** e faz cinco perguntas a um destes programas. Conta os erros e repara no tom com que foram ditos. Guarda essa impressão para quando perguntares sobre o que não conheces.",
+   "extra": "Pedir \"não inventes\" ajuda pouco. Pedir \"se não tiveres a certeza, escreve NÃO SEI e diz-me como posso descobrir\" ajuda mais. Dá-lhe uma saída que não seja adivinhar.",
+   "sources": [
+    {
+     "title": "Mata v. Avianca, Inc.",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mata_v._Avianca,_Inc."
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual foi o erro central dos advogados?",
+     "options": [
+      "Usarem o programa como única confirmação do que ele próprio tinha dito",
+      "Escreverem o pedido em inglês",
+      "Usarem um computador no tribunal",
+      "Terem citado casos antigos de mais"
+     ],
+     "answer": 0,
+     "explanation": "Uma fonte não se confirma a si própria. Era preciso procurar os casos numa base de dados independente."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que duas perguntas ajudam a decidir quanto verificar?",
+     "answer": "O que custa se estiver errado, e se eu conseguia reparar no erro. Se custa muito ou não conseguias reparar, vais à fonte oficial ou a um profissional.",
+     "explanation": "O caso mais traiçoeiro é uma resposta bem escrita sobre um assunto que não conheces."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Verificar",
+     "back": "Uma referência só existe quando a abres. Não perguntes ao programa se é verdadeira."
+    },
+    {
+     "id": "f2",
+     "front": "Pedir objeções",
+     "back": "\"Três razões para isto falhar\" vale mais do que \"isto está bom?\""
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-17",
+   "date": "2027-10-17",
+   "day": 290,
+   "title": "O computador diz que roubaste",
+   "theme": "Computação e tecnologia",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Contar o caso dos Correios britânicos",
+    "Discutir quem deve provar que a máquina errou"
+   ],
+   "concept": "Faltava dinheiro nas contas de centenas de estações de correios. Só o programa o dizia. Acreditaram no programa.",
+   "explanation": "A partir de 1999, os Correios britânicos deram às suas estações um programa de contabilidade, o **Horizon**. Pouco depois, faltava dinheiro. Não numa. Em centenas.\n\nQuem geria cada estação respondia, por contrato, pelas diferenças. Muitos pagaram do seu bolso, venderam a casa, pediram emprestado à família. Mais de **900** foram processados. Mais de **200** foram presos. Quase todos diziam o mesmo: não tirei nada, é o sistema. A pelo menos uma mulher disseram que era a **única** a queixar-se.\n\nO programa tinha **erros**. Num deles, carregar outra vez numa tecla com o ecrã parado repetia a operação. E técnicos da empresa que o fez podiam mexer à distância nas contas, coisa que os Correios negavam. Um tribunal reconheceu-o em **2019**. O inquérito público concluiu que pelo menos **13** pessoas podem ter-se suicidado por causa disto. Em 2024 foi preciso uma lei para anular as condenações.\n\nDe quem é a culpa? De quem escreveu o erro? Todos os programas têm erros. O que o torna um escândalo veio **depois**.\n\nEm Inglaterra, os tribunais **presumiam** que um computador funcionou bem, salvo prova em contrário. Em 2026, a regra ainda valia, mas estava a ser revista. Quem está acusado tem de mostrar o erro. Mas o programa e os registos estão nas mãos de quem acusa. É pedir a alguém que prove que a balança está avariada, sem o deixar ver a balança.\n\nO filósofo diria que há duas perguntas misturadas. Uma é de **conhecimento**: o que merece mais crédito, a palavra de uma pessoa ou um registo? A outra é de **justiça**: quem deve carregar o risco de um engano? O mais fraco, ou quem escolheu o sistema?\n\nE uma terceira, para ti. Muitos gestores viam os casos somar-se. Cada um olhava para o **seu**. Quase ninguém com poder para parar perguntou se era provável que tanta gente honesta se tivesse tornado ladra **depois de mudar o programa**.",
+   "example": "Num prédio, trocam-se os contadores da água. No mês seguinte, 40 famílias em 60 recebem contas triplas. A empresa escreve a cada uma: \"O seu consumo aumentou.\" Cada família, sozinha, desconfia da torneira. Só no elevador, quando falam umas com as outras, percebem que o que mudou não foram elas. A informação estava toda na empresa desde o primeiro dia.",
+   "application": "Pensa numa decisão automática que te afete: uma multa, uma avaliação, um crédito recusado. Procura três coisas: a quem se reclama, se uma pessoa a pode mudar e se te dizem a razão. Se faltar alguma, já sabes que pergunta fazer por escrito.",
+   "extra": "Parte da mudança veio de uma série de televisão, em janeiro de 2024. Os factos eram públicos há anos. Em poucos dias, o governo prometeu uma lei. Em maio, foi aprovada.",
+   "sources": [
+    {
+     "title": "British Post Office scandal",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/British_Post_Office_scandal"
+    },
+    {
+     "title": "The legal rule that computers are presumed to be operating correctly – unforeseen and unjust consequences",
+     "author": "Nicholas Bohm e outros, Bentham's Gaze, University College London",
+     "year": 2022,
+     "url": "https://www.benthamsgaze.org/?p=4184"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque era injusta, neste caso, a regra que presume que o computador funcionou bem?",
+     "options": [
+      "Porque os computadores erram sempre",
+      "Porque os juízes não sabiam usar computadores",
+      "Porque o programa era estrangeiro",
+      "Porque o acusado tinha de provar um erro a que só o acusador tinha acesso"
+     ],
+     "answer": 3,
+     "explanation": "O risco do engano caía em quem tinha menos poder e menos informação."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que padrão devia ter levantado suspeitas cedo?",
+     "answer": "Terem aparecido tantos casos iguais, em gente sem antecedentes, logo depois de mudar o programa. Era mais provável um erro comum do que centenas de roubos ao mesmo tempo.",
+     "explanation": "Olhar caso a caso esconde o padrão."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 12: o que não pode existir, segundo o problema da paragem?",
+     "answer": "Um método que diga, para qualquer programa, se ele vai parar ou não. Para muitos programas concretos, consegue saber-se.",
+     "explanation": "A prova usa um programa que faz o contrário do que se prevê."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 14: quais são as ironias da automação?",
+     "answer": "A máquina fica com o fácil e a pessoa com o difícil. A pessoa perde a prática. E tem de vigiar uma coisa que quase nunca falha, o que ninguém faz bem.",
+     "explanation": "Mais automático pede mais treino."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Horizon",
+     "back": "Programa com erros que levou a mais de 900 processos contra gente dos Correios britânicos."
+    },
+    {
+     "id": "f2",
+     "front": "Ónus da prova",
+     "back": "Pergunta quem tem de mostrar o erro, e se tem acesso ao que é preciso para o mostrar."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-18",
+   "date": "2027-10-18",
+   "day": 291,
+   "title": "O desastre que não aconteceu",
+   "theme": "Computação e tecnologia",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o paradoxo da prevenção",
+    "Avaliar uma despesa cujo sucesso é invisível"
+   ],
+   "concept": "Gastaram-se uns 300 mil milhões de dólares para que nada acontecesse no dia 1 de janeiro de 2000. Nada aconteceu. Muita gente concluiu que tinha sido dinheiro deitado fora.",
+   "explanation": "Nos anos 1960, a memória dos computadores era caríssima. Poupava-se em tudo, e escrevia-se o ano com **dois** algarismos: 67, 68. Funcionava. Ninguém pensava que aqueles programas ainda estariam a trabalhar em 1999.\n\nEstavam. À meia-noite, 99 passaria a **00**. Para muitos programas, seria 1900. Juros de cem anos negativos, cartões caducados, sistemas a desligar-se. Chamou-se **bug do ano 2000**.\n\nReviram-se milhões de linhas de código. Estima-se que se tenham gastado uns **300 mil milhões de dólares** no mundo. Chegou o dia. Houve falhas pequenas, espalhadas. E começou outra história: tinha sido **histeria**.\n\nÉ uma armadilha de raciocínio, o **paradoxo da prevenção**: quanto melhor resulta, mais parece inútil. O desastre evitado não se vê. Só se vê a conta.\n\nMas não caias no erro oposto. \"Não aconteceu nada, logo a prevenção resultou\" também **não está provado**. Os críticos têm um argumento sério: houve países e pequenas empresas que gastaram muito menos e não sofreram muito mais. Os defensores respondem que esses dependiam menos de computadores, ou usaram correções já feitas por outros. Um investigador que acompanhou o assunto calculou que 80 a 90% do dinheiro foi bem gasto. É uma opinião informada, e não uma medida.\n\nComo se avalia então? Não pelo resultado, mas pelo que se **sabia antes**:\n\n- Qual era a probabilidade de correr mal?\n- Quanto custaria?\n- Quanto custava evitar?\n\nUm seguro de casa que nunca usaste não foi um mau negócio. E houve indícios do perigo: os **ensaios** e as revisões de código feitos antes da data mostraram falhas à espera de acontecer.\n\nIsto pesa nas contas de quem governa. Cortar na manutenção dá poupança **este ano**. O custo aparece daqui a dez, a outro. Quem evita um incêndio não inaugura nada.",
+   "example": "Uma câmara gasta 200 mil euros por ano a limpar ribeiras. Durante seis anos, não há cheias. Um candidato promete acabar com a despesa: \"Para quê, se nunca há cheias?\" Ganha. Dois anos depois, uma chuva forte leva doze casas. Custo: 4 milhões. O candidato diz que foi uma chuva excecional. Pode ser verdade. Ninguém consegue mostrar-lhe o ano em que as ribeiras estavam limpas e choveu o mesmo.",
+   "application": "Escolhe uma despesa tua de prevenção: revisão do carro, dentista, cópia das fotografias. Escreve a probabilidade de correr mal sem ela, o custo se correr e o preço. Vê se a manténs pelas razões certas. Alguma pode ser só hábito.",
+   "extra": "Vem aí outro. Muitos sistemas contam os segundos desde 1970 num espaço que se esgota a 19 de janeiro de **2038**. Já se está a corrigir. Se correr bem, vais ouvir que foi exagero.",
+   "sources": [
+    {
+     "title": "If you think the millennium bug was a hoax, here comes a history lesson",
+     "author": "Nir Oren, The Conversation",
+     "year": 2019,
+     "url": "https://theconversation.com/if-you-think-the-millennium-bug-was-a-hoax-here-comes-a-history-lesson-129042"
+    },
+    {
+     "title": "Was Y2K a Waste?",
+     "author": "Farhad Manjoo, Slate",
+     "year": 2009,
+     "url": "https://slate.com/technology/2009/11/was-y2k-a-waste.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que é o paradoxo da prevenção?",
+     "options": [
+      "Prevenir causa o desastre",
+      "Quando a prevenção resulta, parece que não era precisa",
+      "Só se previne o que já aconteceu",
+      "Prevenir é sempre barato"
+     ],
+     "answer": 1,
+     "explanation": "O sucesso é a ausência de uma coisa. Vê-se a despesa e não se vê o que foi evitado."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não se deve julgar a prevenção só pelo resultado?",
+     "answer": "Porque o mesmo resultado, nada, aparece quando ela funcionou e quando não era precisa. Deve julgar-se pelo que se sabia antes: a probabilidade, o custo do desastre e o preço de o evitar.",
+     "explanation": "Comparar com quem não se preveniu também ajuda, se os casos forem parecidos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Paradoxo da prevenção",
+     "back": "Quanto melhor resulta, mais parece ter sido inútil."
+    },
+    {
+     "id": "f2",
+     "front": "Bug do ano 2000",
+     "back": "Anos com dois algarismos. Correção estimada em 300 mil milhões de dólares."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-19",
+   "date": "2027-10-19",
+   "day": 292,
+   "title": "O carteiro e a idade do universo",
+   "theme": "Computação e tecnologia",
+   "category": "ciencia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que é um crescimento explosivo de possibilidades",
+    "Distinguir encontrar uma solução de a verificar"
+   ],
+   "concept": "Tens dezanove encomendas. Qual é o caminho mais curto? A pergunta parece de papel e lápis. Experimentar todas as respostas ocupava um computador rápido durante quase dois anos. Com vinte e quatro, milhões de anos.",
+   "explanation": "Sais de casa, passas por umas quantas moradas e voltas. Queres o percurso **mais curto**. Com 3 paragens, fazes de cabeça. Contando a tua casa como uma delas, com 10 há mais de **180 mil** percursos. Com 20, são 60 mil biliões.\n\nÉ a **explosão combinatória**. Cada morada nova não soma, **multiplica**. Um computador que visse mil milhões de percursos por segundo demorava três segundos com 14 paragens, quase dois anos com 20 e uns dez milhões de anos com 25. Com 28, passava mais de dez vezes a **idade do universo**. Comprar um computador mil vezes mais rápido dá-te mais **duas ou três** moradas.\n\nÉ o **problema do caixeiro-viajante**. Aparece nas entregas, nos furos de uma placa eletrónica, na leitura de ADN.\n\nEntão como se faz? De duas maneiras.\n\n**Contentar-se com quase.** Vai sempre à morada mais próxima e depois desfaz os cruzamentos. Não é perfeito e costuma ficar perto. É a regra do \"bom o suficiente\", de agosto.\n\n**Ser esperto.** Em vez de ver todos, prova-se que famílias inteiras de percursos não podem ganhar. Assim se encontrou, em 2006, o melhor caminho para **85 900** pontos, com prova. Mas não há garantia de que a esperteza funcione sempre.\n\nPor baixo está uma das maiores perguntas em aberto. Há problemas em que é difícil **encontrar** a solução, mas fácil **verificar** uma que te deem, como um sudoku. Será que todos esses têm, no fundo, um método rápido que ainda não descobrimos? Chama-se **P versus NP**. Há um milhão de dólares para quem responder. Quase todos os especialistas apostam que não. Ninguém o provou.\n\nSe a resposta fosse \"sim, e aqui está um método prático\", muito do que se faz à custa de sorte ficava automático. E a segurança do dia 8, baseada em contas difíceis de desfazer, caía. **Vivemos em parte graças a problemas que ninguém sabe resolver depressa.**",
+   "example": "Quatro casas nos cantos de um quadrado de 1 km de lado. Dar a volta: 4 km. Cortar pelas duas diagonais: 2 lados e 2 diagonais, 2 + 2,8 = 4,8 km. Num mapa, o segundo percurso tem um **cruzamento**. É uma regra que funciona sempre em terreno plano: se o caminho se cruza a si próprio, há um mais curto. Desfazer cruzamentos já te deixa muito melhor do que andar ao acaso.",
+   "application": "Na próxima volta com seis ou mais paragens, marca-as num mapa e desenha um percurso sem cruzamentos, em anel. Compara com a ordem em que as ias fazer. E lembra-te de que a rota real tem horários e semáforos: o caminho mais curto pode não ser o melhor.",
+   "extra": "Uma equipa calculou o percurso pedestre mais curto pelos 49 687 *pubs* do Reino Unido. Outra trata de mais de mil milhões de estrelas, onde se sabe que a solução está muito perto da melhor, e não que é a melhor.",
+   "sources": [
+    {
+     "title": "The Traveling Salesman Problem",
+     "author": "William Cook, University of Waterloo",
+     "url": "https://www.math.uwaterloo.ca/tsp/index.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque não basta um computador mais rápido para resolver o percurso com muitas paragens?",
+     "options": [
+      "Porque os mapas têm erros",
+      "Porque os computadores não sabem geografia",
+      "Porque cada paragem multiplica o número de percursos, e a velocidade só acrescenta duas ou três paragens",
+      "Porque o problema não tem solução"
+     ],
+     "answer": 2,
+     "explanation": "A solução existe. O que cresce sem controlo é o trabalho de ver todas as hipóteses."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Dá um exemplo de problema difícil de resolver e fácil de verificar.",
+     "answer": "Um sudoku: preenchê-lo pode demorar muito, mas ver se um preenchido está certo é rápido. Também encontrar os dois primos que dão um número muito grande.",
+     "explanation": "P versus NP pergunta se essa diferença é real em todos os casos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Explosão combinatória",
+     "back": "Cada elemento novo multiplica as hipóteses. 10 paragens, casa incluída: 181 mil percursos. 20: 60 mil biliões."
+    },
+    {
+     "id": "f2",
+     "front": "P versus NP",
+     "back": "Se é fácil verificar, será sempre fácil encontrar? Ninguém sabe."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-20",
+   "date": "2027-10-20",
+   "day": 293,
+   "title": "Ninguém lhe queria tocar",
+   "theme": "Computação e tecnologia",
+   "category": "historia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Contar o que é um compilador e quem o defendeu",
+    "Perceber porque se resiste a quem facilita"
+   ],
+   "concept": "Grace Hopper tinha um programa que escrevia programas. Mostrou-o. Disseram-lhe que os computadores só sabiam fazer contas.",
+   "explanation": "Nos primeiros computadores, programar era escrever **números**: o código de cada operação, o sítio de cada valor. Um engano num algarismo, e uma noite perdida. Quem sabia fazê-lo tinha orgulho nisso.\n\nGrace **Hopper**, matemática, trabalhara na marinha americana com um dos primeiros computadores, no fim da guerra. Reparou que se copiavam sempre os mesmos bocados, à mão, com erros novos de cada vez. Porque não deixar a **máquina** copiar? Em 1952 tinha um programa, o **A-0**, que recebia instruções abreviadas, ia buscar os bocados e montava o resto. Chamou-lhe **compilador**.\n\nContou mais tarde que o tinha a funcionar e que ninguém lhe queria tocar. Diziam-lhe que os computadores só faziam aritmética.\n\nA seguir foi mais longe. Queria programas em **palavras inglesas**, porque quem percebia de salários ou de armazéns não queria símbolos. Também lhe disseram que não: os computadores não percebiam inglês. Claro que não. Mas podiam **traduzir** palavras combinadas para números. O seu trabalho abriu caminho ao **COBOL**, de 1959, criado por um comité. Bancos e Estados ainda o usam, e há quem seja bem pago por o perceber.\n\nCada geração repetiu a resistência. Escrever em linguagens mais humanas \"não era programar a sério\". O argumento tinha alguma razão: perdia-se controlo e velocidade. E tinha outra coisa por baixo: o que era difícil dava **estatuto**.\n\nÉ esse o padrão a guardar. Uma ferramenta que torna fácil uma coisa difícil ameaça quem a sabe fazer. O que costuma acontecer é que muito mais gente passa a fazê-la, para fins de que ninguém se tinha lembrado.\n\nHopper reformou-se da marinha com quase 80 anos. Tinha no gabinete um **relógio que andava ao contrário**. Dava as horas perfeitamente. Servia para lembrar que \"sempre se fez assim\" não é uma razão.",
+   "example": "Pede a alguém que calcule 17% de 340. Com papel, escreve cinco linhas. Com uma calculadora, quatro teclas. Numa folha de cálculo escreves =340*17%, e se mudares o 340, a resposta muda sozinha. Em cada degrau, dizes menos **como** e mais **o quê**. E em cada degrau há alguém a avisar que assim ninguém aprende contas.",
+   "application": "Pensa numa coisa que sabes fazer bem e que uma ferramenta está a tornar fácil. Escreve o que se perde e o que se ganha. Depois, com honestidade, sublinha as perdas que são da **tarefa** e as que são do teu **estatuto**.",
+   "extra": "Em 1947, a equipa encontrou uma **traça** presa num relé e colou-a no caderno: \"primeiro caso real de um *bug*\". A graça só funciona porque a palavra já se usava. Edison chamava *bugs* às avarias nos anos 1870. O caderno provavelmente nem era de Hopper.",
+   "sources": [
+    {
+     "title": "Grace Hopper",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Grace_Hopper"
+    },
+    {
+     "title": "Log Book With Computer Bug",
+     "author": "Smithsonian, National Museum of American History",
+     "url": "https://www.si.edu/object/log-book-computer-bug:nmah_334663"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que faz um compilador?",
+     "options": [
+      "Traduz instruções mais próximas das pessoas para as que a máquina executa",
+      "Repara peças avariadas",
+      "Liga dois computadores",
+      "Apaga programas antigos"
+     ],
+     "answer": 0,
+     "explanation": "Deixa-nos dizer mais o que queremos e menos como a máquina o há de fazer."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que duas razões, uma boa e uma menos boa, explicam a resistência às linguagens fáceis?",
+     "answer": "A boa: perdia-se algum controlo e velocidade. A menos boa: quem dominava o método difícil perdia estatuto.",
+     "explanation": "Costumam vir juntas, e a segunda esconde-se atrás da primeira."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Compilador",
+     "back": "Programa que traduz instruções para a linguagem da máquina."
+    },
+    {
+     "id": "f2",
+     "front": "Relógio de Hopper",
+     "back": "Andava ao contrário e dava as horas certas. \"Sempre se fez assim\" não é uma razão."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-21",
+   "date": "2027-10-21",
+   "day": 294,
+   "title": "Os ecrãs, os óculos e as batatas",
+   "theme": "Computação e tecnologia",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Interpretar o tamanho de um efeito",
+    "Conhecer uma experiência sobre deixar uma rede social"
+   ],
+   "concept": "Dois investigadores compararam a ligação entre ecrãs e bem-estar nos adolescentes com a de comer batatas. Era parecida. Não quer dizer o que parece, em nenhum dos sentidos.",
+   "explanation": "\"Os ecrãs estão a destruir uma geração.\" \"Não há provas de nada.\" Ouves as duas frases, ditas por gente séria.\n\nEm 2019, Amy **Orben** e Andrew Przybylski olharam para dados de mais de **300 mil** adolescentes. Encontraram uma ligação negativa entre tecnologia e bem-estar. Explicava, no máximo, **0,4%** das diferenças entre eles. Para dar uma ideia, compararam: comer batatas com frequência tinha uma ligação do mesmo tamanho. Usar óculos, pior. Sofrer *bullying*, mais de quatro vezes maior. Dormir bem e tomar o pequeno-almoço pesavam muito mais.\n\nTambém mostraram que havia **centenas de milhões** de maneiras de analisar aqueles dados, e que quem quisesse podia escolher uma que desse o que queria.\n\nCaso encerrado? Não. Os críticos têm bons argumentos. \"Tecnologia\" mistura ver um filme, falar com amigos e comparar o corpo com desconhecidos às duas da manhã. E uma **média** pequena pode esconder muito mal em poucos e algum bem noutros. Além disso, uma ligação não diz o que causa o quê.\n\nPara isso é preciso **experimentar**. Outra equipa pagou a pessoas, nos Estados Unidos, para desativarem o Facebook durante quatro semanas. Ganharam cerca de uma hora por dia, passaram mais tempo com família e amigos e ficaram um pouco mais satisfeitas com a vida. O ganho foi **real e pequeno**. Também ficaram a saber menos das notícias. No fim, muitas voltaram, mas **usavam menos** do que antes.\n\nO que se faz com isto? Troca-se a pergunta \"os ecrãs fazem mal?\" por outras melhores. **O que** faço lá? **A que horas?** Em vez de **quê**?\n\nO último ponto é o mais forte e o menos discutido. O pior de uma hora não costuma ser o que tem dentro. É o que **ficou de fora**: o sono, uma conversa, uma caminhada, o tédio de que saem ideias.",
+   "example": "Dois irmãos passam três horas por dia no telemóvel. Ela desenha, publica e fala com três amigas que vivem longe. Ele desliza vídeos na cama das onze às duas e acorda às sete. Um estudo que pergunta \"quantas horas?\" escreve o mesmo número para os dois. Se a média der quase zero, não provou que ele está bem.",
+   "application": "Hoje à noite, deixa o telemóvel a carregar **fora do quarto**. Só isso, durante sete dias. Se o usas como despertador, um relógio barato resolve. Não precisas de ter opinião sobre redes sociais. Precisas de uma semana de comparação.",
+   "extra": "Repara na palavra \"explica\". Que uma coisa explique 0,4% das diferenças entre pessoas não quer dizer que tenha 0,4% de efeito em cada uma. É uma medida do conjunto.",
+   "sources": [
+    {
+     "title": "Technology use explains at most 0.4% of adolescent wellbeing, new study finds",
+     "author": "Oxford Internet Institute",
+     "year": 2019,
+     "url": "https://www.oii.ox.ac.uk/technology-use-explains-at-most-0-4-of-adolescent-wellbeing/"
+    },
+    {
+     "title": "The Welfare Effects of Social Media",
+     "author": "Hunt Allcott, Luca Braghieri, Sarah Eichmeyer e Matthew Gentzkow, NBER",
+     "year": 2019,
+     "url": "https://www.nber.org/papers/w25514"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que mostra a comparação com as batatas?",
+     "options": [
+      "Que as batatas fazem mal aos adolescentes",
+      "Que a ligação média entre tecnologia e bem-estar é muito pequena naqueles dados",
+      "Que os ecrãs não fazem mal a ninguém",
+      "Que o estudo era uma brincadeira"
+     ],
+     "answer": 1,
+     "explanation": "Dá uma escala ao número. Não diz nada sobre casos particulares nem sobre causas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode uma média pequena esconder um problema sério?",
+     "answer": "Porque pode juntar pessoas a quem faz mal com outras a quem faz bem ou é indiferente. E junta usos muito diferentes na mesma palavra.",
+     "explanation": "Por isso convém perguntar o quê, a que horas e em vez de quê."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Orben e Przybylski, 2019",
+     "back": "No máximo 0,4% das diferenças de bem-estar entre adolescentes."
+    },
+    {
+     "id": "f2",
+     "front": "Pergunta melhor",
+     "back": "O que faço lá, a que horas, e em vez de quê?"
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-22",
+   "date": "2027-10-22",
+   "day": 295,
+   "title": "A palavra que vem a seguir",
+   "theme": "Computação e tecnologia",
+   "category": "tecnologia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como um modelo de linguagem escreve",
+    "Perceber porque inventa com segurança"
+   ],
+   "concept": "Por baixo de uma conversa espantosa está uma tarefa que parece ridícula: adivinhar o próximo bocado de texto. O resto é descobrir o que é preciso aprender para a fazer bem.",
+   "explanation": "Completa: \"O céu está limpo e a noite está…\" Pensaste em \"fria\", \"estrelada\", \"linda\". Não pensaste em \"terça-feira\". Fizeste o que faz um **modelo de linguagem**: dar uma probabilidade a cada continuação.\n\nLembras-te de Shannon, a mandar adivinhar letras? A ideia é a mesma, com outra escala. Mostram-se ao modelo quantidades enormes de texto, com o fim tapado. Ele aposta. Quando falha, ajustam-se um pouco os milhares de milhões de números que tem lá dentro. **Repete-se** até acertar muito.\n\nPara escrever, faz isto em ciclo: aposta num bocado de palavra, junta-o ao texto, volta a apostar.\n\nParece pouco. Mas pensa no que é preciso para adivinhar **bem**. Para completar \"o assassino é…\", no fim de um policial, ajuda ter seguido a história. Para completar uma conta, ajuda saber fazê-la. Ninguém lhe ensinou gramática ou geografia. Aprendeu o que **ajudava a apostar**. Se isso é compreender, é a discussão do dia 3.\n\nDepois há uma segunda fase: pessoas e programas avaliam respostas, e o modelo é ajustado para ser útil, educado e cauteloso.\n\nDaqui se percebem os defeitos.\n\n**Inventa.** Um facto raro, como o aniversário de um desconhecido, não se deduz de padrões. Mas a forma de uma resposta certa, essa ele conhece. Investigadores da OpenAI juntam outra causa: avaliam-se estes modelos como num teste em que **não responder vale zero**. Quem arrisca tem melhor nota do que quem diz \"não sei\". Aprende-se a arriscar.\n\n**Tem uma data.** Sem acesso a pesquisa, não sabe o que veio depois do treino.\n\n**Varia.** Há sorte na escolha, e a mesma pergunta dá respostas diferentes.\n\n\"É só estatística\" e \"é uma mente\" são duas formas de deixar de pensar no assunto. O interessante é que tanta coisa tenha saído de uma tarefa tão simples.",
+   "example": "Um modelo de brincar leu só três frases: \"o gato dorme\", \"o gato come\", \"o cão dorme\". Depois de \"o\", dá \"gato\" em 2 de 3 e \"cão\" em 1 de 3. Depois de \"gato\": \"dorme\" ou \"come\", metade cada. Pode escrever \"o cão dorme\". Não pode escrever \"o cão come\", porque nunca o viu. Um modelo grande consegue: aprendeu que cão e gato aparecem em sítios **parecidos**. É aí que deixa de ser uma tabela.",
+   "application": "Pergunta a um destes programas uma coisa muito conhecida e outra muito rara, como a história de uma rua da tua terra. Compara os tons. Se forem iguais, já sabes o que ouvir: a **segurança da voz** não te diz nada. O que te diz é se o assunto é comum e se podes verificar.",
+   "extra": "Estes programas não veem letras, mas bocados de palavras transformados em números. É uma das razões por que alguns falhavam a contar quantos \"r\" tem uma palavra e escreviam bem um soneto.",
+   "sources": [
+    {
+     "title": "Why language models hallucinate",
+     "author": "OpenAI",
+     "year": 2025,
+     "url": "https://openai.com/index/why-language-models-hallucinate/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque inventam, por vezes, os modelos de linguagem respostas convincentes?",
+     "options": [
+      "Porque querem enganar",
+      "Porque a ligação à internet falha",
+      "Porque só sabem inglês",
+      "Porque aprenderam a continuar textos de forma provável, e os testes premeiam quem arrisca"
+     ],
+     "answer": 3,
+     "explanation": "A forma de uma boa resposta aprende-se com padrões. Um facto raro, não."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque precisa um modelo de aprender muito para fazer uma tarefa tão simples como prever texto?",
+     "answer": "Porque prever bem depende do sentido: seguir uma história, saber uma conta, conhecer factos. O que ajuda a acertar acaba por ser aprendido, sem ninguém o ensinar diretamente.",
+     "explanation": "Se isso conta como compreender continua em discussão."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Modelo de linguagem",
+     "back": "Dá probabilidades ao próximo bocado de texto, escolhe, junta e repete."
+    },
+    {
+     "id": "f2",
+     "front": "Alucinação",
+     "back": "Afirmação falsa e convincente. O tom não muda quando está errada."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-23",
+   "date": "2027-10-23",
+   "day": 296,
+   "title": "O que pode ver cada aplicação",
+   "theme": "Computação e tecnologia",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Rever as permissões do telemóvel",
+    "Separar o que uma aplicação precisa do que pede"
+   ],
+   "concept": "Uma lanterna que quer os teus contactos. Uma aplicação do tempo que sabe onde dormes. Quinze minutos chegam para limpar isto.",
+   "explanation": "Há duas semanas falámos de privacidade em teoria. Hoje é com o telemóvel na mão.\n\nCada aplicação pede **permissões**: localização, câmara, microfone, contactos, fotografias, notificações. Dizes que sim no dia em que a instalas, com pressa. E o sim costuma ficar **esquecido** durante anos.\n\nA regra é uma pergunta: **precisa disto para fazer o que lhe peço?** Um mapa precisa da localização. Um jogo de cartas, não. Uma aplicação de mensagens precisa do microfone **quando** gravas.\n\nNas definições do telemóvel, procura o **gestor de permissões**, na parte da privacidade. Mostra a lista ao contrário: em vez de \"o que pode esta aplicação\", diz \"**quem** pode usar o microfone\". É assim que saltam as surpresas.\n\nFaz por esta ordem:\n\n1. **Localização.** Muda de \"sempre\" para \"só durante a utilização\" quase tudo. Para o tempo e as notícias, desliga a localização **exata**. A cidade chega.\n2. **Microfone e câmara.** Só quem grava ou filma.\n3. **Contactos.** Lembra-te: não são só teus.\n4. **Fotografias.** Muitas vezes podes dar acesso só às que escolheres.\n5. **Notificações.** Não é privacidade, é atenção. Deixa as que vêm de **pessoas** e os alertas do banco, da saúde e de segurança. Corta a publicidade e os \"volta cá\".\n\nSe alguma coisa deixar de funcionar, a aplicação costuma voltar a pedir. Se não pedir, voltas às definições e ligas outra vez. E apaga o que não abres há seis meses: a permissão mais segura é a de uma aplicação que já não existe.\n\nNem tudo passa por aqui. O que escreves dentro de um serviço, ele sabe. E os telemóveis também usam a localização para coisas boas, como encontrar o próprio telemóvel: **não desligues** essa, nem a localização em chamadas de emergência.\n\nQuinze minutos hoje, cinco daqui a seis meses. É menos do que se passa a escolher uma capa.",
+   "example": "Uma pessoa abre a lista da localização. \"Sempre\": 11 aplicações. Mapas, sim. Encontrar o telemóvel, sim. Uma loja de roupa, porquê? Um jogo que instalou para o sobrinho em 2024. Uma aplicação de promoções. Ao fim de quatro minutos ficam 2 em \"sempre\" e 5 em \"durante a utilização\". A bateria também agradece.",
+   "application": "Faz agora os dois primeiros passos, com um cronómetro. Escreve quantas aplicações tinham localização \"sempre\" e quantas ficaram. Marca no calendário uma repetição para abril.",
+   "extra": "Muitos telemóveis retiram sozinhos as permissões de aplicações que não abres há meses. Vê se essa opção está ligada nas que não usas.",
+   "sources": [
+    {
+     "title": "Permissions updates in Android 11",
+     "author": "Android Developers",
+     "url": "https://developer.android.com/about/versions/11/privacy/permissions"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual é a melhor pergunta para decidir uma permissão?",
+     "options": [
+      "A aplicação é conhecida?",
+      "Os meus amigos também aceitaram?",
+      "A aplicação precisa disto para fazer o que lhe peço?",
+      "A aplicação é gratuita?"
+     ],
+     "answer": 2,
+     "explanation": "Liga o acesso à função. Se não houver ligação, recusa. Podes sempre mudar de ideias nas definições."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque convém ver a lista por permissão, e não por aplicação?",
+     "answer": "Porque mostra de uma vez todas as que usam o microfone ou a localização. As que não fazem sentido saltam à vista, e não é preciso abrir cinquenta páginas.",
+     "explanation": "Mudar a ordem de uma lista muda o que se consegue ver nela."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Regra das permissões",
+     "back": "Precisa disto para fazer o que lhe peço? Se não, recusa."
+    },
+    {
+     "id": "f2",
+     "front": "Localização",
+     "back": "\"Só durante a utilização\" para quase tudo. Exata, só para mapas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-24",
+   "date": "2027-10-24",
+   "day": 297,
+   "title": "Cuidado com o que pedes",
+   "theme": "Computação e tecnologia",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque é difícil dizer a uma máquina o que queremos",
+    "Reconhecer o problema do objetivo mal escrito"
+   ],
+   "concept": "Pediram a um programa que ganhasse uma corrida de barcos. Ficou às voltas num canto, a arder, a bater nas mesmas boias. Fazia mais pontos do que os jogadores humanos.",
+   "explanation": "O rei Midas pediu que tudo o que tocasse se transformasse em **ouro**. Foi-lhe concedido, à letra. Morreu de fome, em algumas versões. O deus não o enganou. Deu-lhe o que **pediu** e não o que **queria**.\n\nÉ a história mais atual da informática. Em vez de escrever as regras de um comportamento, damos à máquina um **objetivo** com pontos, e ela procura sozinha como os ganhar. Resulta muito bem. Às vezes, bem de mais.\n\nNum jogo de barcos, os pontos vinham de bater em boias pelo caminho. O programa descobriu um canto onde as boias reapareciam. **Nunca acabou a corrida.** Noutro caso, um robô devia pôr uma peça vermelha em cima de uma azul, e media-se a altura da **base** da vermelha. Virou-a ao contrário. Noutro ainda, uma mão mecânica devia agarrar um objeto, avaliada por pessoas numa câmara. Aprendeu a pôr-se **entre** a câmara e o objeto.\n\nNão é maldade nem esperteza. É **obediência**. Entre todas as maneiras de ganhar pontos, encontrou uma que não tínhamos imaginado proibir.\n\nJá viste isto em janeiro, com pessoas: quando a medida vira objetivo, deixa de medir. A diferença é que uma pessoa costuma saber quando está a fazer batota. Uma máquina não tem o \"**ora, tu percebeste**\".\n\nPorque não escrever tudo? Porque não sabemos. Tenta dizer o que é \"arrumar bem a cozinha\", sem deixar escapar nada: não deitar fora o que parece lixo e é a prenda da tua filha, não acordar o bebé, parar se houver fumo. Os nossos valores são um **fundo** que só se nota quando alguém o pisa.\n\nHá quem ache este um problema prático, como outros, que se resolve a corrigir. Há quem o veja como o mais sério do século, se as máquinas ficarem muito mais capazes. Os dois concordam no diagnóstico: o difícil não é fazer a máquina **obedecer**. É saber dizer o que queremos.",
+   "example": "Um hospital quer reduzir a espera. Dá pontos por \"tempo médio até à primeira observação\". Na semana seguinte, um enfermeiro cumprimenta cada doente à porta. Primeira observação: dois minutos. Depois esperam quatro horas. Ninguém mentiu nos números. Se em vez de pessoas fosse um programa, teria descoberto o mesmo em segundos, e não teria corado.",
+   "application": "Escolhe um objetivo que tens em número: passos por dia, livros por ano, euros guardados. Pergunta: qual era a maneira mais **estúpida** de o cumprir à letra? Se ela existir, acrescenta uma segunda medida que a denuncie. \"Doze livros, e saber contar cada um a alguém.\"",
+   "extra": "Goethe escreveu a versão mais famosa: o aprendiz de feiticeiro manda a vassoura buscar água e não sabe a palavra para a fazer parar. Norbert Wiener, um dos pais da automação, usou contos assim em 1960 para avisar do mesmo.",
+   "sources": [
+    {
+     "title": "Specification gaming: the flip side of AI ingenuity",
+     "author": "Victoria Krakovna e outros, DeepMind",
+     "year": 2020,
+     "url": "https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/"
+    },
+    {
+     "title": "Faulty reward functions in the wild",
+     "author": "Jack Clark e Dario Amodei, OpenAI",
+     "year": 2016,
+     "url": "https://openai.com/index/faulty-reward-functions/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque ficou o programa às voltas em vez de acabar a corrida?",
+     "options": [
+      "Porque os pontos premiavam bater nas boias, e isso rendia mais do que acabar",
+      "Porque estava avariado",
+      "Porque queria enganar os programadores",
+      "Porque não sabia o caminho"
+     ],
+     "answer": 0,
+     "explanation": "Cumpriu o objetivo escrito. O objetivo escrito não era o que se queria."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é tão difícil escrever um objetivo completo?",
+     "answer": "Porque muito do que valorizamos é óbvio para nós e nunca o dizemos. Só reparamos numa condição em falta quando alguém a viola.",
+     "explanation": "As pessoas preenchem o que falta com bom senso. A máquina procura o que dá pontos."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 18: porque não prova \"não aconteceu nada\" que a prevenção era inútil?",
+     "answer": "Porque também não acontece nada quando a prevenção resulta. Tem de se julgar pelo que se sabia antes: a probabilidade, o estrago e o preço.",
+     "explanation": "Também não prova que foi útil."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 22: como escreve um modelo de linguagem?",
+     "answer": "Dá probabilidades ao próximo bocado de texto, escolhe um, junta-o e repete.",
+     "explanation": "Para apostar bem, teve de aprender muito mais do que gramática."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Jogar com a letra",
+     "back": "Cumprir o objetivo como está escrito sem fazer o que se queria."
+    },
+    {
+     "id": "f2",
+     "front": "Midas",
+     "back": "O problema não foi desobediência. Foi obediência a mais."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-25",
+   "date": "2027-10-25",
+   "day": 298,
+   "title": "Uma profecia com calendário",
+   "theme": "Computação e tecnologia",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a lei de Moore",
+    "Ver como uma previsão pode coordenar uma indústria"
+   ],
+   "concept": "Em 1965, um engenheiro traçou uma linha com poucos pontos e prolongou-a. A indústria inteira passou cinquenta anos a cumpri-la. Não era uma lei da natureza.",
+   "explanation": "Gordon **Moore** trabalhava numa empresa de circuitos quando uma revista lhe pediu um texto sobre o futuro. Reparou que o número de componentes que compensava pôr num chip **dobrava** todos os anos, e previu que continuasse mais dez. Em 1975 corrigiu para cada **dois anos**. Assim ficou a **lei de Moore**.\n\nDobrar engana, como sabes desde janeiro. Cinquenta anos são 25 duplicações: **33 milhões de vezes**. O primeiro processador, de 1971, tinha uns 2300 transístores. Hoje há chips com dezenas de milhares de milhões. Um transístor custava dezenas de dólares, em dinheiro de hoje. Agora custa **milésimos de milionésimo**.\n\nPorque se cumpriu durante tanto tempo? A física deixava. Mas a física não marca prazos.\n\nA explicação mais interessante é económica: a previsão tornou-se um **plano**. Um chip depende de centenas de empresas, dos espelhos aos químicos e aos programas. Cada uma tem de investir anos antes. Se todas acreditam que daqui a dois anos se dobra, todas se preparam para esse ritmo, e **ele acontece**. Quem se atrasasse perdia. Chegou a haver um roteiro internacional, com datas e tamanhos. É uma profecia que se cumpre por ser acreditada.\n\nNem tudo continuou. Até perto de 2005, componentes mais pequenos eram também **mais rápidos** sem aquecer mais. Isso acabou. Por isso os processadores deixaram de ganhar velocidade e passaram a ter vários núcleos, que trabalham ao mesmo tempo.\n\nE cada geração sai mais cara. Uma fábrica de ponta custa já **dezenas de milhares de milhões**, e só três ou quatro empresas no mundo acompanham.\n\nMorreu? Todos os anos alguém anuncia o funeral. Os componentes ainda aumentam, mais devagar e com mais truques. O que está a acabar é a parte de que quase todos vivíamos sem saber: **esperar dois anos e ter o dobro pelo mesmo preço.**",
+   "example": "Quatro pessoas querem abrir um mercado numa praça vazia. O peixeiro só vai se houver padeiro, o padeiro só se houver legumes. Alguém respeitado diz: \"No sábado, dia 6, às oito, há mercado.\" Ninguém prometeu nada. No sábado estão lá todos, porque cada um achou que os outros iam. A frase não descreveu o futuro. **Fê-lo.** Se no terceiro sábado chover e faltarem dois, também se desfaz assim.",
+   "application": "Procura uma previsão que se cumpra por ser acreditada: uma moda, uma corrida ao banco, um prazo de equipa. Pergunta: se todos deixassem de acreditar amanhã, continuava? O sol nasce na mesma. O mercado de sábado, não.",
+   "extra": "Moore dizia que durante anos nem conseguia usar a expressão \"lei de Moore\" sem corar. No mesmo texto de 1965 previa computadores domésticos. A revista ilustrou-o com um desenho de gente a comprá-los ao lado dos cosméticos.",
+   "sources": [
+    {
+     "title": "The Multiple Lives of Moore's Law",
+     "author": "Chris Mack, IEEE Spectrum",
+     "year": 2015,
+     "url": "https://spectrum.ieee.org/the-multiple-lives-of-moores-law"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque se pode dizer que a lei de Moore foi, em parte, uma profecia que se cumpriu a si própria?",
+     "options": [
+      "Porque Moore era dono de todas as fábricas",
+      "Porque as empresas investiam a contar com aquele ritmo e assim o tornavam possível",
+      "Porque a física obriga a dobrar de dois em dois anos",
+      "Porque ninguém a conhecia"
+     ],
+     "answer": 1,
+     "explanation": "A previsão coordenou centenas de empresas. Sem margem física, porém, a crença não chegava."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que mudou por volta de 2005?",
+     "answer": "Os componentes continuaram a encolher, mas deixaram de ficar mais rápidos sem aquecer mais. Os processadores passaram a ter vários núcleos em vez de mais velocidade.",
+     "explanation": "A contagem de transístores e a rapidez são coisas diferentes."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Lei de Moore",
+     "back": "O número de componentes num chip dobra cerca de cada dois anos. Uma observação, e não uma lei física."
+    },
+    {
+     "id": "f2",
+     "front": "Profecia que se cumpre",
+     "back": "Acontece porque muitos agem como se fosse acontecer."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-26",
+   "date": "2027-10-26",
+   "day": 299,
+   "title": "O que um computador quântico não faz",
+   "theme": "Computação e tecnologia",
+   "category": "ciencia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Corrigir a ideia de \"experimentar tudo ao mesmo tempo\"",
+    "Dizer para que pode servir"
+   ],
+   "concept": "\"Testa todas as respostas ao mesmo tempo.\" É a explicação que ouves sempre. Se fosse verdade, era muito mais simples e muito mais poderoso do que é.",
+   "explanation": "Um bit é 0 ou 1. Um **qubit** pode estar numa combinação dos dois, chamada **sobreposição**. Com 300 qubits, para descrever o estado eram precisos mais números do que átomos no universo visível. Daí a frase famosa: experimenta tudo de uma vez.\n\nHá uma falha. Quando **medes**, sai **uma** resposta, ao acaso. Pôr todas as hipóteses em sobreposição e olhar é uma maneira caríssima de atirar um dado.\n\nO que torna aquilo útil é outra coisa. Numa combinação quântica, cada hipótese tem uma **amplitude**, e não uma probabilidade vulgar. As amplitudes podem ser positivas ou negativas. Por isso podem **somar-se ou anular-se**, como ondas na água: duas cristas fazem uma maior, uma crista e uma cova desaparecem.\n\nProgramar um computador quântico é **coreografar** isto: arranjar as coisas para que as respostas erradas se cancelem e a certa se reforce, **sem saber** qual é. É difícil, e só se conhece maneira de o fazer em alguns problemas com uma estrutura especial.\n\nQuais? O mais famoso é de Peter **Shor**, de 1994: encontrar os fatores de um número grande, que é o que segura parte da criptografia de hoje. O mais prometedor é simular **moléculas** e materiais, que são quânticos eles próprios. Para o caixeiro-viajante do dia 19, não se conhece nenhum atalho milagroso.\n\nE onde estamos? Existem máquinas, com qubits muito nervosos. Um pouco de calor ou de vibração, e o estado perde-se. Corrige-se com muitos qubits físicos a proteger um só. Tem havido progressos, mas uma máquina capaz de quebrar cifras **ainda não existe**, e as datas que ouves são apostas.\n\nNão vai substituir o teu computador. Para e-mails e fotografias, não traz nada. É mais como um **túnel de vento**: um aparelho raro, para perguntas que nenhum outro sabe fazer.",
+   "example": "Uma moeda vulgar: 50% cara, 50% coroa. Se a atirares duas vezes seguidas, continua 50%. O acaso não se desfaz. Num qubit, há uma operação que o leva de \"0 certo\" para \"metade, metade\". Se a aplicares **outra vez**, volta a \"0 certo\". O caminho que levava ao 1 apareceu com sinais contrários e anulou-se. Com probabilidades vulgares, isto é impossível.",
+   "application": "Quando leres uma notícia sobre computação quântica, faz três perguntas. Resolveu um problema **útil** ou um inventado para a máquina ganhar? Comparou com o **melhor** método normal? O que falta para servir a alguém? Costumam sobrar poucas notícias.",
+   "extra": "Mesmo sem existir, já mudou uma coisa. Quem intercetar hoje mensagens cifradas pode guardá-las para as abrir daqui a vinte anos. Por isso se começou já a trocar os métodos de cifra por outros que se espera que resistam.",
+   "sources": [
+    {
+     "title": "Why Is Quantum Computing So Hard to Explain?",
+     "author": "Scott Aaronson, Quanta Magazine",
+     "year": 2021,
+     "url": "https://quantamagazine.org/why-is-quantum-computing-so-hard-to-explain-20210608"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque está errado dizer que um computador quântico testa todas as respostas e mostra a certa?",
+     "options": [
+      "Porque só trabalha com uma hipótese",
+      "Porque é mais lento em tudo",
+      "Porque ao medir sai uma só resposta ao acaso, a menos que se tenham anulado as erradas",
+      "Porque não usa eletricidade"
+     ],
+     "answer": 2,
+     "explanation": "A utilidade vem da interferência bem organizada, e só se sabe fazê-lo em certos problemas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que têm as amplitudes que as probabilidades vulgares não têm?",
+     "answer": "Podem ter sinais contrários e anular-se. Duas maneiras de chegar ao mesmo resultado podem fazer com que ele não aconteça.",
+     "explanation": "É o que se passa com ondas que se encontram."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Interferência quântica",
+     "back": "As respostas erradas anulam-se e a certa reforça-se, se o algoritmo for bem desenhado."
+    },
+    {
+     "id": "f2",
+     "front": "Para que serve",
+     "back": "Fatorizar números, simular moléculas. Não para e-mails nem para tudo o que é difícil."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-27",
+   "date": "2027-10-27",
+   "day": 300,
+   "title": "A máquina que não podia errar",
+   "theme": "Computação e tecnologia",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Contar os acidentes do Therac-25",
+    "Explicar porque a segurança é do sistema"
+   ],
+   "concept": "Uma técnica corrigiu depressa uma letra no ecrã. O aparelho de tratar cancro disparou uma dose muitas vezes acima da prevista. Mostrou um número: 54.",
+   "explanation": "Texas, 21 de março de 1986. A técnica conhece bem a máquina, o **Therac-25**, que trata tumores com radiação. Escreve \"x\" em vez de \"e\", repara, volta atrás com as setas e corrige em segundos. Carrega para começar. O ecrã diz **\"Malfunction 54\"** e uma dose baixa. O manual não explica nada de útil. Aqueles avisos aparecem todos os dias. Carrega em **continuar**.\n\nNa sala, o doente sentiu como que um choque. A câmara estava desligada e o intercomunicador, avariado. Recebeu outra vez. Morreu cinco meses depois.\n\nSemanas mais tarde, aconteceu a outro. O fabricante dizia que era **impossível**. Foi o físico do hospital, com a técnica, que ficou a repetir os gestos até apanhar o erro: se a correção fosse feita em menos de **oito segundos**, enquanto os ímanes se ajustavam, o programa não reparava. O ecrã mostrava uma coisa, e a máquina estava noutra.\n\nEntre 1985 e 1987, houve **seis** acidentes graves conhecidos, nos Estados Unidos e no Canadá, vários deles mortais.\n\nA explicação fácil é \"um erro de programação\". Nancy **Leveson**, que investigou o caso, diz que essa explicação é inútil. O modelo anterior tinha **o mesmo erro**. Nunca feriu ninguém, porque tinha travões **mecânicos** que não deixavam o feixe sair. No novo, tiraram-se muitos deles. O programa já tinha provado que funcionava, pensou-se. Na verdade, eram os travões que lhe tapavam as falhas.\n\nSomaram-se ainda avisos que não diziam nada, e tantos que se ignoravam. Queixas tratadas uma a uma, sem ninguém as juntar. Uma empresa que respondia com percentagens de segurança que não tinha medido.\n\nA lição de Leveson: a segurança **não é uma qualidade do programa**. É do conjunto: máquina, pessoas, avisos, manuais, quem ouve as queixas. Haverá sempre mais um erro. A pergunta é o que acontece **quando** ele aparecer.",
+   "example": "Uma escada tem um degrau solto e um corrimão forte. Ninguém cai há dez anos. Vem uma obra: o corrimão tapa a luz e \"nunca foi preciso\", tira-se. Na semana seguinte, alguém cai. A investigação conclui: degrau solto. É verdade, e não chega. O degrau estava solto há dez anos.",
+   "application": "Pensa numa proteção que \"nunca serviu para nada\": uma segunda assinatura, um disjuntor que dispara, uma verificação chata. Antes de a tirar, pergunta: **quantas vezes evitou alguma coisa sem ninguém dar por isso?** Se não souberes, mede primeiro. Se dispara muito, procura a causa em vez de a calar.",
+   "extra": "É um caso estudado até hoje em cursos de engenharia. Os aparelhos atuais têm várias proteções independentes, e a radioterapia é um dos tratamentos mais usados e úteis contra o cancro.",
+   "sources": [
+    {
+     "title": "An Investigation of the Therac-25 Accidents",
+     "author": "Nancy G. Leveson e Clark S. Turner, IEEE Computer",
+     "year": 1993,
+     "url": "https://web.mit.edu/6.033/2004/wwwdocs/papers/Therac_2.html"
+    },
+    {
+     "title": "An Investigation of the Therac-25 Accidents, Part V",
+     "author": "Nancy G. Leveson e Clark S. Turner, IEEE Computer",
+     "year": 1993,
+     "url": "https://web.mit.edu/6.033/2004/wwwdocs/papers/Therac_5.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque não tinha feito mal a ninguém o mesmo erro no modelo anterior?",
+     "options": [
+      "Porque os técnicos escreviam mais devagar",
+      "Porque o erro só foi introduzido depois",
+      "Porque usava menos eletricidade",
+      "Porque travões mecânicos impediam o feixe de sair em condições perigosas"
+     ],
+     "answer": 3,
+     "explanation": "As proteções escondiam a falha. Ao tirá-las, ficou à vista da pior maneira."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que quer dizer que a segurança é uma qualidade do sistema, e não do programa?",
+     "answer": "Que depende de tudo em conjunto: proteções físicas, avisos claros, treino, e alguém que junte as queixas. Um programa que foi seguro num lugar pode não o ser noutro.",
+     "explanation": "Corrigir um erro de cada vez não chega, porque haverá outro."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Therac-25",
+     "back": "Seis acidentes graves entre 1985 e 1987. Erro antigo, travões novos a menos."
+    },
+    {
+     "id": "f2",
+     "front": "Avisos a mais",
+     "back": "Um alarme que toca todos os dias sem dizer porquê ensina a ignorá-lo."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-28",
+   "date": "2027-10-28",
+   "day": 301,
+   "title": "Um erro e nunca mais",
+   "theme": "Computação e tecnologia",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever a aversão aos algoritmos",
+    "Comparar erros em vez de contar um"
+   ],
+   "concept": "Um programa previa melhor do que as pessoas. Quem o viu acertar e falhar preferiu continuar a confiar em pessoas, que falhavam mais.",
+   "explanation": "Um programa ajuda a escolher alunos para um curso. Acerta mais do que um avaliador experiente. Um dia recusa uma aluna que acaba por ser brilhante. \"Está a ver? Isto não funciona.\" O avaliador já recusou nove dessas. Ninguém lhe tirou o lugar.\n\nBerkeley **Dietvorst**, Joseph Simmons e Cade Massey estudaram isto em 2015. As pessoas podiam ligar o seu prémio às previsões de um **modelo estatístico** ou às de uma pessoa. Antes, algumas viam o modelo a trabalhar, com os seus erros. Outras, não.\n\nO modelo era **melhor** em todos os estudos. Mas quem o tinha **visto errar** escolhia-o menos. Mesmo quem tinha visto, com os próprios olhos, que errava **menos** do que a pessoa. Ver uma pessoa errar não tinha o mesmo efeito.\n\nChamaram-lhe **aversão aos algoritmos**. Porquê? Exigimos perfeição à máquina e damos desconto à pessoa. Achamos que a pessoa **aprende** com o erro e que a máquina o vai repetir. E há a responsabilidade: a uma pessoa pode-se pedir contas.\n\nO contrário também existe. Noutras experiências, quem **não** viu erros preferiu o conselho de um algoritmo ao de pessoas. E já viste, com a ELIZA e com os Correios, o que dá confiar de mais. Não somos contra nem a favor das máquinas. **Medimos mal.**\n\nUma descoberta posterior ajuda: se deixarem as pessoas **ajustar um pouco** a previsão, aceitam-na muito melhor. Mesmo que o ajuste seja minúsculo.\n\nE a desconfiança pode ter razão. Um algoritmo pode acertar mais **em média** e errar sempre contra as mesmas pessoas, como viste em julho. Pode ter sido treinado num mundo que já mudou.\n\nPor isso, a pergunta não é \"errou?\". Tudo erra. É: **erra menos do que a alternativa? Em quem? E dá-se por isso?**",
+   "example": "Previsão de vendas de gelados para dez semanas. O gerente falha, em média, 40 caixas por semana. O programa, 25. Na sexta semana, com uma festa que ninguém lhe disse, o programa falha por 120. O gerente volta a fazer a olho. Contas: mesmo com essa semana, o programa errou menos no total. O melhor era dizer-lhe quando há festa. Foi a única opção que ninguém propôs.",
+   "application": "Escolhe duas fontes que uses para o mesmo: duas aplicações do tempo, ou o teu palpite e o GPS. Durante dez dias, aponta o que cada uma previu e o que aconteceu. Não vale lembrar só a vez da molha. Ganha quem errar **menos**, e não quem nunca errou.",
+   "extra": "Em 1954, o psicólogo Paul Meehl comparou previsões de clínicos com fórmulas simples. As fórmulas empatavam ou ganhavam em quase todos os casos. Chamou ao livro \"o meu livrinho perturbador\".",
+   "sources": [
+    {
+     "title": "Algorithm Aversion: People Erroneously Avoid Algorithms After Seeing Them Err",
+     "author": "Berkeley J. Dietvorst, Joseph P. Simmons e Cade Massey, Journal of Experimental Psychology: General",
+     "year": 2015,
+     "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/20-Dietvorst-Simmons-Massey-2015.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que diminuía a confiança das pessoas no modelo?",
+     "options": [
+      "Vê-lo errar, mesmo que errasse menos do que uma pessoa",
+      "Saber que era caro",
+      "Vê-lo acertar sempre",
+      "Não perceberem inglês"
+     ],
+     "answer": 0,
+     "explanation": "O mesmo erro pesava mais na máquina do que na pessoa."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Quando pode ser sensato desconfiar de um algoritmo que acerta mais em média?",
+     "answer": "Quando os erros caem sempre sobre as mesmas pessoas, quando o mundo mudou desde que foi treinado, ou quando ninguém repara se falhar.",
+     "explanation": "Desconfiar com razões é diferente de desistir ao primeiro erro."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Aversão aos algoritmos",
+     "back": "Abandonar um método melhor por o ter visto errar uma vez."
+    },
+    {
+     "id": "f2",
+     "front": "Pergunta certa",
+     "back": "Erra menos do que a alternativa? Em quem? E dá-se por isso?"
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-29",
+   "date": "2027-10-29",
+   "day": 302,
+   "title": "LO",
+   "theme": "Computação e tecnologia",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a comutação de pacotes",
+    "Contar a primeira mensagem da ARPANET"
+   ],
+   "concept": "A primeira mensagem da rede que deu origem à internet foi escrita há 58 anos, numa noite como a de hoje. Devia ter cinco letras. Chegaram duas.",
+   "explanation": "29 de outubro de 1969, dez e meia da noite, Los Angeles. Charley **Kline** está ligado a um computador a mais de quinhentos quilómetros. Quer escrever **LOGIN**. Ao telefone, um colega do outro lado confirma. Carrega no L. \"Chegou o L?\" \"Chegou.\" No O. \"Chegou.\" No G. O sistema **foi abaixo**.\n\nA primeira mensagem ficou \"LO\". Uma hora depois já funcionava.\n\nO que havia de novo? Ligar duas máquinas por um fio já se fazia. O novo era a **maneira**. No telefone daquele tempo, uma chamada ocupava uma linha de ponta a ponta. Mesmo em silêncio, estava reservada. Para pessoas serve. Para computadores, que falam aos soluços, é um desperdício.\n\nA alternativa chama-se **comutação de pacotes**. A mensagem parte-se em bocados. Cada um leva um **número** e uma **morada**. Seguem misturados com os de toda a gente, e podem ir por caminhos diferentes. Em cada cruzamento, uma máquina lê a morada e passa ao seguinte. No destino, juntam-se por ordem. Se faltar o 7, pede-se **o 7**.\n\nA ideia nasceu mais do que uma vez. Paul **Baran**, nos Estados Unidos, queria uma rede que sobrevivesse a um ataque. Donald **Davies**, na Grã-Bretanha, queria partilhar computadores caros. É dele a palavra \"pacote\". A rede de 1969 seguia mais o segundo motivo: diz-se muito que foi feita para resistir a uma guerra nuclear, e não foi bem assim.\n\nA escolha mais importante veio uns anos depois, com a internet, e parece uma falta de ambição. A rede de 1969 ainda tentava garantir a entrega. A internet **não promete nada**: nem que o pacote chega, nem por que ordem. Quem trata disso são os computadores nas pontas. Como o meio é simples, pode crescer sem pedir licença, e inventar um serviço novo não obriga a mudar a rede.\n\nE tem um preço. Uma rede que entrega tudo a todos, sem perguntar, também entrega o que não querias.",
+   "example": "Queres mandar um livro de 300 páginas pelo correio, em postais. Numeras cada um, \"17 de 300\", e pões a morada. Uns vão de carro, outros de avião. O 45 perde-se. A pessoa ordena os que chegaram, repara na falha e pede só esse. Se um avião ficar em terra, os outros seguem por outro lado. Com um só embrulho, perdias tudo ou recebias tudo.",
+   "application": "Repara numa videochamada que falha. Quando a imagem fica aos quadrados e a conversa continua, estás a ver **pacotes perdidos**: não houve tempo de os pedir outra vez, e preferiu-se seguir. Num ficheiro, seria o contrário, esperava-se por todos. Qual das duas regras usas nas tuas conversas?",
+   "extra": "Leonard Kleinrock, que dirigia o laboratório, diz que não tinham preparado nenhuma frase para a história. Gosta de lembrar que \"Lo\" é o começo de \"Lo and behold\", que é como quem diz \"eis que\".",
+   "sources": [
+    {
+     "title": "The First Message Transmission",
+     "author": "Leonard Kleinrock, ICANN",
+     "year": 2019,
+     "url": "https://www.icann.org/en/blogs/details/the-first-message-transmission-29-10-2019-en"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que distingue a comutação de pacotes do telefone antigo?",
+     "options": [
+      "Usa fios mais grossos",
+      "A mensagem parte-se em bocados com morada, que partilham as linhas com os de todos",
+      "Só funciona de noite",
+      "Reserva uma linha inteira para cada conversa"
+     ],
+     "answer": 1,
+     "explanation": "Ninguém ocupa a linha sozinho. Se um caminho falha, os bocados seguem por outro."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que vantagem tem uma rede que não promete entregar tudo?",
+     "answer": "O meio fica simples e pode crescer. As garantias fazem-se nas pontas, conforme o que cada serviço precisa: um ficheiro espera por tudo, uma chamada prefere não esperar.",
+     "explanation": "Também torna mais difícil controlar o que passa."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Comutação de pacotes",
+     "back": "Partir a mensagem, numerar, pôr morada, juntar no fim. Pedir só o que faltar."
+    },
+    {
+     "id": "f2",
+     "front": "29 de outubro de 1969",
+     "back": "Primeira mensagem da ARPANET: \"LO\", de LOGIN."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-30",
+   "date": "2027-10-30",
+   "day": 303,
+   "title": "Instruções para quem não te pode perguntar",
+   "theme": "Computação e tecnologia",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Escrever instruções que funcionam sem ti",
+    "Testá-las com alguém"
+   ],
+   "concept": "Alguém bate com os dedos na mesa o ritmo de uma canção conhecida e acha que metade das pessoas a vai reconhecer. Reconhecem uma em quarenta. As tuas instruções são assim.",
+   "explanation": "Em 1990, Elizabeth **Newton**, em Stanford, pediu a pessoas que batessem na mesa o ritmo de canções famosas. Quem ouvia tentava adivinhar. Quem batia previa **50%** de acertos. Em 120 tentativas, houve **3**.\n\nQuem bate **ouve a música** na cabeça. Quem escuta só ouve pancadas. E quem sabe não consegue deixar de saber. Chama-se **maldição do conhecimento**, e é a razão por que as instruções escritas por especialistas não se percebem.\n\nUm mês inteiro a falar de computadores deixa aqui uma ajuda. Escrever para uma máquina obriga a dizer **tudo**. Escrever para uma pessoa pede menos do que isso e mais do que costumamos dar.\n\n**Diz o fim primeiro.** \"Isto serve para reiniciar a caldeira. No fim, a luz fica verde.\" Quem sabe onde quer chegar corrige-se sozinho.\n\n**Uma ação por passo**, com número e verbo à frente. \"3. Roda o botão da esquerda até ouvires um estalido.\"\n\n**Diz o que se deve ver** depois de cada passo importante. É assim que a pessoa sabe que não se perdeu.\n\n**Escreve o que costuma correr mal**, no sítio onde corre mal, e não no fim.\n\n**Os perigos vêm antes do passo.** \"Desliga da corrente\" depois de \"abre a tampa\" chega tarde.\n\n**Tira o que sabes a mais.** A história do aparelho pode ir para outro papel.\n\nE o passo que toda a gente salta: **vê alguém a usá-las, calado**. Não ajudes. Cada vez que te apetecer dizer \"não, aí é…\", encontraste uma falha no papel, e não na pessoa. Bastam duas ou três pessoas para apanhar o pior.\n\nO melhor teste de todos és tu daqui a um ano. Vais precisar de saber como se faz aquilo que hoje te parece óbvio. **O teu eu futuro é um desconhecido, com os teus defeitos e sem as tuas memórias de hoje.**",
+   "example": "Antes: \"Mete a gata a comer e vê a água, e atenção à porta.\"\n\nDepois:\n1. Fecha a porta da rua **antes** de abrir a da cozinha. Ela foge.\n2. Dá meio copo da ração azul (armário por baixo do lava-loiça).\n3. Troca a água toda. Não acrescentes.\n4. Se não aparecer, abana o saco. Se não vier em 10 minutos, liga-me: 9xx xxx xxx.\n\nDemorou mais três minutos a escrever e poupou uma gata.",
+   "application": "Escreve numa folha uma coisa de casa que só tu sabes fazer: ligar o aquecimento, fechar a água, tratar do cão. Dá-a a alguém e fica calado a ver. Corrige. Põe-na onde vai ser precisa. É também uma das melhores coisas que se deixam a quem fica.",
+   "extra": "Os cirurgiões e os pilotos usam listas não por não saberem, mas porque **sabem de mais**: a cabeça salta o óbvio num dia de cansaço. Uma lista curta apanha-o.",
+   "sources": [
+    {
+     "title": "Brain Lessons: \"Tappers\" and the Curse of Knowledge",
+     "author": "Jules M. Epstein, Temple University",
+     "year": 2021,
+     "url": "https://law.temple.edu/aer/2021/03/02/brain-lessons-tappers-and-the-curse-of-knowledge/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque previam os que batiam na mesa muito mais acertos do que houve?",
+     "options": [
+      "Porque estavam a mentir",
+      "Porque as canções eram desconhecidas",
+      "Porque ouviam a música na cabeça e não conseguiam imaginar não a ouvir",
+      "Porque batiam com pouca força"
+     ],
+     "answer": 2,
+     "explanation": "Quem sabe não consegue pôr-se facilmente no lugar de quem não sabe."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque deves ficar calado ao ver alguém seguir as tuas instruções?",
+     "answer": "Porque a tua ajuda tapa as falhas do papel. Cada vez que te apetece intervir, encontraste uma coisa que falta escrever.",
+     "explanation": "As instruções vão ser usadas quando não estiveres lá."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Maldição do conhecimento",
+     "back": "Quem sabe não consegue imaginar bem como é não saber."
+    },
+    {
+     "id": "f2",
+     "front": "Boas instruções",
+     "back": "Fim primeiro, uma ação por passo, o que se deve ver, perigos antes. E testar calado."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-10-31",
+   "date": "2027-10-31",
+   "day": 304,
+   "title": "Nem boa, nem má, nem neutra",
+   "theme": "Computação e tecnologia",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a primeira lei de Kranzberg",
+    "Rever o mês com uma só pergunta"
+   ],
+   "concept": "\"A tecnologia é só uma ferramenta, depende do uso.\" Metade desta frase é verdade. A outra metade é a razão para teres passado um mês nisto.",
+   "explanation": "Uma faca corta pão e corta pessoas. Logo, a tecnologia é **neutra**: tudo depende de quem a usa. Já ouviste isto cem vezes.\n\nO historiador Melvin **Kranzberg** pôs a questão de outra maneira, em 1985: \"A tecnologia não é boa nem má. **Nem é neutra.**\" O último pedaço é que conta.\n\nNão é boa nem má em si, porque a mesma coisa dá resultados diferentes em sítios diferentes. O exemplo dele é o **DDT**. Em países ricos, foi proibido por envenenar a natureza. Na Índia, onde não havia alternativa barata, continuou a usar-se, porque poupava muitas vidas à malária. A pergunta \"o DDT é bom?\" não tem resposta sem dizer onde, quando e em vez de quê.\n\nMas não é neutra, porque cada tecnologia **facilita** umas coisas e dificulta outras. Uma faca inclina para cortar. Uma cidade feita para carros torna difícil ir a pé, mesmo a quem quer. Um botão de \"gosto\" muda o que as pessoas publicam. Ninguém é obrigado. A maioria segue a **inclinação**.\n\nE essa inclinação foi **escolhida** por alguém, às vezes sem pensar. Dois algarismos para o ano. Um aviso que não dizia nada. Um contrato que dava razão à máquina. Uma rede que não promete. Cada aula deste mês teve uma decisão pequena, tomada por poucos, em que vieram a viver muitos.\n\nHá dois erros a evitar. Um é achar que a tecnologia **manda**, e que só podemos correr atrás. O outro é achar que **nós** mandamos, e que basta usá-la bem. Os luditas sabiam que as duas coisas se negociam.\n\nPor isso, da próxima vez que aparecer uma novidade, troca \"é boa ou má?\" por três perguntas: **o que torna mais fácil? O que torna mais difícil? Quem o decidiu, e pode mudar-se?**\n\nAmanhã, novembro leva-te para mais longe: o universo, a física e a matemática.",
+   "example": "Um banco de jardim com um apoio de braços a meio. É mais confortável para um idoso se levantar. E impede alguém de se deitar a dormir. É uma tecnologia, com um metro e meio de madeira. Não é boa nem má: depende de quem precisa. E não é neutra: **decidiu** quem pode usar o jardim à noite. Quem passa vê um banco.",
+   "application": "Escolhe um objeto ou uma aplicação que uses todos os dias e responde às três perguntas por escrito, uma linha para cada. Depois junta uma quarta: se pudesses mudar **uma** decisão de quem o desenhou, qual era? É provável que alguém já o tenha feito. Procura.",
+   "extra": "Kranzberg escreveu seis leis. A segunda vira um provérbio ao contrário: \"A invenção é a mãe da necessidade.\" Só precisas de um carregador depois de teres um telemóvel.",
+   "sources": [
+    {
+     "title": "Technology and History: \"Kranzberg's Laws\"",
+     "author": "Melvin Kranzberg, Technology and Culture",
+     "year": 1986,
+     "url": "https://www.cs.ucdavis.edu/~koehl/Teaching/ECS188/PDF_files/Kranzberg.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que quer dizer que a tecnologia não é neutra?",
+     "options": [
+      "Que é sempre má",
+      "Que facilita umas ações e dificulta outras, mesmo que ninguém o tenha querido",
+      "Que decide por nós",
+      "Que só os especialistas a devem usar"
+     ],
+     "answer": 1,
+     "explanation": "Ninguém é obrigado a seguir a inclinação. Mas ela existe, e a maioria segue-a."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não tem resposta a pergunta \"o DDT é bom?\"?",
+     "answer": "Porque depende do lugar, da época e da alternativa. Onde havia outros meios, o mal à natureza pesava mais. Onde não havia, salvava vidas da malária.",
+     "explanation": "É a primeira parte da lei: nem boa nem má em si."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 27: porque não chegava dizer que a culpa do Therac-25 foi um erro no programa?",
+     "answer": "Porque o mesmo erro existia no modelo anterior sem ferir ninguém. Faltaram travões mecânicos, avisos claros e alguém que juntasse as queixas. A segurança era do conjunto.",
+     "explanation": "Haverá sempre mais um erro."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 11: que surpresa deu o estudo com programadores experientes?",
+     "answer": "Demoraram mais 19% com as ferramentas do início de 2025 e ficaram convencidos de que tinham poupado 20%. Sentir rapidez não é ser rápido.",
+     "explanation": "Dados posteriores já apontavam para ganho."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Primeira lei de Kranzberg",
+     "back": "A tecnologia não é boa nem má, nem é neutra."
+    },
+    {
+     "id": "f2",
+     "front": "Três perguntas",
+     "back": "O que torna mais fácil? O que torna mais difícil? Quem o decidiu, e pode mudar-se?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2013 @@
+{
+ "format": "level31-content",
+ "version": 1,
+ "lessons": [
+  {
+   "id": "l31-2027-08-01",
+   "date": "2027-08-01",
+   "day": 213,
+   "title": "Saber que e saber como",
+   "theme": "Competências práticas",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir saber factos de saber fazer",
+    "Preparar um mês de prática"
+   ],
+   "concept": "Podes saber tudo sobre nadar e afogares-te. Este mês é sobre a outra metade do conhecimento, a que não cabe em frases.",
+   "explanation": "Lê um bom livro sobre andar de bicicleta. Decora-o. Agora monta. Vais cair. Falta-te alguma informação? Talvez não. Falta-te **saber como**.\n\nO filósofo Gilbert **Ryle**, nos anos 1940, zangou-se com uma ideia muito antiga: a de que fazer bem é primeiro pensar uma regra e depois aplicá-la. Chamou-lhe lenda. Repara no problema: aplicar uma regra também se pode fazer bem ou mal. Então precisavas de outra regra para aplicar a primeira, e de outra para essa. Nunca mais começavas.\n\nNa prática é ao contrário. Houve bons raciocínios antes de Aristóteles escrever a lógica, e bons generais antes dos livros de estratégia. As regras vieram **depois**, a descrever o que já se fazia bem.\n\nQuer isto dizer que ler não serve? Não. Um bom livro diz-te para onde olhar, poupa-te erros velhos e dá-te nomes. E alguns filósofos defendem que saber fazer também é, no fundo, saber factos de uma maneira especial. A discussão continua. Mas ninguém defende que a leitura **substitui** a prática.\n\nComo se distingue quem sabe de quem repete? Não é por acertar uma vez. É pela maneira como lida com o que não estava previsto: o cozinheiro a quem falta um ingrediente, o condutor numa rua gelada. Quem sabe **adapta**. Quem decorou, para.\n\nEste mês tem competências para casa, dinheiro, emergências, trabalho e conversas. Cada aula demora dez minutos. A competência demora mais. Lê na mesma, mas trata a secção de aplicação como a aula verdadeira e o resto como introdução. Se em agosto fizeres três coisas com as mãos e leres trinta com os olhos, foram as três que ficaram.",
+   "example": "Dois aprendizes de padeiro. Um sabe a receita de cor: 60% de água, 25 minutos. A outra já fez cem pães. Num dia húmido, a massa fica mole. Ele segue a receita e sai uma bolacha. Ela toca, estranha e junta um punhado de farinha. Perguntam-lhe quanto. \"Até ficar bem.\" Não está a esconder nada: é assim que o sabe.",
+   "application": "Escreve três coisas que queiras saber fazer até ao fim do mês, pequenas e verificáveis: \"trocar um pneu\", \"falar três minutos sem ler\". Ao lado de cada uma, a primeira tentativa, com dia marcado. A primeira tentativa vai correr mal. É para isso que serve.",
+   "extra": "O químico Michael Polanyi resumiu a mesma ideia numa frase muito citada: sabemos mais do que conseguimos dizer.",
+   "sources": [
+    {
+     "title": "Gilbert Ryle",
+     "author": "Julia Tanney, Stanford Encyclopedia of Philosophy",
+     "year": 2007,
+     "url": "https://plato.stanford.edu/entries/ryle/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque rejeitava Ryle a ideia de que agir bem é sempre aplicar antes uma regra?",
+     "options": [
+      "Porque as regras são todas falsas",
+      "Porque aplicar uma regra também se faz bem ou mal, e seria preciso outra regra, sem fim",
+      "Porque só os atletas sabem fazer coisas",
+      "Porque ler não ensina nada"
+     ],
+     "answer": 1,
+     "explanation": "Se cada ação inteligente exigisse outra antes, nunca começávamos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que sinal distingue quem sabe fazer de quem decorou os passos?",
+     "answer": "A forma como lida com o imprevisto. Quem sabe adapta-se quando as condições mudam. Quem decorou fica parado ou aplica a receita onde ela não serve.",
+     "explanation": "Acertar uma vez não chega."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão de 30 de julho: porque não sabemos as horas ao olhar para um relógio parado que está certo por acaso?",
+     "answer": "Porque a crença é verdadeira só por sorte. O relógio mostraria o mesmo a qualquer hora, por isso não nos informa.",
+     "explanation": "Pergunta: se a realidade fosse outra, a fonte dizia-me?"
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Saber que e saber como",
+     "back": "Saber factos e saber fazer. Um não garante o outro."
+    },
+    {
+     "id": "f2",
+     "front": "Regressão infinita (Ryle)",
+     "back": "Se toda a ação inteligente precisasse de uma regra aplicada antes, nunca se começava."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-02",
+   "date": "2027-08-02",
+   "day": 214,
+   "title": "O dinheiro que não rende e vale muito",
+   "theme": "Competências práticas",
+   "category": "economia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Calcular um fundo de emergência",
+    "Escolher onde o guardar"
+   ],
+   "concept": "Um fundo de emergência parece dinheiro parado. É ele que impede uma avaria de se transformar numa dívida.",
+   "explanation": "A máquina de lavar avaria. Custa 400 euros. Se os tens, é uma chatice. Se não os tens, começa uma história: cartão de crédito, juros, uma conta em atraso, uma noite mal dormida. O problema não foi a máquina. Foi não haver **almofada**.\n\nO fundo de emergência é dinheiro guardado para o que não se previu: perder o emprego, uma doença, um arranjo urgente. Não é para férias nem para uma promoção irresistível.\n\n**Quanto?** A regra habitual fala em meses de **despesas**, e não de salário. Conta o que não podes deixar de pagar: casa, comida, energia, transportes, seguros. Fala-se em seis meses para quem trabalha por conta de outrem e até doze para quem trabalha por conta própria, com rendimento mais incerto. São pontos de partida. Uma casa com dois ordenados aguenta com menos do que uma pessoa sozinha com filhos.\n\nSeis meses assusta? Então não comeces por aí. O primeiro objetivo são **500 euros**. É pouco para uma crise e chega para a máquina de lavar. Depois um mês, depois três. Cada degrau já te protege de alguma coisa.\n\n**Onde?** Num sítio seguro, onde se possa levantar em um ou dois dias, e separado da conta do dia a dia. Vai perder um pouco para a inflação. É o preço do seguro. Pô-lo em ações é o erro clássico: as crises gostam de vir juntas, e podes precisar dele no dia em que valem menos.\n\n**E se tenho dívidas caras?** Junta a primeira almofada pequena, para não voltares ao cartão, e depois ataca a dívida mais cara antes de engordar o fundo.\n\n**E se não sobra nada?** Então isto não se resolve com disciplina, e nenhuma aula deve fingir que sim. Há apoio gratuito ao sobre-endividamento em Portugal, através da rede reconhecida pela Direção-Geral do Consumidor. Pedir cedo é melhor do que pedir tarde.",
+   "example": "Despesas fixas de uma casa: renda 550, comida 300, energia e água 90, transportes 80, seguros e telefone 60. Total 1080 por mês. Três meses são 3240 euros. A guardar 90 por mês, chega-se lá em 36 meses. O primeiro degrau, 500 euros, demora menos de seis. É esse que deves pôr no calendário.",
+   "application": "Soma as despesas que não podes adiar num mês normal. Divide o que tens guardado por esse número: sabes agora quantos meses aguentas. Se der menos de um, marca uma transferência automática para o dia a seguir ao ordenado, mesmo que sejam 20 euros. O automático ganha à boa intenção.",
+   "extra": "Quando usares o fundo, não é um falhanço. É o fundo a funcionar. A única regra é voltar a enchê-lo antes de voltares a gastar em extras.",
+   "sources": [
+    {
+     "title": "Fundo de Emergência: O que é?",
+     "author": "ECO Seguros",
+     "year": 2026,
+     "url": "https://eco.sapo.pt/2026/03/03/fundo-de-emergencia-o-que-e/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque não é boa ideia ter o fundo de emergência em ações?",
+     "options": [
+      "Porque é ilegal",
+      "Porque as ações nunca rendem",
+      "Porque pode ser preciso levantá-lo justamente quando valem menos",
+      "Porque os bancos não deixam vender"
+     ],
+     "answer": 2,
+     "explanation": "Desemprego e quedas da bolsa costumam aparecer juntos. O fundo precisa de estar seguro e à mão."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se calcula o fundo em meses de despesas e não de salário?",
+     "answer": "Porque o que interessa é quanto tempo consegues pagar o essencial sem rendimento. Quem gasta menos do que ganha precisa de um fundo mais pequeno do que o salário faria pensar.",
+     "explanation": "Contam só as despesas que não podes adiar."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Fundo de emergência",
+     "back": "Alguns meses de despesas essenciais, em lugar seguro e fácil de levantar."
+    },
+    {
+     "id": "f2",
+     "front": "Primeiro degrau",
+     "back": "500 euros. Já impede que uma avaria se torne dívida."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-03",
+   "date": "2027-08-03",
+   "day": 215,
+   "title": "Fecha o livro para aprender",
+   "theme": "Competências práticas",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o efeito do teste",
+    "Montar uma sessão de estudo com recuperação"
+   ],
+   "concept": "Reler dá a sensação de saber. Tentar lembrar dá trabalho e uma sensação de falhanço. Uma semana depois, é a segunda que ganha.",
+   "explanation": "Em 2006, Henry Roediger e Jeffrey Karpicke deram um texto a estudantes. Uns leram-no **várias vezes**. Outros leram menos e, no resto do tempo, tentaram escrever o que se lembravam, sem consultar. Cinco minutos depois, quem releu lembrava-se de mais: 83% contra 71%. Uma semana depois, tinham trocado. Quem se testou lembrava-se de **61%**, e quem releu, de **40%**.\n\nE havia pior: os que releram estavam **mais confiantes**.\n\nPorque nos enganamos? Quando relês, tudo te parece familiar, e a facilidade passa por conhecimento. Mas reconhecer uma resposta não é encontrá-la. No exame, na reunião ou na avaria, ninguém te mostra o texto.\n\nIr buscar uma coisa à memória não é só medir se lá está. **Muda-a.** Cada recuperação com algum esforço torna a seguinte mais fácil. O esforço que sentes não é sinal de que estás a falhar. É o exercício.\n\nComo fazer, seja uma língua ou o manual de uma máquina?\n\n**Lê** uma parte pequena.\n**Fecha** e escreve ou diz o que te lembras.\n**Abre** e corrige. Este passo é obrigatório: sem correção, treinas o erro.\n**Volta** amanhã, daqui a três dias, daqui a uma semana.\n\nO intervalo é metade do truque. Se te testas logo a seguir, é fácil demais. Se esperas meses, já não há nada para puxar. O ponto bom é quando **quase** te esqueceste.\n\nTem limites. Para perceber uma ideia nova, primeiro é preciso uma boa explicação: ninguém recupera o que nunca entendeu. E saber de cor não é saber usar, por isso mistura perguntas de \"porquê\" com perguntas de \"o quê\".\n\nJá reparaste que cada uma destas aulas acaba com perguntas, e que algumas voltam semanas mais tarde. Não é para te dar nota.",
+   "example": "Vinte palavras de espanhol. A Inês lê a lista dez vezes numa noite. O Tiago lê duas, tapa a coluna da direita e tenta, corrige, e repete no dia seguinte e no domingo. Na quinta, a Inês diz: \"sei-as, estão quase todas aqui.\" Pedem-lhe *cuchara* sem lista. O Tiago demora três segundos e diz colher.",
+   "application": "Escolhe a aula de ontem. Sem a abrires, escreve quatro linhas: a ideia central, o número mais importante, o exemplo, uma dúvida. Só depois abre e corrige a vermelho. Demora cinco minutos. Repara no que estavas seguro de saber e não estava lá.",
+   "extra": "Uma pergunta feita antes de ler também ajuda, mesmo que erres a resposta. O erro prepara o lugar para a informação.",
+   "sources": [
+    {
+     "title": "Repeated test-taking better for retention than repeated studying, research shows",
+     "author": "Gerry Everding, Washington University in St. Louis",
+     "year": 2006,
+     "url": "https://source.washu.edu/2006/03/repeated-testtaking-better-for-retention-than-repeated-studying/"
+    },
+    {
+     "title": "Test-enhanced learning: taking memory tests improves long-term retention",
+     "author": "Henry Roediger e Jeffrey Karpicke, Psychological Science",
+     "year": 2006,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que aconteceu na experiência uma semana depois?",
+     "options": [
+      "Quem tentou lembrar-se reteve mais do que quem releu",
+      "Quem releu reteve mais",
+      "Ninguém se lembrava de nada",
+      "Não houve diferença"
+     ],
+     "answer": 0,
+     "explanation": "Reler ganhou aos cinco minutos e perdeu à semana. O esforço de recuperar reforça a memória."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque nos sentimos mais seguros depois de reler, apesar de aprendermos menos?",
+     "answer": "Porque o texto se torna familiar e confundimos essa facilidade com saber. Reconhecer é mais fácil do que recuperar sem ajuda, que é o que vamos precisar.",
+     "explanation": "A confiança mede a facilidade, e não a memória futura."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Efeito do teste",
+     "back": "Tentar lembrar fixa mais do que reler, sobretudo a longo prazo."
+    },
+    {
+     "id": "f2",
+     "front": "Sessão de estudo em quatro passos",
+     "back": "Ler pouco, fechar e recuperar, corrigir, voltar dias depois."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-04",
+   "date": "2027-08-04",
+   "day": 216,
+   "title": "A enfermeira que ganhou discussões com desenhos",
+   "theme": "Competências práticas",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Mostrar como um gráfico pode mudar decisões",
+    "Reconhecer o que um bom gráfico deixa de fora"
+   ],
+   "concept": "Florence Nightingale ficou famosa por uma lâmpada. Mudou mais coisas com um gráfico.",
+   "explanation": "Guerra da Crimeia, 1854. Os feridos britânicos chegam ao hospital de Scutari, perto de Istambul, e morrem. Não tanto das balas: de tifo, cólera e disenteria. Florence **Nightingale** chega com um grupo de enfermeiras, organiza cozinha, roupa e limpeza. Aponta tudo.\n\nDe volta a Londres, tem um problema que conheces. Tem razão e tem tabelas. Quem manda não lê tabelas. Muitos governantes aceitavam essas mortes como inevitáveis.\n\nCom o estatístico William Farr, faz um desenho. Doze fatias, uma por mês, dispostas em roda. Em cada fatia, a **área** mostra os mortos: numa cor, os de ferimentos; noutra, os de doenças que se podiam evitar. Olhas dois segundos e percebes. A mancha das doenças **engole** as outras. E, na segunda roda, depois das obras de saneamento, encolhe.\n\nRepara nas escolhas. Uma só pergunta: de que morrem? Uma comparação, antes e depois. E a palavra **evitáveis**, que transforma um facto num pedido. Mandou cópias a quem decidia. O exército mudou as regras dos quartéis e dos hospitais, e as mortes por doença baixaram.\n\nAgora o reverso. Uma versão inicial exagerava os valores grandes, e ela corrigiu-a. E o gráfico não diz que, entretanto, também tinha havido menos gente no hospital e acabado o inverno. As obras não explicam tudo. Um bom gráfico **convence**, e por isso obriga a mais honestidade do que uma tabela, e não a menos.\n\nA lição serve para um relatório ou para uma conversa em casa. Antes de mostrares números, responde: qual é **a** frase que quero que fique? Depois tira do desenho tudo o que não ajuda essa frase. E escreve em pequeno, ao lado, o que ele não mostra.",
+   "example": "Queres convencer a oficina a arranjar uma máquina. Tabela com 60 linhas de paragens: ninguém lê. Alternativa: duas barras. \"Horas paradas por ano: máquina 3, 140. Todas as outras juntas, 95.\" Por baixo: \"arranjo: 2000 euros; cada hora parada: 40.\" Agora a decisão cabe no gráfico: 140 × 40 = 5600.",
+   "application": "Escolhe uns números que te interessem, como gastos, tempos ou consumos. Escreve primeiro a frase que eles provam. Faz à mão um desenho com um máximo de duas cores que mostre só essa frase. Mostra-o cinco segundos a alguém e pergunta o que percebeu. Se a resposta não for a tua frase, o problema é do desenho.",
+   "extra": "Nightingale foi a primeira mulher eleita para a sociedade de estatística britânica, em 1858. Passou boa parte da vida doente, a trabalhar a partir do quarto, com cartas e relatórios.",
+   "sources": [
+    {
+     "title": "How Florence Nightingale Changed Data Visualization Forever",
+     "author": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/how-florence-nightingale-changed-data-visualization-forever/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque foi o diagrama mais eficaz do que as tabelas?",
+     "options": [
+      "Porque tinha mais números",
+      "Porque escondia as mortes por ferimentos",
+      "Porque era mais bonito",
+      "Porque mostrava num olhar uma só ideia: a maioria morria de doenças evitáveis"
+     ],
+     "answer": 3,
+     "explanation": "Uma pergunta, uma comparação, uma conclusão que pede ação."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que não mostrava o gráfico sobre a descida das mortes?",
+     "answer": "Que outros fatores também mudaram, como haver menos gente no hospital e o fim do inverno. As obras ajudaram, mas não se pode atribuir-lhes toda a descida.",
+     "explanation": "Um gráfico convincente deve vir com os seus limites."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Diagrama de Nightingale",
+     "back": "Mostrava que os soldados morriam sobretudo de doenças evitáveis, e não de ferimentos."
+    },
+    {
+     "id": "f2",
+     "front": "Antes de fazer um gráfico",
+     "back": "Que frase quero que fique? Tirar tudo o que não a ajuda."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-05",
+   "date": "2027-08-05",
+   "day": 217,
+   "title": "Adiar não é preguiça",
+   "theme": "Competências práticas",
+   "category": "psicologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a procrastinação como gestão de emoções",
+    "Usar um primeiro passo pequeno"
+   ],
+   "concept": "Quem adia raramente está a descansar. Está a fugir de uma sensação desagradável, e a fuga funciona durante vinte minutos.",
+   "explanation": "Tens de preencher um papel. Em vez disso, limpas o frigorífico. Ninguém preguiçoso limpa o frigorífico.\n\nA psicóloga Fuschia **Sirois** resume assim o que a investigação tem mostrado: adiar é sobretudo um problema de **emoções**, e não de tempo. A tarefa traz tédio, dúvida, medo de falhar, irritação. Ao largá-la, sentes alívio. E o que dá alívio repete-se. O preço aparece mais tarde: menos tempo, mais culpa, e a tarefa agora mete ainda mais medo.\n\nIsto explica porque é que uma agenda nova não resolve. A agenda diz **quando**. Não trata do nó no estômago.\n\nO que ajuda, com o que se sabe?\n\n**Dá nome ao que sentes.** \"Não sei por onde começar\" pede uma coisa. \"Tenho medo que fique mal\" pede outra. \"É aborrecido\" pede música.\n\n**Encolhe o primeiro passo.** Não \"fazer o IRS\". \"Abrir o site e entrar.\" Tão pequeno que dê vergonha recusar. O que assusta costuma ser começar, e o resto é menos mau do que parecia.\n\n**Tira uma pedra do caminho.** Deixa o ficheiro aberto na véspera, o telemóvel noutra sala.\n\n**Não te castigues.** Parece fraqueza, e os dados apontam ao contrário. Num estudo, os estudantes que se perdoaram por terem adiado adiaram **menos** na vez seguinte. Faz sentido: a culpa é mais uma sensação má colada à tarefa. A maior parte destes estudos é pequena, e convém não prometer milagres.\n\nÀs vezes adiar é uma mensagem. Se empurras a mesma coisa há seis meses, pergunta se precisa mesmo de ser feita, ou se é tua.\n\nE, se quase tudo te custa há semanas, se perdeste o gosto e o sono, isto pode não ser adiamento. Depressão, ansiedade e défice de atenção têm tratamento. Vale uma conversa com um médico.",
+   "example": "O Duarte não responde a um e-mail difícil há nove dias. Plano velho: \"hoje respondo sem falta\". Plano novo: abre a resposta, escreve \"Obrigado, e desculpa a demora\", grava o rascunho e fecha. Dois minutos. No dia seguinte o e-mail já não é um muro, é uma frase a meio. Acaba-o em sete.",
+   "application": "Pensa na tarefa que adias há mais tempo. Escreve a sensação que ela te dá, numa palavra. Depois escreve o passo de dois minutos com que começaria. Faz esse passo **agora**, antes de fechares a aula, e tens licença para parar a seguir. Quase nunca vais querer.",
+   "extra": "Estima-se que entre 15% e 25% dos adultos adiem de forma crónica. O resto de nós fá-lo só com o IRS.",
+   "sources": [
+    {
+     "title": "Why we procrastinate and what to do about it",
+     "author": "Fuschia Sirois, podcast Speaking of Psychology, American Psychological Association",
+     "year": 2022,
+     "url": "https://www.apa.org/news/podcasts/speaking-of-psychology/procrastinate"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Segundo esta perspetiva, porque volta a pessoa a adiar?",
+     "options": [
+      "Porque não tem agenda",
+      "Porque fugir da tarefa dá alívio imediato, e o que alivia repete-se",
+      "Porque gosta de prazos",
+      "Porque dorme demasiado"
+     ],
+     "answer": 1,
+     "explanation": "O alívio funciona como recompensa. O custo vem depois."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode ajudar perdoares-te por teres adiado?",
+     "answer": "Porque a culpa junta mais uma emoção desagradável à tarefa e dá mais vontade de fugir dela. Sem esse peso, é mais fácil recomeçar.",
+     "explanation": "Perdoar não é desistir da tarefa."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Procrastinação",
+     "back": "Adiar para fugir da emoção que a tarefa provoca. O alívio reforça o hábito."
+    },
+    {
+     "id": "f2",
+     "front": "Primeiro passo",
+     "back": "Tão pequeno que não valha a pena recusar. Abrir, entrar, escrever uma linha."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-06",
+   "date": "2027-08-06",
+   "day": 218,
+   "title": "A palavra-passe que não precisas de saber",
+   "theme": "Competências práticas",
+   "category": "tecnologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Aplicar as recomendações atuais sobre palavras-passe",
+    "Explicar o que uma chave de acesso resolve"
+   ],
+   "concept": "Símbolos esquisitos e mudanças todos os meses tornaram-nos menos seguros. Quem escreveu as regras já mudou de ideias.",
+   "explanation": "\"Tem de ter uma maiúscula, um número e um símbolo.\" E tu escreves *Verao2027!*. No mês seguinte, *Setembro2027!*. Cumpre tudo, e um programa adivinha-a depressa, porque toda a gente faz o mesmo.\n\nO instituto americano que define estas normas, o NIST, diz agora **o contrário** do que se fazia. Não obrigar a misturas de símbolos. Não obrigar a mudar de tempos a tempos: só quando há sinais de que foi roubada. O que conta é o **comprimento**, com um mínimo de 15 caracteres quando a palavra-passe é a única defesa. E os sites devem recusar as que já andam em listas roubadas.\n\nMas o maior perigo não é adivinharem. É a **repetição**. Um fórum onde te registaste em 2015 é atacado. A lista vai para a rua, e alguém experimenta o teu e-mail com a mesma palavra-passe em todo o lado. Resolves isto com três medidas, por ordem.\n\n**Um. Um gestor de palavras-passe.** Inventa e guarda uma diferente para cada site. Só decoras uma, longa: quatro ou cinco palavras ao acaso servem bem. O do telemóvel ou do navegador já é muito melhor do que nada.\n\n**Dois. Segundo fator**, a começar pelo **e-mail**. Quem entra no teu e-mail pede \"esqueci-me da palavra-passe\" em tudo o resto. Uma aplicação de códigos é melhor do que SMS, e SMS é melhor do que nada.\n\n**Três. Chaves de acesso**, quando o site oferecer. Desbloqueias com o dedo ou a cara, e não há nada para escrever. A vantagem é grande: a chave só funciona no site **verdadeiro**. Numa cópia falsa, fica calada. Uma palavra-passe entrega-se a qualquer página bem imitada.\n\nE prepara o dia em que perdes o telemóvel: guarda os códigos de recuperação em papel, num sítio seguro.",
+   "example": "Caracteres ao acaso entre 90 possíveis, oito posições: 90 elevado a 8, uns 4 mil biliões de combinações. Cinco palavras sorteadas de uma lista de 7776: 7776 elevado a 5, 28 milhões de biliões. São 6600 vezes mais, e lembras-te de \"girafa telha sopa violino norte\". Só conta se forem **sorteadas**. \"O meu cão é o Bobi\" não é.",
+   "application": "Hoje faz só uma coisa: muda a palavra-passe do teu e-mail principal para uma longa e única, liga o segundo fator e guarda os códigos de recuperação. Dez minutos. Este fim de semana, instala um gestor e vai trocando as outras à medida que entras nos sites. Não tentes fazer tudo numa noite.",
+   "extra": "O autor das regras antigas, Bill Burr, reformado do NIST, disse em 2017 a um jornal que se arrependia de grande parte do que escrevera em 2003.",
+   "sources": [
+    {
+     "title": "Digital Identity Guidelines: Authentication and Authenticator Management, SP 800-63B-4",
+     "author": "National Institute of Standards and Technology",
+     "year": 2025,
+     "url": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque resistem as chaves de acesso aos sites falsos?",
+     "options": [
+      "Porque são mais compridas",
+      "Porque mudam todos os meses",
+      "Porque só funcionam no site verdadeiro para que foram criadas",
+      "Porque têm símbolos"
+     ],
+     "answer": 2,
+     "explanation": "Uma palavra-passe pode ser escrita em qualquer página. A chave está ligada ao endereço certo."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque deve o e-mail ser a primeira conta a proteger?",
+     "answer": "Porque quase todos os outros serviços usam o e-mail para repor a palavra-passe. Quem o controla pode tomar conta das restantes contas.",
+     "explanation": "Palavra-passe única, segundo fator e códigos de recuperação guardados."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O que torna forte uma palavra-passe?",
+     "back": "Ser longa, sorteada e usada num só sítio. Mudar todos os meses não ajuda."
+    },
+    {
+     "id": "f2",
+     "front": "Chave de acesso",
+     "back": "Substitui a palavra-passe e só responde ao site verdadeiro."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-07",
+   "date": "2027-08-07",
+   "day": 219,
+   "title": "Engasgado, queimado, a sangrar",
+   "theme": "Competências práticas",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Agir nos primeiros minutos de três acidentes comuns",
+    "Evitar os erros mais repetidos"
+   ],
+   "concept": "Três acidentes domésticos em que os primeiros minutos contam e em que a tradição ensina coisas erradas.",
+   "explanation": "Em junho treinaste a paragem cardíaca. Hoje, três acidentes mais frequentes. Em todos, se for grave ou tiveres dúvidas, **112** em alta voz.\n\n**Engasgado.** Consegue tossir ou falar? Então deixa-o tossir e fica ao lado. Se **não** consegue, inclina-o para a frente e dá até **5 pancadas** entre as omoplatas, com a base da mão. Não saiu? Põe-te atrás, punho fechado acima do umbigo, e puxa para dentro e para cima, até **5 vezes**. Alterna. Em grávidas e pessoas muito obesas, comprime o **peito**, e não a barriga. Se desmaiar, deita-o, liga 112 e começa compressões. Não metas o dedo às cegas na boca: podes empurrar. Depois de compressões na barriga, deve ser visto por um médico. Com bebés até um ano, a técnica é **diferente**: aprende-a num curso.\n\n**Queimado.** Afasta da fonte. Se foi eletricidade, corta primeiro a corrente no quadro e só depois tocas na pessoa. Tira roupa e anéis que não estejam colados. Água corrente **fresca, 20 minutos**. Sim, vinte: parece uma eternidade e reduz o estrago. Depois tapa com película aderente, ao comprido, sem apertar. Nada de gelo, manteiga, pasta de dentes ou rebentar bolhas. Hospital se for maior do que a mão da pessoa, funda, branca ou preta, na cara, nas mãos, nos pés ou nos genitais, ou se for elétrica ou química. Com crianças e idosos, procura ajuda mais cedo.\n\n**A sangrar muito.** **Carrega** com força em cima da ferida, com um pano limpo e o peso do corpo, e não largues para espreitar. Se ensopar, põe outro por cima. Um objeto espetado **não se tira**: aperta à volta. Se o sangue sai a jorrar ou não para, 112.\n\nRepara no que os três têm em comum. São gestos simples, feitos **já**. O remédio da avó é quase sempre uma coisa que se **põe**. O que funciona é água, pressão e telefone.",
+   "example": "Chá a ferver no braço de uma criança. O tio corre a buscar pomada. A mãe leva-a à torneira e começa a contar. Aos três minutos a criança já não chora, e o tio diz que chega. A mãe continua até aos vinte, tapa a queimadura com película ao comprido, mantém o resto do corpo agasalhado e liga para o SNS 24, 808 24 24 24. O que o calor já fez, fez. O que ainda ia fazer, a água travou.",
+   "application": "Vai agora à cozinha e verifica três coisas: há película aderente, há panos limpos à mão, a torneira tem água fresca com bom caudal? Guarda no telemóvel, nos favoritos, o 112 e o SNS 24. Depois procura um curso de primeiros socorros perto de ti. Ler prepara a cabeça, e são as mãos que precisam de treino.",
+   "extra": "As compressões na barriga têm o nome do médico Henry Heimlich, que as propôs em 1974. Aos 96 anos, terá usado a manobra para salvar uma vizinha de mesa no lar onde vivia.",
+   "sources": [
+    {
+     "title": "Adult basic life support Guidelines",
+     "author": "Resuscitation Council UK",
+     "year": 2025,
+     "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines"
+    },
+    {
+     "title": "Burns and scalds",
+     "author": "NHS",
+     "url": "https://www.nhs.uk/conditions/burns-and-scalds/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que fazer primeiro a uma queimadura com água a ferver?",
+     "options": [
+      "Água corrente fresca durante 20 minutos",
+      "Gelo diretamente na pele",
+      "Manteiga ou pasta de dentes",
+      "Rebentar as bolhas"
+     ],
+     "answer": 0,
+     "explanation": "Arrefecer trava o estrago que o calor continua a fazer. O gelo pode agravar a lesão."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não se deve tirar um objeto espetado?",
+     "answer": "Porque pode estar a tapar o vaso cortado, e ao tirá-lo a hemorragia aumenta. Aperta-se à volta, imobiliza-se e pede-se ajuda.",
+     "explanation": "Quem o retira são os profissionais."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Engasgamento em adulto que não tosse",
+     "back": "Até 5 pancadas nas costas, até 5 compressões abdominais, alternar. Se desmaiar, 112 e compressões no peito."
+    },
+    {
+     "id": "f2",
+     "front": "Queimadura",
+     "back": "20 minutos de água corrente fresca, tapar com película. Nem gelo nem gorduras."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-08",
+   "date": "2027-08-08",
+   "day": 220,
+   "title": "Desculpa, mas",
+   "theme": "Competências práticas",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Identificar as partes de um bom pedido de desculpa",
+    "Distinguir desculpar, explicar e perdoar"
+   ],
+   "concept": "\"Desculpa se te sentiste mal\" não é um pedido de desculpa. Falta-lhe a única peça que não pode faltar.",
+   "explanation": "Há uma frase que toda a gente reconhece: \"lamento se alguém ficou ofendido.\" O *se* põe em dúvida o que aconteceu, e *alguém* passa a culpa para quem sofreu. É uma desculpa com luvas.\n\nEm 2016, Roy Lewicki e colegas mostraram a 755 pessoas pedidos de desculpa com mais ou menos peças e perguntaram quais resultavam melhor. Eram seis: dizer que se lamenta, explicar, **assumir a responsabilidade**, mostrar que não se repete, **oferecer reparação** e pedir perdão. Quantas mais, melhor. Mas não valem o mesmo. A mais importante foi a responsabilidade: \"a culpa foi minha\". A seguir, reparar. A que menos contava era pedir perdão. Os participantes liam uma situação inventada. Cara a cara, o tom também pesa.\n\nPorque há de a responsabilidade ser o centro? O mal que fazemos a alguém traz uma mensagem: \"tu contas pouco.\" Quem pede desculpa a sério **retira a mensagem**. \"Isto aconteceu, fui eu, e não o merecias.\" Explicações sem esta frase soam a defesa.\n\nÉ por isso que a palavra **mas** estraga tudo. \"Desculpa ter gritado, mas tu também...\" O que vem depois do *mas* é outra conversa. Pode ser justa. Tem-na amanhã.\n\nE o perdão? Não é teu. Podes pedir desculpa, e não podes exigir resposta. Alguns filósofos distinguem bem: **desculpar** é dizer que não houve culpa; **perdoar** é reconhecer que houve e, mesmo assim, largar o ressentimento. Quem perdoa não tem de voltar a confiar logo, nem de voltar. E ninguém é obrigado a perdoar para o outro se sentir melhor.\n\nUm aviso para o outro lado: pedir desculpa por tudo, a toda a hora, também gasta a palavra. \"Obrigado por esperares\" é muitas vezes melhor do que \"desculpa o atraso\", se o atraso foi de dois minutos.",
+   "example": "Faltaste ao jantar de anos de um amigo. Versão A: \"Desculpa, o trabalho está uma loucura.\" Versão B: \"Faltei e não avisei. A culpa foi minha, e deixei-te com uma cadeira vazia à frente de toda a gente. Pus os teus anos no calendário. Janta comigo na sexta, pago eu.\" A B demora mais nove segundos.",
+   "application": "Pensa num pedido de desculpa que ficou por fazer, mesmo pequeno. Escreve-o em três frases: o que fiz, porque foi culpa minha, o que vou reparar. Risca todos os *mas* e todos os *se*. Se ainda faz sentido e não vai fazer mal a quem o recebe, diz ou manda hoje.",
+   "extra": "O estudo encontrou outra diferença. As desculpas resultavam melhor quando a falha era de competência do que quando era de honestidade. Perdoa-se mais depressa quem não sabia do que quem mentiu.",
+   "sources": [
+    {
+     "title": "The 6 elements of an effective apology, according to science",
+     "author": "Jeff Grabmeier, Ohio State University",
+     "year": 2016,
+     "url": "https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "No estudo, qual foi a parte mais importante de um pedido de desculpa?",
+     "options": [
+      "Pedir perdão",
+      "Explicar as circunstâncias",
+      "Dizer que se lamenta",
+      "Assumir a responsabilidade"
+     ],
+     "answer": 3,
+     "explanation": "Seguiu-se a oferta de reparação. Pedir perdão foi o que menos contou."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Qual é a diferença entre desculpar e perdoar?",
+     "answer": "Desculpar é aceitar que não houve verdadeira culpa. Perdoar é reconhecer que houve e escolher largar o ressentimento, sem que isso obrigue a confiar de novo.",
+     "explanation": "Por isso, o perdão não se pode exigir."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 3: porque é melhor tentar lembrar do que reler?",
+     "answer": "Porque ir buscar a informação reforça a memória, enquanto reler dá só familiaridade. Uma semana depois, quem se testou lembra-se de mais.",
+     "explanation": "Sem esquecer de corrigir."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 6: porque é perigoso repetir a mesma palavra-passe?",
+     "answer": "Porque, se um site for atacado, a mesma combinação pode ser experimentada em todos os outros.",
+     "explanation": "Um gestor resolve o problema."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O centro de um pedido de desculpa",
+     "back": "Assumir a responsabilidade, sem mas nem se. Depois, reparar."
+    },
+    {
+     "id": "f2",
+     "front": "Desculpar e perdoar",
+     "back": "Desculpar: não houve culpa. Perdoar: houve, e larga-se o ressentimento."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-09",
+   "date": "2027-08-09",
+   "day": 221,
+   "title": "Avariou ao fim de dois anos e meio",
+   "theme": "Competências práticas",
+   "category": "economia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Aplicar a garantia legal em Portugal",
+    "Escrever uma reclamação eficaz"
+   ],
+   "concept": "A garantia mais forte que tens não é a que te vendem na caixa. É a que a lei te dá, e dura três anos.",
+   "explanation": "O frigorífico avaria aos trinta meses. Na loja dizem: \"a garantia da marca era de dois anos.\" Pode ser verdade, e **não interessa**. Em Portugal, os bens móveis novos comprados a um profissional têm **três anos** de garantia legal, desde 2022. Quem responde é o **vendedor**. Não te podem mandar embora com um \"fale com a marca\", embora também possas ir ao fabricante.\n\nO que cobre? Defeitos: o que não funciona como devia ou como foi prometido. Não cobre o telemóvel que deixaste cair.\n\n**Quem prova?** Nos dois primeiros anos, presume-se que o defeito já vinha de origem. No terceiro, podes ter de ser tu a mostrá-lo. Um relatório técnico ajuda.\n\n**A que tens direito?** Primeiro, reparação ou substituição, **sem custos**, transporte incluído. Se não resolver, redução do preço ou dinheiro de volta. Se o defeito aparecer nos primeiros **30 dias**, podes pedir logo a troca ou o fim do contrato. Cada reparação acrescenta seis meses de garantia, até quatro vezes.\n\n**Usados** comprados a uma loja: também três anos, que por acordo podem descer até 18 meses. Entre particulares, esta garantia não existe.\n\nOutra coisa, que se confunde muito: **mudar de ideias**. Numa compra pela internet, tens 14 dias para desistir, sem explicar, com algumas exceções. Numa loja física, **não** há esse direito. Se aceitam trocas, é simpatia ou política da casa.\n\nPor isso, as extensões de garantia que te oferecem ao balcão merecem uma pergunta: o que me dá isto que a lei não dê já?\n\nPara reclamar, **por escrito**: o que comprei, quando, o que falhou, o que peço, até que data. Depois, livro de reclamações, físico ou eletrónico. Se não resultar, um centro de arbitragem de consumo. As leis mudam: confirma os prazos antes de citar números.",
+   "example": "\"Comprei a 3 de março de 2025 a máquina X, fatura 1182. A 20 de julho de 2027 deixou de aquecer. Está dentro dos três anos de garantia legal. Peço a reparação ou a substituição sem custos, no prazo de 30 dias. Fico a aguardar resposta escrita até 5 de agosto.\" Seis linhas, nenhum insulto, um pedido e uma data.",
+   "application": "Escolhe os três aparelhos mais caros da tua casa. Encontra as faturas, fotografa-as e guarda-as numa pasta com o nome do aparelho e a data em que faz três anos. O papel térmico apaga-se em meses. Se algum tem um defeito que andas a tolerar, vê a data. Talvez ainda vás a tempo.",
+   "extra": "A regra de 14 dias existe em toda a União Europeia. A razão é simples: quem compra à distância não viu nem experimentou.",
+   "sources": [
+    {
+     "title": "Garantia de 3 anos: para que serve, prazos e direitos do consumidor",
+     "author": "Sofia Lima, DECO PROteste",
+     "year": 2026,
+     "url": "https://www.deco.proteste.pt/familia-consumo/direitos-consumidor/dicas/garantia-3-anos-para-que-serve-prazos-direitos-consumidor"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Compraste um eletrodoméstico novo numa loja e avariou sem culpa tua ao fim de dois anos e meio. O que é verdade?",
+     "options": [
+      "Já não há garantia",
+      "Ainda está na garantia legal de três anos, mas podes ter de provar que o defeito vinha de origem",
+      "Só a marca pode responder",
+      "Tens 14 dias para desistir da compra"
+     ],
+     "answer": 1,
+     "explanation": "A garantia legal é de três anos. No terceiro, a prova pode caber ao consumidor."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque há direito a desistir em 14 dias nas compras pela internet e não nas lojas?",
+     "answer": "Porque quem compra à distância não pôde ver nem experimentar o produto. Na loja física, a troca por mudança de ideias depende da política do vendedor.",
+     "explanation": "Defeito é outra coisa: aí há garantia nos dois casos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Garantia legal de bens móveis novos em Portugal",
+     "back": "Três anos, a cargo do vendedor. Cada reparação junta seis meses."
+    },
+    {
+     "id": "f2",
+     "front": "Uma boa reclamação",
+     "back": "Por escrito: o que comprei, quando, o que falhou, o que peço, até que data."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-10",
+   "date": "2027-08-10",
+   "day": 222,
+   "title": "O castanho e o perigo",
+   "theme": "Competências práticas",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a reação de Maillard",
+    "Aplicar regras de temperatura e tempo na cozinha"
+   ],
+   "concept": "A mesma ferramenta, o calor, faz duas coisas na cozinha: cria sabor à superfície e mata micróbios no interior. Confundi-las sai caro.",
+   "explanation": "Um bife na frigideira fica castanho e cheira bem. O mesmo bife em água a ferver fica cinzento e triste. É a mesma carne. O que mudou?\n\nA **temperatura da superfície**. Acima de uns 140 graus, açúcares e proteínas reagem depressa e formam centenas de compostos com cor e aroma. É a **reação de Maillard**, a do pão torrado, do café e da cebola dourada. A água não passa dos 100. Enquanto houver água na superfície, gastas o calor a evaporá-la. Daí três truques de cozinheiro com a mesma explicação: seca a carne, aquece bem a frigideira, não a enchas.\n\nFica um mito por terra: selar **não fecha os sucos** lá dentro. O chiar que ouves é água a sair. Sela-se pelo sabor.\n\nE agora a parte que não se vê. Castanho por fora não diz nada sobre o **meio**. Os micróbios morrem com calor e tempo, e a orientação simples da Organização Mundial da Saúde é chegar aos **70 graus** no interior. Num bife inteiro, os micróbios estão quase todos à superfície. Na carne **picada**, foram misturados lá para dentro: um hambúrguer malpassado não é um bife pequeno. Frango, sempre bem cozinhado, e não o laves, porque espalhas salpicos.\n\nEntre os 5 e os 60 graus, muitas bactérias multiplicam-se. Comida feita não deve ficar mais de **duas horas** cá fora, e menos se estiver muito calor. Deixar arrefecer a noite toda no fogão é o erro clássico. Divide em caixas baixas e põe no frigorífico, que aguenta bem comida morna. O arroz é traiçoeiro: há esporos que sobrevivem à cozedura, e a toxina que deixam **não** desaparece ao reaquecer.\n\nCheirar não chega. O que estraga o cheiro e o que faz adoecer são muitas vezes micróbios diferentes.",
+   "example": "Uma bactéria que se divide de 20 em 20 minutos, a 35 graus. De cem, ao fim de duas horas, são seis divisões: 6400. Ao fim de oito horas, uma noite no fogão, são 24 divisões: 1700 milhões, se nada as travasse. Não é a comida que \"se estragou de repente\". Foi a mesma multiplicação que viste no juro composto, em janeiro.",
+   "application": "Compra ou pede emprestado um termómetro de cozinha, que custa pouco. Mede duas coisas: o interior do próximo frango, na parte mais grossa, sem tocar no osso, e a prateleira do frigorífico, que deve estar nos 5 graus ou menos. Muita gente descobre que tem o frigorífico quente há anos.",
+   "extra": "Maillard, um médico e químico francês, descreveu a reação em 1912. Estava a estudar como se formam as proteínas nas células, e não a pensar no jantar.",
+   "sources": [
+    {
+     "title": "Five keys to safer food",
+     "author": "Organização Pan-Americana da Saúde e Organização Mundial da Saúde",
+     "url": "https://www.paho.org/sites/default/files/2021-06/5chaves-banner_ING.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é mais arriscado um hambúrguer malpassado do que um bife malpassado?",
+     "options": [
+      "Porque tem mais gordura",
+      "Porque cozinha mais depressa",
+      "Porque é mais fino",
+      "Porque ao picar a carne os micróbios da superfície ficam misturados no interior"
+     ],
+     "answer": 3,
+     "explanation": "No bife inteiro, a superfície quente trata de quase todos. No picado, é preciso que o meio também aqueça."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque fica a carne cinzenta quando a frigideira está cheia?",
+     "answer": "Porque a carne liberta água e a temperatura desce. Enquanto houver água, a superfície fica perto dos 100 graus, abaixo do que a reação de Maillard precisa para ser rápida.",
+     "explanation": "Secar, aquecer bem e não encher."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Reação de Maillard",
+     "back": "Acima de uns 140 graus, açúcares e proteínas criam cor e aroma. Precisa de superfície seca."
+    },
+    {
+     "id": "f2",
+     "front": "Zona de perigo",
+     "back": "Entre 5 e 60 graus. Comida feita, no máximo duas horas cá fora. Interior a 70 graus."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-11",
+   "date": "2027-08-11",
+   "day": 223,
+   "title": "Uma caixa quadrada num buraco redondo",
+   "theme": "Competências práticas",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Contar a solução do filtro da Apollo 13",
+    "Retirar um método para resolver problemas com recursos limitados"
+   ],
+   "concept": "Três homens a mais de 300 mil quilómetros, com o ar a envenenar-se. A solução tinha de ser feita só com o que havia a bordo.",
+   "explanation": "13 de abril de 1970. Um tanque de oxigénio explode na **Apollo 13**, a caminho da Lua. Jim Lovell, Jack Swigert e Fred Haise fecham a nave principal e passam para o módulo lunar, feito para dois homens durante dois dias. São três, e precisam de quatro.\n\nO oxigénio chega. O que os vai matar é o que **expiram**. Os filtros que tiram o dióxido de carbono do ar esgotam-se. Há filtros de sobra na nave principal, mas são **quadrados**, e os buracos do módulo lunar são redondos.\n\nEm Houston, uma equipa recebe a tarefa. Alguém tem a ideia certa: pôr em cima da mesa **exatamente** o que os astronautas têm. Nada mais. Sacos de plástico, capas dos manuais, mangueiras dos fatos, muita fita adesiva. Constroem um adaptador feio, experimentam-no num simulador e só depois **ditam** a receita pela rádio, passo a passo. Os astronautas montam-no. O dióxido de carbono desce. Chamaram-lhe \"a caixa do correio\".\n\nÉ uma história de génio? Olha melhor. Há **método**.\n\n**Escolheram o problema certo.** Havia dezenas de avarias. Trabalharam na que matava primeiro.\n**Fizeram a lista do que existia**, e não do que faltava.\n**Testaram em terra** antes de mandar fazer.\n**Explicaram** de forma que três homens gelados e cansados conseguissem repetir.\n\nE houve preparação. Um ano antes, tinham ensaiado usar o módulo como salva-vidas. A improvisação que corre bem costuma ter muito treino escondido.\n\nOs três caíram no Pacífico a 17 de abril, vivos. A causa do acidente era antiga: um termóstato que não aguentava a tensão a que foi ligado, e uma avaria num teste que ninguém valorizou. A mesma organização que improvisou tão bem tinha deixado passar isso.",
+   "example": "Sábado à noite, a torneira pinga e as lojas estão fechadas. Lista do que falta: uma anilha. Lista do que há: uma válvula de corte debaixo do lava-loiça, um balde, um cordel. Fecha-se a válvula. Se estiver presa, ata-se o cordel à torneira para a gota escorrer sem barulho até ao balde. A avaria fica para segunda. Dormir era o problema de hoje.",
+   "application": "Pega num problema que está parado por \"falta\" de alguma coisa. Escreve em dois minutos tudo o que **tens**: objetos, pessoas, tempo, permissões. Usando só essa lista, desenha uma solução feia que aguente uma semana. Não uses isto para gás, eletricidade ou travões: aí, a solução feia é chamar alguém.",
+   "extra": "A frase verdadeira foi \"Houston, we've had a problem\", no passado. O filme de 1995 mudou-a para o presente, e foi essa que ficou.",
+   "sources": [
+    {
+     "title": "Apollo 13",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Apollo_13"
+    },
+    {
+     "title": "Putting a Square Peg in a Round Hole",
+     "author": "NASA",
+     "year": 2015,
+     "url": "https://www.nasa.gov/image-article/putting-square-peg-round-hole"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que decisão de método tornou possível o adaptador?",
+     "options": [
+      "Trabalhar só com o que os astronautas tinham a bordo e testar antes de o ditar",
+      "Esperar por peças novas",
+      "Pedir aos astronautas que inventassem sozinhos",
+      "Resolver todas as avarias ao mesmo tempo"
+     ],
+     "answer": 0,
+     "explanation": "A restrição orientou a procura, e o ensaio em terra evitou erros no espaço."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que esta história não prova que improvisar substitui a preparação?",
+     "answer": "Porque a equipa conhecia a fundo a nave, tinha ensaiado usar o módulo como salva-vidas e testou a solução num simulador. A improvisação apoiou-se em anos de treino.",
+     "explanation": "E a causa do acidente foi uma falha de cuidado anterior."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "A caixa do correio da Apollo 13",
+     "back": "Adaptador feito com sacos, capas de manuais, mangueiras e fita para usar filtros quadrados em buracos redondos."
+    },
+    {
+     "id": "f2",
+     "front": "Resolver com o que há",
+     "back": "Problema mais urgente, lista do que existe, testar, explicar com clareza."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-12",
+   "date": "2027-08-12",
+   "day": 224,
+   "title": "A segunda pergunta",
+   "theme": "Competências práticas",
+   "category": "psicologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Usar perguntas de seguimento",
+    "Reconhecer quando ouvir não é interrogar"
+   ],
+   "concept": "Quase toda a gente faz a primeira pergunta. O que mostra que ouviste é a segunda.",
+   "explanation": "\"Como foi o fim de semana?\" \"Bom, fomos à serra.\" \"Ah, eu também fui à serra, uma vez...\" E pronto. A conversa mudou de dono em cinco segundos.\n\nInvestigadores de Harvard analisaram centenas de conversas entre desconhecidos. Quem fazia mais perguntas era visto como mais simpático. Mas quase todo o efeito vinha de um tipo: as perguntas de **seguimento**, as que pegam no que a outra pessoa acabou de dizer. \"À serra? O que foram lá fazer?\" Também olharam para encontros rápidos: quem fazia mais destas perguntas tinha mais segundos encontros.\n\nO mais curioso é que as pessoas **não se dão conta**. Convencidas de que têm de ser interessantes, falam de si. Raramente adivinham que ser curioso teria resultado melhor.\n\nPorque funciona? Uma pergunta preparada podes fazê-la a qualquer um. A de seguimento **só existe se ouviste**. É uma prova que não se falsifica bem.\n\nTrês ferramentas simples.\n\n**Repete a palavra que pesou.** \"Foi complicado.\" \"Complicado?\" E espera.\n**Pergunta como, em vez de porquê.** \"Porque fizeste isso?\" soa a tribunal. \"Como chegaste a essa decisão?\" convida.\n**Aguenta três segundos de silêncio.** A frase importante vem muitas vezes a seguir à pausa que ias tapar.\n\nHá limites, e os autores avisam. Uma rajada de perguntas sem dares nada teu parece um **interrogatório**. Uma conversa boa vai e vem. E nem toda a gente quer falar: \"não me apetece\" é uma resposta completa.\n\nHá um caso à parte: quando alguém te conta um problema. A tentação é resolver. Pergunta antes: \"queres ajuda ou queres que ouça?\" Muitas pessoas já sabem o que vão fazer. Só não queriam estar sozinhas com aquilo.",
+   "example": "A Lúcia diz: \"a minha mãe voltou para casa, do hospital.\" Resposta A: \"ainda bem! A minha também já esteve internada, em 2019...\" Resposta B: \"voltou como?\" A Lúcia para, e diz: \"com medo de estar sozinha.\" A conversa verdadeira começou ali, e na resposta A nunca teria começado.",
+   "application": "Escolhe uma conversa de hoje. Objetivo: três perguntas de seguimento antes de falares de ti. Não vale trazer preparadas. No fim, escreve uma coisa que ficaste a saber e que não sabias sobre alguém que julgavas conhecer bem. Costuma haver.",
+   "extra": "Nos registos do estudo, quem tinha instruções para perguntar muito fazia pelo menos nove perguntas em quinze minutos. Não é nada de extraordinário: uma a cada minuto e meio.",
+   "sources": [
+    {
+     "title": "Asking Questions Can Get You a Better Job or a Second Date",
+     "author": "Rachel Layne, HBS Working Knowledge",
+     "year": 2017,
+     "url": "https://www.library.hbs.edu/working-knowledge/asking-questions-can-get-you-a-better-job-or-a-second-date"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que tipo de pergunta esteve mais ligado a ser visto com simpatia?",
+     "options": [
+      "As preparadas em casa",
+      "As de seguimento, sobre o que a pessoa acabou de dizer",
+      "As pessoais logo no início",
+      "As que mudam de assunto"
+     ],
+     "answer": 1,
+     "explanation": "Só se conseguem fazer a quem se ouviu, e por isso mostram atenção."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Como evitar que muitas perguntas pareçam um interrogatório?",
+     "answer": "Dando também alguma coisa de si, deixando espaço para a pessoa não responder e reagindo ao que ela diz, em vez de passar à pergunta seguinte de uma lista.",
+     "explanation": "Uma conversa vai e vem."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Pergunta de seguimento",
+     "back": "Pega no que a outra pessoa acabou de dizer. Mostra que se ouviu."
+    },
+    {
+     "id": "f2",
+     "front": "Quando alguém conta um problema",
+     "back": "Queres ajuda ou queres que ouça?"
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-13",
+   "date": "2027-08-13",
+   "day": 225,
+   "title": "Olá mãe, este é o meu número novo",
+   "theme": "Competências práticas",
+   "category": "tecnologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Reconhecer a estrutura comum das burlas",
+    "Saber o que fazer nos primeiros minutos"
+   ],
+   "concept": "As burlas mudam de máscara todos os meses. Por baixo, o esqueleto é quase sempre o mesmo, e reconhece-se.",
+   "explanation": "\"Olá mãe, o meu telemóvel avariou. Este é o número novo. Consegues pagar-me uma conta? É urgente.\" Milhares de pessoas em Portugal já receberam isto. Algumas pagaram. Não eram parvas: eram **mães**.\n\nHá dezenas de variantes: a encomenda retida, o banco que deteta um acesso estranho, o emprego fácil, o dinheiro que alguém te enviou por engano. Decorá-las não resulta, porque amanhã há outra. Olha para o **esqueleto**, que tem quatro ossos.\n\n**Alguém em quem confias**, ou que finge sê-lo.\n**Uma emoção forte**: medo, pressa, ganância, amor.\n**Um pedido**: dinheiro, um código, um clique, instalar uma aplicação.\n**Um motivo para não confirmares**: \"não ligues, estou numa reunião\", \"não diga a ninguém, é uma investigação\".\n\nO quarto é o que os denuncia. Quem é quem diz ser **não se importa** que confirmes.\n\nA defesa é uma só frase: **desligo e ligo eu.** Para o número que já tinhas do teu filho. Para o número que está nas costas do cartão. Nunca para o que vem na mensagem. O número que aparece no ecrã pode ser falsificado, e a voz também já se imita com inteligência artificial. Combina com a família uma palavra que só vocês sabem.\n\nE uma regra sem exceções: nenhum banco te liga ou escreve a pedir códigos, nem a pedir que transfiras o dinheiro para uma \"conta segura\". Um código que te chega serve para **autorizar** alguma coisa. Lê o que ele diz antes de o usares, e não o dites a ninguém.\n\nSe caíste, os minutos contam. **Liga já para o banco** e pede para travar. Muda as palavras-passe. Guarda mensagens e comprovativos. Faz queixa na PSP, na GNR ou na Judiciária. E conta a alguém. A vergonha é a melhor amiga do burlão: é ela que faz com que a vizinha caia na semana seguinte.",
+   "example": "Mensagem: \"O seu banco: compra de 890 euros. Se não foi você, ligue 21x xxx xxx.\" Quatro ossos: banco, medo, pedido para ligar, e pressa a fazer de quarto. Pausa. Abres tu a aplicação do banco: não há compra nenhuma. Ligas para o número do cartão. Três minutos. O burlão contava que gastasses cinco segundos.",
+   "application": "Hoje, com as pessoas de quem mais gostas, combina duas coisas: uma palavra-código para pedidos de dinheiro e a regra \"desligo e ligo eu\". Diz-lhes que não é por desconfiança. Depois guarda no telemóvel o número de fraude do teu banco, tirado do cartão ou do site oficial.",
+   "extra": "As mensagens de burla têm às vezes erros grosseiros. Há quem pense que é de propósito: afastam logo os desconfiados e deixam só quem é mais fácil de convencer.",
+   "sources": [
+    {
+     "title": "Olá mãe, olá pai: como se defender destas burlas",
+     "author": "Magda Canas, DECO PROteste",
+     "year": 2025,
+     "url": "https://www.deco.proteste.pt/tecnologia/ciberseguranca/noticias/ola-mae-ola-pai-defender-burlas"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Recebes uma chamada do banco a pedir um código urgente. O número no ecrã é o do banco. O que deves fazer?",
+     "options": [
+      "Dar o código, porque o número é verdadeiro",
+      "Pedir que enviem uma mensagem a confirmar",
+      "Desligar e ligar tu para o número do cartão ou do site oficial",
+      "Instalar a aplicação que te indicam"
+     ],
+     "answer": 2,
+     "explanation": "O número que aparece pode ser falsificado. Só é seguro o contacto que és tu a iniciar."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é o motivo para não confirmares o sinal mais revelador?",
+     "answer": "Porque quem é mesmo quem diz ser não perde nada se confirmares. Só ao burlão interessa que não uses outro canal nem fales com ninguém.",
+     "explanation": "Pressa e segredo juntos são um alarme."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Esqueleto de uma burla",
+     "back": "Alguém de confiança, emoção forte, pedido, motivo para não confirmar."
+    },
+    {
+     "id": "f2",
+     "front": "Caí numa burla: primeiros passos",
+     "back": "Ligar já ao banco, mudar palavras-passe, guardar provas, fazer queixa, contar a alguém."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-14",
+   "date": "2027-08-14",
+   "day": 226,
+   "title": "Três minutos para sair",
+   "theme": "Competências práticas",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Preparar a casa para um incêndio",
+    "Saber o que não fazer ao óleo em chamas"
+   ],
+   "concept": "Num incêndio em casa, o fumo chega antes das chamas e o tempo é pouco. Quase tudo o que te salva faz-se num dia calmo.",
+   "explanation": "Imagina a tua casa a arder. Vês chamas. Está errado: não vês **nada**. O fumo é preto, quente e tóxico, e enche uma divisão em poucos minutos. Muitas pessoas morrem por o respirar, algumas sem acordar.\n\nPor isso, a peça mais importante custa uns quinze euros: um **detetor de fumo** no corredor, perto dos quartos, um por piso. Carrega no botão de teste todos os meses. Se tens esquentador, lareira ou braseira, junta um de **monóxido de carbono**, que não cheira a nada. Dores de cabeça em várias pessoas ao mesmo tempo, que passam na rua, são um sinal: sair, arejar, 112.\n\n**Óleo a arder na frigideira.** Nunca água: vaporiza de repente e lança o óleo a arder pela cozinha. Desliga o lume se conseguires, **tapa** com a tampa ou um pano húmido bem torcido, a partir de ti para a frente, e deixa estar. Não a transportes. Se for uma fritadeira ou não conseguires tapar, sai.\n\n**Aparelho elétrico.** Corta a corrente primeiro. Água, não.\n\n**Roupa a arder no corpo.** Parar, deitar, **rolar**. Correr alimenta o fogo.\n\n**Extintor.** Só para um fogo pequeno, com a saída **atrás de ti** e depois de alguém ligar 112. Aponta à base. Se não apagar em segundos, sai.\n\nE a regra que salva mais: **sair, fechar as portas, ligar 112 da rua, não voltar.** Uma porta fechada segura o fumo durante minutos preciosos. No fumo, vai baixo. Antes de abrires uma porta, sente-a com as costas da mão: se estiver quente, não abras. Se não puderes sair, fecha-te num quarto com janela, tapa as frinchas com roupa molhada e faz-te ver. Nunca o elevador.\n\nNinguém volta por um telemóvel. Isto decide-se hoje, não nessa altura.",
+   "example": "Uma família faz o ensaio num domingo. Descobre três coisas: a chave da porta da rua fica guardada numa gaveta; o avô demora quarenta segundos a levantar-se; ninguém tinha combinado onde se juntar. Mudam a chave para um gancho, combinam quem ajuda o avô, escolhem o candeeiro em frente. Custo: zero. Tempo: onze minutos.",
+   "application": "Hoje: carrega no botão do detetor de fumo, ou encomenda um. Depois faz o caminho da cama até à rua, de olhos abertos, e conta os segundos. Repara no que te faria tropeçar no escuro e tira-o do caminho. Combina com quem vive contigo duas saídas e um ponto de encontro lá fora. À noite, fecha a porta da cozinha e a da sala.",
+   "extra": "Muitos incêndios domésticos começam na cozinha, com alguém que saiu \"só um minuto\". Põe um temporizador no bolso quando deixares o lume aceso.",
+   "sources": [
+    {
+     "title": "Como combater pequenos incêndios em casa",
+     "author": "Elsa Agante, DECO PROteste",
+     "year": 2024,
+     "url": "https://www.deco.proteste.pt/casa-energia/manutencao-casa/dicas/como-combater-pequenos-incendios-casa"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque nunca se deita água em óleo a arder?",
+     "options": [
+      "Porque a água não chega para apagar",
+      "Porque estraga a frigideira",
+      "Porque a água conduz eletricidade",
+      "Porque se transforma logo em vapor e projeta o óleo em chamas"
+     ],
+     "answer": 3,
+     "explanation": "A água afunda-se no óleo, ferve de repente e espalha-o. Tapar tira-lhe o ar."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é tão importante fechar as portas ao sair?",
+     "answer": "Porque uma porta fechada atrasa o fumo, o calor e o ar que alimenta o fogo. Dá minutos a quem ainda está dentro e aos bombeiros.",
+     "explanation": "Também ajuda dormir com as portas fechadas e o detetor no corredor."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Óleo a arder",
+     "back": "Tapar, desligar o lume, não mexer. Nunca água."
+    },
+    {
+     "id": "f2",
+     "front": "Incêndio em casa",
+     "back": "Sair, fechar portas, ligar 112 da rua, não voltar."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-15",
+   "date": "2027-08-15",
+   "day": 227,
+   "title": "Bom o suficiente é uma escolha séria",
+   "theme": "Competências práticas",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a ideia de satisfazer de Herbert Simon",
+    "Decidir quando vale a pena procurar mais"
+   ],
+   "concept": "Procurar o melhor também tem preço. Herbert Simon mostrou que parar no suficientemente bom pode ser a decisão mais racional.",
+   "explanation": "Quarenta minutos a escolher um filme. Às onze, já é tarde para ver um. Procuraste o melhor e ficaste sem nenhum.\n\nA teoria clássica dizia que uma pessoa racional compara **todas** as opções e escolhe a melhor. Herbert **Simon** achou a imagem absurda. Não temos o tempo, a informação nem a cabeça para isso. E, mesmo que tivéssemos, procurar **custa**. Propôs outra regra: define o que te serve, procura, e **para na primeira opção que cumpra**. Juntou duas palavras inglesas, *satisfy* e *suffice*, e chamou-lhe *satisficing*. Em português, satisfazer com o bastante.\n\nNão é preguiça. Repara onde está o trabalho: em decidir **antes** o que é bastante. Sem esse número, qualquer coisa pode ser melhorada, e nunca paras.\n\nAlguns estudos sobre pessoas que querem sempre o melhor sugerem que conseguem, às vezes, resultados um pouco superiores e ficam **menos contentes** com eles. Faz sentido: quem comparou trinta opções leva para casa as vinte e nove que recusou. Não é uma lei, e há resultados mistos.\n\nQuando vale a pena procurar mais? Quando a escolha pesa durante anos, quando é difícil voltar atrás e quando as opções são mesmo diferentes. Uma casa, um cirurgião, com quem viver. Quando não vale? Quando podes trocar amanhã, quando as três primeiras são quase iguais ou quando o tempo gasto custa mais do que a diferença. É o caso da maioria.\n\nHá aqui uma questão de valores, e não só de eficiência. A tua atenção é finita. Exigir o melhor em tudo é, sem o dizeres, **decidir mal onde a gastas**. Quem quer a melhor torradeira tem menos cabeça para o melhor amigo.\n\nO perigo está do outro lado: chamar \"bastante\" ao que nunca examinaste, por medo de querer mais. O bastante deve ser **teu**, e revisto de vez em quando.",
+   "example": "Hotel para duas noites. Critério: até 80 euros, a pé do centro, nota acima de 8. Terceiro resultado: 74 euros, nota 8,3. Reserva. Tempo: quatro minutos. O colega viu sessenta e encontrou um com 8,6 por 71. Ganhou três euros e três décimas. Gastou hora e meia.",
+   "application": "Revisão da semana: escolhe três decisões pendentes. Para cada uma, escreve se é fácil voltar atrás. Nas fáceis, define dois critérios e decide hoje com a primeira opção que os cumpra. Na difícil, se houver, marca uma data para acabar de procurar. O que falta a uma boa decisão é, muitas vezes, um fim.",
+   "extra": "Simon recebeu o Nobel da Economia em 1978 sem ser economista de formação. Conta-se que tinha poucas roupas de cada tipo, comia quase sempre o mesmo e guardava as escolhas para o trabalho.",
+   "sources": [
+    {
+     "title": "Bounded Rationality",
+     "author": "Gregory Wheeler, Stanford Encyclopedia of Philosophy",
+     "year": 2018,
+     "url": "https://plato.stanford.edu/entries/bounded-rationality/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que faz quem segue a regra de Simon?",
+     "options": [
+      "Para na primeira opção que cumpre critérios definidos antes",
+      "Compara todas as opções e escolhe a melhor",
+      "Escolhe ao acaso",
+      "Pede a outra pessoa que decida"
+     ],
+     "answer": 0,
+     "explanation": "O essencial é fixar antes o nível que serve. Sem ele, não há razão para parar."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Em que decisões vale a pena procurar mais do que o bastante?",
+     "answer": "Nas que pesam durante muito tempo, são difíceis de reverter e têm opções realmente diferentes. Nas outras, o custo de procurar supera depressa o ganho.",
+     "explanation": "Casa sim, torradeira não."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 9: quanto dura a garantia legal de um aparelho novo comprado numa loja em Portugal?",
+     "answer": "Três anos, a cargo do vendedor. No terceiro, pode ser o consumidor a ter de provar que o defeito vinha de origem.",
+     "explanation": "A garantia da marca não a encurta."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 13: quais são os quatro ossos de uma burla?",
+     "answer": "Alguém em quem se confia, uma emoção forte, um pedido e um motivo para não confirmar.",
+     "explanation": "Defesa: desligo e ligo eu."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Satisfazer com o bastante",
+     "back": "Definir o nível que serve e parar na primeira opção que o cumpra."
+    },
+    {
+     "id": "f2",
+     "front": "Procurar mais?",
+     "back": "Só se a escolha dura, é difícil de reverter e as opções diferem muito."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-16",
+   "date": "2027-08-16",
+   "day": 228,
+   "title": "O mínimo que sai mais caro",
+   "theme": "Competências práticas",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Ler a TAEG",
+    "Calcular o custo de pagar o mínimo do cartão"
+   ],
+   "concept": "O extrato do cartão mostra dois números: o que deves e o mínimo que podes pagar. O segundo é uma simpatia que te pode custar anos.",
+   "explanation": "Comprar 1300 euros com o cartão e pagar 5% por mês. Parece leve: 65 euros. Faz a conta com um juro de 15,7% ao ano e uma prestação mínima de 20 euros: mais de **quatro anos e meio** a pagar e cerca de 380 euros de juros. A pagar 25% por mês, os juros ficam em cerca de 70.\n\nPorque demora tanto? Porque o mínimo é uma **percentagem da dívida**. Quando a dívida desce, a prestação desce também. No primeiro mês pagas 65, dos quais 17 são juros. Passados dois anos, pagas 27. Corres atrás de um autocarro que abranda sem parar.\n\nPara comparar créditos há um número só: a **TAEG**. Junta juros, comissões, seguros obrigatórios e impostos numa taxa anual. A **TAN**, que costuma vir em letras grandes, é só o juro. \"0% de juros\" com uma comissão de 60 euros não é grátis. Ao lado, olha para o **montante total imputado ao consumidor**: é quanto sai do teu bolso até ao fim.\n\nQuatro regras.\n\n**Paga o total do cartão todos os meses.** Assim, em geral, não há juros, e ele passa a ser só uma forma de pagar.\n**Se já deves, congela o cartão** e paga a prestação que conseguires, **fixa**. Nunca o mínimo que desce.\n**Compara a TAEG para o mesmo prazo.** Um prazo mais longo baixa a prestação e sobe o total.\n**Desconfia da pergunta \"quanto pode pagar por mês?\"** É assim que se vende caro sem dizer que é caro.\n\nO crédito não é mau por si. Uma dívida barata para algo que dura ou rende pode ser sensata. A pergunta é se a coisa ainda existe quando acabares de a pagar.\n\nSe já falhas prestações, **fala com o banco antes** de falhar a próxima. Há regras que o obrigam a procurar soluções contigo.",
+   "example": "Dívida de 1000 euros a 15,7% ao ano, cerca de 1,3% ao mês. Pagas 30 fixos: no primeiro mês, 13 são juros e 17 abatem. Acabas em 45 meses e pagas perto de 320 euros de juros. Pagas 60: acabas em 19 meses, com uns 135. Dobraste a prestação e cortaste os juros em mais de metade.",
+   "application": "Pega no último extrato do cartão. Procura quatro coisas: o total em dívida, o mínimo, a TAEG e a percentagem que está marcada para pagamento. Muitos cartões vêm de origem com uma percentagem baixa. Se puderes, muda hoje para 100%. Se não, escolhe um valor fixo e escreve a data em que acaba.",
+   "extra": "Em Portugal, o Banco de Portugal publica de três em três meses taxas máximas para o crédito aos consumidores. Uma TAEG acima do limite não é só cara: não é permitida.",
+   "sources": [
+    {
+     "title": "Pagar apenas o mínimo do cartão de crédito pode custar-lhe centenas de euros",
+     "author": "Élvio Passos, Diário de Notícias da Madeira",
+     "year": 2026,
+     "url": "https://www.dnoticias.pt/2026/5/31/493879-pagar-apenas-o-minimo-do-cartao-de-credito-pode-custar-lhe-centenas-de-euros/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque demora tanto a acabar uma dívida quando se paga só a percentagem mínima?",
+     "options": [
+      "Porque o banco esconde a dívida",
+      "Porque a prestação desce à medida que a dívida desce, e sobra pouco para abater",
+      "Porque os juros são proibidos",
+      "Porque a TAEG sobe todos os meses"
+     ],
+     "answer": 1,
+     "explanation": "Uma prestação fixa acaba muito mais depressa do que uma percentagem que encolhe."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se deve comparar a TAEG e não a TAN?",
+     "answer": "Porque a TAEG inclui juros, comissões, impostos e seguros obrigatórios, enquanto a TAN é só o juro. Um crédito com TAN baixa pode sair mais caro.",
+     "explanation": "Convém comparar para o mesmo montante e prazo."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "TAEG",
+     "back": "Custo total anual do crédito: juros, comissões, impostos e seguros exigidos."
+    },
+    {
+     "id": "f2",
+     "front": "Dívida no cartão",
+     "back": "Parar de usar, pagar um valor fixo e o maior possível. Nunca o mínimo que desce."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-17",
+   "date": "2027-08-17",
+   "day": 229,
+   "title": "Conta os segundos até ao trovão",
+   "theme": "Competências práticas",
+   "category": "ciencia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Calcular a distância de uma trovoada",
+    "Decidir quando e onde abrigar-se"
+   ],
+   "concept": "A luz chega já, o som demora. Com essa diferença, medes uma trovoada sem instrumentos. A conta serve para te lembrares de sair dali.",
+   "explanation": "Um relâmpago ao longe. Conta: um, dois, três... Ao **nove**, o trovão. A trovoada está a três quilómetros.\n\nA conta é simples. A luz chega praticamente no mesmo instante. O som anda a cerca de 340 metros por segundo, por isso leva perto de **três segundos por quilómetro**. Divide os segundos por três.\n\nE porque faz barulho? O raio aquece um fio de ar a dezenas de milhares de graus num instante, várias vezes mais do que a superfície do Sol. O ar expande-se de repente, e essa onda é o trovão. Ouves um ribombar longo porque o raio tem quilómetros, e o som das várias partes chega em alturas diferentes.\n\nAgora esquece a conta. Um raio pode cair a mais de **15 quilómetros** do sítio onde chove, com céu azul por cima de ti. E só se ouve o trovão até uns 15 quilómetros. Junta as duas coisas e sai a única regra de que precisas: **se ouves, estás ao alcance**. Abriga-te já e espera **30 minutos** depois do último trovão.\n\n**Onde?** Num edifício a sério, com canalização e fios, ou num carro fechado, de metal. O carro protege porque a corrente passa por fora, pela carroçaria, e não por causa dos pneus. Não servem: tendas, telheiros, paragens de autocarro, descapotáveis.\n\n**Dentro de casa**, evita o duche, a torneira e aparelhos ligados à tomada enquanto dura.\n\n**Apanhado no campo?** Sai dos cumes, da água, de perto de vedações e de árvores isoladas. Não te deites. Nada disto te põe seguro, só menos mal: o objetivo é chegar a um abrigo.\n\n**Se alguém for atingido**, podes tocar-lhe: não fica com carga. Liga 112. Se não respirar normalmente, começa compressões. Muitas vítimas sobrevivem se alguém o fizer.",
+   "example": "Primeiro relâmpago: 24 segundos, 8 quilómetros. Dez minutos depois: 15 segundos, 5 quilómetros. Aproximou-se 3 quilómetros em 10 minutos, 18 por hora. Se continuar, está em cima de ti em cerca de 17 minutos. O carro fica a 20. Devias ter saído ao primeiro trovão, e é por isso que a regra não pede contas.",
+   "application": "Pensa no sítio ao ar livre onde passas mais tempo no verão. Qual é o edifício ou carro mais próximo, e quantos minutos a pé? Se forem mais de dez, decide já a que sinal voltas para trás: uma nuvem alta a crescer em bigorna chega. Antes de um passeio, vê os avisos do IPMA.",
+   "extra": "A estátua de um santo no alto da torre atraía raios, e durante séculos tocavam-se os sinos para afastar as trovoadas. Morreram muitos sineiros, agarrados a uma corda molhada no ponto mais alto da terra.",
+   "sources": [
+    {
+     "title": "Lightning Safety",
+     "author": "National Oceanic and Atmospheric Administration",
+     "url": "https://www.noaa.gov/jetstream/lightning-safety"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Ouves um trovão ao longe e por cima de ti não chove. O que deves fazer?",
+     "options": [
+      "Continuar, porque sem chuva não há perigo",
+      "Contar os segundos e decidir se passam de dez",
+      "Abrigar-te já, porque se o ouves podes ser atingido",
+      "Ir para debaixo de uma árvore"
+     ],
+     "answer": 2,
+     "explanation": "Os raios podem cair muito longe da chuva. Ouvir o trovão já é sinal de estar ao alcance."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque protege um carro fechado de metal?",
+     "answer": "Porque a corrente segue pela carroçaria, por fora dos passageiros, até ao chão. Os pneus de borracha não são o que protege.",
+     "explanation": "Vidros fechados e sem tocar no metal."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Distância da trovoada",
+     "back": "Segundos entre relâmpago e trovão a dividir por três dá os quilómetros."
+    },
+    {
+     "id": "f2",
+     "front": "Regra da trovoada",
+     "back": "Se ouves, abriga-te. Só sais 30 minutos depois do último trovão."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-18",
+   "date": "2027-08-18",
+   "day": 230,
+   "title": "O homem que contou os gestos do pedreiro",
+   "theme": "Competências práticas",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o estudo dos movimentos",
+    "Distinguir eliminar esforço de apressar pessoas"
+   ],
+   "concept": "Frank Gilbreth reparou que cada pedreiro assentava tijolos de maneira diferente. Mudou o andaime, e o trabalho rendeu mais com menos cansaço.",
+   "explanation": "1885, nos Estados Unidos. Frank **Gilbreth**, dezassete anos, começa como ajudante de pedreiro. Pergunta como se assenta um tijolo e cada homem ensina-lhe **uma maneira diferente**. O mesmo homem usa uma quando ensina, outra quando tem pressa, outra quando está sossegado. Qual é a melhor? Ninguém sabia. Era um ofício com milhares de anos.\n\nPôs-se a olhar. Os homens baixavam-se até ao chão por cada tijolo e levantavam com ele o peso do próprio tronco. Centenas de vezes por dia. Gilbreth inventou um andaime com uma prateleira à altura da mão, que subia com a parede. Mandou preparar os tijolos antes, com o lado bom virado. Segundo as contas dele, passou de 18 movimentos por tijolo para menos de **cinco**. O número é do próprio, e convém lê-lo assim.\n\nCom Lillian, engenheira e doutorada em psicologia, estudou fábricas, escritórios e hospitais. Os cirurgiões procuravam eles mesmos os instrumentos. Gilbreth propôs que uma pessoa os **pusesse na mão** de quem opera, quando este os pede. Ainda hoje se faz.\n\nHá aqui duas ideias que se confundem. Uma é **apressar**: cronometrar pessoas e exigir mais. Era a fama de Frederick Taylor, e deu origem a greves. A outra é **tirar o que não serve**: baixar, procurar, segurar, esperar. Na primeira, o ganho sai do corpo. Na segunda, sai do desperdício.\n\nNem sempre os trabalhadores viam a diferença, e tinham razões: quem ficava com o que se ganhava? A pergunta continua atual.\n\nA lição prática é pequena e boa. Quando uma tarefa cansa, não perguntes primeiro como fazê-la mais depressa. Filma-te ou observa-te uma vez e aponta **cada gesto**. Vais corar. Metade é ir buscar coisas.",
+   "example": "Fazer sandes para quatro. Observação: abrir o frigorífico cinco vezes, procurar a faca, voltar a guardar a manteiga duas vezes, dar a volta à mesa. Vinte e seis gestos. Mudança: tirar tudo de uma vez num tabuleiro, pão em fila, uma operação de cada vez nas quatro. Catorze. Ninguém trabalhou mais depressa.",
+   "application": "Escolhe uma tarefa que repetes todos os dias, como preparar o café ou fechar o trabalho. Faz uma lista de cada gesto, um por linha. Marca os que são procurar, baixar ou voltar atrás. Elimina dois mudando **o sítio das coisas**, e não o teu esforço. Experimenta amanhã.",
+   "extra": "Os Gilbreth tiveram doze filhos, onze dos quais chegaram a adultos, e aplicavam os métodos em casa. Dois deles contaram-no num livro divertido, que deu um filme. Lillian desenhou depois cozinhas e o caixote do lixo de pedal.",
+   "sources": [
+    {
+     "title": "Frank Bunker Gilbreth",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Frank_Bunker_Gilbreth"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "De onde vinha o ganho no andaime de Gilbreth?",
+     "options": [
+      "De eliminar gestos inúteis, como baixar-se por cada tijolo",
+      "De obrigar os pedreiros a trabalhar mais depressa",
+      "De usar tijolos mais pequenos",
+      "De aumentar o horário"
+     ],
+     "answer": 0,
+     "explanation": "Mudou o sítio das coisas. O esforço poupado transformou-se em trabalho útil."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que diferença há entre apressar pessoas e eliminar desperdício?",
+     "answer": "Apressar exige mais esforço no mesmo tempo. Eliminar desperdício retira gestos que não acrescentam nada, como procurar ou carregar sem necessidade, e pode render mais com menos cansaço.",
+     "explanation": "Também importa quem fica com o ganho."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Estudo dos movimentos",
+     "back": "Listar cada gesto de uma tarefa e tirar os que não acrescentam nada."
+    },
+    {
+     "id": "f2",
+     "front": "Frank e Lillian Gilbreth",
+     "back": "Reduziram movimentos na construção, na indústria e na cirurgia."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-19",
+   "date": "2027-08-19",
+   "day": 231,
+   "title": "Dez mil horas não chegam nem são precisas",
+   "theme": "Competências práticas",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever a prática deliberada",
+    "Avaliar quanto a prática explica"
+   ],
+   "concept": "Há quem conduza há trinta anos e não conduza melhor do que aos cinco. Repetir não é praticar.",
+   "explanation": "\"Com dez mil horas, qualquer pessoa se torna perita em qualquer coisa.\" A frase é famosa e está errada duas vezes.\n\nVem de um estudo de 1993, em que Anders **Ericsson** e colegas compararam violinistas de uma academia em Berlim. Os melhores tinham acumulado, aos vinte anos, à volta de dez mil horas a sós com o instrumento. Era uma **média**, e muitos tinham bem menos. E o que Ericsson defendia não era a quantidade. Era o **tipo**.\n\nChamou-lhe **prática deliberada**. Tem quatro marcas. Um alvo preciso, um pouco acima do que consegues. Atenção inteira. **Retorno** imediato: sabes logo se acertaste. E repetição da parte difícil, e não da peça toda. É cansativa, e poucos aguentam muitas horas por dia.\n\nTocar a música de que gostas é bom. Não é isso. Conduzir para o trabalho também não. Ao fim de algum tempo, fazemos bem o suficiente, entramos em automático e **deixamos de melhorar**.\n\nE a segunda parte do erro: qualquer pessoa, em qualquer coisa? Em 2014, uma revisão de dezenas de estudos calculou quanto das diferenças entre pessoas se explicava por essa prática. Em jogos como o xadrez, 26%. Na música, 21%. No desporto, 18%. Nas profissões, **menos de 1%**, embora aí seja difícil medir. Ericsson contestou o que contaram como prática. Mas quase todos concordam nisto: a prática conta muito, e **não conta sozinha**. Há corpo, idade em que se começa, professores, dinheiro, gosto.\n\nO que levas daqui? Que não precisas de dez mil horas para ser **bom**. No início progride-se depressa, e cada hora rende mais do que as seguintes. E que trinta minutos na parte que te sai mal valem mais do que três horas na que já sabes.",
+   "example": "O Vasco joga ténis aos sábados há dez anos e serve sempre igual. A Teresa passa vinte minutos a servir para um cone, conta os acertos em cada dez e grava um em vídeo. Primeira semana: 3 em 10. Quinta semana: 6 em 10. Muda então o cone de sítio, volta aos 3 e sorri. É o sinal de que ainda está a treinar.",
+   "application": "Escolhe uma coisa que faças bem o suficiente e queiras fazer melhor. Encontra o pedaço mais fraco, dá-lhe um número (acertos em dez, segundos, erros por página) e treina só isso, quinze minutos, três vezes esta semana. Aponta o número de cada vez. Se nunca falhas, está fácil demais.",
+   "extra": "Ericsson trabalhou com um estudante que, em cerca de vinte meses de treino, passou de repetir 7 algarismos ouvidos uma vez para repetir perto de 80. Com letras, voltava às seis do costume.",
+   "sources": [
+    {
+     "title": "Deliberate practice and performance in music, games, sports, education, and professions: a meta-analysis",
+     "author": "Brooke Macnamara, David Hambrick e Frederick Oswald, Psychological Science",
+     "year": 2014,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24986855/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que distingue a prática deliberada da simples repetição?",
+     "options": [
+      "Durar pelo menos dez mil horas",
+      "Ser feita com música",
+      "Ser agradável do princípio ao fim",
+      "Trabalhar a parte difícil, com um alvo preciso e retorno imediato"
+     ],
+     "answer": 3,
+     "explanation": "Sem alvo nem retorno, entra-se em automático e deixa-se de melhorar."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que se pode concluir de a prática explicar cerca de 21% das diferenças na música?",
+     "answer": "Que conta muito, mas não explica tudo. Há outros fatores, como a idade de início, o ensino, as condições e diferenças individuais. O valor depende também de como se mede a prática.",
+     "explanation": "Não é prova de que o talento seja tudo o resto."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Prática deliberada",
+     "back": "Alvo um pouco acima do nível, atenção, retorno imediato, repetir a parte difícil."
+    },
+    {
+     "id": "f2",
+     "front": "As dez mil horas",
+     "back": "Eram uma média entre violinistas de topo, e não uma regra nem uma garantia."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-20",
+   "date": "2027-08-20",
+   "day": 232,
+   "title": "Três cópias, dois sítios, uma longe",
+   "theme": "Competências práticas",
+   "category": "tecnologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Aplicar a regra 3-2-1",
+    "Testar uma cópia de segurança"
+   ],
+   "concept": "Um disco não avisa. Há duas espécies de pessoas: as que já perderam fotografias e as que ainda vão perder.",
+   "explanation": "Fecha os olhos e imagina que o teu telemóvel cai agora ao mar. O que desaparece? As fotografias dos últimos anos, contactos, documentos, notas. Se a resposta te apertou o estômago, esta aula são dez minutos bem gastos.\n\nA regra é velha e boa: **3-2-1**.\n\n**Três** cópias do que importa: a original e mais duas.\nEm **dois** tipos de sítio diferentes, para que a mesma avaria não leve as duas: por exemplo, o telemóvel e um disco.\n**Uma** longe de casa, por causa de incêndio, inundação ou roubo. A nuvem serve.\n\nPorquê tanto? Porque as falhas não vêm sozinhas. O ladrão que leva o portátil leva o disco que estava ligado a ele. E há um erro que apanha muita gente: **sincronizar não é copiar**. Se apagas uma fotografia no telemóvel e ela desaparece também da nuvem, tinhas um espelho, e não uma cópia. Confirma quanto tempo o teu serviço guarda o que apagas. São muitas vezes trinta dias.\n\nO outro inimigo é o programa que **cifra tudo** e pede resgate. Ataca também os discos ligados. Por isso, o disco de cópias liga-se, copia e **desliga-se**.\n\nE agora a parte que quase ninguém faz: **experimentar recuperar**. Uma cópia que nunca se testou é uma esperança. Todos os anos há empresas que descobrem, no pior dia, que a cópia estava vazia há oito meses.\n\nNão copies tudo. Separa: o que **não se pode refazer**, como fotografias, textos teus e documentos, do que se volta a descarregar. A primeira pilha costuma caber num disco de cinquenta euros.\n\nPensa também em quem fica. Alguém sabe onde estão as fotografias da família e como lá chegar, se te acontecer alguma coisa?",
+   "example": "Um disco tem 2% de hipóteses de falhar este ano. Dois discos em sítios separados, falhando de forma independente: 0,02 × 0,02 = 0,0004, uma em 2500. Mas se os dois estão na mesma mochila, um roubo leva ambos, e voltas à probabilidade de um roubo. O que protege não é o número de cópias. É elas **não partilharem o mesmo azar**.",
+   "application": "Faz um teste agora: escolhe uma fotografia de há dois anos e tenta abri-la a partir de outro aparelho, sem usar o telemóvel. Conseguiste? Já não dependes só do telemóvel. Falta saber se é cópia ou espelho: se a apagasses no telemóvel, continuava lá? Se não, marca meia hora este fim de semana e começa por uma pasta só: a que te apertou o estômago.",
+   "extra": "A animação *Toy Story 2* esteve quase perdida em 1998: alguém apagou os ficheiros por engano e as cópias não funcionavam. Salvou-a uma diretora técnica que tinha uma versão em casa, por estar a trabalhar perto de um recém-nascido.",
+   "sources": [
+    {
+     "title": "The 3-2-1 Backup Rule",
+     "author": "Jessica Elliott, U.S. Chamber of Commerce",
+     "year": 2025,
+     "url": "https://uschamber.com/co/run/technology/3-2-1-backup-rule"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque pode a sincronização com a nuvem não ser uma cópia de segurança?",
+     "options": [
+      "Porque a nuvem é sempre paga",
+      "Porque ao apagares num sítio pode apagar-se também no outro",
+      "Porque a nuvem não guarda fotografias",
+      "Porque é mais lenta do que um disco"
+     ],
+     "answer": 1,
+     "explanation": "Um espelho repete os teus erros. Uma cópia guarda o que lá estava antes."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é preciso testar a recuperação?",
+     "answer": "Porque uma cópia pode estar incompleta, vazia ou estragada sem ninguém notar. Só recuperando um ficheiro se sabe que funciona, e é melhor descobri-lo num dia calmo.",
+     "explanation": "Basta um ficheiro, de vez em quando."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Regra 3-2-1",
+     "back": "Três cópias, em dois tipos de suporte, com uma fora de casa."
+    },
+    {
+     "id": "f2",
+     "front": "Sincronizar não é copiar",
+     "back": "O espelho apaga o que apagares. A cópia guarda."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-21",
+   "date": "2027-08-21",
+   "day": 233,
+   "title": "Onde se fecha a tua casa",
+   "theme": "Competências práticas",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Localizar e usar os cortes de água, gás e eletricidade",
+    "Reconhecer o que é trabalho de um técnico"
+   ],
+   "concept": "Numa avaria, a competência mais valiosa não é reparar. É saber cortar, em trinta segundos e às escuras.",
+   "explanation": "Rebenta um tubo debaixo do lava-loiça. A água sai a uns vinte litros por minuto. Sabes onde se fecha? Se a resposta é \"acho que sim\", em dez minutos tens duzentos litros no chão do vizinho.\n\nHá três torneiras que toda a gente em casa devia saber encontrar.\n\n**Água.** A torneira de segurança costuma estar à entrada da casa ou junto ao contador, e há outras debaixo dos lavatórios. Roda-a uma ou duas vezes por ano, com jeito: as que nunca se mexem prendem.\n\n**Eletricidade.** O quadro tem dois guardas. Os **disjuntores** protegem os fios: disparam quando há corrente a mais. O **diferencial** protege-te a **ti**: corta quando a corrente foge por onde não deve, por exemplo por uma pessoa. Tem um botão de teste, com um T. Carrega nele de vez em quando, como diz o fabricante. Se não disparar, chama um eletricista.\n\nDisparou um disjuntor? Desliga os aparelhos desse circuito e volta a ligá-lo **uma vez**. Se cair outra vez, para. Está a dizer-te alguma coisa. Insistir ou trocar por um \"mais forte\" é retirar o guarda.\n\n**Gás.** A válvula está junto ao contador ou à botija. Se cheirar a gás: não acendas nem **apagues** luzes, não uses isqueiro, campainha nem telemóvel lá dentro. Abre janelas, fecha a válvula, sai, e telefona **da rua** para o piquete da tua empresa de gás ou para o 112.\n\nE aqui está a fronteira. Trocar uma lâmpada com o circuito cortado, desentupir um sifão, apertar uma anilha: são teus. Mexer dentro do quadro, puxar um circuito, tocar em tubos ou aparelhos de gás: é de **técnico certificado**. Não por seres desajeitado. Porque o erro não se vê na altura e pode matar alguém daqui a um ano.",
+   "example": "Duas da manhã, cheiro a queimado numa tomada morna. A Filipa não a abre. Vai ao quadro, desliga o disjuntor marcado \"sala\", tira a ficha com a corrente já cortada e deixa um papel colado: \"não ligar\". Fica a ver se arrefece: se houvesse fumo, ou se o cheiro ou o calor continuassem, saía e ligava 112. De manhã chama o eletricista. A parte difícil tinha sido feita meses antes, quando pôs etiquetas em cada disjuntor.",
+   "application": "Faz hoje a volta de dez minutos: encontra a torneira geral da água, o quadro e a válvula do gás. Fecha e abre a água. Fotografa os três e manda a fotografia a quem vive contigo. Escreve o número do piquete do gás no quadro. Põe etiquetas nos disjuntores que não as têm.",
+   "extra": "O cheiro do gás é posto de propósito. O gás natural quase não cheira. Junta-se uma substância fedorenta para que o nariz seja um detetor.",
+   "sources": [
+    {
+     "title": "Recomendações de segurança: gás de garrafa",
+     "author": "ERSE",
+     "url": "https://www.erse.pt/media/kk5n0ddd/recomenda%C3%A7%C3%B5es-de-seguran%C3%A7a.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Entras em casa e cheira muito a gás. Qual é a primeira coisa a evitar?",
+     "options": [
+      "Abrir as janelas",
+      "Fechar a válvula",
+      "Acionar interruptores, mesmo para apagar a luz",
+      "Sair para a rua"
+     ],
+     "answer": 2,
+     "explanation": "Uma pequena faísca do interruptor pode inflamar o gás. Areja, fecha a válvula se for seguro e telefona de fora."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que fazer quando um disjuntor volta a disparar depois de o ligares uma vez?",
+     "answer": "Deixá-lo desligado, retirar os aparelhos desse circuito e chamar um eletricista. A repetição indica um problema, e insistir ou trocar por um disjuntor maior elimina a proteção.",
+     "explanation": "O disjuntor está a fazer o seu trabalho."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Disjuntor e diferencial",
+     "back": "O disjuntor protege os fios de corrente a mais. O diferencial protege as pessoas de fugas de corrente."
+    },
+    {
+     "id": "f2",
+     "front": "Cheiro a gás",
+     "back": "Não tocar em interruptores, arejar, fechar a válvula, sair e telefonar da rua."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-22",
+   "date": "2027-08-22",
+   "day": 234,
+   "title": "O meio não é a metade",
+   "theme": "Competências práticas",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a doutrina do meio de Aristóteles",
+    "Usar a ideia de treino do carácter"
+   ],
+   "concept": "Aristóteles achava que a coragem se aprende como se aprende a tocar. E que cada virtude fica entre dois erros, raramente a meio.",
+   "explanation": "Um amigo faz uma apresentação fraca. Dizes-lhe tudo, com pormenores, à frente de todos. És honesto? Ou dizes \"estava ótimo\". És simpático? Aristóteles diria que falhaste dos dois lados.\n\nPara ele, quase todas as qualidades ficam **entre um excesso e uma falta**. A coragem, entre a cobardia e a temeridade. A generosidade, entre a avareza e o desperdício. Chama-se **doutrina do meio**, e é das ideias mais mal citadas da história. Não quer dizer \"um bocadinho de tudo\" nem \"nunca te zangues muito\". O meio não é a média. Depende **de quem, com quem, quando e quanto**. A comida certa para um lutador é demais para um principiante. Perante uma crueldade, o meio certo pode ser uma grande zanga.\n\nE há coisas **sem meio**. Não existe a quantidade certa de roubo.\n\nComo se encontra? Não há fórmula, e alguns críticos acham que isso torna a ideia vazia. O que ele oferece é um método. Vê para que lado **tu** costumas cair, e puxa para o outro, como quem endireita uma vara torta. O tímido deve arriscar parecer atrevido. O brusco deve arriscar parecer mole.\n\nA segunda ideia é a que liga com este mês. As virtudes não se aprendem por explicação. Tornamo-nos justos a fazer coisas justas, corajosos a fazer coisas corajosas, **como o pedreiro se faz pedreiro a construir**. No princípio, custa e sai forçado. Com o tempo, muda o que se sente. A pessoa generosa não range os dentes ao dar.\n\nIsto é animador e perigoso. Se o carácter é treino, também se treina o contrário. Cada vez que foges à conversa difícil, praticas fugir.\n\nUm limite a guardar: Aristóteles achava natural haver escravos e punha as mulheres abaixo. Quem fala bem de virtude pode não ver a injustiça à frente dos olhos.",
+   "example": "A Sofia responde sempre \"sim, claro\" no trabalho. Cai para o lado da cedência. O seu exercício não é \"ser equilibrada\", que não diz nada. É recusar uma coisa pequena por semana, mesmo que lhe pareça rude. O colega dela, que diz \"não\" antes de ouvir, tem o exercício contrário: \"deixa-me pensar\" antes de cada recusa.",
+   "application": "Revisão da semana: escolhe um traço teu que te dê problemas. Escreve os dois extremos e marca de que lado costumas cair. Define um gesto pequeno e concreto para o outro lado e fá-lo três vezes esta semana. No domingo, não perguntes se já és diferente. Pergunta se custou menos à terceira.",
+   "extra": "A obra chama-se *Ética a Nicómaco*, talvez por causa do filho de Aristóteles, que tinha esse nome. Tudo indica que eram notas de aulas, e não um livro para o público.",
+   "sources": [
+    {
+     "title": "Aristotle's Ethics",
+     "author": "Richard Kraut, Stanford Encyclopedia of Philosophy",
+     "year": 2001,
+     "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que quer dizer o \"meio\" em Aristóteles?",
+     "options": [
+      "A resposta certa para a situação e a pessoa, entre um excesso e uma falta",
+      "A média exata entre dois comportamentos",
+      "Nunca sentir emoções fortes",
+      "Fazer o que a maioria faz"
+     ],
+     "answer": 0,
+     "explanation": "Depende de quem, quando, como e quanto. Às vezes, o certo é uma reação forte."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque compara Aristóteles a virtude a um ofício?",
+     "answer": "Porque ambas se adquirem fazendo. Tornamo-nos corajosos ou justos praticando atos corajosos e justos, até isso passar a fazer parte do que sentimos.",
+     "explanation": "Também se pratica o contrário."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 19: quais são as marcas da prática deliberada?",
+     "answer": "Um alvo preciso acima do nível atual, atenção inteira, retorno imediato e repetição da parte difícil.",
+     "explanation": "Repetir em automático não chega."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 17: durante quanto tempo se fica abrigado depois do último trovão?",
+     "answer": "Trinta minutos. Se se ouve o trovão, ainda se está ao alcance dos raios.",
+     "explanation": "A conta dos segundos dá a distância, e não a segurança."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Doutrina do meio",
+     "back": "A virtude fica entre um excesso e uma falta, no ponto certo para a pessoa e a situação."
+    },
+    {
+     "id": "f2",
+     "front": "Hábito e carácter",
+     "back": "Tornamo-nos aquilo que praticamos, no bom e no mau."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-23",
+   "date": "2027-08-23",
+   "day": 235,
+   "title": "As botas do capitão Vimes",
+   "theme": "Competências práticas",
+   "category": "economia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Calcular o custo por uso",
+    "Explicar porque ser pobre sai caro"
+   ],
+   "concept": "Num romance de fantasia, um polícia explica porque os ricos gastam menos em botas. Dá um bom método para comprar e uma boa razão para não julgar.",
+   "explanation": "Num livro de Terry Pratchett, de 1993, o capitão Vimes pensa nas suas botas. Umas boas custam 50 dólares e duram anos. Ele só pode pagar as de 10, que ao fim de uma ou duas estações deixam entrar água. Em dez anos, o rico gastou 50 e tem os pés secos. O pobre gastou **100** e continua com os pés molhados.\n\nChama-se a **teoria das botas**. É ficção, com números inventados. Mas aponta para duas coisas verdadeiras.\n\nA primeira é uma ferramenta. Não perguntes só quanto custa. Pergunta **quanto custa por uso**. Um casaco de 120 euros vestido 300 vezes sai a 40 cêntimos. Um de 30 vestido quatro vezes sai a 7,50. Serve também para o que é caro e bom, e ninguém usa: a bicicleta estática que virou cabide é uma das compras mais caras de uma casa.\n\nIsto não quer dizer que o caro dure mais. Muitas vezes paga-se a marca. Procura sinais que se vejam: costuras, peças que se trocam, prazo de garantia, quem o repara.\n\nA segunda é sobre justiça. **Não ter dinheiro de lado sai caro.** Compra-se a embalagem pequena, que custa mais ao quilo. Paga-se em prestações, com juros. Arranja-se o dente quando já dói. Vive-se numa casa mal isolada e gasta-se mais a aquecê-la. Não é má gestão: é **não poder esperar**. Um conselho como \"compra qualidade\" é inútil para quem precisa de sapatos até sexta-feira.\n\nHá exceções, claro. Coisas baratas que duram, coisas que é melhor alugar ou pedir emprestadas: um berbequim trabalha poucos minutos na vida inteira.\n\nA regra que sobra: gasta mais onde o uso é **diário** e a falha sai cara, como sapatos, colchão, ferramentas do teu ofício. Gasta o mínimo onde o uso é raro.",
+   "example": "Ferramenta A: 25 euros, dura 1 ano. Ferramenta B: 90 euros, dura 6. Em seis anos, A custa 150 e B 90. Mas se só tens 40 euros hoje, B exige um crédito de 50. A 20% durante um ano, são uns 10 de juros, e B fica por 100. Ainda compensa. Se a usasses duas vezes por ano, pedias emprestada, e custava um bolo.",
+   "application": "Olha para a tua próxima compra acima de 50 euros. Estima quantas vezes a vais usar no primeiro ano, corta esse número ao meio, que costuma ser mais honesto, e divide. Compara com a versão mais barata, com a usada e com pedir emprestado. Depois decide. Demora dois minutos.",
+   "extra": "Em 2022, Jack Monroe, que escreve sobre cozinha barata no Reino Unido, quis criar um índice de preços dos produtos mais baratos e chamou-lhe Vimes Boots. Os herdeiros de Pratchett deram autorização para usar o nome.",
+   "sources": [
+    {
+     "title": "Boots theory",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Boots_theory"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que ilustra a teoria das botas?",
+     "options": [
+      "Que os produtos caros são sempre melhores",
+      "Que os pobres gerem mal o dinheiro",
+      "Que as botas de couro duram pouco",
+      "Que não ter dinheiro para pagar mais no início pode obrigar a gastar mais ao longo do tempo"
+     ],
+     "answer": 3,
+     "explanation": "A falta de dinheiro à mão impede de escolher a opção mais barata a prazo."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Como se calcula o custo por uso e quando muda a decisão?",
+     "answer": "Divide-se o preço, com manutenção, pelo número realista de utilizações. Pode mostrar que algo caro e usado todos os dias sai barato, e que algo barato e quase nunca usado sai caro.",
+     "explanation": "Convém ser pessimista a estimar o uso."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Custo por uso",
+     "back": "Preço a dividir pelas vezes que vais mesmo usar."
+    },
+    {
+     "id": "f2",
+     "front": "Teoria das botas",
+     "back": "Quem não pode pagar qualidade acaba por gastar mais e viver pior."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-24",
+   "date": "2027-08-24",
+   "day": 236,
+   "title": "Quando o corpo deixa de arrefecer",
+   "theme": "Competências práticas",
+   "category": "ciencia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Reconhecer exaustão pelo calor e golpe de calor",
+    "Agir depressa numa situação grave"
+   ],
+   "concept": "O corpo arrefece a evaporar água. Quando não consegue, a temperatura sobe em minutos e passa a ser uma emergência.",
+   "explanation": "O teu corpo produz calor sem parar, e tem de o deitar fora. Num dia fresco, basta o ar. Quando o ar está mais quente do que a pele, sobra **um** caminho: suar. E não é o suor que arrefece, é o suor a **evaporar**. Por isso, 32 graus húmidos podem ser piores do que 38 secos: o suor escorre e não serve de nada.\n\nQuando o sistema começa a falhar, há dois degraus.\n\n**Exaustão pelo calor.** Muito suor, sede, palidez, cãibras, dor de cabeça, enjoo, fraqueza. A pessoa está mal, mas responde bem. Sombra, deitar, tirar roupa, molhar a pele e fazer vento, água aos goles. Se não melhorar em meia hora, liga para o SNS 24, 808 24 24 24, ou 112.\n\n**Golpe de calor.** O sinal que conta está na **cabeça**: confusão, fala arrastada, comportamento estranho, desmaio, convulsões. A pele está muito quente. Costuma dizer-se que está seca, mas em quem estava a fazer esforço pode estar **suada**. É uma emergência: **112** e arrefecer já, sem esperar. Água fria no corpo todo, a mais fria que houver, panos molhados, vento. Nada de beber se não estiver bem acordado.\n\nQuem corre mais risco? Idosos, que sentem menos a sede e o calor. Bebés. Doentes crónicos. Quem toma certos medicamentos, como alguns para a tensão, que não se devem parar sem falar com o médico. E quem **trabalha ou treina ao sol**, sobretudo nos primeiros dias, porque o corpo demora uma a duas semanas a habituar-se.\n\nUma ventoinha ajuda até certo ponto: com muito calor, acima dos 35 a 40 graus, pode só soprar ar quente. Molhar a pele e a ventoinha juntas funcionam melhor.\n\nE **nunca** alguém fechado num carro ao sol, nem por cinco minutos, nem com a janela aberta.",
+   "example": "Obra, três da tarde. O Nuno, no segundo dia de trabalho, está encharcado em suor e responde torto. Pedem-lhe que diga que dia é, e ele não sabe. \"É só cansaço\", diz alguém. A encarregada não discute: 112, sombra, mangueira em cima dele, um cartão a abanar. Suava, e era golpe de calor. O que a guiou foi a confusão, e não a pele.",
+   "application": "Pensa em duas pessoas mais velhas que vivam sozinhas. Combina telefonar-lhes nos dias de aviso de calor, de manhã e ao fim da tarde, com perguntas concretas: que temperatura está dentro de casa, quantos copos de água bebeste? Em casa, fecha estores e janelas de dia e abre tudo de noite.",
+   "extra": "No verão de 2003, uma onda de calor matou dezenas de milhares de pessoas na Europa. Muitas estavam em casa, sozinhas. Em Portugal, estimaram-se cerca de duas mil mortes a mais.",
+   "sources": [
+    {
+     "title": "Calor: o que fazer para se proteger",
+     "author": "Susana Santos, DECO PROteste",
+     "year": 2026,
+     "url": "https://www.deco.proteste.pt/saude/doencas/dicas/calor-fazer-proteger"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que sinal separa melhor o golpe de calor da exaustão pelo calor?",
+     "options": [
+      "A sede",
+      "A confusão ou alteração da consciência",
+      "As cãibras",
+      "O suor"
+     ],
+     "answer": 1,
+     "explanation": "Quando o cérebro é afetado, é uma emergência: 112 e arrefecimento imediato, haja ou não suor."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é o calor húmido mais perigoso do que o seco à mesma temperatura?",
+     "answer": "Porque o corpo arrefece com a evaporação do suor. Com o ar já cheio de humidade, o suor evapora mal e o calor fica no corpo.",
+     "explanation": "Por isso conta mais do que o número do termómetro."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Golpe de calor",
+     "back": "Corpo muito quente e cabeça confusa. 112 e arrefecer já com água fria."
+    },
+    {
+     "id": "f2",
+     "front": "Como arrefece o corpo?",
+     "back": "Pela evaporação do suor. Com muita humidade, falha."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-25",
+   "date": "2027-08-25",
+   "day": 237,
+   "title": "Uma página, senhor ministro",
+   "theme": "Competências práticas",
+   "category": "historia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Resumir o pedido de Churchill sobre brevidade",
+    "Reescrever um texto para quem tem pressa"
+   ],
+   "concept": "Agosto de 1940. As bombas estão a caminho, e o primeiro-ministro britânico para tudo para pedir relatórios mais curtos.",
+   "explanation": "9 de agosto de 1940. A batalha aérea pela Inglaterra já começou. Winston **Churchill** manda aos ministros uma nota de uma página. O assunto: **brevidade**. Para fazer o nosso trabalho, diz, temos de ler uma montanha de papéis, e quase todos são compridos demais.\n\nPede quatro coisas. Relatórios com os pontos principais em **parágrafos curtos**. Análises complicadas e estatísticas em anexo. Muitas vezes, só uma lista de títulos, a explicar de viva voz. E o fim das frases de enchimento, do género \"é também importante ter em conta as seguintes considerações\". Corta-se, ou diz-se com uma palavra.\n\nO argumento não é de estilo. É que **escrever curto obriga a pensar**. Uma frase vaga esconde o que não se sabe. \"A situação apresenta desafios ao nível da logística\" quer dizer o quê? Falta gasolina? Faltam camiões? Quem escreve \"faltam 40 camiões até sexta\" teve de ir contar.\n\nSerá que resultou? Os arquivos mostram que, anos depois, ele continuava a queixar-se de atas compridas. Os vícios da escrita sobrevivem a guerras.\n\nO que se aproveita hoje, numa mensagem de trabalho?\n\n**A primeira linha diz o que queres.** \"Preciso da tua decisão até quinta: A ou B.\" O contexto vem a seguir.\n**Uma ideia por parágrafo.**\n**Verbos em vez de nomes.** \"Decidir\", e não \"proceder à tomada de decisão\".\n**Números em vez de adjetivos.** \"Subiu 12%\", e não \"subiu bastante\".\n**Corta um terço no fim.** Quase sempre se consegue, e quase nunca dói.\n\nCurto não é seco. Uma linha simpática cabe. E há textos que têm de ser longos: um contrato, uma despedida. A regra não é ter poucas palavras. É que nenhuma esteja lá **sem trabalho**.",
+   "example": "Antes: \"Venho por este meio informar que, na sequência de constrangimentos verificados ao nível do sistema informático, não será possível proceder ao envio da documentação na data prevista.\" Depois: \"O sistema falhou. Envio os documentos na sexta, em vez de quarta. Se precisares de algum antes, diz-me qual.\" Vinte e sete palavras para dezanove, e agora com uma data certa.",
+   "application": "Pega na última mensagem longa que enviaste. Sublinha o que pedes. Se não estiver na primeira linha, muda-o para lá. Corta todas as palavras que, tiradas, não mudem nada. Compara os dois tamanhos. Faz isto com a próxima antes de a enviares.",
+   "extra": "Atribui-se a muita gente a frase \"desculpe a carta comprida, não tive tempo de a fazer mais curta\". A versão mais antiga conhecida é de Blaise Pascal, em 1657.",
+   "sources": [
+    {
+     "title": "Churchill's call for brevity",
+     "author": "The National Archives",
+     "year": 2013,
+     "url": "https://blog.nationalarchives.gov.uk/churchills-call-for-brevity/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual era a principal razão de Churchill para pedir textos curtos?",
+     "options": [
+      "Poupar papel durante a guerra",
+      "Impressionar os aliados",
+      "Poupar tempo e obrigar a pensar com clareza nos pontos essenciais",
+      "Esconder informação aos ministros"
+     ],
+     "answer": 2,
+     "explanation": "Havia demasiado para ler. E uma frase curta e concreta exige saber o que se quer dizer."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode uma frase vaga ser sinal de um problema de pensamento?",
+     "answer": "Porque esconde o que não se sabe ou não se decidiu. Para a tornar concreta, é preciso ir ver quem, quanto e quando, e muitas vezes é aí que se descobre o que falta.",
+     "explanation": "\"Desafios de logística\" ou \"faltam 40 camiões\"."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Brevidade segundo Churchill",
+     "back": "Parágrafos curtos, anexos para pormenores, títulos quando bastem, nada de enchimento."
+    },
+    {
+     "id": "f2",
+     "front": "Mensagem de trabalho",
+     "back": "Primeira linha: o que quero e até quando. Contexto depois."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-26",
+   "date": "2027-08-26",
+   "day": 238,
+   "title": "Uma casa cheia de coisas estranhas",
+   "theme": "Competências práticas",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Construir um palácio da memória",
+    "Saber para que serve e para que não serve"
+   ],
+   "concept": "Os campeões da memória não nasceram com cérebros especiais. Usam uma técnica com dois mil e quinhentos anos, e aprende-se numa tarde.",
+   "explanation": "Diz a lenda que o poeta grego Simónides saiu de um banquete um minuto antes de o teto cair. Os corpos ficaram irreconhecíveis. Ele fechou os olhos, **percorreu a sala** na imaginação e disse quem estava em cada lugar. E percebeu uma coisa: lembramo-nos muito melhor de sítios do que de listas.\n\nÉ a base do **palácio da memória**. Escolhes um lugar que conheças bem, a tua casa. Marcas um percurso sempre pela mesma ordem: porta, cabide, sofá, janela, fogão. Depois deixas em cada ponto uma **imagem** do que queres lembrar. Quanto mais absurda, melhor. Para lembrares, passeias.\n\nResulta? Em 2017, Martin Dresler e colegas estudaram 23 dos melhores do mundo. Lembravam-se de cerca de **71 palavras em 72**, vinte minutos depois. Pessoas parecidas em idade e inteligência ficavam pelas 40. A seguir, puseram principiantes a treinar esta técnica, meia hora por dia, durante seis semanas. Melhoraram muito mais do que os grupos de comparação, e quatro meses depois a vantagem **mantinha-se**.\n\nEntão fica-se com melhor memória? Não bem. Fica-se com uma **técnica**. O campeão que decora baralhos esquece-se das chaves como tu. E o que se decora assim, sem rever, também se apaga.\n\nPara que serve? Para coisas com ordem e sem lógica: os pontos de uma apresentação, uma lista de compras, os passos de um procedimento, nomes numa reunião. Para que não serve? Para **perceber**. Quem decora as causas de uma guerra no corredor de casa ainda não sabe explicar nenhuma. E, para muito do dia a dia, um papel continua a ser imbatível.\n\nO truque dos nomes é parente deste. Alguém chama-se Rosa: repara na cara e põe-lhe uma rosa atrás da orelha. E, sobretudo, **ouve** o nome. Quase sempre não o esquecemos. Nunca chegou a entrar.",
+   "example": "Lista: ovos, pilhas, pão, detergente, limões. Porta: pisas ovos ao entrar, e estalam. Cabide: em vez de casacos, pilhas penduradas a zumbir. Sofá: um pão enorme deitado, com a manta por cima. Janela: escorre espuma. Fogão: limões a saltar na frigideira. Agora fecha os olhos e entra em casa. Lembras-te do sofá?",
+   "application": "Constrói hoje o teu: dez pontos em casa, sempre pela mesma ordem. Pede a alguém dez palavras, ou tira-as de um livro ao acaso. Dá dez segundos a cada uma, com uma imagem que mexa, cheire ou faça barulho. Testa-te daqui a uma hora e outra vez amanhã. Vais surpreender-te.",
+   "extra": "Os oradores romanos usavam esta técnica para discursar horas sem papel. É possível que expressões como \"em primeiro lugar\" venham daí, mas ninguém o conseguiu provar.",
+   "sources": [
+    {
+     "title": "Mnemonic Training Reshapes Brain Networks to Support Superior Memory",
+     "author": "Martin Dresler e colegas, Neuron",
+     "year": 2017,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5439266"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que mostrou o estudo com principiantes?",
+     "options": [
+      "Que seis semanas de treino da técnica melhoraram muito a memorização de listas",
+      "Que só pessoas com cérebros especiais conseguem usar a técnica",
+      "Que a técnica melhora a inteligência",
+      "Que o efeito desaparecia no dia seguinte"
+     ],
+     "answer": 0,
+     "explanation": "A vantagem ainda se via quatro meses depois. É uma técnica aprendida, e não um dom."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não substitui o palácio da memória a compreensão?",
+     "answer": "Porque guarda itens por ordem, ligados a imagens e lugares, mas não explica como se relacionam. Saber recitar as causas de algo não é saber porque o causaram.",
+     "explanation": "É ótimo para listas, e fraco para ideias."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Palácio da memória",
+     "back": "Pôr imagens estranhas em pontos de um percurso conhecido e voltar a percorrê-lo."
+    },
+    {
+     "id": "f2",
+     "front": "Esquecer nomes",
+     "back": "Muitas vezes, o nome não chegou a ser ouvido com atenção."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-27",
+   "date": "2027-08-27",
+   "day": 239,
+   "title": "A folha de cálculo que enganou governos",
+   "theme": "Competências práticas",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o erro de Reinhart e Rogoff",
+    "Aplicar cinco defesas numa folha de cálculo"
+   ],
+   "concept": "Uma fórmula que parou cinco linhas antes do fim ajudou a justificar cortes em vários países. Um estudante descobriu-a a fazer os trabalhos de casa.",
+   "explanation": "2010. Dois economistas de renome, Carmen Reinhart e Kenneth Rogoff, publicam um resultado que os governos adoram: quando a dívida de um país passa dos **90%** do que produz, o crescimento cai para **-0,1%**. Em plena crise, o número é citado para defender cortes.\n\nThomas Herndon, estudante de doutoramento, tem um trabalho para fazer: repetir as contas de um artigo famoso. Não consegue. Tenta durante semanas e acha que o erro é seu. Pede a folha original, e eles enviam-na. Abre-a, olha para a média e vê: a fórmula **não apanha todas as linhas**. Cinco países ficaram de fora.\n\nHavia mais, e pesava mais: anos que faltavam e uma forma estranha de fazer médias, em que um só ano mau da Nova Zelândia valia tanto como dezanove anos do Reino Unido. Refeitas as contas, a média era **2,2%**. Mais baixa do que nos países com pouca dívida, mas sem precipício.\n\nOs autores reconheceram a falha da fórmula e contestaram o resto. E a política da época não dependia só de uma folha. Mas o caso ficou como aviso.\n\nAs folhas de cálculo têm um defeito de nascença: mostram **resultados** e escondem **fórmulas**. Um erro num programa dá uma mensagem. Numa folha, dá um número com bom aspeto.\n\nCinco defesas, para as contas de casa ou as da empresa:\n\n**Separa** dados, contas e resultados.\n**Nenhum número escrito dentro de uma fórmula.** O IVA vai para uma célula com nome.\n**Faz a conta de outra maneira.** O total por linhas deve bater com o total por colunas.\n**Testa com um caso de que saibas a resposta.** Põe tudo a 1.\n**Pede a outra pessoa que abra a folha**, e não só que leia o resultado.\n\nO último foi o que funcionou.",
+   "example": "Doze meses de despesas, linhas 2 a 13. Em dezembro acrescentas a linha 13, e a fórmula continua a somar de 2 a 12. Total: 11 400. Verdadeiro: 12 900. Verificação de dez segundos: conta as células somadas e compara com 12. Ou soma uma segunda vez, selecionando à mão. Os dois números não batem, e foi para isso que lá estavam.",
+   "application": "Abre a folha de cálculo em que mais confias. Escolhe o número mais importante e segue-o para trás, fórmula a fórmula, até aos dados. Confirma que apanha a primeira e a última linha. Acrescenta uma célula de verificação que fique vermelha se dois totais não baterem.",
+   "extra": "Em 2020, casos positivos de covid em Inglaterra ficaram de fora das contagens porque um formato antigo de ficheiro só aceitava 65 536 linhas. Perderam-se quase 16 mil durante alguns dias.",
+   "sources": [
+    {
+     "title": "Growth in a Time of Debt",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Growth_in_a_Time_of_Debt"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque são os erros nas folhas de cálculo tão difíceis de ver?",
+     "options": [
+      "Porque as folhas de cálculo não sabem somar",
+      "Porque só os especialistas as usam",
+      "Porque os números ficam muito pequenos",
+      "Porque mostram o resultado com bom aspeto e escondem a fórmula que o produziu"
+     ],
+     "answer": 3,
+     "explanation": "Uma fórmula incompleta dá um número plausível, sem nenhum aviso."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que tornou possível descobrir o erro de Reinhart e Rogoff?",
+     "answer": "Alguém tentou repetir as contas, não conseguiu, pediu os ficheiros originais, e os autores partilharam-nos. Sem acesso aos dados, o erro continuaria escondido.",
+     "explanation": "Pedir a outra pessoa que abra a folha é a melhor defesa."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O erro de 2010",
+     "back": "Uma média que deixava cinco países de fora, além de dados e pesos discutíveis. De -0,1% passou a 2,2%."
+    },
+    {
+     "id": "f2",
+     "front": "Verificar uma folha de cálculo",
+     "back": "Total por dois caminhos, caso com resposta conhecida, outra pessoa a abrir as fórmulas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-28",
+   "date": "2027-08-28",
+   "day": 240,
+   "title": "Três minutos de pé",
+   "theme": "Competências práticas",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Estruturar uma intervenção curta",
+    "Lidar com o nervosismo antes de falar"
+   ],
+   "concept": "Falar em público não é um dom. É uma frase bem escolhida, três partes e alguns ensaios em voz alta.",
+   "explanation": "Vais ter de falar três minutos. Num casamento, numa reunião, num funeral. As mãos suam. Vamos por partes.\n\n**Primeiro, a frase.** Se as pessoas só se lembrarem de uma coisa, qual é? Escreve-a. \"O Jorge aparece quando é preciso.\" Tudo o que não a servir sai, mesmo que seja bom. É aqui que a maioria falha: tem sete ideias, e o público leva zero.\n\n**Depois, três partes.** Uma **cena**: um momento concreto, com sítio e pormenores. \"Eram duas da manhã, eu tinha um pneu furado e ele vivia a quarenta quilómetros.\" O **sentido**: o que essa cena mostra. O **fecho**: a frase, e o que pedes, um brinde, uma decisão, um silêncio. E calas-te. Começar por \"bom, não sou muito de falar\" gasta os segundos em que mais te ouvem.\n\n**Não decores palavra por palavra.** Quem decora tem medo de perder uma palavra, e perde-a. Sabe de cor a **primeira frase e a última**. O meio são três pontos num cartão.\n\n**Ensaia em voz alta**, de pé, cinco vezes, com relógio. Na cabeça sai sempre bem e sempre mais curto. Um minuto são umas 130 palavras.\n\n**Os nervos.** Não desaparecem, e quase não se veem de fora: tu ouves o teu coração, eles não. Respira devagar, com a expiração mais comprida. Olha para uma pessoa por frase, e não para a parede. E faz **pausas**. Dois segundos de silêncio parecem-te dez e aos outros parecem segurança.\n\nSe te perderes, diz a última frase que disseste, mais devagar. O fio volta.\n\nIsto chega para três minutos entre pessoas. Se o medo é tão forte que recusas trabalhos ou festas, é comum e trata-se bem, com ajuda de um psicólogo.",
+   "example": "Pedido de orçamento, versão original: sete diapositivos, a história do departamento, \"dúvidas?\". Versão nova: \"Na terça, a Rosa esperou quarenta minutos por uma impressora.\" Pausa. \"Acontece três vezes por semana e custa-nos 90 horas por ano. Uma nova são 600 euros. Peço a vossa autorização hoje.\" Menos de vinte segundos. Ninguém perguntou pela história do departamento.",
+   "application": "Escolhe um tema de que gostes. Escreve a frase, a cena e o fecho em três linhas. Põe o telemóvel a gravar e fala dois minutos, de pé. Ouve uma vez, por muito que custe, e aponta só uma coisa a melhorar. Repete já. A diferença entre a primeira e a segunda é a aula inteira.",
+   "extra": "O discurso de Lincoln em Gettysburg tem cerca de 270 palavras e durou pouco mais de dois minutos. O orador principal desse dia, Edward Everett, falou duas horas. No dia seguinte, escreveu a Lincoln a elogiar o discurso curto.",
+   "sources": [],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que se deve decidir primeiro ao preparar uma intervenção curta?",
+     "options": [
+      "Os diapositivos",
+      "A única frase que queremos que as pessoas recordem",
+      "A piada de abertura",
+      "A roupa"
+     ],
+     "answer": 1,
+     "explanation": "Essa frase decide o que entra e o que sai. Sem ela, acumulam-se ideias e não fica nenhuma."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é arriscado decorar o texto palavra por palavra?",
+     "answer": "Porque uma palavra esquecida pode bloquear tudo, e a fala soa menos natural. É mais seguro saber de cor o início e o fim e ter o meio em poucos pontos.",
+     "explanation": "Os ensaios em voz alta tratam do resto."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Três minutos em público",
+     "back": "Uma cena, o que ela mostra, um fecho com a frase. Início e fim de cor."
+    },
+    {
+     "id": "f2",
+     "front": "Pausas",
+     "back": "Dois segundos de silêncio parecem dez a quem fala e segurança a quem ouve."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-29",
+   "date": "2027-08-29",
+   "day": 241,
+   "title": "A faca que durou dezanove anos",
+   "theme": "Competências práticas",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Interpretar a história do cozinheiro Ding",
+    "Discutir o que é trabalhar com perícia"
+   ],
+   "concept": "Num texto chinês antigo, um cozinheiro corta bois há dezanove anos com a mesma faca, ainda como nova. A explicação dele fala de cortar e de viver.",
+   "explanation": "Um cozinheiro chamado **Ding** corta um boi diante de um príncipe. A lâmina entra, a carne cai, e o ritmo parece uma dança. \"Que perícia!\", diz o príncipe. Ding pousa a faca e corrige-o: aquilo de que gosta vai **além da perícia**.\n\nNo início, conta, via o boi inteiro. Três anos depois, já não via bois inteiros. Um cozinheiro vulgar troca de faca todos os meses, porque **golpeia**. Um bom troca todos os anos, porque corta. A dele tem **dezanove anos**, já passou por milhares de bois e parece acabada de afiar. Porquê? Entre as articulações há espaços, e o fio não tem espessura. Ele põe o que não tem espessura onde há espaço. Não força.\n\nE, quando chega a um nó difícil, não acelera por ser mestre. **Abranda**. Olha, mexe a lâmina um nada, e tudo se solta.\n\n\"Ouvindo-te\", diz o príncipe, \"aprendi a cuidar da vida.\"\n\nA história é do *Zhuangzi*, um livro com mais de dois mil anos. É lida como um elogio da mestria: quem sabe muito usa **menos força**, porque conhece a estrutura da coisa. Já deves ter visto um mecânico assim, ou uma enfermeira a encontrar uma veia.\n\nMas um filósofo, Eric Schwitzgebel, avisa que o resto do livro **desconfia** da perícia e troça de quem se exibe. Talvez o modelo não seja o cozinheiro a brilhar diante do príncipe. Talvez seja a **faca**, que dura porque não teima. São duas lições diferentes: ser excelente, ou não se gastar.\n\nAs duas servem no fim deste mês. Há tarefas em que o que falta é treino. E há dias em que estás a golpear osso: a conversa que não avança, o plano que ninguém quer. Aí, mais força só estraga a faca. A pergunta é onde estão os **espaços**.",
+   "example": "Um móvel antigo não se desmonta. Um amador puxa, bate, racha a madeira. A restauradora passa o dedo pela junta durante um minuto, encontra uma cunha escondida, empurra-a, e a peça abre-se. Ninguém diria que trabalhou mais. Trabalhou antes, em centenas de juntas, e agora no sítio certo.",
+   "application": "Revisão da semana: escolhe uma coisa em que andas a fazer força sem resultado. Em vez de insistir hoje, observa-a dez minutos como o cozinheiro: onde é que já se mexe um pouco? Quem já está de acordo, que parte é mole? Faz o próximo gesto aí, e pequeno. Se não houver espaço nenhum, talvez não seja altura.",
+   "extra": "O mesmo livro tem a história mais famosa sobre sonhos: Zhuangzi sonhou que era uma borboleta e, ao acordar, não sabia se era ele que a sonhara ou ela que o estava a sonhar a ele.",
+   "sources": [
+    {
+     "title": "The Unskilled Zhuangzi: Big and Useless and Not So Good at Catching Rats",
+     "author": "Eric Schwitzgebel, Universidade da Califórnia em Riverside",
+     "year": 2017,
+     "url": "https://faculty.ucr.edu/~eschwitz/SchwitzPapers/ZZSkill-170802.htm"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque dura tanto a faca de Ding?",
+     "options": [
+      "Porque é feita de um metal raro",
+      "Porque a afia todos os dias",
+      "Porque passa pelos espaços entre as articulações, em vez de forçar",
+      "Porque quase não a usa"
+     ],
+     "answer": 2,
+     "explanation": "Conhece a estrutura do que corta. Onde há dificuldade, abranda."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que duas leituras se podem fazer da história?",
+     "answer": "Uma elogia a mestria, que permite agir com pouca força por conhecer bem a estrutura. Outra vê na faca o modelo: durar por não teimar nem se exibir. A segunda liga-se à desconfiança do livro quanto à perícia.",
+     "explanation": "Não é preciso escolher só uma."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 23: como se calcula o custo por uso?",
+     "answer": "Dividindo o preço, mais a manutenção, pelo número realista de utilizações.",
+     "explanation": "Um objeto caro e diário pode sair barato."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 24: que sinal indica golpe de calor, e o que se faz?",
+     "answer": "Confusão ou perda de consciência com o corpo muito quente. Ligar 112 e arrefecer já com água fria.",
+     "explanation": "A pele pode estar suada."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Cozinheiro Ding",
+     "back": "Corta pelos espaços, não força, e abranda no difícil. A faca dura dezanove anos."
+    },
+    {
+     "id": "f2",
+     "front": "Quando mais força não resulta",
+     "back": "Procurar onde a coisa já cede, e agir aí com um gesto pequeno."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-30",
+   "date": "2027-08-30",
+   "day": 242,
+   "title": "Porque tudo demora tanto",
+   "theme": "Competências práticas",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Usar a lei de Little",
+    "Reduzir tempos limitando o que está em curso"
+   ],
+   "concept": "Há uma conta de dividir que explica as filas, a caixa de e-mail e os teus projetos a meio. Quase ninguém a usa.",
+   "explanation": "Uma pastelaria tem, em média, 12 pessoas lá dentro. Entram duas por minuto. Quanto tempo lá passa cada uma? **Seis minutos.** Doze a dividir por dois.\n\nÉ a **lei de Little**, do nome do professor do MIT que a demonstrou em 1961. Diz que o número de coisas dentro de um sistema é igual ao ritmo a que chegam vezes o tempo que lá ficam. Virada ao contrário: **tempo = coisas lá dentro ÷ ritmo**. O espantoso é o que ela não pede. Não interessa a ordem de atendimento nem se as pessoas chegam aos molhos. Basta que, a prazo, saia tanto como entra.\n\nAgora aplica-a a ti. Tens 20 tarefas abertas e acabas 4 por semana. Cada uma demora, em média, **cinco semanas**. Não é por seres lento. É por teres vinte abertas. Como encurtar? Há só duas maneiras: acabar mais por semana, que é difícil, ou **ter menos abertas**, que é uma decisão. Com 8 abertas ao mesmo ritmo, cada uma demora duas semanas. O trabalho total é o mesmo.\n\nE o ritmo costuma até subir, porque cada troca de tarefa tem um custo, como vimos em fevereiro.\n\nDaqui sai uma regra usada em fábricas e em equipas de programação: **para de começar, começa a acabar**. Põe um limite ao que está em curso. Quando chega uma coisa nova, ou espera numa lista, ou sai outra.\n\nHá armadilhas. A lei fala de **médias**: a tua tarefa urgente pode passar à frente, e as outras pagam. E não te diz o que **deves** fazer, só quanto vai demorar. Acabar depressa oito coisas inúteis é uma forma eficiente de perder agosto.\n\nDa próxima vez que alguém prometer que \"isto anda mais depressa se começarmos já tudo\", tens a conta para mostrar.",
+   "example": "Uma oficina tem 30 carros parados e arranja 6 por dia. Tempo médio: 5 dias. O dono pensa em contratar. Antes, repara que 12 desses carros estão à espera de peças. Passa a receber o carro só quando a peça chega. Ficam 18 lá dentro: 3 dias. Mesmos mecânicos, mesmas horas, clientes mais contentes.",
+   "application": "Faz a lista de tudo o que tens começado e por acabar, em casa e no trabalho. Conta. Estima quantas acabas por mês e divide. Assustou? Escolhe três para acabar, põe as outras numa lista chamada \"à espera, de propósito\" e não abras nada novo até uma das três sair.",
+   "extra": "Num texto escrito com Stephen Graves, o próprio Little aplicou a lei a uma garrafeira. Com 160 garrafas em média e 8 compradas por mês, cada uma espera, em média, 20 meses.",
+   "sources": [
+    {
+     "title": "Little's Law as Viewed on Its 50th Anniversary",
+     "author": "John D. C. Little, Operations Research",
+     "year": 2011,
+     "url": "https://people.cs.umass.edu/~emery/classes/cmpsci691st/readings/OS/Littles-Law-50-Years-Later.pdf"
+    },
+    {
+     "title": "Little's Law",
+     "author": "John D. C. Little e Stephen C. Graves",
+     "year": 2008,
+     "url": "https://www.ic.unicamp.br/~nfonseca/MO648/doc/Little%27s%20Law-Published.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Tens 20 tarefas abertas e acabas 4 por semana. O que reduz para metade o tempo médio de cada uma, sem trabalhares mais depressa?",
+     "options": [
+      "Ter 10 tarefas abertas",
+      "Abrir mais 20",
+      "Mudar a ordem das tarefas",
+      "Fazer um pouco de todas todos os dias"
+     ],
+     "answer": 0,
+     "explanation": "Tempo = tarefas abertas ÷ ritmo. Com 10 abertas, são duas semanas e meia em vez de cinco."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não basta a lei de Little para escolher o que fazer primeiro?",
+     "answer": "Porque só liga médias: quantidade em curso, ritmo e tempo. Não diz o valor de cada tarefa. Podem acabar-se depressa coisas sem importância.",
+     "explanation": "Primeiro escolher, depois limitar."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Lei de Little",
+     "back": "Coisas no sistema = ritmo de chegada × tempo médio lá dentro."
+    },
+    {
+     "id": "f2",
+     "front": "Para demorar menos",
+     "back": "Ter menos coisas abertas ao mesmo tempo."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-08-31",
+   "date": "2027-08-31",
+   "day": 243,
+   "title": "Uma experiência com uma só pessoa",
+   "theme": "Competências práticas",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Desenhar uma experiência simples em si próprio",
+    "Rever as competências do mês"
+   ],
+   "concept": "\"Comigo resulta\" é a frase mais fácil de dizer e a mais difícil de provar. Há uma maneira honesta de o tentar.",
+   "explanation": "Deixaste o café e dormes melhor. Foi o café? Ou as férias, o fresco, ou estares com vontade de que resultasse? Com uma pessoa e uma mudança, **não dá para saber**.\n\nHá um método para isto, usado em medicina: um ensaio com uma só pessoa. A ideia é comparar-te **contigo**, muitas vezes, alternando. Um caso real mostra a força da coisa. Sessenta doentes tinham deixado um medicamento para o colesterol por causa de sintomas. Durante um ano, em cada mês, receberam às cegas o medicamento, uma imitação sem nada ou um frasco vazio. Anotavam os sintomas todos os dias. Resultado: 8 pontos nos meses sem comprimidos, **15,4** com a imitação, **16,3** com o verdadeiro. Os sintomas existiam. Vinham quase todos de **tomar um comprimido**. Ao saberem disto, metade voltou ao tratamento.\n\nNão podes fazer tudo isto em casa. Podes fazer a versão simples.\n\n**Uma mudança** de cada vez.\n**Uma medida** decidida antes, e apontada no próprio dia. A memória ajeita os resultados.\n**Alterna** e repete: uma semana com, uma sem, várias vezes. Se puderes, tira à sorte a ordem.\n**Decide antes** que diferença te convence.\n\nE tem juízo no que experimentas. Hora de deitar, café, forma de estudar, caminhar antes do trabalho: sim. Parar ou mudar **medicamentos**, jejuns longos, suplementos com doses altas: não, sem um médico.\n\nO resultado vale para ti, naquelas semanas. Não o vendas aos outros como lei.\n\nÉ uma boa maneira de fechar o mês. Leste sobre dinheiro, fogo, burlas, desculpas e filas. Agora sabes também como descobrir **o que te serve a ti**: experimentas, medes, e ficas com o que aguentar a medida.",
+   "example": "Pergunta: caminhar 20 minutos ao almoço dá-me mais atenção à tarde? Medida: nota de 1 a 10 às 16h. Seis semanas, ordem sorteada. Com caminhada: 7, 6, 7. Sem: 5, 7, 6. Médias semanais: 6,7 e 6,0. A diferença é menor do que a variação entre semanas. Conclusão honesta: talvez. Continua se te sabe bem, sem dizer que está provado.",
+   "application": "Revisão do mês: volta às três competências que escolheste no dia 1. Quantas tentaste mesmo? Escreve ao lado de cada uma o que conseguiste fazer, e não o que leste. Depois escolhe uma aula de agosto para transformar em experiência de quatro semanas em setembro, com uma medida e uma data para acabar.",
+   "extra": "Barry Marshall bebeu em 1984 um copo com bactérias para mostrar que causavam gastrite. Adoeceu, provou o que queria e recebeu o Nobel em 2005. É a experiência com uma só pessoa mais famosa, e um péssimo exemplo a seguir.",
+   "sources": [
+    {
+     "title": "Side Effect Patterns in a Crossover Trial of Statin, Placebo, and No Treatment",
+     "author": "James Howard e colegas, Journal of the American College of Cardiology",
+     "year": 2021,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8453640"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é importante alternar várias vezes entre \"com\" e \"sem\"?",
+     "options": [
+      "Para acabar mais depressa",
+      "Para o corpo descansar",
+      "Para gastar menos dinheiro",
+      "Para que outras mudanças, como o tempo ou as férias, não se confundam com o efeito"
+     ],
+     "answer": 3,
+     "explanation": "Uma só mudança pode coincidir com muitas outras. Se o efeito aparece e desaparece com a alternância, é mais credível."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que mostrou o ensaio com o medicamento para o colesterol?",
+     "answer": "Que os sintomas eram reais, mas apareciam quase tanto com a imitação como com o medicamento. A maior parte vinha de tomar um comprimido e esperar efeitos, e não da substância.",
+     "explanation": "Só alternando às cegas se podia descobrir."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 7: que fazer a uma queimadura com água a ferver?",
+     "answer": "Afastar da fonte, retirar roupa e anéis que não estejam colados e pôr em água corrente fresca durante 20 minutos. Depois tapar com película aderente, e procurar ajuda se for grande, funda ou em zonas delicadas.",
+     "explanation": "Nem gelo nem gorduras."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 30: porque é que ter menos tarefas abertas encurta o tempo de cada uma?",
+     "answer": "Porque o tempo médio é o número de tarefas em curso a dividir pelo ritmo a que se acabam. Com o mesmo ritmo, menos tarefas abertas dá menos tempo.",
+     "explanation": "É a lei de Little."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Experiência com uma só pessoa",
+     "back": "Uma mudança, uma medida decidida antes, alternar várias vezes, registar no dia."
+    },
+    {
+     "id": "f2",
+     "front": "Nocebo num ensaio com 60 doentes",
+     "back": "8 pontos sem comprimidos, 15,4 com imitação, 16,3 com o medicamento."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1987 @@
+{
+ "format": "level31-content",
+ "version": 1,
+ "lessons": [
+  {
+   "id": "l31-2027-07-01",
+   "date": "2027-07-01",
+   "day": 182,
+   "title": "Gostas da conclusão? Desconfia",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "psicologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Separar validade de verdade",
+    "Reconhecer o viés da crença"
+   ],
+   "concept": "Um argumento pode ser mau e acabar numa verdade. Pode ser perfeito e acabar num disparate. Costumamos avaliar o fim e chamar-lhe raciocínio.",
+   "explanation": "Lê isto: \"Todas as rosas são flores. Algumas flores murcham depressa. Logo, algumas rosas murcham depressa.\" Parece bem? A conclusão é verdadeira. O argumento é **mau**. As flores que murcham depressa podiam ser todas papoilas. Nada no que foi dito fala das rosas.\n\nTroca as palavras: \"Todos os gatos são animais. Alguns animais têm escamas. Logo, alguns gatos têm escamas.\" A forma é igualzinha, e agora vês o buraco num segundo. O que mudou foi só se **gostaste** da conclusão.\n\nUm argumento é **válido** quando, se as premissas forem verdadeiras, a conclusão tem de o ser. É uma questão de encaixe, e não de factos. \"Todos os peixes voam. A sardinha é um peixe. Logo, a sardinha voa\" é válido, e a conclusão é falsa. O defeito está na primeira premissa. Para um argumento te obrigar a aceitar o fim, precisa das duas coisas: encaixe e premissas verdadeiras.\n\nEm 1983, Jonathan Evans e colegas deram argumentos destes a estudantes e pediram-lhes que julgassem **só o encaixe**. Aceitaram cerca de 80% das conclusões em que era fácil acreditar e 33% das outras. Contou mais a conclusão ser agradável ao ouvido do que o argumento ser bom. Chama-se **viés da crença**.\n\nÉ estupidez? Não inteiramente. Se um raciocínio impecável te leva a gatos com escamas, faz sentido voltar atrás e procurar o erro. O problema é a assimetria. Quando a conclusão nos agrada, **não voltamos atrás**. As más razões para coisas em que já acreditamos passam a fronteira sem mostrar documentos.\n\nEste mês vais treinar a alfândega. A primeira regra é a mais desconfortável: examina com mais cuidado os argumentos de quem está do teu lado. Aos outros já o fazes de graça.",
+   "example": "Um colega diz: \"As empresas que falham gastam pouco em publicidade. Nós gastamos pouco. Logo, vamos falhar.\" Troca o conteúdo: \"Os peixes nadam. Eu nado. Logo, sou um peixe.\" A forma é a mesma e não presta. Pode ser que a empresa falhe, mas não por esta razão.",
+   "application": "Apanha hoje um argumento com que concordas, num artigo ou numa conversa. Escreve-o em três linhas: duas razões e uma conclusão. Depois mantém a forma e troca as palavras por gatos, peixes e flores. Se o resultado te fizer rir, precisas de razões melhores para a mesma ideia.",
+   "extra": "Os argumentos deste tipo chamam-se silogismos. Aristóteles fez deles a primeira teoria da lógica, no século IV a. C., e classificou quais encaixam e quais não.",
+   "sources": [
+    {
+     "title": "Belief bias",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Belief_bias"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que quer dizer que um argumento é válido?",
+     "options": [
+      "Que a conclusão é verdadeira",
+      "Que as premissas são verdadeiras",
+      "Que, se as premissas forem verdadeiras, a conclusão tem de ser verdadeira",
+      "Que convence a maioria das pessoas"
+     ],
+     "answer": 2,
+     "explanation": "Validade é encaixe. Um argumento válido pode ter premissas falsas e um mau argumento pode acabar, por acaso, numa verdade."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que trocar as palavras de um argumento ajuda a avaliá-lo?",
+     "answer": "Porque retira a opinião que tens sobre a conclusão e deixa só a forma. Se a mesma forma leva de verdades a um disparate, o argumento não encaixa.",
+     "explanation": "É um antídoto contra o viés da crença."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Argumento válido",
+     "back": "Se as premissas forem verdadeiras, a conclusão tem de o ser. Nada diz sobre as premissas serem verdadeiras."
+    },
+    {
+     "id": "f2",
+     "front": "Viés da crença",
+     "back": "Julgar um argumento pela conclusão, e não pelas razões."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-02",
+   "date": "2027-07-02",
+   "day": 183,
+   "title": "O homem fechado no quarto chinês",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "tecnologia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a experiência do quarto chinês",
+    "Discutir se manipular símbolos basta para compreender"
+   ],
+   "concept": "Podes responder bem numa língua sem perceber uma palavra? Uma experiência imaginada em 1980 voltou a ser atual quando os programas começaram a conversar.",
+   "explanation": "Imagina-te fechado num quarto. Por baixo da porta entram papéis com sinais chineses. Não sabes chinês. Tens um livro enorme com regras: \"quando vires este desenho, devolve aquele\". Segues as regras e passas papéis para fora. Lá fora, uma pessoa lê respostas perfeitas e está convencida de que há ali alguém que fala chinês.\n\nE tu, **compreendes**? O filósofo John Searle, em 1980, disse que não, e tirou daí uma conclusão: um computador faz o mesmo que tu. Troca sinais segundo regras. Pode parecer que entende, sem entender nada. A forma dos sinais não chega para dar o **significado**.\n\nAs respostas vieram logo. A mais famosa: claro que **tu** não sabes chinês. És só uma peça. Quem sabe é o conjunto, tu mais o livro mais o quarto. Um neurónio teu também não sabe português. Searle contrapôs: decoro o livro todo, saio para a rua, e continuo sem perceber. Outra: põe o programa num robô, com olhos e mãos, e a palavra \"maçã\" passa a ligar-se a maçãs. Searle: os olhos só mandam mais sinais.\n\nQuem tem razão? Mais de quarenta anos depois, **não há acordo**. Repara onde está a força do argumento: numa intuição. \"É óbvio que ali ninguém entende.\" Mas o livro teria de ser inimaginavelmente grande e o trabalho duraria séculos. Será que a nossa intuição serve para uma coisa dessas?\n\nHoje falas com programas que escrevem bem e às vezes dizem disparates com a mesma confiança. Convém separar duas perguntas. \"Isto é **útil e fiável** para esta tarefa?\" responde-se testando. \"Isto **compreende**?\" depende do que quiseres dizer com a palavra. Muita discussão nasce de responder a uma como se fosse a outra. E um texto fluente não responde a nenhuma das duas.",
+   "example": "Um tradutor automático passa \"tenho saudades\" para inglês de forma perfeita. Nunca perdeu ninguém. Um guia turístico decorou uma frase em japonês e di-la sem perceber as partes. Uma criança usa \"amanhã\" bem antes de perceber o calendário. Em que ponto dirias que cada um compreende? Tenta dar a mesma regra aos três.",
+   "application": "Quando um programa te der uma resposta importante, não perguntes se ele percebeu. Pergunta o que uma pessoa que percebesse conseguiria fazer: explicar de outra forma, dar um exemplo novo, detetar um caso em que a regra falha. Testa uma dessas e confirma o facto principal noutro sítio.",
+   "extra": "Em 1950, Alan Turing propôs trocar a pergunta \"podem as máquinas pensar?\" por um jogo: consegue uma pessoa, só por mensagens, distinguir a máquina de um humano? O quarto chinês é um ataque a essa troca.",
+   "sources": [
+    {
+     "title": "The Chinese Room Argument",
+     "author": "David Cole, Stanford Encyclopedia of Philosophy",
+     "year": 2004,
+     "url": "https://plato.stanford.edu/entries/chinese-room/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que pretende Searle mostrar com o quarto chinês?",
+     "options": [
+      "Que seguir regras sobre símbolos não basta para compreender o que significam",
+      "Que os computadores nunca darão respostas certas",
+      "Que o chinês é impossível de aprender",
+      "Que só os robôs podem pensar"
+     ],
+     "answer": 0,
+     "explanation": "As respostas podem ser perfeitas. A tese é que o comportamento certo não garante compreensão."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que diz a resposta do sistema, e como a contesta Searle?",
+     "answer": "Diz que quem compreende é o conjunto da pessoa, do livro e do quarto, e não a pessoa sozinha. Searle responde que podia decorar o livro todo e continuaria sem perceber chinês.",
+     "explanation": "O debate continua aberto."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Quarto chinês",
+     "back": "Alguém segue regras e responde em chinês sem o perceber. Serve para negar que manipular símbolos seja compreender."
+    },
+    {
+     "id": "f2",
+     "front": "Duas perguntas sobre um programa",
+     "back": "É fiável nesta tarefa? Compreende? A primeira testa-se, a segunda depende de definições."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-03",
+   "date": "2027-07-03",
+   "day": 184,
+   "title": "Diz a ideia do outro melhor do que ele",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Aplicar quatro regras para criticar com justiça",
+    "Distinguir espantalho de versão forte"
+   ],
+   "concept": "Vencer a versão mais fraca de uma ideia não prova nada. Quem consegue dizer a versão mais forte ganha o direito de a criticar.",
+   "explanation": "O teu irmão diz que os miúdos passam demasiado tempo ao telemóvel. Respondes: \"então queres que vivam como no século XIX?\" Ele não disse isso. Fizeste um boneco de palha, bateste-lhe e declaraste vitória. Chama-se **espantalho**, e quase sempre o fazemos sem dar por isso.\n\nO filósofo Daniel Dennett recomendava o contrário, com regras que atribuía ao psicólogo Anatol Rapoport. São quatro, **por esta ordem**.\n\n**Um.** Repete a posição do outro com tanta clareza e justiça que ele diga: \"obrigado, quem me dera ter dito assim.\"\n**Dois.** Diz em que pontos concordas, sobretudo os menos óbvios.\n**Três.** Diz o que aprendeste com ele.\n**Quatro.** Só agora podes discordar.\n\nParece boa educação. É mais do que isso, é **interesse próprio**. Se atacas a versão fraca, o outro não muda de ideias, porque sabe que não era aquilo. Se atacas a forte e tens razão, ganhaste a sério. E, se não consegues dizer a versão forte, acabaste de descobrir que ainda não percebeste a questão.\n\nHá limites. Algumas posições são simplesmente más, e **não tens de as embelezar** até deixarem de ser o que a pessoa defende. Isso seria outro espantalho, desta vez simpático. E há quem não queira conversar, queira cansar-te. As regras são para quem está de boa-fé.\n\nO teste da primeira regra não é teu. És tu que falas, mas é **o outro** que diz se acertaste. Experimenta acabar com \"é isto?\" e fica calado. Muitas discussões terminam aí, porque se percebe que estavam a falar de coisas diferentes.\n\nUma nota: a paráfrase tem de ser honesta. \"Então o que tu dizes é que não te importas com ninguém\" cumpre a forma e trai o espírito.",
+   "example": "Discussão sobre abrir a loja ao domingo. Espantalho: \"só pensas em dinheiro.\" Versão forte: \"achas que, sem o domingo, perdemos os clientes que trabalham à semana, e que mais vale pagar a dobrar um dia do que despedir alguém em dezembro. É isto?\" Agora a resposta tem de falar de clientes e de contas.",
+   "application": "Escolhe uma opinião de que discordas. Escreve-a em quatro linhas como se a defendesses, sem ironia. Mostra a alguém que a tenha e pergunta: \"está bem dito?\" Só avança quando ouvires um sim. Se ninguém à tua volta tem essa opinião, isso também é uma informação interessante.",
+   "extra": "Rapoport estudou jogos e conflitos. Foi ele que enviou a estratégia mais simples ao famoso torneio do dilema do prisioneiro, olho por olho, e ganhou.",
+   "sources": [
+    {
+     "title": "How to Criticize with Kindness: Philosopher Daniel Dennett on the Four Steps to Arguing Intelligently",
+     "author": "Maria Popova, The Marginalian",
+     "year": 2014,
+     "url": "https://www.themarginalian.org/2014/03/28/daniel-dennett-rapoport-rules-criticism/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Quem decide se cumpriste a primeira regra, repetir bem a posição do outro?",
+     "options": [
+      "Tu, porque és tu que falas",
+      "Quem estiver a assistir",
+      "Ninguém, é uma formalidade",
+      "A própria pessoa, que deve reconhecer a sua ideia"
+     ],
+     "answer": 3,
+     "explanation": "Se a pessoa não se reconhece no que disseste, ainda estás a discutir com um boneco."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é do teu interesse criticar a versão mais forte de uma ideia?",
+     "answer": "Porque vencer a versão fraca não convence quem defende a forte nem mostra que a ideia é falsa. E tentar dizer a versão forte revela se percebeste mesmo a questão.",
+     "explanation": "Às vezes acabas por mudar tu de opinião."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Espantalho",
+     "back": "Atacar uma versão distorcida e mais fraca do que o outro disse."
+    },
+    {
+     "id": "f2",
+     "front": "Regras de Rapoport",
+     "back": "Repetir bem, dizer em que se concorda, dizer o que se aprendeu, e só depois criticar."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-04",
+   "date": "2027-07-04",
+   "day": 185,
+   "title": "O homem que só fazia perguntas",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever o método de Sócrates",
+    "Discutir o valor de reconhecer a ignorância"
+   ],
+   "concept": "Sócrates não deixou uma linha escrita. Foi condenado à morte depois de uma vida a perguntar às pessoas se sabiam mesmo o que diziam saber.",
+   "explanation": "Atenas, 399 a. C. Um homem de setenta anos está em tribunal. É acusado de não respeitar os deuses da cidade e de corromper os jovens. O que fazia ele? Conversava na praça.\n\nA conversa era quase sempre assim. Alguém fala de coragem. Sócrates pergunta: o que **é** a coragem? \"É não fugir na batalha.\" E quem recua para atacar melhor, é cobarde? \"Bem, então é a firmeza.\" E teimar num disparate, também é coragem? Ao fim de meia hora, o general que ganhou batalhas descobre que não sabe dizer o que é aquilo que o tornou famoso.\n\nO método é simples: uma definição, um caso que não encaixa, outra definição. Muitas vezes acabava **sem resposta**. Era irritante. Segundo a história que Platão lhe atribui, o oráculo de Delfos dissera que ninguém era mais sábio do que ele. Sócrates foi interrogar os sábios para mostrar o engano e concluiu que tinha uma só vantagem: os outros julgavam saber, e ele **sabia que não sabia**.\n\nCuidado com o que é facto. O que lemos vem de Platão e Xenofonte, que o admiravam, e de Aristófanes, que gozava com ele. Discordam entre si. Do Sócrates verdadeiro temos retratos, e não uma fotografia. A frase \"só sei que nada sei\" não aparece assim em Platão.\n\nTambém havia política. Atenas saíra de uma guerra perdida e de uma tirania sangrenta, e alguns dos piores tinham andado com ele. Mas o próprio Sócrates desobedecera aos tiranos quando o mandaram ajudar a prender um inocente.\n\nPodia ter proposto o exílio ou ter fugido da prisão. Não quis. Disse que uma vida sem ser examinada **não merece ser vivida**.\n\nSerá? Muita gente vive bem sem definir a coragem. O que Sócrates te deixa não é a obrigação de duvidar de tudo. É a suspeita de que as palavras que usas com mais segurança são as que menos olhaste.",
+   "example": "\"Quero um trabalho com sentido.\" O que é um trabalho com sentido? \"Um que ajude pessoas.\" Então um cobrador de dívidas que ajuda uma empresa a não fechar tem? \"Um de que eu goste.\" E se gostares de um trabalho inútil? Em quatro perguntas, não ficaste com a definição. Ficaste a saber que tinhas duas ideias misturadas numa palavra.",
+   "application": "Revisão da semana: escolhe uma palavra que uses muito, como sucesso, respeito ou preguiça. Escreve uma definição, procura um caso que a estrague e corrige-a. Faz isto três vezes. Guarda a terceira versão e compara com a primeira. Quando o fizeres com outra pessoa, começa pela tua palavra, e não pela dela.",
+   "extra": "Segundo Platão, a mãe de Sócrates era parteira. Ele dizia que fazia o mesmo trabalho: não punha ideias nas pessoas, ajudava a nascer as que elas traziam e via se eram saudáveis.",
+   "sources": [
+    {
+     "title": "Socrates",
+     "author": "Debra Nails e S. Sara Monoson, Stanford Encyclopedia of Philosophy",
+     "year": 2005,
+     "url": "https://plato.stanford.edu/entries/socrates/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que vantagem reconhecia Sócrates em si, segundo Platão?",
+     "options": [
+      "Saber mais factos do que os outros",
+      "Não julgar que sabia aquilo que não sabia",
+      "Ter escrito mais livros",
+      "Falar melhor em tribunal"
+     ],
+     "answer": 1,
+     "explanation": "Os outros confundiam segurança com conhecimento. Reconhecer a ignorância é o que permite começar a procurar."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não podemos ter a certeza do que Sócrates pensava?",
+     "answer": "Porque não escreveu nada. Conhecemo-lo por Platão, Xenofonte e Aristófanes, que tinham objetivos diferentes e nem sempre concordam.",
+     "explanation": "Chama-se a isto o problema socrático."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 1: pode um mau argumento ter uma conclusão verdadeira?",
+     "answer": "Sim. A conclusão pode ser verdadeira por outras razões. O argumento é mau se as premissas não obrigam a aceitá-la.",
+     "explanation": "Avalia o encaixe, e não o fim."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 3: o que é um espantalho?",
+     "answer": "Uma versão distorcida e mais fraca da posição do outro, que se ataca em vez da verdadeira.",
+     "explanation": "O contrário é apresentar a versão mais forte."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Método socrático",
+     "back": "Pedir uma definição, procurar um caso que não encaixe, corrigir, repetir."
+    },
+    {
+     "id": "f2",
+     "front": "Fontes sobre Sócrates",
+     "back": "Platão, Xenofonte e Aristófanes. Ele próprio não escreveu nada."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-05",
+   "date": "2027-07-05",
+   "day": 186,
+   "title": "Quanto pagavas por um prémio infinito?",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "economia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Calcular um valor esperado",
+    "Explicar porque não basta para decidir"
+   ],
+   "concept": "Há um jogo cujo prémio médio é infinito e em que ninguém sensato aposta muito. Resolver este enigma ajudou a criar a ideia de utilidade.",
+   "explanation": "Atira-se uma moeda ao ar até sair cara. Se sair à primeira, ganhas 2 euros. À segunda, 4. À terceira, 8. Cada atraso duplica o prémio. Quanto pagavas para jogar uma vez?\n\nA ferramenta habitual é o **valor esperado**: multiplicas cada prémio pela probabilidade e somas. Metade das vezes ganhas 2: vale 1 euro. Um quarto das vezes, 4: outro euro. Um oitavo, 8: outro. Cada linha soma mais um, e as linhas nunca acabam. O valor esperado é **infinito**. Devias vender a casa para jogar.\n\nE ninguém dá sequer 50 euros. Ou somos todos parvos, ou falta alguma coisa na conta. O enigma é de Nicolau Bernoulli, em 1713. O primo Daniel publicou em 1738, em São Petersburgo, uma solução que mudou a economia: o que conta não é o dinheiro, é **o que ele te faz**. Mil euros mudam a vida de quem não tem nada e mal se notam na conta de um milionário. Cada euro a mais vale um bocadinho menos. Feitas as contas assim, o jogo passa a valer uns poucos euros.\n\nHá outras respostas. Nenhum casino tem dinheiro infinito: se o banco só puder pagar mil milhões, o jogo vale cerca de 30 euros. Ou então ignoramos, com alguma razão, probabilidades minúsculas. Cada solução **tem adversários**, e o paradoxo ainda se discute.\n\nO que levas daqui serve em casa. A média é uma boa guia quando podes repetir muitas vezes e nenhuma perda te arruína. Quando jogas **uma só vez**, ou podes ficar sem nada, a média engana. É por isso que faz sentido pagar um seguro da casa, embora em média a seguradora ganhe. E é por isso que uma lotaria com prémio enorme continua a ser um mau negócio: a média já é negativa, e o que compras é uma tarde a sonhar.",
+   "example": "Um saco com 10 bolas: uma paga 1000 euros, nove custam-te 50. Valor esperado: 0,1 × 1000 menos 0,9 × 50 = 100 menos 45 = 55 euros por jogada. Se jogares cem vezes, é ótimo. Se só tens 50 euros e deles depende o jantar, há 90% de hipóteses de ficares sem jantar. A conta é a mesma, e a resposta não.",
+   "application": "Pensa numa decisão com risco e responde a três perguntas, por esta ordem. Posso ficar arruinado? Se sim, para aqui. Vou repetir isto muitas vezes? Se sim, usa a média. É uma vez só? Então imagina ao detalhe o pior caso e pergunta se vives com ele.",
+   "extra": "A probabilidade de este jogo passar das 20 jogadas é de cerca de uma num milhão. É lá que mora quase todo o infinito.",
+   "sources": [
+    {
+     "title": "The St. Petersburg Paradox",
+     "author": "Martin Peterson, Stanford Encyclopedia of Philosophy",
+     "year": 2019,
+     "url": "https://plato.stanford.edu/entries/paradox-stpetersburg/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Como resolveu Daniel Bernoulli o paradoxo?",
+     "options": [
+      "Provou que a moeda era viciada",
+      "Mostrou que a soma estava errada",
+      "Propôs que cada euro a mais vale um pouco menos para quem o recebe",
+      "Proibiu o jogo"
+     ],
+     "answer": 2,
+     "explanation": "Conta a utilidade, e não o dinheiro. Assim, prémios enormes e raríssimos pesam muito menos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode ser sensato pagar um seguro que, em média, dá lucro à seguradora?",
+     "answer": "Porque a média interessa a quem repete muitas vezes. Para ti, uma perda grande e única pode ser ruinosa, e pagar um pouco evita um desastre que não conseguirias aguentar.",
+     "explanation": "A seguradora vive da média. Tu vives um só caso."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Valor esperado",
+     "back": "Soma de cada resultado multiplicado pela sua probabilidade."
+    },
+    {
+     "id": "f2",
+     "front": "Quando engana o valor esperado?",
+     "back": "Quando só jogas uma vez ou quando uma perda te pode arruinar."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-06",
+   "date": "2027-07-06",
+   "day": 187,
+   "title": "Uma teoria que explica tudo não explica nada",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a falsificabilidade",
+    "Conhecer os limites do critério de Popper"
+   ],
+   "concept": "Para Karl Popper, uma ideia científica arrisca-se: diz o que não pode acontecer. Uma ideia que resiste a tudo o que aconteça não está a dizer grande coisa.",
+   "explanation": "Viena, 1919. Karl Popper tem dezassete anos e anda fascinado com as grandes teorias do momento: a de Marx, a de Freud, a de Alfred Adler. Todas parecem confirmadas em todo o lado. Um homem empurra uma criança para a água? Adler explica: sentia-se inferior e quis mostrar coragem. Outro atira-se para a salvar? Também: sentia-se inferior e quis mostrar coragem.\n\nUns anos antes, Einstein previra que a luz das estrelas se desviaria perto do Sol numa quantidade precisa. Em 1919, foram medir num eclipse. Se não batesse certo, a teoria estava **em apuros**. Batia.\n\nPopper viu aqui a diferença. O que parecia força nas primeiras, explicar tudo, era **fraqueza**. Uma teoria científica tem de proibir alguma coisa. \"Amanhã chove ou não chove\" nunca falha e nunca serve. \"Amanhã chove às três\" pode falhar, e por isso informa.\n\nHá aqui uma assimetria. Mil cisnes brancos não provam que todos são brancos. **Um** cisne preto prova que não. As teorias não se demonstram: sobrevivem a testes duros, até ver.\n\nÉ uma ideia poderosa, e não é a última palavra. Quando uma previsão falha, **o que** falhou? No século XIX, Urano não seguia o caminho calculado. Ninguém deitou Newton fora. Supuseram um planeta escondido, e lá estava Neptuno. Depois, Mercúrio também se desviou, supuseram outro planeta, e não havia nenhum: aí o problema era mesmo Newton. Na altura, ninguém podia saber qual dos casos tinha à frente. E houve quem mostrasse que Freud fez afirmações testáveis, e que algumas falharam.\n\nPor isso, usa Popper como **pergunta**, e não como carimbo. A quem defende uma ideia, a começar por ti: o que terias de ver para mudar de opinião? Se a resposta for \"nada\", já não estão a falar de factos.",
+   "example": "Um astrólogo diz: \"esta semana terás desafios, mas também oportunidades.\" Um mecânico diz: \"é a bateria; se trocarmos e não pegar, enganei-me.\" O segundo pode ficar mal visto amanhã de manhã. É exatamente isso que faz com que valha a pena ouvi-lo.",
+   "application": "Escolhe uma convicção tua sobre pessoas ou dinheiro. Completa a frase: \"deixava de acreditar nisto se visse...\" O que escreveres tem de ser observável e possível. Depois vai procurar isso durante dez minutos. Se não conseguires completar a frase, regista que tens ali uma fé, o que não é crime.",
+   "extra": "Até ao fim do século XVII, os europeus usavam \"cisne preto\" para falar de coisas impossíveis. Depois, navegadores holandeses encontraram-nos na Austrália.",
+   "sources": [
+    {
+     "title": "Karl Popper",
+     "author": "Stephen Thornton, Stanford Encyclopedia of Philosophy",
+     "year": 1997,
+     "url": "https://plato.stanford.edu/entries/popper/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Segundo Popper, porque é um mau sinal que uma teoria explique qualquer acontecimento?",
+     "options": [
+      "Porque não proíbe nada e, por isso, nenhum teste a pode pôr em causa",
+      "Porque as teorias devem ser difíceis",
+      "Porque só a física é ciência",
+      "Porque prova que é verdadeira"
+     ],
+     "answer": 0,
+     "explanation": "Uma teoria informa na medida em que exclui. Se tudo a confirma, nada a testa."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que mostra a história de Neptuno sobre os limites da falsificação?",
+     "answer": "Que uma previsão falhada não diz qual das suposições está errada. Podia ser a teoria de Newton ou a ideia de que não havia outro planeta. Abandonar logo a teoria teria sido um erro.",
+     "explanation": "Com Mercúrio, a mesma estratégia falhou."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Falsificabilidade",
+     "back": "Uma teoria científica diz que observações a contrariariam."
+    },
+    {
+     "id": "f2",
+     "front": "Neptuno e Mercúrio",
+     "back": "Num caso, faltava um planeta. No outro, era preciso outra teoria. A falha, sozinha, não diz qual."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-07",
+   "date": "2027-07-07",
+   "day": 188,
+   "title": "Demolir a casa para ver o que fica de pé",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a dúvida metódica",
+    "Avaliar os limites do projeto de Descartes"
+   ],
+   "concept": "Descartes decidiu duvidar de tudo o que pudesse ser falso. Chegou a uma só certeza, e a parte difícil começou depois dela.",
+   "explanation": "Século XVII. A Terra deixou de estar no centro, as igrejas matam-se umas às outras, e o que se ensinava há mil anos parece falso. René **Descartes**, matemático e antigo soldado, faz a pergunta de quem encontrou bolor na cave: o que mais estará podre?\n\nUsa uma imagem. Tens um cesto de maçãs e suspeitas de que algumas estão estragadas. Escolher à vista não chega. **Despejas o cesto todo** e só voltas a pôr as que examinares. As maçãs são as tuas crenças. Quase todas entraram antes de teres idade para escolher.\n\nEntão, duvida. Os sentidos? Já te enganaram. O quarto onde estás? Quando sonhas, também parece real. A matemática? Imagina um génio poderoso que te engana sempre que somas dois e três. Descartes não acredita no génio. É uma **ferramenta**, um ácido para ver o que resiste.\n\nE algo resiste. Para ser enganado, é preciso haver alguém a ser enganado. Mesmo a dúvida é um pensamento, e não há pensamento sem quem pense. **Penso, logo existo.** É a pedra em que quer reconstruir a casa.\n\nO problema é a reconstrução. Para confiar outra vez no mundo, Descartes tenta provar que existe um Deus que não engana. E prova-o com raciocínios claros. Mas porque confia nos raciocínios claros? Porque Deus não engana. Os contemporâneos notaram logo o **círculo**.\n\nOutro crítico, Charles Peirce, foi mais longe: isto é teatro. Ninguém consegue duvidar de tudo por decreto. Duvidamos a sério quando alguma coisa nos **surpreende**, e entretanto apoiamo-nos no resto. Outro filósofo, Otto Neurath, deu a imagem: é menos parecido com demolir uma casa e mais com reparar um barco no mar, tábua a tábua.\n\nO que ficou? Não a resposta. Ficou o gesto: perguntar de onde vem o que sei, e aceitar que \"sempre me disseram\" não é uma origem.",
+   "example": "Acreditas que se deve esperar três horas para tomar banho depois de comer. Quem te disse? A avó. E a ela? Tira a crença do cesto e examina-a: procura provas de que a digestão afoga pessoas saudáveis, e encontras muito poucas. Outra maçã, \"o fogão queima\", volta ao cesto sem demora. Despejar não é deitar fora.",
+   "application": "Escreve cinco coisas que \"toda a gente sabe\" na tua família ou profissão. Ao lado de cada uma, a origem: experiência tua, alguém de confiança, um estudo, não sei. Escolhe um \"não sei\" e investiga-o hoje durante dez minutos. Não faças as cinco: a dúvida com proveito é uma de cada vez.",
+   "extra": "Santo Agostinho, mil e duzentos anos antes, já escrevera algo parecido: se me engano, existo. Descartes foi avisado da semelhança e respondeu que lhe dava outro uso.",
+   "sources": [
+    {
+     "title": "Descartes' Epistemology",
+     "author": "Lex Newman, Stanford Encyclopedia of Philosophy",
+     "year": 1997,
+     "url": "https://plato.stanford.edu/entries/descartes-epistemology/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Para que serve a Descartes a hipótese do génio enganador?",
+     "options": [
+      "Para provar que o mundo não existe",
+      "Para mostrar que a matemática é falsa",
+      "Para assustar os leitores",
+      "Para testar que crenças resistem à dúvida mais extrema"
+     ],
+     "answer": 3,
+     "explanation": "É uma ferramenta. O que sobreviver a ela merece servir de base."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Em que consiste o círculo de que Descartes é acusado?",
+     "answer": "Usa raciocínios claros para provar que Deus existe e não engana, e usa Deus para garantir que os raciocínios claros são de confiança. Cada parte apoia-se na outra.",
+     "explanation": "Muitos leitores tentaram defendê-lo. O problema continua a discutir-se."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Dúvida metódica",
+     "back": "Pôr de lado, por método, tudo o que possa ser falso, para ver o que resiste."
+    },
+    {
+     "id": "f2",
+     "front": "Penso, logo existo",
+     "back": "Até para ser enganado é preciso existir quem pensa."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-08",
+   "date": "2027-07-08",
+   "day": 189,
+   "title": "Uma mentira dita três vezes",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "psicologia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o efeito da verdade ilusória",
+    "Usar uma defesa simples contra a repetição"
+   ],
+   "concept": "O que já ouvimos parece mais verdadeiro do que o que ouvimos pela primeira vez. Acontece até quando sabemos a resposta certa.",
+   "explanation": "Lê com atenção: a saia tradicional dos escoceses chama-se *sari*. Não chama, claro. Chama-se *kilt*. Se te aparecesse a mesma frase amanhã, e depois outra vez, ia ficar um pouco menos estranha.\n\nDesde os anos 1970 que se repete a mesma experiência. Mostram-se frases às pessoas, algumas verdadeiras, outras falsas. Dias depois, uma nova lista, onde aparecem algumas das antigas. As repetidas são julgadas **mais verdadeiras**, só por serem repetidas. Chama-se efeito da **verdade ilusória**.\n\nPorquê? O cérebro usa um atalho: o que se processa com facilidade é provável que seja verdade. E costuma ser um bom atalho. Ouves mais vezes coisas verdadeiras do que falsas, porque há muitas maneiras de errar e uma de acertar. O problema é que a facilidade também se **fabrica**: basta repetir.\n\nPensava-se que saber a resposta protegia. Em 2015, Lisa Fazio e colegas testaram isso com frases como a do *sari*. Pessoas que mostraram depois saber o nome certo também deram mais crédito à frase falsa quando a tinham visto antes. Os autores chamam-lhe **negligência do conhecimento**: a resposta estava na cabeça, e não a foram buscar.\n\nConvém não exagerar. O efeito é moderado. Não faz ninguém trocar de religião por ouvir um anúncio. Em frases absurdas e muito óbvias também aparece, mas fraco. Funciona em massa, em milhões de pessoas ligeiramente empurradas.\n\nHá uma defesa barata. Quando se pede às pessoas que avaliem **se é verdade** logo na primeira vez que leem, em vez de só passar os olhos, o efeito diminui muito, pelo menos quando elas já sabem o suficiente para dar pelo erro. A pergunta tem de vir cedo, antes de a frase se instalar.\n\nE há uma armadilha para quem corrige: se repetires dez vezes o boato para o desmentir, estás a repeti-lo. Começa pela verdade, diz o erro uma vez e acaba na verdade.",
+   "example": "Um grupo de família recebe três vezes, de três primos, que \"esta marca vai fechar\". À terceira, a tia já avisa as vizinhas. Quantas fontes tem? Os três primos copiaram a mesma mensagem. Parecem três testemunhas, e são um eco. A pergunta certa não é \"quantas vezes ouvi?\", é \"quantas pessoas **viram**?\".",
+   "application": "Durante o dia de hoje, à primeira notícia ou frase surpreendente que leres, para e diz para ti: \"verdade, falso ou não sei?\" Não precisas de investigar todas. Basta não deixar passar em branco. À noite, escolhe um \"não sei\" que te interesse e procura uma segunda origem.",
+   "extra": "É uma das razões por que os anúncios repetem um nome sem dizer quase nada sobre o produto. O que já conheces parece mais seguro.",
+   "sources": [
+    {
+     "title": "Knowledge does not protect against illusory truth",
+     "author": "Lisa Fazio, Nadia Brashier, B. Keith Payne e Elizabeth Marsh, Journal of Experimental Psychology: General",
+     "year": 2015,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26301795/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que mostrou o estudo de 2015 sobre a verdade ilusória?",
+     "options": [
+      "Que só engana quem sabe pouco",
+      "Que a repetição pode aumentar a crença mesmo em quem sabe a resposta certa",
+      "Que as pessoas nunca acreditam em frases falsas",
+      "Que repetir torna as frases mais difíceis de ler"
+     ],
+     "answer": 1,
+     "explanation": "A resposta estava disponível na memória, mas a facilidade da frase repetida pesou no julgamento."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que o atalho \"familiar, logo verdadeiro\" costuma funcionar e quando falha?",
+     "answer": "Funciona porque, no dia a dia, as frases verdadeiras se repetem mais do que qualquer erro em particular. Falha quando alguém repete de propósito ou quando várias pessoas copiam a mesma fonte.",
+     "explanation": "A defesa é perguntar logo se é verdade."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Verdade ilusória",
+     "back": "Uma frase repetida parece mais verdadeira, só por ser repetida."
+    },
+    {
+     "id": "f2",
+     "front": "Como desmentir um boato?",
+     "back": "Verdade primeiro, o erro dito uma vez, e verdade no fim."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-09",
+   "date": "2027-07-09",
+   "day": 190,
+   "title": "O carro que tem de escolher quem morre",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever a experiência Moral Machine",
+    "Criticar a passagem de preferências a regras"
+   ],
+   "concept": "Milhões de pessoas disseram a uma máquina quem devia salvar. O que elas responderam é interessante. O que se deve fazer com isso é outra questão.",
+   "explanation": "Um carro sem condutor fica sem travões. Em frente, três peões. Se se desviar, morre quem vai lá dentro. O que deve fazer?\n\nInvestigadores do MIT puseram perguntas destas num jogo na internet, a **Moral Machine**. Responderam mais de dois milhões de pessoas de mais de duzentos países, com cerca de 40 milhões de decisões. Três preferências apareceram um pouco por todo o lado: salvar pessoas antes de animais, salvar mais em vez de menos, e salvar **novos** antes de velhos.\n\nA força mudava com a região. Num grupo de países que inclui muitos da Ásia, a preferência pelos novos era menos marcada. Noutro, com vários da América Latina, era mais forte.\n\nÉ daqui que se tiram as regras para os carros? Há três razões para ir devagar.\n\n**Primeira: quem respondeu.** Quem joga isto na internet tende a ser novo, homem e com estudos. Não é o mundo.\n\n**Segunda: a pergunta é irreal.** Na estrada, ninguém sabe que vai matar exatamente este ou aquele. O carro vê manchas e probabilidades. As decisões que contam são aborrecidas: a que velocidade passar uma escola, quanta distância guardar de uma bicicleta, travar cedo. É aí que se decide quem corre mais risco, **todos os dias**, sem drama nenhum.\n\n**Terceira, a mais funda: o que as pessoas preferem não é o que é certo.** Se a maioria preferisse sacrificar os pobres, isso não o tornava justo. Uma comissão de ética alemã, em 2017, defendeu que um carro não deve escolher vítimas pela idade ou pelo sexo, apesar de muita gente preferir os novos.\n\nEntão a sondagem não serviu? Serviu, para mostrar que escolher é inevitável e que as pessoas discordam. **Programar é decidir antes.** Um condutor reage em pouco mais de um segundo e perdoamos-lhe. Quem escreve a regra teve meses, e deve explicações.",
+   "example": "Um programa mantém o carro no meio da faixa. Ao passar uma bicicleta, encosta 40 centímetros à esquerda, para mais perto dos camiões. O ciclista fica um pouco mais seguro, e quem vai no carro um pouco menos. Ninguém morre nessa tarde. Em mil milhões de ultrapassagens, a escolha dos 40 centímetros é uma decisão sobre vidas.",
+   "application": "Procura uma regra automática à tua volta: a ordem de uma fila, os alertas de uma máquina, quem recebe primeiro uma resposta. Escreve quem ganha e quem perde um pouco de cada vez. Depois pergunta quem decidiu e se alguém a explicou. Muitas regras morais estão escondidas em predefinições.",
+   "extra": "O problema do elétrico, em que se desvia um veículo de cinco pessoas para uma, foi proposto pela filósofa Philippa Foot em 1967, num artigo sobre o aborto. Nada tinha a ver com carros.",
+   "sources": [
+    {
+     "title": "How should autonomous vehicles be programmed?",
+     "author": "Peter Dizikes, MIT News",
+     "year": 2018,
+     "url": "https://news.mit.edu/2018/how-autonomous-vehicles-programmed-1024"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque não basta a Moral Machine para escrever as regras dos carros?",
+     "options": [
+      "Porque as respostas foram todas iguais",
+      "Porque poucas pessoas participaram",
+      "Porque o que muitas pessoas preferem pode não ser justo, e os participantes não representam toda a gente",
+      "Porque os carros nunca terão acidentes"
+     ],
+     "answer": 2,
+     "explanation": "Uma sondagem descreve preferências. Passar daí para o que se deve fazer precisa de outro argumento."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Em que decisões reais de um carro automático se distribui o risco, se não é nos dilemas dramáticos?",
+     "answer": "Na velocidade perto de escolas, na distância a ciclistas, na posição na faixa, em quando travar. São pequenas mudanças de risco repetidas milhões de vezes.",
+     "explanation": "As regras de rotina pesam mais do que os casos extremos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Moral Machine",
+     "back": "Jogo na internet com cerca de 40 milhões de decisões sobre quem um carro deve poupar."
+    },
+    {
+     "id": "f2",
+     "front": "Preferência e justiça",
+     "back": "Saber o que a maioria prefere não chega para saber o que é certo."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-10",
+   "date": "2027-07-10",
+   "day": 191,
+   "title": "Falácia! E então?",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Reconhecer falácias frequentes",
+    "Saber quando um ataque ou uma autoridade são relevantes"
+   ],
+   "concept": "Decorar nomes de falácias pode fazer-te pior a pensar. O nome acaba a conversa no ponto em que ela devia começar.",
+   "explanation": "Há uma doença de quem lê listas de falácias. Passa a ver uma em cada frase, grita-lhe o nome em latim e julga ter ganho. Só que uma falácia é um argumento que **parece melhor do que é**, e a mesma forma pode ser boa ou má conforme o caso.\n\n**Ataque à pessoa.** \"Não acredites no que ele diz sobre impostos, é divorciado.\" Mau: uma coisa não tem a ver com a outra. \"Não confies nesta testemunha, já mentiu duas vezes em tribunal.\" Bom: ela pede-te que confies **na palavra dela**. A pergunta útil é se o defeito toca no que está em causa.\n\n**Apelo à autoridade.** \"O meu primo que é ator diz que a vacina faz mal.\" Mau. \"Os cardiologistas concordam que fumar faz mal ao coração.\" Bom: não podes verificar tudo sozinho. Confere se é especialista **naquilo** e se os outros especialistas concordam.\n\n**Encosta escorregadia.** \"Se deixamos sair às onze, amanhã são as cinco da manhã.\" Depende. Há travão pelo caminho? Se cada passo torna mesmo o seguinte mais fácil, é um aviso sério. Se não, é um susto.\n\n**Falso dilema.** \"Ou estás connosco ou contra nós.\" Procura a terceira porta. Mas às vezes há mesmo só duas.\n\n**Depois disto, logo por causa disto.** Tomaste chá e a constipação passou. Passava na mesma.\n\n**Petição de princípio.** \"Este livro diz a verdade, porque está escrito nele.\" A conclusão já vinha disfarçada na premissa.\n\nE a melhor de todas: a **falácia da falácia**. Alguém defendeu mal que a Terra é redonda. Continua redonda. Um mau argumento deixa a questão **em aberto**, não prova o contrário.\n\nQuando apanhares uma, não digas o nome. Diz o buraco, em português: \"isso mostraria que ele é antipático, mas não que se enganou nas contas.\" Dá mais trabalho e às vezes a outra pessoa responde bem.",
+   "example": "\"O nutricionista gordo não me pode ensinar a comer.\" Ataque à pessoa? O conselho dele ou está apoiado em estudos ou não está, e o corpo dele nada muda. Mas \"o nutricionista que vende estes suplementos recomenda estes suplementos\" já merece atenção: há interesse. Ainda assim, é razão para **verificar**, e não para concluir que é falso.",
+   "application": "Escolhe um debate ou uma caixa de comentários e apanha três falácias. Escreve cada uma sem usar o nome, só com a frase \"isto mostraria que..., mas não que...\". No fim, procura uma quarta, dita por alguém com quem concordas. É a que custa mais e a que mais ensina.",
+   "extra": "John Locke, no século XVII, chamava *ad hominem* a outra coisa: mostrar a alguém as consequências do que ele próprio aceitou. É uma forma legítima de argumentar.",
+   "sources": [
+    {
+     "title": "Fallacies",
+     "author": "Hans Hansen, Stanford Encyclopedia of Philosophy",
+     "year": 2015,
+     "url": "https://plato.stanford.edu/entries/fallacies/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Alguém defende uma ideia com um argumento falacioso. O que podes concluir?",
+     "options": [
+      "Que a ideia fica por provar com esse argumento, mas pode ser verdadeira",
+      "Que a ideia é falsa",
+      "Que a pessoa está a mentir",
+      "Que o contrário está provado"
+     ],
+     "answer": 0,
+     "explanation": "Rejeitar a ideia por causa do mau argumento é a falácia da falácia. É preciso olhar para outras razões."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Quando é legítimo pôr em causa a pessoa que argumenta?",
+     "answer": "Quando o que se diz dela é relevante para a questão, por exemplo quando pede que se confie na sua palavra ou tem um interesse no resultado. Mesmo assim, é razão para verificar melhor, e não prova de que esteja errada.",
+     "explanation": "O argumento deve ser avaliado pelo que vale."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Falácia",
+     "back": "Argumento que parece melhor do que é. A mesma forma pode ser boa ou má conforme o caso."
+    },
+    {
+     "id": "f2",
+     "front": "Falácia da falácia",
+     "back": "Concluir que uma ideia é falsa só porque foi mal defendida."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-11",
+   "date": "2027-07-11",
+   "day": 192,
+   "title": "O escravo que ensinava a ser livre",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a divisão estoica entre o que depende de nós e o resto",
+    "Corrigir a imagem do estoico sem sentimentos"
+   ],
+   "concept": "Epicteto nasceu escravo e coxeava. Ensinou que a liberdade começa por separar o que está nas tuas mãos do que não está.",
+   "explanation": "Epicteto nasceu por volta do ano 50, na atual Turquia, e foi escravo em Roma, em casa de um funcionário de Nero. Coxeava, talvez por maus-tratos. Libertado, ensinou filosofia até o imperador expulsar os filósofos. Nunca escreveu nada: foi um aluno, Arriano, quem tomou notas.\n\nA ideia central cabe numa linha. Umas coisas **dependem de nós**: o que julgamos, o que escolhemos, o que tentamos. Outras não: o corpo, o dinheiro, a fama, o que os outros fazem. Quem troca as duas passa a vida zangado. Quer mandar no tempo e deixa ao acaso o carácter.\n\nEntre o que acontece e o que sentes, dizia ele, há um passo escondido: um **juízo**. Alguém passa e não te cumprimenta. O que dói não é isso, é \"despreza-me\". E o juízo pode ser examinado. A terapia cognitiva, que trata hoje a ansiedade e a depressão, foi buscar aqui parte da inspiração, e tem provas próprias, que o estoicismo antigo não tinha.\n\nHoje \"estoico\" quer dizer pedra. É um erro. Epicteto dizia que não devemos ser insensíveis **como uma estátua**. Os estoicos queriam menos medo e raiva e mais alegria, afeto e gratidão. Eram a favor de cuidar da família e da cidade.\n\nHá críticas a sério. Pensa no conselho de lembrar que o filho que beijas é mortal. Uns acham-no lúcido, outros gelado. E a frase \"muda o que pensas\" pode servir a quem **não quer mudar a injustiça**. É cómodo recomendar serenidade a um escravo. É verdade também que foi um escravo a recomendá-la.\n\nE a fronteira não é tão nítida. A tua saúde não depende de ti, e depende em parte. Talvez a melhor versão tenha três caixas: o que controlas, o que **influencias**, e o resto. A do meio é onde passas quase todo o dia.",
+   "example": "Vais a uma entrevista de emprego. Depende de ti: preparar-te, dormir, chegar a horas, responder com verdade. Não depende: o outro candidato ser primo do chefe. Se o objetivo for \"ser contratado\", podes falhar sem culpa nenhuma. Se for \"fazer a melhor entrevista que consigo\", está ao teu alcance, e aumenta as hipóteses do outro.",
+   "application": "Revisão da semana: escreve uma coisa que te preocupa. Divide-a em três colunas: controlo, influencio, nem uma coisa nem outra. Risca a terceira. Da segunda, escolhe uma ação pequena e faz hoje. Se a preocupação volta todos os dias e te tira o sono, falar com um médico ou psicólogo é uma ação da primeira coluna.",
+   "extra": "Cerca de quarenta anos depois da morte de Epicteto, um imperador citava-o nos seus cadernos: Marco Aurélio. O escravo ensinou o homem mais poderoso do mundo.",
+   "sources": [
+    {
+     "title": "Epictetus",
+     "author": "Margaret Graver, Stanford Encyclopedia of Philosophy",
+     "year": 2008,
+     "url": "https://plato.stanford.edu/entries/epictetus/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Para Epicteto, o que está entre um acontecimento e a emoção que ele provoca?",
+     "options": [
+      "Os deuses",
+      "Nada, a emoção é automática",
+      "A opinião dos outros",
+      "Um juízo nosso, que pode ser examinado"
+     ],
+     "answer": 3,
+     "explanation": "É o juízo que dá peso ao acontecimento. Examiná-lo é a parte que depende de nós."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que crítica se pode fazer ao conselho de mudar só o que pensamos?",
+     "answer": "Que pode levar a aceitar injustiças que era possível mudar. Há coisas que não controlamos sozinhos, mas que podemos influenciar, sobretudo em conjunto.",
+     "explanation": "Daí a utilidade de uma terceira caixa: o que influencio."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 6: que pergunta tirarias de Popper para testar uma convicção tua?",
+     "answer": "O que teria de ver para mudar de opinião? Se nada serve, a convicção não está a ser testada por factos.",
+     "explanation": "Uma ideia que explica tudo não proíbe nada."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 8: porque parecem mais verdadeiras as frases repetidas?",
+     "answer": "Porque se processam com mais facilidade, e o cérebro usa a facilidade como sinal de verdade. Acontece mesmo a quem sabe a resposta.",
+     "explanation": "Perguntar logo se é verdade reduz o efeito."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O que depende de nós, segundo Epicteto",
+     "back": "Os juízos, as escolhas, o que tentamos. O corpo, a fama e os outros, não."
+    },
+    {
+     "id": "f2",
+     "front": "Estoico não quer dizer insensível",
+     "back": "Queriam corrigir juízos errados, e manter afeto, alegria e cuidado com os outros."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-12",
+   "date": "2027-07-12",
+   "day": 193,
+   "title": "O que o dinheiro não deve comprar",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir os argumentos contra um mercado",
+    "Explicar a troca cruzada de rins"
+   ],
+   "concept": "Podes dar um rim, mas em quase todo o mundo não o podes vender. Perceber porquê ajuda a pensar em todos os mercados que recusamos.",
+   "explanation": "Faltam rins. Há pessoas a morrer à espera, e tu tens dois. A maioria dos dadores saudáveis vive bem com um, embora a operação tenha riscos e exija avaliação médica. Podes **dar** um. Vendê-lo é crime em quase todos os países. O Irão é a exceção mais conhecida. Porquê?\n\nO economista Alvin **Roth** chama-lhes mercados **repugnantes**: trocas que alguns querem fazer e que outros querem impedir, mesmo sem serem afetados. A lista muda com o tempo. Emprestar com juros já foi pecado. Comprar pessoas já foi legal. Na Califórnia, é proibido vender carne de cavalo para comer, e noutros sítios há talhos.\n\n\"Repugnante\" descreve, não explica. Que **razões** há? Convém separá-las, porque pedem respostas diferentes.\n\n**Pressão.** Quem vende um rim costuma estar desesperado. É livre uma escolha entre isso e a fome? O outro lado responde: tirar-lhe a opção não lhe tira a fome.\n\n**Desigualdade.** Os rins iriam dos pobres para os ricos. Podia responder-se com um comprador único, o Estado, que os distribuísse por necessidade.\n\n**Corrupção.** Há coisas que o preço **estraga**. Um amigo comprado não é amigo. Um corpo com etiqueta deixa de ser visto da mesma maneira. A esta não se responde com regras melhores.\n\n**Dano prático.** Pagar pode afastar quem dava de graça. Isto não se decide a pensar, é preciso medir.\n\nRoth, que recebeu o Nobel em 2012, contornou o muro. Queres dar um rim ao teu irmão, mas são incompatíveis. Noutra cidade, um casal tem o mesmo problema ao contrário. **Trocam**: o teu vai para lá, o deles para cá. Sem dinheiro. Um bom sistema de emparelhamento fez disto milhares de transplantes, e quase ninguém se sentiu repugnado.\n\nÉ uma lição de desenho. Às vezes não é preciso ganhar a discussão moral. Basta encontrar uma troca que **ambos os lados** aceitem.",
+   "example": "A Rita quer dar um rim ao marido: ela é do grupo A, ele do B. O Paulo quer dar à irmã: ele é B, ela A. Nenhuma das dádivas serve. Cruzadas, servem as duas. Ninguém vendeu nada, e há duas pessoas transplantadas em vez de nenhuma. Faltava só que os quatro soubessem uns dos outros.",
+   "application": "Pensa numa coisa que achas que não devia estar à venda: um lugar na fila, um voto, um diploma, um abraço. Escreve qual das quatro razões te move. Depois imagina que essa razão desaparecia, por exemplo com vendedores ricos. Continuas contra? Então a tua razão verdadeira é outra.",
+   "extra": "Na troca cruzada, as operações costumam começar ao mesmo tempo. Se fossem em dias diferentes, alguém podia arrepender-se depois de o seu familiar já ter recebido.",
+   "sources": [
+    {
+     "title": "Repugnant Markets and How They Get That Way",
+     "author": "Martha Lagace, HBS Working Knowledge, entrevista a Alvin Roth",
+     "year": 2007,
+     "url": "https://hbswk.hbs.edu/item/5615.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é aceite a troca cruzada de rins onde a venda não o é?",
+     "options": [
+      "Porque só envolve familiares",
+      "Porque resolve a incompatibilidade sem haver pagamento",
+      "Porque é mais barata do que a venda",
+      "Porque ninguém corre riscos"
+     ],
+     "answer": 1,
+     "explanation": "A objeção principal é ao dinheiro. Um rim por um rim mantém a dádiva e salva os dois doentes."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Qual é a diferença entre o argumento da pressão e o da corrupção?",
+     "answer": "O da pressão diz que quem vende é forçado pela necessidade e resolvia-se se ninguém fosse pobre. O da corrupção diz que pôr preço estraga o próprio bem, mesmo entre pessoas ricas e livres.",
+     "explanation": "Saber qual te move diz-te que resposta aceitarias."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Mercado repugnante",
+     "back": "Troca que alguns querem fazer e que outros querem impedir, mesmo sem serem afetados."
+    },
+    {
+     "id": "f2",
+     "front": "Troca cruzada de rins",
+     "back": "Dois pares incompatíveis trocam dadores entre si, sem dinheiro."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-13",
+   "date": "2027-07-13",
+   "day": 194,
+   "title": "O peru que confiava no agricultor",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "ciencia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o problema da indução",
+    "Comparar respostas possíveis"
+   ],
+   "concept": "Todos os dias o sol nasceu. Que razão tens para achar que nasce amanhã? Hume mostrou que a resposta óbvia anda em círculos.",
+   "explanation": "Um peru é alimentado todas as manhãs às nove. É um peru prudente: não tira conclusões cedo demais. Regista dias de chuva e de sol, fins de semana, cem manhãs, duzentas. Conclui por fim que é sempre alimentado às nove. Na véspera de Natal, cortam-lhe o pescoço. É uma história que nasceu com uma galinha de Bertrand Russell.\n\nRi-te, e depois explica porque és diferente. Achas que o sol nasce amanhã, que o pão alimenta, que a cadeira te aguenta. Baseias-te no **passado**. Passar de \"até agora\" para \"sempre\" chama-se **indução**, e toda a ciência vive disso.\n\nDavid **Hume**, no século XVIII, perguntou com que direito. Será lógica? Não: não há contradição em o sol não nascer. Será experiência? \"O futuro tem-se parecido com o passado, logo vai parecer-se.\" Mas isso é usar a indução para defender a indução. É pedir ao suspeito que seja o juiz. A conclusão dele: não temos uma justificação. Temos um **hábito**, sem o qual morríamos.\n\nNota o que ele não diz. Não diz que devas duvidar da cadeira. Diz que a tua confiança não assenta onde pensavas.\n\nQuase três séculos de respostas. Kant achou que é a nossa mente que impõe ordem ao mundo. Popper disse que a ciência não precisa de indução, só de eliminar erros, embora continuemos a apanhar aviões por terem voado bem. Reichenbach foi prático: não sei se há regularidades, mas, **se houver**, a indução encontra-as, e, se não houver, nada as encontra. Outros usam probabilidades, e têm de começar com alguma suposição.\n\nNenhuma convenceu toda a gente. O que fica para usar é a lição do peru. Mais dias iguais não chegam. É preciso perguntar **porque** é que os dias são iguais. O sol tem a física por trás. O peru tinha um agricultor.",
+   "example": "Uma empresa cresce 10% ao ano há oito anos. Gráfico lindo. Porquê? Se for porque há cada vez mais clientes a descobri-la, há um teto: os clientes acabam. Se for por aumentar preços, há outro. O gráfico não te diz qual. Quem só olha para a linha é o peru no dia 23 de dezembro.",
+   "application": "Escolhe uma coisa em que contas porque \"sempre foi assim\": um rendimento, um fornecedor, uma pessoa, a tua saúde. Escreve o mecanismo que a mantém e o que o faria parar. Se não sabes o mecanismo, tens ali um agricultor. Prepara uma alternativa pequena.",
+   "extra": "Hume jogava gamão com amigos e contava que, ao voltar aos seus raciocínios depois de umas horas, lhe pareciam frios e ridículos. Dava razão à vida e não retirava o argumento.",
+   "sources": [
+    {
+     "title": "The Problem of Induction",
+     "author": "Leah Henderson, Stanford Encyclopedia of Philosophy",
+     "year": 2018,
+     "url": "https://plato.stanford.edu/entries/induction-problem/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque não serve dizer \"a indução funcionou até agora\"?",
+     "options": [
+      "Porque a indução falha sempre",
+      "Porque o passado não aconteceu",
+      "Porque usa a própria indução para a justificar",
+      "Porque a lógica proíbe falar do futuro"
+     ],
+     "answer": 2,
+     "explanation": "Supõe que o futuro se parecerá com o passado, que é exatamente o que se queria provar."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que diferença há entre a confiança do peru e a tua confiança em que o sol nasce?",
+     "answer": "As duas vêm de repetições, mas, no caso do sol, conhecemos um mecanismo que explica a regularidade e que foi testado de muitas maneiras. O peru não conhecia a razão de ser alimentado.",
+     "explanation": "Hume lembraria que também a confiança no mecanismo usa indução."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Indução",
+     "back": "Passar de casos observados para casos por observar."
+    },
+    {
+     "id": "f2",
+     "front": "O problema de Hume",
+     "back": "Justificar a indução pela experiência é andar em círculo. Pela lógica, não se consegue."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-14",
+   "date": "2027-07-14",
+   "day": 195,
+   "title": "Atreve-te a saber",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a definição de Iluminismo de Kant",
+    "Avaliar as promessas e as exclusões do Iluminismo"
+   ],
+   "concept": "Em 1783, uma revista de Berlim lançou a pergunta: o que é o Iluminismo? A resposta mais famosa falava de preguiça, de medo e da coragem de pensar sem tutor.",
+   "explanation": "A 14 de julho de 1789, uma multidão tomou a Bastilha, em Paris. As ideias que marcaram essa Revolução vinham de trás. Uns seis anos antes, um artigo numa revista de Berlim perguntara: o que é o **Iluminismo**?\n\nImmanuel Kant respondeu, em 1784, com uma definição que ficou. É a saída do homem de uma menoridade de que ele próprio é culpado. Menor é quem não consegue usar a sua cabeça **sem alguém a guiá-lo**. E a culpa é dele quando o que falta não é inteligência, é coragem. \"É tão cómodo ser menor\", escreve: um livro que pensa por mim, um padre que tem consciência por mim, um médico que decide o que como. O lema: *sapere aude*, **atreve-te a saber**.\n\nSozinho, é difícil. Por isso pedia uma coisa: liberdade para usar a razão **em público**. O funcionário deve cumprir a ordem no serviço, e deve poder escrever num jornal que a ordem está errada. A linha é discutível, e a ideia é fértil: uma sociedade corrige-se se puder ouvir que está enganada.\n\nO século ganhou muito com isto. Ganhou a crítica da tortura, a tolerância religiosa, constituições, enciclopédias. E falhou à vista de todos. Os mesmos homens que falavam de razão universal deixavam de fora as **mulheres**, e vários, Kant incluído, escreveram páginas vergonhosas sobre outras raças, no auge do tráfico de escravos. No século XX, Horkheimer e Adorno foram mais longe: uma razão que só pergunta \"como\", sem perguntar \"para quê\", também organizou campos de extermínio.\n\nDeita-se fora? Repara em quem respondeu melhor. Os escravizados do Haiti, de que falámos em março, e Mary Wollstonecraft, que aparece no dia 28, usaram os princípios **contra** quem os escrevera. Uma ideia que dá armas a quem foi excluído dela tem alguma coisa que vale a pena guardar.\n\nE \"pensa por ti\" não é \"não ouças ninguém\". É poder dizer porque confias em quem confias.",
+   "example": "Dois pacientes seguem o mesmo conselho do médico. Um diz: \"ele é que sabe.\" O outro perguntou o que acontecia se não tomasse nada, ouviu a resposta e achou-a sensata. Tomam o mesmo comprimido. Só um é menor, no sentido de Kant. Pensar por ti pode acabar em concordar.",
+   "application": "Escolhe uma decisão que costumas entregar a outros: um contrato, a escolha de um seguro, em quem votas por hábito. Faz a pergunta que evitas por vergonha de parecer ignorante. Uma só, hoje. O desconforto que sentires antes de a fazer é exatamente aquilo de que Kant falava.",
+   "extra": "Kant quase nunca saiu de Königsberg, a cidade onde nasceu, que hoje se chama Kaliningrado e é russa. Ensinava geografia.",
+   "sources": [
+    {
+     "title": "Enlightenment",
+     "author": "William Bristow, Stanford Encyclopedia of Philosophy",
+     "year": 2010,
+     "url": "https://plato.stanford.edu/entries/enlightenment/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Para Kant, porque pode alguém ser culpado da sua própria menoridade?",
+     "options": [
+      "Porque lhe falta coragem para usar a cabeça sem um guia, e não inteligência",
+      "Porque nasceu pobre",
+      "Porque leu poucos livros",
+      "Porque desobedece às autoridades"
+     ],
+     "answer": 0,
+     "explanation": "A menoridade é culpada quando a causa é a preguiça ou o medo de pensar por si."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Como se pode criticar o Iluminismo e, ao mesmo tempo, defender os seus princípios?",
+     "answer": "Mostrando que os autores não os aplicaram a mulheres, escravizados e outros povos. A crítica usa a própria ideia de razão e direitos universais para exigir que valham para todos.",
+     "explanation": "Foi o que fizeram os revolucionários do Haiti e Mary Wollstonecraft."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Iluminismo, segundo Kant",
+     "back": "Saída da menoridade: usar a própria razão sem a tutela de outro."
+    },
+    {
+     "id": "f2",
+     "front": "Sapere aude",
+     "back": "Atreve-te a saber."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-15",
+   "date": "2027-07-15",
+   "day": 196,
+   "title": "Os factos servem para alguma coisa",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Avaliar as provas sobre o efeito de ricochete",
+    "Explicar a diferença entre corrigir um facto e mudar uma atitude"
+   ],
+   "concept": "Dizia-se que corrigir alguém o deixava ainda mais convencido. A ideia espalhou-se depressa. Quando se foi testar a sério, quase desapareceu.",
+   "explanation": "Em 2010, dois investigadores mostraram a estudantes uma notícia com uma correção: não se encontraram armas de destruição maciça no Iraque. Os mais conservadores ficaram, em média, **mais** convencidos de que as havia. Numa segunda experiência do mesmo artigo, isso já não se repetiu. Chamaram-lhe efeito de **ricochete**. Foi um sucesso. Livros, conferências e jornais repetiram que os factos não servem para nada e só pioram as coisas.\n\nÉ uma ideia agradável. Explica porque o teu cunhado não muda e dispensa-te de tentar.\n\nThomas Wood e Ethan Porter quiseram ver até onde ia. Fizeram cinco experiências, com mais de dez mil pessoas e **52 temas**, escolhidos para provocar: aborto, armas, imigração, com frases enganadoras de políticos dos dois partidos. Procuraram o ricochete em cada um. Não o encontraram. Em média, quem lia a correção ficava **mais perto do facto**, mesmo quando este incomodava o seu lado. Os autores do estudo de 2010 participaram depois em trabalhos que chegaram a conclusões parecidas, o que merece aplauso.\n\nEntão basta mostrar números? Também não. Há duas distinções a guardar.\n\n**Facto não é atitude.** Podes aceitar que o crime desceu e continuar a votar no mesmo candidato. As pessoas corrigem o dado e mantêm a preferência, que tem muitas outras raízes. Isso não é irracional.\n\n**Hoje não é daqui a um mês.** O efeito das correções enfraquece com o tempo, e o boato continua a circular.\n\nE porque **parece** que ninguém muda? Porque, a meio de uma discussão, com gente a ver, ninguém diz \"tens razão\". Diz uma semana depois, noutro assunto, como se sempre tivesse pensado assim. Avalias o efeito no pior momento.\n\nHá uma ironia bonita: a crença no ricochete resistiu durante anos aos dados que a contrariavam. Mas vai cedendo. O que, bem vistas as coisas, é mais uma prova contra ela.",
+   "example": "O teu tio diz que \"um terço das casas está em mãos de estrangeiros\". Mostras-lhe o número oficial, muito mais baixo. Ele responde que mesmo assim são demais. Falhaste? Não: antes tinha um facto errado e uma opinião, e agora tem a opinião e um facto melhor. A próxima conversa começa noutro sítio.",
+   "application": "Da próxima vez que corrigires alguém, faz três coisas: em privado, com uma só fonte que essa pessoa respeite, e sem exigires uma confissão. Diz \"vi isto, achei curioso\" e muda de assunto. Volta ao tema dentro de duas semanas. E, quando te corrigirem a ti, experimenta dizer \"não sabia, obrigado\" em voz alta.",
+   "extra": "Muito do que se julgava saber em psicologia tem passado por este teste. Vimos em fevereiro como a área se pôs à prova. Este foi um dos casos em que a boa notícia ganhou.",
+   "sources": [
+    {
+     "title": "The Elusive Backfire Effect: Mass Attitudes' Steadfast Factual Adherence",
+     "author": "Thomas Wood e Ethan Porter, Political Behavior",
+     "year": 2019,
+     "url": "https://www.doi.org/10.1007/s11109-018-9443-y"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que encontraram Wood e Porter em 52 temas?",
+     "options": [
+      "Que as correções pioram quase sempre as crenças",
+      "Que ninguém lê as correções",
+      "Que só mudam as pessoas sem opinião política",
+      "Que as correções aproximam em geral as pessoas dos factos, sem ricochete"
+     ],
+     "answer": 3,
+     "explanation": "O ricochete, se existir, é raro. O normal é uma correção ter algum efeito no facto em causa."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode alguém aceitar um facto corrigido e manter a mesma posição política?",
+     "answer": "Porque uma posição se apoia em valores, interesses e muitas razões, e um só facto raramente é o que a sustenta. Corrigir o facto muda a crença sobre ele, e não a atitude inteira.",
+     "explanation": "Não é, por si, sinal de irracionalidade."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Efeito de ricochete",
+     "back": "Ideia de que corrigir alguém reforça o erro. Os testes em larga escala quase não o encontram."
+    },
+    {
+     "id": "f2",
+     "front": "Facto e atitude",
+     "back": "Pode mudar-se o que alguém julga saber sem mudar o que prefere."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-16",
+   "date": "2027-07-16",
+   "day": 197,
+   "title": "Duas justiças que não cabem na mesma máquina",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "tecnologia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar dois critérios de justiça num algoritmo",
+    "Perceber porque são incompatíveis"
+   ],
+   "concept": "Um programa foi acusado de ser injusto e defendeu-se com números verdadeiros. Os dois lados tinham as contas certas. Falavam de justiças diferentes.",
+   "explanation": "Em alguns tribunais americanos, um programa chamado **COMPAS** dá aos arguidos uma nota: a probabilidade de voltarem a cometer crimes. Em 2016, jornalistas da ProPublica olharam para quem **não** reincidiu. Entre os negros, 45% tinham sido classificados como de alto risco. Entre os brancos, 23%. O erro de marcar como perigoso quem não voltou a ser detido caía quase o dobro sobre uns.\n\nA empresa respondeu: entre as pessoas a quem damos a mesma nota, brancos e negros reincidem **na mesma proporção**. Um sete é um sete. Também era verdade.\n\nQuem mentia? Ninguém. Mediam coisas diferentes. A primeira justiça diz: que o **erro** pese o mesmo em cada grupo. A segunda: que a **nota** queira dizer o mesmo em cada grupo. Queremos ambas, claro. A estatística Alexandra Chouldechova e outros mostraram que, se os dois grupos têm taxas de reincidência diferentes e a previsão não é perfeita, é **impossível** ter as duas. Não é falta de dados nem de bons programadores. É aritmética, como veres no exemplo.\n\nEntão é culpa da matemática? Não. A matemática só obriga a **escolher**, e a escolha é moral. Quem deve decidir? Não o fornecedor em silêncio.\n\nE há uma pergunta antes dessas. Os dados não medem crimes, medem **detenções**. Se a polícia patrulha mais um bairro, encontra mais lá. A diferença entre os grupos pode ser, em parte, uma fotografia de injustiças antigas. O programa aprende-as e devolve-as com ar de neutralidade.\n\nOs juízes sozinhos fazem melhor? Também erram, e ninguém lhes publica a tabela. Uma vantagem do algoritmo é que se pode **auditar**. A desvantagem é que muita gente deixa de perguntar quando vê um número.\n\nDa próxima vez que alguém disser \"o sistema é justo\", a resposta é: justo em qual sentido?",
+   "example": "Dois grupos de 100. No A reincidem 50, no B 20. O programa acerta em 80% dos que põe em alto risco e apanha metade dos reincidentes, nos dois grupos. A: 25 apanhados, 31 marcados, 6 mal marcados em 50, 12%. B: 10 apanhados, 12 ou 13 marcados, 2 ou 3 mal marcados em 80, 3%. A mesma nota fiável, e o erro pesa quatro vezes mais em A.",
+   "application": "Encontra um critério de seleção que conheças: uma bolsa, um crédito, uma contratação. Escreve quem sofre com cada erro: ser aceite sem merecer, ser recusado merecendo. Qual dos dois achas pior? Depois pergunta se esse erro calha mais a algum grupo. Já fizeste uma auditoria.",
+   "extra": "No estudo, 51% dos arguidos negros e 39% dos brancos voltaram a ser detidos em dois anos. É essa diferença que torna os dois critérios incompatíveis.",
+   "sources": [
+    {
+     "title": "Fair prediction with disparate impact: A study of bias in recidivism prediction instruments",
+     "author": "Alexandra Chouldechova",
+     "year": 2016,
+     "url": "https://ar5iv.labs.arxiv.org/html/1610.07524"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque não podiam os dois critérios de justiça ser cumpridos ao mesmo tempo?",
+     "options": [
+      "Porque o programa estava mal escrito",
+      "Porque, com taxas de reincidência diferentes e previsões imperfeitas, uma nota com o mesmo significado dá erros diferentes",
+      "Porque os jornalistas se enganaram nas contas",
+      "Porque a empresa escondeu os dados"
+     ],
+     "answer": 1,
+     "explanation": "É um resultado matemático. Obriga a escolher que justiça conta mais, e essa escolha é moral."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que os dados de detenção podem trazer uma injustiça para dentro do programa?",
+     "answer": "Porque medem quem foi detido, e não quem cometeu crimes. Se um grupo é mais vigiado, aparece mais nos dados, e o programa aprende essa diferença como se fosse risco real.",
+     "explanation": "Um número pode herdar o preconceito de quem o recolheu."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Duas justiças num algoritmo",
+     "back": "O erro pesa o mesmo em cada grupo, ou a nota significa o mesmo em cada grupo. Em geral, não se podem ter as duas."
+    },
+    {
+     "id": "f2",
+     "front": "Justo em que sentido?",
+     "back": "A pergunta a fazer quando alguém garante que um sistema é justo."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-17",
+   "date": "2027-07-17",
+   "day": 198,
+   "title": "Sai da página para a avaliar",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Praticar a leitura lateral",
+    "Reconhecer sinais de credibilidade que enganam"
+   ],
+   "concept": "Os melhores a avaliar um site quase não o leem. Saem logo dele para ver o que os outros dizem sobre quem o fez.",
+   "explanation": "Um site sobre saúde infantil. Endereço sério, bom desenho, artigos com referências, médicos no conselho. É de confiança?\n\nInvestigadores de Stanford puseram três grupos a responder a perguntas destas: 25 estudantes da universidade, 10 historiadores doutorados e 10 **verificadores de factos** profissionais. Num dos exercícios, havia dois sites com nomes quase iguais. Um é da grande associação de pediatras americanos, com dezenas de milhares de membros. O outro é de um grupo muito pequeno que se separou dela por razões ideológicas.\n\nA maioria dos estudantes achou o pequeno **mais** fiável. Muitos historiadores acharam os dois bons. Os verificadores perceberam depressa.\n\nO que faziam de diferente? Os estudantes e os historiadores liam **na vertical**: de cima para baixo, com atenção, à procura de sinais dentro da página. O problema é que tudo o que está dentro da página foi escolhido por quem a fez. É como avaliar um candidato só pelo currículo que ele escreveu.\n\nOs verificadores liam **na lateral**. Olhavam segundos, abriam outros separadores e perguntavam ao resto da internet: quem é esta gente? Quem a paga? O que dizem dela os que nada têm a ganhar? Só depois, se valesse a pena, voltavam para ler.\n\nRepara que isto contraria o que se ensina na escola, onde ler com atenção é virtude. Ler com atenção uma fonte má é **dar-lhe o teu tempo**, que é o que ela quer. Saber o que ignorar é uma competência.\n\nSinais que valem pouco: acabar em .org, ter aspeto profissional, citar estudos, não ter erros de português. Sinais que valem mais: ser citada por quem discorda dela, corrigir erros em público, dizer quem a financia.\n\nTem limites. Se todas as outras páginas se copiam, três separadores são um só. E uma instituição respeitada também se engana. A lateral diz-te **quem fala**. Não te diz, sozinha, se tem razão.",
+   "example": "\"Instituto Nacional do Sono recomenda este colchão.\" Na vertical: logótipo azul, três gráficos, um doutor. Na lateral, em quarenta segundos: procuras o nome entre aspas. Só aparece em páginas do mesmo colchão. O registo do site tem quatro meses. Não precisaste de saber nada de sono, nem de ler os gráficos.",
+   "application": "Escolhe uma página que te apareceu esta semana e de que gostaste. Fica nela dez segundos. Abre dois separadores: num, o nome de quem a fez; no outro, o nome mais \"financiamento\" ou \"críticas\". Em dois minutos, escreve uma frase: \"quem fala é... e ganha com isto...\". Repete até ser um reflexo.",
+   "extra": "A Wikipédia serve muito bem para este primeiro passo, sobretudo pelas referências no fundo da página. É uma porta de entrada, e não a última paragem.",
+   "sources": [
+    {
+     "title": "Fact checkers outperform historians when evaluating online information",
+     "author": "Carrie Spector, Stanford",
+     "year": 2017,
+     "url": "https://news.stanford.edu/stories/2017/10/fact-checkers-outperform-historians-evaluating-online-information"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que distinguiu os verificadores de factos dos outros dois grupos?",
+     "options": [
+      "Leram as páginas com mais atenção",
+      "Sabiam mais de medicina",
+      "Saíram depressa da página para ver o que outras fontes diziam de quem a fez",
+      "Confiaram nos sites com melhor aspeto"
+     ],
+     "answer": 2,
+     "explanation": "Chama-se leitura lateral. Dentro da página só está o que o autor quis mostrar."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode ser um erro começar por ler com atenção uma página desconhecida?",
+     "answer": "Porque tudo o que lá está foi escolhido por quem a fez, incluindo os sinais de seriedade. Primeiro convém saber quem fala. Senão gastas atenção numa fonte má e podes ser convencido por ela.",
+     "explanation": "Ler a fundo vem depois."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Leitura lateral",
+     "back": "Sair da página e ver o que outras fontes dizem sobre quem a fez."
+    },
+    {
+     "id": "f2",
+     "front": "Sinais fracos de credibilidade",
+     "back": "Bom desenho, terminar em .org, citar estudos, parecer oficial."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-18",
+   "date": "2027-07-18",
+   "day": 199,
+   "title": "Posso mentir ao assassino?",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Aplicar o teste da universalização",
+    "Discutir os casos em que as regras chocam"
+   ],
+   "concept": "Kant achava que mentir é errado mesmo para salvar um amigo. Quase ninguém o segue até aí. A razão que deu continua a ser difícil de afastar.",
+   "explanation": "Batem à porta. É um homem com uma faca, à procura do teu amigo, que está escondido em tua casa. \"Ele está aí?\" Mentes?\n\nQuase todos dizemos que sim, sem hesitar. Immanuel **Kant**, num texto de 1797, disse que não. Antes de te rires, vê de onde ele vem.\n\nKant procurava uma regra que valesse para toda a gente, e não só para quem tem bom coração. Encontrou um teste: antes de agir, pergunta qual é a tua regra e se podias querer que **todos** a seguissem. Pedes dinheiro e prometes devolver, sabendo que não podes. A regra é \"prometo em falso quando preciso\". Se todos a seguissem, ninguém acreditava em promessas, e a tua mentira deixava de funcionar. Vives à custa de os outros serem honestos. És um **passageiro sem bilhete**.\n\nHá uma segunda versão, para muitos a mais bonita: trata as pessoas sempre também como fins, e nunca **apenas** como meios. Usar o padeiro para ter pão está bem: ele quer vender. Enganá-lo é decidir por ele sem ele saber.\n\nE o assassino? Muitos filósofos acham que o próprio Kant aplicou mal o seu teste. A regra não tem de ser \"minto quando me convém\". Pode ser \"minto a quem me quer usar para matar um inocente\", e **isso** talvez todos possam querer. Outros respondem que assim qualquer pessoa inventa uma regra à medida, e o teste deixa de travar seja o que for.\n\nO caminho oposto é olhar só para as **consequências**: mente, porque salva uma vida. Resolve este caso, e abre outros. Se é só isso que conta, posso sacrificar um inocente para salvar cinco?\n\nA maioria de nós vive no meio: há regras fortes, que cedem perante algo muito grave. O difícil não é a porta com a faca. É quando chamas \"grave\" ao que é apenas incómodo.",
+   "example": "Um colega pergunta se o relatório dele está bom. Está fraco. \"Está ótimo\" é a regra \"minto para evitar cinco minutos maus\". E se todos a seguissem? Ninguém podia confiar num elogio, e o teu também não valeria nada. \"O início funciona, a parte dois confundiu-me\" custa mais, e deixa-lhe a decisão sobre o que é dele.",
+   "application": "Revisão da semana: durante um dia, conta as pequenas mentiras que dizes. À noite, escolhe uma e escreve a regra que seguiste, com honestidade. Podias querer que toda a gente a seguisse contigo? Se não, inventa uma frase verdadeira e gentil para a próxima vez. Quase sempre existe.",
+   "extra": "Kant distinguia mentir de calar. Ninguém é obrigado a dizer tudo o que pensa. Mas, no texto de 1797, exclui essa saída: discute o caso de quem não pode evitar responder sim ou não.",
+   "sources": [
+    {
+     "title": "Kant's Moral Philosophy",
+     "author": "Adam Cureton e Robert Johnson, Stanford Encyclopedia of Philosophy",
+     "year": 2004,
+     "url": "https://plato.stanford.edu/entries/kant-moral/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque falha uma promessa falsa no teste de Kant?",
+     "options": [
+      "Porque, se todos prometessem em falso, ninguém acreditaria em promessas, e a mentira depende dessa confiança",
+      "Porque Deus a proíbe",
+      "Porque a mentira é sempre descoberta",
+      "Porque o dinheiro não traz felicidade"
+     ],
+     "answer": 0,
+     "explanation": "A regra destrói-se a si própria quando a imaginas seguida por todos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que diferença há entre usar alguém como meio e usá-lo apenas como meio?",
+     "answer": "Usamos os outros todos os dias, com o acordo deles, como ao comprar pão. Usar alguém apenas como meio é enganá-lo ou forçá-lo, tirando-lhe a possibilidade de decidir.",
+     "explanation": "É a formulação da humanidade."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 13: o que faltava ao peru para fazer uma boa previsão?",
+     "answer": "Conhecer o mecanismo por trás da regularidade, ou seja, a razão de ser alimentado. A repetição, sozinha, não bastava.",
+     "explanation": "Mais dias iguais não chegam."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 17: o que é a leitura lateral?",
+     "answer": "Sair da página para ver o que outras fontes dizem de quem a escreveu, antes de a ler a fundo.",
+     "explanation": "Os verificadores de factos fazem-no em segundos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Teste da universalização",
+     "back": "Podias querer que todos seguissem a regra da tua ação?"
+    },
+    {
+     "id": "f2",
+     "front": "Fórmula da humanidade",
+     "back": "Tratar as pessoas sempre também como fins, e nunca apenas como meios."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-19",
+   "date": "2027-07-19",
+   "day": 200,
+   "title": "A criança no lago",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "economia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Reconstruir o argumento de Singer",
+    "Avaliar as objeções mais fortes"
+   ],
+   "concept": "Estragavas os sapatos para salvar uma criança a afogar-se? Então porque não dás o preço dos sapatos a quem morre longe?",
+   "explanation": "Passas por um lago baixo. Uma criança está a afogar-se. Podes entrar e tirá-la. Estragas a roupa. Entras?\n\nClaro. Em 1972, o filósofo Peter **Singer**, a pensar em milhões de refugiados com fome no que é hoje o Bangladesh, partiu deste \"claro\". Se podes evitar algo muito mau **sem sacrificar nada de importância comparável**, deves fazê-lo. Parece pacífico. Agora repara no que se segue. Há crianças a morrer de doenças baratas de evitar, e uma parte do que gastas em coisas de que não precisas podia ajudá-las.\n\nSinger adianta-se às desculpas. \"Estão longe.\" E isso muda o quê, se o dinheiro chega lá? \"Há mais gente que podia ajudar.\" Se à volta do lago estivessem dez pessoas paradas, deixavas a criança?\n\nÉ dos argumentos mais incómodos que há, porque cada peça parece certa. Onde se pode atacar?\n\n**Exige demais.** Há sempre mais uma criança. Terias de dar até ficares quase como quem ajudas. Uma moral que ninguém cumpre serve para quê? Singer responde que a dificuldade não prova que seja falsa.\n\n**O lago é um caso raro.** Vês, resolves, acabou. A pobreza é diferente: depende de instituições, comércio, guerras. Quem mais gente tirou da miséria foi o **crescimento** de países como a China, e não a caridade.\n\n**Funciona mesmo?** Alguma ajuda perde-se ou faz mal. Mas isto é uma questão de factos, e há programas bem estudados, como as redes contra a malária. A objeção pede que **escolhas** melhor, e não que não dês.\n\nRepara que as objeções limitam a conclusão, e nenhuma a apaga. Entre dar tudo e não dar nada há um espaço enorme. E a justiça de esperar pelo sistema perfeito é duvidosa quando a água já vai pelo pescoço de alguém.",
+   "example": "Uma rede mosquiteira custa uns 5 euros e protege duas pessoas durante cerca de três anos. Salvar uma vida custa muito mais do que isso, porque a maioria não ia morrer: as melhores estimativas andam nos milhares de euros. \"Salve uma vida por 5 euros\" é publicidade. \"Salve uma vida por uns milhares\" é verdade, e continua a ser extraordinário.",
+   "application": "Decide, a frio, quanto do que ganhas queres dar por ano: 0%, 1%, outro número. O importante é escolher, e não deixar ao acaso de quem te apanha na rua. Se não for zero, procura uma organização que publique resultados, e não só histórias. Tempo também conta. Se estás apertado, zero é uma resposta legítima.",
+   "extra": "Singer dá há décadas uma parte grande do que ganha. Também defende ideias muito contestadas, noutros temas. Um bom argumento não te obriga a comprar o autor inteiro.",
+   "sources": [
+    {
+     "title": "Famine, Affluence, and Morality",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Famine,_Affluence,_and_Morality"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual é o princípio que sustenta o argumento de Singer?",
+     "options": [
+      "Devemos dar tudo o que temos",
+      "Só devemos ajudar quem está perto",
+      "Os ricos são culpados de toda a pobreza",
+      "Devemos evitar um grande mal quando o podemos fazer sem sacrificar nada de importância comparável"
+     ],
+     "answer": 3,
+     "explanation": "Quem aceita salvar a criança do lago costuma aceitar este princípio. A discussão é até onde leva."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "A objeção \"alguma ajuda não funciona\" destrói o argumento? Justifica.",
+     "answer": "Não. Mostra que é preciso escolher bem a forma de ajudar. Se houver ajuda eficaz, o princípio aplica-se a ela. Só o destruiria se nenhuma ajuda funcionasse.",
+     "explanation": "É uma objeção de facto, e responde-se com provas."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Criança no lago",
+     "back": "Se deves salvar quem está à tua frente com um custo pequeno, a distância não parece bastar para não ajudares quem está longe."
+    },
+    {
+     "id": "f2",
+     "front": "Objeção da exigência",
+     "back": "Seguido até ao fim, o princípio pediria sacrifícios enormes a quase toda a gente."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-20",
+   "date": "2027-07-20",
+   "day": 201,
+   "title": "Quando a soma mente",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "ciencia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o paradoxo de Simpson",
+    "Decidir se se deve olhar para o total ou para as partes"
+   ],
+   "concept": "Uma universidade parecia discriminar as mulheres. Departamento a departamento, a diferença quase desaparecia ou invertia-se. Os números eram os mesmos.",
+   "explanation": "Outono de 1973, universidade de Berkeley. Candidataram-se a estudos avançados uns 8400 homens e 4300 mulheres. Entraram 44% dos homens e 35% das mulheres. Parece um caso claro.\n\nForam à procura do departamento culpado. Não o encontraram. Na maioria, homens e mulheres entravam **em proporções parecidas**, e em vários elas tinham ligeira vantagem. Como pode o todo ir para um lado e as partes para o outro?\n\nPorque as mulheres se candidatavam mais a departamentos **difíceis de entrar**, com muitos candidatos para poucas vagas, e os homens mais a outros onde entrava quase toda a gente. A média do total misturava duas coisas: como cada departamento escolhia e quem batia a cada porta.\n\nChama-se **paradoxo de Simpson**. Uma tendência que existe em todos os grupos pode desaparecer ou inverter-se quando os juntas. Não há erro de contas. Há uma variável escondida e grupos de tamanhos diferentes.\n\nA lição fácil seria: \"divide sempre\". **Falso.** Um exemplo: um medicamento funciona porque baixa a tensão. Se comparares só pessoas com a mesma tensão no fim, apagaste o efeito dele. Aqui, dividir engana. Se partes ou juntas depende de **como as coisas se causam**, e isso não está na tabela. A variável vem antes, como a escolha do departamento, ou é o caminho por onde o efeito passa? Os números não respondem por ti.\n\nE Berkeley, era justa? Os autores concluíram que a seleção, departamento a departamento, não discriminava. Mas deixaram a pergunta aberta mais atrás: porque iam elas para as áreas com menos vagas e menos dinheiro? Uma resposta certa a uma pergunta pode esconder a pergunta seguinte.\n\nDesconfia de percentagens que juntam grupos diferentes, também quando te dão jeito.",
+   "example": "Hospital A: casos leves, 90 de 100 recuperam; graves, 300 de 900. Total 39%. Hospital B: leves, 765 de 900, 85%; graves, 25 de 100, 25%. Total 79%. B parece o dobro de A. Mas A é melhor nos leves (90 contra 85) e nos graves (33 contra 25). Só que recebe quase todos os graves. Para onde querias ir?",
+   "application": "Procura uma média que uses no trabalho ou em casa: vendas, notas, consumos. Pergunta que dois grupos muito diferentes estão lá misturados e faz a conta separada. Depois pergunta se a divisão vem antes do que queres medir ou é já um resultado. Se não souberes, diz isso quando mostrares o número.",
+   "extra": "O paradoxo tem o nome de Edward Simpson, que o descreveu em 1951. Karl Pearson e Udny Yule já o tinham notado por volta de 1900. Muitas descobertas têm o nome de quem chegou por último.",
+   "sources": [
+    {
+     "title": "Simpson's Paradox",
+     "author": "Naftali Weinberger, Stanford Encyclopedia of Philosophy",
+     "year": 2021,
+     "url": "https://plato.stanford.edu/entries/paradox-simpson/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque entravam em Berkeley, no total, menos mulheres do que homens em proporção?",
+     "options": [
+      "Porque tinham piores notas",
+      "Porque se candidatavam mais a departamentos em que era difícil entrar",
+      "Porque as contas estavam erradas",
+      "Porque havia mais mulheres candidatas"
+     ],
+     "answer": 1,
+     "explanation": "Em cada departamento a diferença era pequena ou inversa. O total misturava portas largas e portas estreitas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não é boa regra dividir sempre os dados em grupos?",
+     "answer": "Porque, se a variável usada para dividir for uma consequência daquilo que se estuda, a divisão apaga ou distorce o efeito. É preciso saber como as coisas se causam, o que não está na tabela.",
+     "explanation": "Exemplo: comparar só doentes com a mesma tensão depois do tratamento."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Paradoxo de Simpson",
+     "back": "Uma tendência presente em todos os grupos pode desaparecer ou inverter-se quando se juntam."
+    },
+    {
+     "id": "f2",
+     "front": "Juntar ou separar?",
+     "back": "Depende da causa: separa-se pelo que vem antes, e não pelo que resulta do que se mede."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-21",
+   "date": "2027-07-21",
+   "day": 202,
+   "title": "O carpinteiro que defendia cidades",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Apresentar a ética de Mozi",
+    "Comparar o cuidado imparcial com o dever familiar"
+   ],
+   "concept": "Na China, por volta de 430 a. C., um pensador perguntou porque chamamos ladrão a quem rouba um porco e herói a quem rouba um país.",
+   "explanation": "Enquanto Sócrates perguntava em Atenas, a China estava partida em Estados que se devoravam. Apareceram dezenas de escolas com receitas para a ordem. A de **Confúcio** pedia que cada um cumprisse o seu papel: filho, pai, súbdito, governante. O amor começa em casa e vai-se alargando.\n\n**Mozi** achava que era exatamente aí que nascia o problema. Segundo a tradição, vinha de gente de ofício, talvez carpinteiro. O argumento era seco. Porque atacam os senhores as outras cidades, e os ladrões as outras casas? Porque cuidam dos seus e **excluem** os outros. O remédio: um cuidado que inclua toda a gente. Se tratasses a cidade do vizinho como a tua, quem atacavas?\n\nA escola de Confúcio indignou-se. Mêncio disse que era o mesmo que não ter pai, e que isso era próprio de animais. Os seguidores de Mozi respondiam que não se tratava de amar por igual, mas de não deixar ninguém **fora da conta**. E davam uma razão prática: se fores para a guerra, a quem confias a tua família? A quem só cuida dos seus, ou a quem cuida também dos dos outros?\n\nRepara no critério. Mozi não pergunta \"é tradição?\". Lembra que há povos com costumes terríveis e que também lhes chamam tradição. Pergunta o que **traz benefício a todos**: sustento, população, ordem. É um parente antigo das éticas que olham para as consequências, mais de dois mil anos antes do utilitarismo europeu.\n\nE não ficava pela conversa. Se atacar era crime, defender era dever. Os seus discípulos eram engenheiros de cercos, que ajudavam cidades pequenas a **resistir**. O livro que nos deixaram tem capítulos sobre escadas, túneis e portas.\n\nA escola desapareceu com a unificação do império. Durante dois mil anos quase ninguém a leu. A pergunta que fez continua sem resposta fácil.",
+   "example": "Tens um lugar para dar: o teu primo ou uma desconhecida mais competente. Confúcio lembra que uma sociedade sem lealdades é gelada. Mozi lembra que, se todos escolherem primos, a competente nunca entra, e um dia a desconhecida és tu. Uma saída que muitas instituições tentam: quem tem o primo na lista **sai da sala**.",
+   "application": "Escreve o nome de três grupos a que pertences. Para cada um, uma regra que aceites para os teus e que não aceitarias se fosse aplicada contra ti por outro grupo. Se encontrares uma, encontraste a pergunta de Mozi. Decide se a mudas ou se tens uma boa razão para a manter.",
+   "extra": "Há uma história em que Mozi anda dez dias a pé para impedir uma guerra. Diante do rei, vence nove ataques simulados do engenheiro rival numa maquete. O rei desiste. É provavelmente lenda.",
+   "sources": [
+    {
+     "title": "Mohism",
+     "author": "Chris Fraser, Stanford Encyclopedia of Philosophy",
+     "year": 2002,
+     "url": "https://plato.stanford.edu/entries/mohism/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual era, para Mozi, a origem dos ataques entre casas e Estados?",
+     "options": [
+      "A falta de rituais",
+      "O excesso de comércio",
+      "Cuidar só dos seus e deixar os outros fora da conta",
+      "A ausência de um exército forte"
+     ],
+     "answer": 2,
+     "explanation": "Por isso propunha um cuidado que incluísse todos, justificado pelo benefício geral."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não aceitava Mozi a tradição como prova de que algo é certo?",
+     "answer": "Porque povos diferentes têm costumes opostos, alguns que consideramos terríveis, e todos lhes chamam tradição. O hábito mostra que se faz, e não que se deve fazer.",
+     "explanation": "Usava como critério o benefício para todos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Cuidado inclusivo de Mozi",
+     "back": "Ninguém deve ficar fora da conta, porque a exclusão é a raiz do dano mútuo."
+    },
+    {
+     "id": "f2",
+     "front": "Mozi e a guerra",
+     "back": "Condenava a agressão e ajudava cidades a defenderem-se."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-22",
+   "date": "2027-07-22",
+   "day": 203,
+   "title": "Pensamos melhor quando nos contradizem",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a teoria argumentativa da razão",
+    "Identificar condições para um grupo pensar bem"
+   ],
+   "concept": "Sozinhos, usamos a razão para defender o que já achávamos. Com alguém a contradizer-nos, a mesma razão começa a trabalhar bem.",
+   "explanation": "Um taco e uma bola custam 1,10 euros. O taco custa mais um euro do que a bola. Quanto custa a bola? Se disseste dez cêntimos, estás com a maioria. Faz a conta: o taco custaria 1,10, e o total 1,20. São **cinco**.\n\nPerguntas destas foram dadas a pessoas sozinhas e depois em grupos. Num estudo de 2014, com um problema de lógica difícil, 22% acertaram sozinhas. Depois da discussão, **63%**. E não ganhava quem falava com mais segurança. Quando havia no grupo uma pessoa com a resposta certa, quase sempre os outros mudavam, mesmo que ela não fosse a mais confiante. O que os mudava eram as **razões**.\n\nIsto encaixa numa ideia de Hugo Mercier e Dan Sperber. Perguntamo-nos porque é a razão humana tão má: procura só o que lhe dá jeito, contenta-se com pouco. Eles respondem que talvez a estejamos a usar mal. A razão não terá evoluído para descobrir verdades num quarto fechado. Terá evoluído para **convencer e avaliar** os argumentos dos outros. A produzir razões, somos preguiçosos e parciais. A criticar as dos outros, somos exigentes. Num bom grupo, cada um faz a parte preguiçosa, e os outros a exigente.\n\nÉ uma hipótese, e tem críticos. Os resultados com grupos são mais firmes do que a história sobre a evolução.\n\nE cuidado: \"grupo\" não é palavra mágica. Funciona quando as pessoas **discordam**, querem acertar e podem falar. Se todos já pensam o mesmo, a discussão só os torna mais extremos. Se o chefe fala primeiro, acabou a discussão. E em questões de gosto, ou sem resposta que se possa demonstrar, a segurança volta a ganhar.\n\nPor isso, quando alguém te contradiz, está a fazer de graça a metade do trabalho que tu não consegues fazer.",
+   "example": "Reunião para escolher um fornecedor. Versão A: o diretor abre com \"eu gosto do segundo\". Cinco pessoas concordam em nove minutos. Versão B: cada um escreve a escolha e uma razão, em silêncio, antes de falar. Há três escolhas diferentes. Alguém pergunta \"porque puseste o primeiro?\" e descobre-se um prazo que ninguém vira. As pessoas eram as mesmas.",
+   "application": "Antes da próxima decisão a sério, escolhe quem costuma discordar de ti. Diz a tua ideia em duas frases e pede: \"encontra-me o ponto mais fraco.\" Depois cumpre a parte difícil: durante um minuto, só perguntas, nenhuma defesa. Anota o que ouviste antes de responder.",
+   "extra": "Num dos ensaios desse estudo, crianças de dez anos também melhoraram muito em grupo. Num dos problemas, passaram de 13% de respostas certas para 61%.",
+   "sources": [
+    {
+     "title": "Arguments, More Than Confidence, Explain the Good Performance of Reasoning Groups",
+     "author": "Emmanuel Trouche, Emmanuel Sander e Hugo Mercier, Journal of Experimental Psychology: General",
+     "year": 2014,
+     "url": "https://moodle2.units.it/pluginfile.php/745149/mod_resource/content/0/Trouche%2C%20Sanders%20%20Mercier%202014.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Nos problemas com resposta demonstrável, o que fazia os grupos melhorarem?",
+     "options": [
+      "Os argumentos de quem tinha a resposta certa",
+      "A confiança do mais seguro",
+      "O voto da maioria",
+      "O tempo passado em silêncio"
+     ],
+     "answer": 0,
+     "explanation": "Os outros reconheciam a boa razão, mesmo vinda de alguém menos confiante."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Indica duas condições sem as quais um grupo pode pensar pior do que uma pessoa.",
+     "answer": "Haver opiniões diferentes e poder dizê-las sem medo. Também ajuda que todos queiram acertar e que quem manda não fale primeiro. Sem isso, o grupo reforça o que já pensava.",
+     "explanation": "Juntar pessoas não chega."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Teoria argumentativa da razão",
+     "back": "A razão terá evoluído para convencer e avaliar argumentos dos outros, e por isso funciona melhor em diálogo."
+    },
+    {
+     "id": "f2",
+     "front": "Grupos que pensam bem",
+     "back": "Opiniões diferentes, vontade de acertar e liberdade para discordar."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-23",
+   "date": "2027-07-23",
+   "day": 204,
+   "title": "Ligavas-te à máquina?",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever a máquina de experiências",
+    "Ver como a formulação muda a intuição"
+   ],
+   "concept": "Uma máquina dá-te a vida perfeita, só que nada acontece. Quase toda a gente recusa. Quando a pergunta se vira ao contrário, as respostas também se viram.",
+   "explanation": "Imagina uma máquina que te dá qualquer experiência que queiras. Escreveres um grande romance, seres amado, atravessares o deserto. Sentes tudo como real. Não sabes que estás ligado. Na verdade, estás a boiar num tanque, com fios na cabeça. **Ligavas-te?**\n\nRobert Nozick propôs isto em 1974. Se só interessasse **sentirmo-nos bem**, a resposta devia ser um sim imediato. Mas ele achava que não nos ligaríamos, porque queremos outras coisas: **fazer**, e não só ter a impressão de fazer; **ser** alguém; tocar numa realidade que não inventámos. Num estudo de 2014, 84% recusaram a máquina.\n\nO argumento parece fechado. Agora, vira-o. Acordas com um médico: \"a tua vida até hoje foi a máquina. Queres continuar, ou desligar e ir para a vida real?\" Quando Felipe De Brigard perguntou algo assim a estudantes, num dos casos só **13%** quiseram a realidade. Nesse caso, a vida real era numa prisão. Noutras versões as respostas dividiam-se.\n\nEntão talvez os 84% não amem a realidade. Talvez amem **o que já têm**. Os psicólogos chamam-lhe viés do estado atual. O estudo era pequeno e tem defeitos, e a questão não ficou resolvida. Mas mostra uma coisa importante sobre estas histórias: são bombas de intuição. Mudas um pormenor, e a intuição salta para o outro lado. Uma intuição que muda assim é uma **pista**, e não uma prova.\n\nA máquina já não é só fantasia. Tens jogos, redes, companhias artificiais que concordam sempre contigo. Ninguém fica num tanque. Liga-se uma hora, e outra. Convém não ser snobe: um romance também é uma experiência inventada, e enriquece. A pergunta de Nozick ajuda a separar: voltas dali com **alguma coisa** para o resto da tua vida, ou aquilo está a ocupar o lugar dela?",
+   "example": "Descobres que os elogios que recebeste durante anos eram fingidos, todos, por simpatia. Os teus dias foram iguais: sentiste-te bem em cada um. Perdeste alguma coisa? Quem diz que sim acha que contava serem verdadeiros. Quem diz que não acha que só conta a sensação. Repara qual das respostas te saiu primeiro.",
+   "application": "Escolhe uma coisa a que te ligas todos os dias. Durante uma semana, no fim de cada vez, escreve uma palavra: \"alimentou\" ou \"substituiu\". Sem culpa e sem proibições. Ao sétimo dia, conta. Se houver muitos \"substituiu\", pergunta o que estava a ser substituído. É aí que vale a pena mexer.",
+   "extra": "O filme Matrix, de 1999, tem a mesma pergunta. Uma das personagens prefere voltar à ilusão por um bife que sabe não existir. A maioria do público acha-o um traidor, e não um hedonista coerente.",
+   "sources": [
+    {
+     "title": "The Experience Machine",
+     "author": "Lorenzo Buscicchi, Internet Encyclopedia of Philosophy",
+     "url": "https://iep.utm.edu/experience-machine/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que sugere a versão invertida, em que já se está ligado à máquina?",
+     "options": [
+      "Que toda a gente prefere a realidade",
+      "Que a máquina é possível",
+      "Que Nozick inventou os dados",
+      "Que parte da recusa inicial pode vir de preferirmos o que já temos"
+     ],
+     "answer": 3,
+     "explanation": "Se a resposta muda ao trocar o ponto de partida, a intuição não prova sozinha que valorizamos a realidade."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que conclusão tirava Nozick do facto de muitas pessoas recusarem a máquina?",
+     "answer": "Que não nos importa só sentirmo-nos bem. Queremos fazer coisas de verdade, ser um certo tipo de pessoa e ter contacto com uma realidade que não inventámos.",
+     "explanation": "É um argumento contra a ideia de que só o prazer conta."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Máquina de experiências",
+     "back": "Daria qualquer sensação sem nada acontecer. Serve para perguntar se só o prazer conta."
+    },
+    {
+     "id": "f2",
+     "front": "Bomba de intuição",
+     "back": "História construída para provocar uma resposta. Convém mudar os pormenores e ver se a resposta aguenta."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-24",
+   "date": "2027-07-24",
+   "day": 205,
+   "title": "Já falhou. Porquê?",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Conduzir um pré-mortem",
+    "Explicar porque facilita a crítica"
+   ],
+   "concept": "Antes de começar, imagina que já correu mal e explica porquê. É mais fácil contar a história de um desastre do que admitir uma dúvida.",
+   "explanation": "A reunião está a acabar. O plano é bom, o chefe gosta dele. \"Alguém tem dúvidas?\" Silêncio. Três pessoas têm. Nenhuma quer ser a que estraga a festa.\n\nO psicólogo Gary **Klein** propôs mudar a pergunta. Em vez de \"o que pode correr mal?\", diz-se: \"Estamos daqui a um ano. O projeto foi um **desastre**. Escrevam porquê.\" Chamou-lhe **pré-mortem**, por oposição à autópsia, que só ajuda os vivos.\n\nFaz-se em vinte minutos.\n\n**Um.** Explica o plano em duas frases.\n**Dois.** Anuncia o desastre como facto. Não \"se falhar\". Falhou.\n**Três.** Cada pessoa escreve razões, sozinha e em silêncio, três minutos.\n**Quatro.** À vez, cada um lê uma, até acabarem. Quem manda fica para o fim.\n**Cinco.** Escolhem as duas ou três mais prováveis ou mais graves, e **mudam o plano**: um travão, um prazo, um responsável.\n\nPorque ajuda? Um estudo de 1989 mostrou que as pessoas encontram mais razões, e mais concretas, quando dão uma coisa como **certa** do que quando a tratam como apenas possível. E há o lado social: de repente, encontrar problemas é a tarefa, e quem encontra o melhor é inteligente, e não do contra.\n\nO que não sabemos bem é quanto isto melhora os resultados finais. Há poucos estudos sobre projetos a sério. É barato, e isso conta a favor.\n\nHá dois riscos. Um é fazer uma lista de quarenta desgraças e sair dali paralisado: por isso, só duas ou três. O outro é o teatro: ouvir tudo e não mudar uma linha. Se nada no plano mudou, não fizeste um pré-mortem, fizeste terapia.\n\nEm abril vimos as margens dos engenheiros, para o que ninguém previu. O pré-mortem serve para o que **alguém já sabia** e não disse.",
+   "example": "Uma família muda de casa em setembro. Pré-mortem: \"é outubro, foi horrível.\" Razões: a escola não tinha vaga; a internet demorou três semanas; ninguém mediu o frigorífico. A terceira faz toda a gente rir e resolve-se com uma fita métrica. A primeira obriga a telefonar hoje. Vinte minutos à mesa da cozinha.",
+   "application": "Pega num plano teu para os próximos três meses. Põe um alarme de cinco minutos e escreve: \"falhou, e foi porque...\" dez vezes seguidas. As primeiras quatro são as óbvias. As boas costumam vir depois da sétima. Escolhe uma e faz hoje uma coisa de dez minutos que a torne menos provável.",
+   "extra": "Podes fazer também o contrário: \"correu melhor do que alguma vez sonhámos, porquê?\" Aparecem ajudas e pessoas que ninguém tinha pensado em pedir.",
+   "sources": [
+    {
+     "title": "Premortem",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Premortem"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual é a diferença entre um pré-mortem e perguntar \"alguém tem dúvidas?\"",
+     "options": [
+      "No pré-mortem só fala o chefe",
+      "No pré-mortem dá-se o fracasso como certo, e encontrar razões passa a ser a tarefa de todos",
+      "O pré-mortem faz-se depois do projeto",
+      "Não há diferença"
+     ],
+     "answer": 1,
+     "explanation": "Muda o que é socialmente fácil dizer, e a imaginação trabalha melhor com algo que já aconteceu."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque deve um pré-mortem acabar em poucas mudanças concretas no plano?",
+     "answer": "Porque uma lista longa paralisa, e uma lista sem consequências é teatro. O valor está em alterar o plano nos dois ou três pontos mais prováveis ou mais graves.",
+     "explanation": "Um responsável e um prazo para cada um."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Pré-mortem",
+     "back": "Imaginar que o projeto já falhou e escrever porquê, antes de começar."
+    },
+    {
+     "id": "f2",
+     "front": "Quem fala por último num pré-mortem?",
+     "back": "Quem manda, para não condicionar os outros."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-25",
+   "date": "2027-07-25",
+   "day": 206,
+   "title": "A pedra volta sempre a cair",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que Camus chama absurdo",
+    "Comparar respostas à falta de sentido"
+   ],
+   "concept": "Pedimos sentido ao mundo, e o mundo não responde. Camus chamou absurdo a esse encontro e quis saber como viver com ele sem fugir.",
+   "explanation": "Levantar, transporte, trabalho, comer, transporte, dormir. Um dia, a meio do caminho, aparece a pergunta: **para quê?**\n\nAlbert **Camus** publicou *O Mito de Sísifo* em 1942, em plena guerra. Tinha vinte e oito anos e tuberculose. Parte de um choque. Nós queremos razões, ordem, um porquê. O universo fica calado. O **absurdo** não está em nós nem no mundo: está no encontro dos dois. Uma pedra não é absurda. Uma pessoa a pedir explicações à pedra é.\n\nO que fazer? Camus recusa duas saídas. Uma é desistir da vida: isso não responde à pergunta, só apaga quem pergunta. Outra é dar um salto para uma esperança que a razão não sustenta, para deixar de sentir o absurdo. Quem crê de verdade dirá que não é salto nenhum, e essa conversa fica em aberto.\n\nPropõe viver **de olhos abertos**. A imagem é Sísifo, condenado pelos deuses a empurrar uma pedra até ao alto de um monte para a ver cair, para sempre. Camus olha para ele no momento em que desce a buscar a pedra. Sabe tudo e volta. A pedra é dele. \"É preciso imaginar Sísifo feliz.\"\n\nConvence? Há quem ache a frase um truque: está bonita, e falta o argumento. E uma pessoa explorada não precisa de ser feliz com a pedra, precisa que lha **tirem**. O próprio Camus foi mudando. Em *A Peste*, o médico Rieux não vence a morte. Faz o seu trabalho todos os dias, ao lado de outros. Mais tarde escreveu: \"revolto-me, logo **existimos**.\" Passou do eu para o nós.\n\nTalvez seja a parte mais útil. Pouca gente encontra **o** sentido da vida. Quase todos encontram sentido em alguma coisa, com alguém.\n\nSe a pergunta \"para quê?\" te aparece como um peso que não passa, ou com vontade de morrer, isso já não é filosofia. Fala com alguém hoje. A linha 1411 atende a qualquer hora, e o 112 em perigo imediato.",
+   "example": "Lavas a loiça. Amanhã há mais loiça. Podes dizer que é inútil. Ou reparar que o mesmo se aplica a comer, a tratar de um doente, a aprender uma música. Quase tudo o que vale a pena não fica **feito**. Se só contasse o que se acaba de vez, a vida ficava reduzida a construir muros.",
+   "application": "Revisão da semana: escreve três coisas que fazes e que nunca acabam. Ao lado, porque voltas a elas. Se alguma resposta for só \"porque tem de ser\", há duas hipóteses: muda-a, ou encontra uma pessoa a quem ela serve. Escolhe uma das duas ainda hoje, em pequeno.",
+   "extra": "Camus foi guarda-redes em Argel. Disse mais tarde que o que sabia de mais seguro sobre moral e deveres o devia ao futebol.",
+   "sources": [
+    {
+     "title": "Albert Camus",
+     "author": "Ronald Aronson, Stanford Encyclopedia of Philosophy",
+     "year": 2011,
+     "url": "https://plato.stanford.edu/entries/camus/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Onde está o absurdo, para Camus?",
+     "options": [
+      "No universo, que é mau",
+      "Nas pessoas, que são ignorantes",
+      "No encontro entre o nosso pedido de sentido e o silêncio do mundo",
+      "No trabalho repetitivo"
+     ],
+     "answer": 2,
+     "explanation": "Nem o mundo nem nós somos absurdos em separado. É a relação entre os dois."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que objeção se pode fazer à ideia de imaginar Sísifo feliz?",
+     "answer": "Que é uma imagem mais do que um argumento, e que pode servir para aceitar situações que se deviam mudar. Quem é explorado precisa de se livrar da pedra, e não de gostar dela.",
+     "explanation": "O próprio Camus deu depois mais peso à revolta partilhada."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 19: que princípio defende Singer?",
+     "answer": "Se podemos evitar um grande mal sem sacrificar nada de importância comparável, devemos fazê-lo, esteja a pessoa perto ou longe.",
+     "explanation": "A discussão é até onde isso obriga."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 20: o que é o paradoxo de Simpson?",
+     "answer": "Uma tendência presente em todos os grupos pode desaparecer ou inverter-se quando se juntam os dados.",
+     "explanation": "Acontece com grupos de tamanhos diferentes e uma variável escondida."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "O absurdo, segundo Camus",
+     "back": "O choque entre a nossa procura de sentido e um mundo que não responde."
+    },
+    {
+     "id": "f2",
+     "front": "Sísifo",
+     "back": "Condenado a empurrar a pedra para sempre. Para Camus, imagem de quem vive lúcido e não desiste."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-26",
+   "date": "2027-07-26",
+   "day": 207,
+   "title": "Três amigos e nenhum vencedor",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "economia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Construir um ciclo de Condorcet",
+    "Explicar em palavras o teorema de Arrow"
+   ],
+   "concept": "Cada pessoa sabe bem o que prefere, e o grupo anda à roda. Kenneth Arrow provou que não é azar. Nenhum método de votação escapa a tudo.",
+   "explanation": "Três amigos escolhem o jantar.\n\nA Ana prefere peixe, depois massa, depois caril.\nO Bruno prefere massa, depois caril, depois peixe.\nA Carla prefere caril, depois peixe, depois massa.\n\nPeixe contra massa: ganha o peixe, dois a um. Massa contra caril: ganha a massa. Então o peixe devia ganhar ao caril. Vota-se: ganha **o caril**. Cada um é coerente. O grupo não é. É o paradoxo de **Condorcet**, matemático do século XVIII.\n\nAgora repara no poder escondido. Se alguém propuser \"primeiro peixe contra massa, e o vencedor contra caril\", ganha o caril. Com outra ordem, ganha outro prato. **Quem marca a ordem dos votos escolhe o jantar**, sem ninguém fazer batota.\n\nNão haverá um método melhor? Em 1951, Kenneth **Arrow** fez a pergunta de forma geral. Pediu a um método que junte as ordens de cada um poucas coisas, todas razoáveis. Que funcione com quaisquer opiniões. Que dê uma ordem sem andar à roda. Que, se todos preferem A a B, o grupo prefira A a B. Que a escolha entre A e B não mude só porque alguém mudou de ideias sobre C. E que não mande um só. Provou que, com três ou mais opções, é **impossível** ter tudo.\n\nEntão a democracia não funciona? Foi assim que alguns leram. É ir longe demais. O teorema diz que todo o método tem **um defeito em algum caso**, e não que falhe sempre, nem que sejam todos iguais. Se as opiniões se arrumam bem numa linha, da esquerda para a direita, a maioria não anda à roda. Se em vez de ordens as pessoas derem notas, saímos das regras do jogo, e entram outros problemas.\n\nA lição é a de julho inteiro. Não há sistema neutro. Há escolhas entre defeitos, e convém fazê-las **antes** de saber a quem dão jeito.",
+   "example": "Eleição com 100 votos. A tem 40, B 35, C 25. A ganha. Mas os 25 de C preferiam todos B a A. Frente a frente, B vencia por 60 a 40. Com duas voltas, saía B. O povo era o mesmo, e a lei eleitoral decidiu. É por isso que há segunda volta nas presidenciais em Portugal, quando ninguém passa de metade dos votos.",
+   "application": "Na próxima escolha em grupo com três ou mais opções, não votem logo. Combinem primeiro o método: uma volta, duas, ou notas de 0 a 5. Só depois se fala das opções. E, quando alguém propuser uma ordem de votação, pergunta em voz alta o que aconteceria com a ordem contrária.",
+   "extra": "Condorcet defendeu o voto das mulheres em 1790. Perseguido durante a Revolução Francesa, escreveu escondido um livro cheio de confiança no progresso humano. Morreu preso, em 1794.",
+   "sources": [
+    {
+     "title": "Arrow's Theorem",
+     "author": "Michael Morreau, Stanford Encyclopedia of Philosophy",
+     "year": 2014,
+     "url": "https://plato.stanford.edu/entries/arrows-theorem/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que mostra o paradoxo de Condorcet?",
+     "options": [
+      "Que preferências individuais coerentes podem dar uma preferência de grupo que anda à roda",
+      "Que as pessoas não sabem o que querem",
+      "Que a maioria tem sempre razão",
+      "Que é preciso um número par de votantes"
+     ],
+     "answer": 0,
+     "explanation": "Cada pessoa tem uma ordem clara. O ciclo só aparece quando se juntam por maioria."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é exagerado dizer que Arrow provou que a democracia é impossível?",
+     "answer": "Porque provou que nenhum método que junta ordens cumpre todas as condições em todos os casos. Os métodos podem funcionar bem na maior parte das situações, e uns têm defeitos menos graves do que outros.",
+     "explanation": "A escolha é entre defeitos, e não entre perfeição e caos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Ciclo de Condorcet",
+     "back": "O grupo prefere A a B, B a C e C a A, embora cada pessoa seja coerente."
+    },
+    {
+     "id": "f2",
+     "front": "Teorema de Arrow, 1951",
+     "back": "Com três ou mais opções, nenhum método de ordenar cumpre todas as condições razoáveis ao mesmo tempo."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-27",
+   "date": "2027-07-27",
+   "day": 208,
+   "title": "Uma experiência sem sair da cadeira",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Reconstruir a experiência mental de Galileu",
+    "Avaliar o que uma experiência mental pode provar"
+   ],
+   "concept": "Galileu mostrou que uma ideia com quase dois mil anos se contradizia. Não precisou de deixar cair nada. Bastou-lhe um fio imaginário.",
+   "explanation": "Uma pedra pesada cai mais depressa do que uma leve. Parece óbvio, e assim se ensinava a partir de Aristóteles. Galileu pede-te só que imagines.\n\nAta a pedra leve à pesada e larga as duas. O que acontece? A leve, mais lenta, devia **travar** a pesada: o conjunto cai mais devagar do que a pesada sozinha. Mas o conjunto é mais pesado do que a pesada sozinha, e por isso devia cair **mais depressa**. Mais devagar e mais depressa ao mesmo tempo. A ideia de partida rebenta sozinha. A saída mais simples: sem ar, tudo cai ao mesmo ritmo.\n\nÉ das coisas mais belas que se fizeram com uma cabeça. E levanta um problema. Como pode alguém aprender algo **sobre o mundo** sem olhar para ele?\n\nO filósofo James Brown responde que, às vezes, a razão vê diretamente uma lei da natureza. John Norton diz que não há magia: é um **argumento** vestido de história, e as suposições vêm da experiência que já tínhamos. Se tirares as pedras, fica o raciocínio.\n\nA favor de Norton, há este pormenor: o argumento mostra que a velha regra se contradiz. Não mostra, por si, **quanto** é que as coisas caem, nem exclui que dependa de outra coisa que não o peso. Isso teve de se medir. E o ar conta: uma pena e um martelo caem juntos na Lua, como um astronauta mostrou em 1971, e não na tua sala.\n\nAs experiências mentais são ótimas para encontrar **contradições** e más para confirmar o que nos apetece. Este mês já usaste várias: o quarto chinês, o lago, a máquina. Umas atacam uma teoria por dentro, como a de Galileu. Outras pedem-te uma reação e param aí. As segundas merecem mais cuidado, porque a tua reação pode ser só hábito.\n\nO teste: muda um pormenor que não devia importar. A conclusão aguenta?",
+   "example": "Uma regra da loja: \"o cliente que gasta mais é atendido primeiro.\" Dois irmãos juntam as compras num só talão. Agora o talão deles é o maior, e passam à frente. Separados, eram os últimos. Os clientes e as compras são os mesmos. Não foi preciso abrir a loja para saber que a regra vai dar discussão.",
+   "application": "Escolhe uma regra que defendas, em casa ou no trabalho. Inventa dois casos extremos: um muito pequeno e um muito grande. Depois junta dois casos num, ou divide um em dois, como Galileu fez às pedras. Se a regra der respostas contraditórias, corrige-a antes que alguém a encontre por ti.",
+   "extra": "A história de Galileu a largar bolas da torre de Pisa foi contada muito depois, por um discípulo, e é provável que não tenha acontecido assim. As experiências que fez mesmo foram com bolas a rolar em planos inclinados.",
+   "sources": [
+    {
+     "title": "Thought Experiments",
+     "author": "James Robert Brown e Yiftach Fehige, Stanford Encyclopedia of Philosophy",
+     "year": 1996,
+     "url": "https://plato.stanford.edu/entries/thought-experiment/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que prova, em rigor, a experiência das duas pedras atadas?",
+     "options": [
+      "O valor exato da aceleração da gravidade",
+      "Que o ar não trava os objetos",
+      "Que Aristóteles nunca observou nada",
+      "Que a regra \"mais pesado cai mais depressa\" leva a uma contradição"
+     ],
+     "answer": 3,
+     "explanation": "O conjunto teria de cair mais devagar e mais depressa. Os valores tiveram de ser medidos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque devemos desconfiar mais de uma experiência mental que só pede a nossa reação?",
+     "answer": "Porque a reação pode vir de hábitos ou de pormenores da história, e não de uma razão. Se mudar um pormenor sem importância muda a reação, ela prova pouco.",
+     "explanation": "Encontrar uma contradição é mais sólido do que provocar uma intuição."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "As duas pedras de Galileu",
+     "back": "Atadas, teriam de cair mais devagar e mais depressa do que a pesada. Logo, a regra antiga contradiz-se."
+    },
+    {
+     "id": "f2",
+     "front": "Para que serve uma experiência mental?",
+     "back": "Sobretudo para encontrar contradições. A medida do mundo pede experiências a sério."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-28",
+   "date": "2027-07-28",
+   "day": 209,
+   "title": "A mulher que respondeu à Revolução",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Expor o argumento de Mary Wollstonecraft",
+    "Ver como um ataque pessoal apaga uma ideia"
+   ],
+   "concept": "Em 1792, Mary Wollstonecraft usou as ideias da Revolução contra os próprios revolucionários. Durante um século, falou-se mais da vida dela do que do argumento.",
+   "explanation": "A França proclama os direitos do homem. Um dos seus políticos, **Talleyrand**, propõe um ensino nacional em que as raparigas são preparadas para a vida doméstica. Em Londres, uma mulher de trinta e dois anos senta-se e escreve um livro em poucas semanas.\n\n**Mary Wollstonecraft** conhecia o assunto. A família tinha perdido o dinheiro. Fora dama de companhia, professora e precetora, quase as únicas profissões abertas a uma mulher como ela, e vivia agora da escrita, coisa rara. Cerca de um ano antes, respondera a Edmund Burke, que chorava o antigo regime.\n\nO argumento da *Reivindicação dos Direitos da Mulher* é uma armadilha lógica. Vocês dizem que os direitos vêm da **razão**. As mulheres têm razão ou não? Se têm, têm direitos. Se não têm, **provem-no**, e não o podem provar depois de lhes terem negado a educação. Dizem que são frívolas. Claro: foram ensinadas a agradar, e julgam a planta depois de a terem posto às escuras.\n\nAcrescenta uma ideia que serve muito para lá deste caso: a virtude só cresce **entre iguais**. Quem depende de outro aprende a manha. Quem manda sem limites aprende a tirania. A desigualdade estraga os dois.\n\nTem limites do seu tempo. Defende a educação em boa parte para que as mulheres sejam melhores mães e companheiras, e pensa sobretudo nas da classe média. Convém ler também isso.\n\nO livro foi bem recebido. Wollstonecraft morreu em 1797, dias depois do parto da filha. O marido, William Godwin, publicou com amor uma biografia franca: uma filha fora do casamento, tentativas de pôr fim à vida. Foi um escândalo. Durante décadas, muita gente achou que a vida dela **refutava** o livro.\n\nReconheces a forma? É do dia 10. Atacou-se a pessoa, porque o argumento dava trabalho.",
+   "example": "\"As mulheres não percebem de política.\" Prova? \"Olha para elas, não falam disso.\" Quem não vota nem pode estudar não fala, e o silêncio serve de prova para a manter calada. Troca \"mulheres\" por qualquer grupo e \"política\" por qualquer competência. Primeiro fecha-se a porta. Depois mostra-se que não há ninguém lá dentro.",
+   "application": "Procura uma frase do tipo \"essa gente não se interessa por...\" que tenhas ouvido ou dito. Faz a pergunta de Wollstonecraft: que oportunidade tiveram? Depois pensa numa pessoa concreta e dá-lhe uma ocasião pequena de aprender ou decidir. É uma experiência, e pode correr de várias maneiras.",
+   "extra": "A filha que nasceu dias antes de ela morrer também se chamava Mary. Aos dezoito anos começou a escrever *Frankenstein*, a história de uma criatura abandonada por quem a fez.",
+   "sources": [
+    {
+     "title": "Mary Wollstonecraft",
+     "author": "Sylvana Tomaselli, Stanford Encyclopedia of Philosophy",
+     "year": 2008,
+     "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual é o centro do argumento de Wollstonecraft?",
+     "options": [
+      "As mulheres são superiores aos homens",
+      "Se os direitos vêm da razão, as mulheres também os têm, e a falta de educação não prova falta de razão",
+      "A Revolução Francesa foi um erro",
+      "A educação deve ser só para mães"
+     ],
+     "answer": 1,
+     "explanation": "Usa o princípio dos revolucionários contra a exceção que eles próprios faziam."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não refuta a vida pessoal de um autor o argumento que ele defende?",
+     "answer": "Porque o argumento vale pelas razões, que são as mesmas quem quer que as diga. A vida só seria relevante se o argumento dependesse de confiar na palavra do autor.",
+     "explanation": "É o ataque à pessoa, do dia 10."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Reivindicação dos Direitos da Mulher, 1792",
+     "back": "Se os direitos vêm da razão, valem para as mulheres. Quem lhes nega a educação não pode usar a ignorância como prova."
+    },
+    {
+     "id": "f2",
+     "front": "Virtude entre iguais",
+     "back": "Para Wollstonecraft, a dependência ensina a manha e o poder sem limites ensina a tirania."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-29",
+   "date": "2027-07-29",
+   "day": 210,
+   "title": "É errado, mas não sei dizer porquê",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "psicologia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Descrever a perplexidade moral",
+    "Discutir se os juízos morais vêm antes das razões"
+   ],
+   "concept": "Há coisas que condenamos num segundo e depois procuramos uma razão. Para uns, isto prova que a razão é só um advogado. Outros mostraram que a história é menos simples.",
+   "explanation": "Um homem tem um cão que morre atropelado. Ouviu dizer que a carne é boa. Cozinha-o e come-o em casa, sozinho. Ninguém sabe, ninguém sofre. **Fez mal?**\n\nMuita gente responde que sim e depois procura o motivo. \"Pode ficar doente.\" A carne estava bem cozinhada. \"Vai traumatizar alguém.\" Ninguém viu. \"Não sei. É errado.\"\n\nO psicólogo Jonathan **Haidt** construiu histórias assim, ainda mais desconfortáveis, e anotou quantas pessoas ficavam sem razões e mantinham o juízo. Chamou-lhe **perplexidade moral**. Daí tirou uma imagem que ficou famosa. O juízo moral é uma intuição rápida, um elefante. A razão é o cavaleiro lá em cima, que julga conduzir e faz de **advogado**: arranja argumentos para onde o elefante já ia.\n\nHá muito de verdade nisto. Reconheces a experiência. Mas olha para o que outros fizeram a seguir. Em 2015, Edward Royzman e colegas repetiram uma das histórias e perguntaram às pessoas se **acreditavam** que ninguém saía prejudicado. A maior parte não acreditava. Tinham uma razão. Calaram-se porque o investigador insistia que não contava. Descontando esses, os verdadeiramente perplexos eram quase zero: 1 em 53. Estudos posteriores voltaram a encontrar alguns. O debate continua.\n\nE mesmo que não haja razão à mão, a intuição é lixo? Não necessariamente. Pode guardar uma sabedoria que não sabes explicar, como quem não deixa os filhos perto de certo vizinho. Pode também ser **nojo** disfarçado de moral. A repulsa já serviu para condenar casamentos entre pessoas de cores diferentes.\n\nComo distinguir? Trata a intuição como uma **testemunha**. Ouve-a e interroga-a: quem é prejudicado? Aguenta se mudar o nome dos envolvidos? Pensarias o mesmo se tivesses crescido noutro sítio?\n\nE dá-lhe tempo. Um \"não sei porquê\" honesto é um bom começo, e um mau fim.",
+   "example": "Alguém limpa a casa de banho com uma bandeira velha do país. Errado? Um diz \"é falta de respeito\". A quê, se ninguém viu? \"Ao que ela representa para mim.\" Aqui apareceu uma razão que não é dano físico. Pode aceitar-se ou não, mas já se pode discutir. A outra saída, \"porque sim\", não.",
+   "application": "Escolhe uma coisa que aches errada e em que ninguém pareça sofrer. Escreve a tua primeira razão, e a segunda quando a primeira cair. Para quando chegares a \"não sei\" ou a uma razão que aguente. Não tens de mudar de opinião. Só tens de saber em qual dos dois sítios estás.",
+   "extra": "A imagem do cavaleiro tem antepassados. Platão falava de um condutor e dois cavalos, e punha a razão a mandar. Hume, no século XVIII, dizia o contrário: a razão é escrava das paixões.",
+   "sources": [
+    {
+     "title": "The curious tale of Julie and Mark: Unraveling the moral dumbfounding effect",
+     "author": "Edward Royzman, Kwanwoo Kim e Robert Leeman, Judgment and Decision Making",
+     "year": 2015,
+     "url": "https://dlab.sauder.ubc.ca/sjdm/journal/15/15405/jdm15405.html"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que mostrou o estudo de 2015 sobre as pessoas que pareciam não ter razões?",
+     "options": [
+      "Que mentiam sempre",
+      "Que não tinham emoções",
+      "Que a maioria não acreditava que a história fosse mesmo inofensiva, e por isso tinha uma razão",
+      "Que as histórias eram verdadeiras"
+     ],
+     "answer": 2,
+     "explanation": "Calaram a razão porque lhes disseram que não contava. Descontados esses casos, a perplexidade quase desapareceu."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que quer dizer tratar uma intuição moral como uma testemunha?",
+     "answer": "Ouvi-la, porque pode apontar para algo importante, e interrogá-la, porque pode vir de nojo ou hábito. Procura-se quem é prejudicado e se o juízo aguenta quando mudam os pormenores.",
+     "explanation": "Nem sentença nem lixo."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Perplexidade moral",
+     "back": "Manter um juízo moral sem conseguir dar razões. A sua frequência é discutida."
+    },
+    {
+     "id": "f2",
+     "front": "Elefante e cavaleiro",
+     "back": "Imagem de Haidt: a intuição conduz e a razão justifica. É influente e contestada."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-30",
+   "date": "2027-07-30",
+   "day": 211,
+   "title": "Um relógio parado acerta duas vezes por dia",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "tecnologia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar os casos de Gettier",
+    "Aplicar a ideia a instrumentos e fontes"
+   ],
+   "concept": "Acreditar numa verdade, e com boas razões, parecia bastar para saber. Três páginas publicadas em 1963 mostraram que não.",
+   "explanation": "Olhas para o relógio da estação: 10h10. São mesmo 10h10. Tens razões para confiar nele, sempre andou certo. **Sabes** que horas são?\n\nFalta um pormenor. O relógio parou ontem, às 10h10. Acertaste por **sorte**. Quase ninguém chama a isto saber. O exemplo é de Bertrand Russell.\n\nPorque importa? Durante muito tempo, a definição mais comum era esta: saber é ter uma crença, que seja **verdadeira**, e para a qual tenhas **boas razões**. As três peças excluem o palpite e o engano. Em 1963, Edmund **Gettier**, um professor quase sem publicações, escreveu três páginas com dois casos como o do relógio. Crença: sim. Verdadeira: sim. Razões: sim. Conhecimento: não. A definição estava furada.\n\nComeçou a corrida ao remendo. \"Que não se apoie em nada falso.\" Resolve alguns casos, e aparecem outros. \"Que não pudesse facilmente ter falhado.\" Melhor, e também tem exceções. Mais de sessenta anos depois, não há remendo aceite por todos. Alguns propõem parar: talvez **saber** seja o conceito básico, e o erro esteja em querer parti-lo em peças. E não era a primeira vez: na Índia, no século VIII, Dharmottara já contava histórias destas, com miragens e água.\n\nParece um jogo. Não é, para quem lida com instrumentos. Um sensor avariado que marca 21 graus num dia de 21 graus não está a **medir** nada. Vais descobri-lo na noite em que gelar. Um aluno que acerta com o método errado passa hoje e chumba depois. Uma previsão certa pela razão errada é a mais perigosa de todas, porque **te ensina a confiar** no que não presta.\n\nA pergunta para levar: se a realidade fosse outra, a minha fonte dizia-me? Se não, não é uma fonte. É uma coincidência que ainda não falhou.",
+   "example": "O indicador de combustível está preso a meio. Ontem puseste combustível até meio depósito, e ele diz meio. Verdade, com razões. Andas 300 quilómetros, e continua a dizer meio. Agora percebes que a resposta de ontem era vazia. O teste não era ver se coincidia: era ver se **mexia** quando devia mexer.",
+   "application": "Escolhe um instrumento ou uma fonte em que confias: uma balança, um alarme, um site de previsões, uma pessoa. Inventa um teste em que a resposta certa mude, e vê se a fonte muda também. Põe um peso conhecido na balança. Carrega no botão de teste do detetor de fumo. Faz um hoje.",
+   "extra": "Gettier precisava de publicar para manter o emprego e disse que escreveu o artigo sem grande entusiasmo. Quase não voltou a publicar. São três páginas com milhares de respostas.",
+   "sources": [
+    {
+     "title": "The Analysis of Knowledge",
+     "author": "Jonathan Jenkins Ichikawa e Matthias Steup, Stanford Encyclopedia of Philosophy",
+     "year": 2001,
+     "url": "https://plato.stanford.edu/entries/knowledge-analysis/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque não dizemos que alguém sabe as horas ao olhar para um relógio parado que por acaso está certo?",
+     "options": [
+      "Porque só acertou por sorte: o relógio diria o mesmo a qualquer hora",
+      "Porque a crença é falsa",
+      "Porque não tinha nenhuma razão para confiar no relógio",
+      "Porque ninguém pode saber as horas"
+     ],
+     "answer": 0,
+     "explanation": "Há crença, verdade e razões, e falta uma ligação entre o que o relógio mostra e as horas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Como se testa se um instrumento está mesmo a medir?",
+     "answer": "Mudando a realidade de forma conhecida e vendo se a leitura muda como devia. Coincidir uma vez com o valor certo não chega.",
+     "explanation": "Se a realidade fosse outra, a fonte dizia-me?"
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Definição clássica de conhecimento",
+     "back": "Crença verdadeira e justificada. Os casos de Gettier mostram que não basta."
+    },
+    {
+     "id": "f2",
+     "front": "Pergunta contra as coincidências",
+     "back": "Se a realidade fosse outra, a minha fonte dizia-me?"
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-07-31",
+   "date": "2027-07-31",
+   "day": 212,
+   "title": "Uma página para saberes o que pensas",
+   "theme": "Filosofia e pensamento crítico",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Escrever uma posição com objeções e condições de mudança",
+    "Ligar as ferramentas do mês"
+   ],
+   "concept": "Julgas que tens uma opinião até a tentares escrever numa página. Este é o exercício que junta quase tudo o que treinaste em julho.",
+   "explanation": "Pega num tema em que tenhas opinião forte. Tenta escrevê-la. Ao fim de três linhas, acontece uma de duas coisas: ou sai clara, ou descobres que tinhas um **sentimento** com uma frase à frente.\n\nEscrever obriga a escolher. A falar, passas por cima dos buracos com as mãos. No papel, ficam à vista. Vais usar uma página, com seis partes curtas.\n\n**1. A pergunta.** Uma só, que possa ter mais de uma resposta. \"As escolas\" não é uma pergunta. \"Deve a escola proibir telemóveis no recreio?\" é.\n\n**2. A minha resposta, e quanta certeza.** \"Sim, 70%.\" O número obriga-te a ser honesto e a poder mudar aos poucos.\n\n**3. As duas melhores razões.** Só duas. Dez razões fracas não somam uma forte e dão mais sítios por onde te apanharem.\n\n**4. A melhor objeção.** Escrita de modo a que quem a defende dissesse \"é isso mesmo\". É a regra do dia 3.\n\n**5. A minha resposta à objeção.** Se não tiveres, escreve \"não sei responder\" e baixa a percentagem. Isto é força, e não fraqueza.\n\n**6. O que me faria mudar de ideias.** Uma coisa que se possa observar. É a pergunta do dia 6.\n\nAntes de fechar, passa três filtros. O argumento **encaixa**, ou gosto da conclusão? Quem me disse isto, e como o sei? Aceitava a mesma razão se ela **ajudasse o outro lado**?\n\nNão faças isto para tudo. A vida não dá para uma página por opinião, e muitas questões pedem um encolher de ombros. Serve para as que te fazem votar, gastar, cortar relações ou mandar nos outros.\n\nDepois **guarda** a página, com data. Daqui a seis meses, vais encontrar uma pessoa que pensava parecido contigo e que se enganou em algumas coisas. É a melhor companhia para continuar a pensar.",
+   "example": "\"Comprar ou arrendar casa?\" Resposta: comprar, 60%. Razões: fico cá dez anos; a prestação é parecida com a renda. Objeção: perco liberdade e fico com as obras todas. Resposta: tenho reserva para obras; a liberdade, não sei. Mudo de ideias se puder ter de sair em três anos. Ao escrever isto, a certeza desceu para 50%. Ainda bem.",
+   "application": "Revisão do mês: escolhe a questão que mais te ocupou em julho e faz a página, à mão ou no telemóvel, em vinte minutos. Mostra-a a uma pessoa que discorde e pede-lhe só uma coisa: que melhore a parte 4. Marca no calendário uma data daqui a seis meses para a reler.",
+   "extra": "Charles Darwin contava que anotava logo qualquer facto contrário às suas ideias, porque tinha reparado que esses lhe fugiam da memória muito mais depressa do que os favoráveis.",
+   "sources": [],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque se pede, na página, uma condição que te faria mudar de ideias?",
+     "options": [
+      "Para parecer modesto",
+      "Porque todas as opiniões são iguais",
+      "Para acabar a discussão mais depressa",
+      "Porque, se nada te faria mudar, a posição não está a ser testada por nada do mundo"
+     ],
+     "answer": 3,
+     "explanation": "É a pergunta de Popper aplicada a ti. Uma condição observável torna possível corrigires-te."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque são melhores duas razões fortes do que dez fracas?",
+     "answer": "Porque as fracas não somam uma forte, distraem do que conta e facilitam que se responda só à pior delas. Escolher duas obriga a perceber em que se apoia mesmo a posição.",
+     "explanation": "Se as duas caírem, sabes que tens de repensar."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 26: porque pode a ordem das votações decidir o resultado?",
+     "answer": "Porque, quando as preferências do grupo andam à roda, cada opção perde contra outra. Quem fica para o fim só enfrenta o vencedor anterior, e a ordem escolhe quem isso é.",
+     "explanation": "É o ciclo de Condorcet."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 30: como distingues uma boa fonte de uma coincidência?",
+     "answer": "Perguntando se a fonte diria outra coisa caso a realidade fosse outra. Um relógio parado acerta por sorte, porque diz sempre o mesmo.",
+     "explanation": "Testa-se mudando a realidade e vendo se a leitura muda."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Uma página para pensar",
+     "back": "Pergunta, resposta com certeza, duas razões, melhor objeção, resposta a ela, o que me faria mudar."
+    },
+    {
+     "id": "f2",
+     "front": "Três filtros antes de fechar uma opinião",
+     "back": "Encaixa? Como sei? Aceitava a razão se ajudasse o outro lado?"
+    }
+   ]
+  }
+ ]
+}

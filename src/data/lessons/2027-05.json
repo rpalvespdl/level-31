@@ -1,0 +1,2036 @@
+{
+ "format": "level31-content",
+ "version": 1,
+ "lessons": [
+  {
+   "id": "l31-2027-05-01",
+   "date": "2027-05-01",
+   "day": 121,
+   "title": "Ler uma crise internacional em cinco perguntas",
+   "theme": "Geopolítica",
+   "category": "pratica",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Decompor uma crise em atores, interesses e limites",
+    "Separar o que um governo diz do que pode fazer"
+   ],
+   "concept": "Países não são pessoas zangadas. São muitas pessoas, com interesses diferentes, a escolher entre opções limitadas.",
+   "explanation": "Abres as notícias: \"Tensão aumenta entre A e B\". Dois presidentes, duas bandeiras, uma frase dura. Parece uma briga de vizinhos. É raro que essa imagem chegue para perceber alguma coisa.\n\nExperimenta cinco perguntas, sempre pela mesma ordem.\n\n**Quem decide?** \"O país\" não decide nada. Há um governo, um exército, uma oposição, empresas, aliados. Muitas declarações para fora são feitas para serem ouvidas cá dentro.\n\n**O que querem, e o que temem?** Pergunta sobretudo a segunda parte. Muita coisa que parece agressão a quem a vê é sentida como defesa por quem a faz. Às vezes é verdade, outras é desculpa. Precisas de considerar as duas hipóteses.\n\n**O que podem?** Compara as palavras com os meios: tropas, dinheiro, comida, energia, geografia. Um país que ameaça fechar um estreito tem de ter com que o fechar, e de aguentar as consequências.\n\n**O que os prende?** Leis, eleições, aliados, dívidas, estações do ano. É aqui que se percebe porque ninguém faz o que seria \"óbvio\".\n\n**O que os faria parar?** Uma crise acaba quando cada lado consegue uma saída que possa explicar em casa. Se não vês nenhuma, espera que dure.\n\nIsto não te dá a resposta sobre quem tem razão. Essa é uma pergunta moral, e importa. Mas compreender uma decisão não é desculpá-la. Um médico estuda uma doença sem a defender.\n\nUma última regra, para os primeiros dias. As primeiras notícias têm erros, e as fontes têm lados. Divide o que lês em três colunas: **confirmado, alegado, desconhecido**. A terceira costuma ser a mais comprida, e a que menos aparece nos ecrãs.\n\nVais passar maio a encher esta caixa de ferramentas: geografia, dinheiro, armas, medo, história.",
+   "example": "Um governo anuncia exercícios militares junto à fronteira. Quem decide? Um presidente com eleições em outubro. O que teme? Parecer fraco. O que pode? Mover tropas, mas não alimentá-las muito tempo. O que o prende? As vendas de gás ao vizinho. O que o faria parar? Um acordo que possa chamar vitória. A leitura \"vem aí a guerra\" já não é a única.",
+   "application": "Escolhe uma crise das notícias de hoje e responde às cinco perguntas, com uma frase para cada. Marca com um ponto de interrogação as que estás a adivinhar. Guarda a folha e volta a ela no dia 31. Vais ver o que sabias, o que supunhas e o que mudou.",
+   "extra": "O cientista político Graham Allison mostrou como a mesma crise, a de Cuba em 1962, muda de sentido se a olhares como a escolha de um país, a rotina de várias organizações ou a disputa entre pessoas.",
+   "sources": [],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é útil perguntar o que um governo teme, e não só o que quer?",
+     "options": [
+      "Porque o medo justifica qualquer ação",
+      "Porque ações vistas como agressivas por uns podem ser sentidas como defesa por outros",
+      "Porque os governos dizem sempre a verdade sobre os seus medos",
+      "Porque o medo é mais fácil de medir do que as tropas"
+     ],
+     "answer": 1,
+     "explanation": "Ajuda a prever e a explicar. Não prova que o medo seja sincero nem que a ação seja justa."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Explica a diferença entre compreender uma decisão e desculpá-la.",
+     "answer": "Compreender é saber que razões, limites e receios levaram a ela, o que ajuda a prever e a evitar repetições. Desculpar é um juízo moral sobre se foi aceitável. Pode compreender-se muito bem uma decisão condenável.",
+     "explanation": "O médico estuda a doença sem estar do lado dela."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Cinco perguntas para uma crise",
+     "back": "Quem decide? O que quer e teme? O que pode? O que o prende? O que o faria parar?"
+    },
+    {
+     "id": "f2",
+     "front": "Três colunas nos primeiros dias",
+     "back": "Confirmado, alegado, desconhecido."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-02",
+   "date": "2027-05-02",
+   "day": 122,
+   "title": "O que falta a um país para ser um país?",
+   "theme": "Geopolítica",
+   "category": "filosofia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir os critérios de um Estado do seu reconhecimento",
+    "Aplicar a distinção a casos em disputa"
+   ],
+   "concept": "Um Estado precisa de gente, terra e governo. Mas também vive de uma coisa invisível: que os outros o tratem como tal.",
+   "explanation": "Imagina uma ilha com passaportes, moeda, tribunais, exército e eleições. Tem 23 milhões de habitantes. É um país? No caso de Taiwan, a maior parte dos governos do mundo responde com cuidado, ou não responde. No fim de 2026, só cerca de uma dúzia o reconhecia formalmente. A China considera-o parte do seu território, e muitos governos apoiam essa posição. O governo de Taiwan responde que a ilha já se governa como Estado soberano e nunca foi governada pela República Popular.\n\nEm 1933, em Montevideu, uma convenção entre países americanos escreveu a definição mais citada. Um Estado precisa de quatro coisas: **população permanente, território definido, governo e capacidade de se relacionar com outros Estados**. E acrescenta que existir não depende de ser reconhecido.\n\nÉ a teoria **declarativa**: se tem as quatro coisas, é. A teoria rival, a **constitutiva**, diz que só és Estado quando os outros te aceitam, como uma nota que só vale porque a recebem.\n\nNenhuma descreve bem o mundo. Se bastassem os factos, a Somalilândia, que se governa há mais de trinta anos e só em dezembro de 2025 teve o primeiro reconhecimento formal, o de Israel, seria membro das Nações Unidas. Se bastasse o reconhecimento, uma maioria de amigos poderia criar um Estado sem governo nem terra. Na prática, os critérios contam, e a política decide os casos difíceis. O Kosovo é reconhecido por cerca de cem países e recusado por muitos outros, incluindo cinco da União Europeia. A Palestina é reconhecida por uma grande maioria e não controla boa parte do território que reclama.\n\nPorque se recusa reconhecer? Às vezes por princípio: aceitar uma separação feita pela força é um convite à seguinte. Outras vezes por receio de um caso parecido em casa.\n\nRepara no que isto diz sobre a **soberania**. Falamos dela como de uma propriedade, algo que um país tem. É também uma relação, algo que os outros lhe concedem. Mais uma vez, uma realidade que existe porque nos comportamos como se existisse, tal como o dinheiro. E com consequências muito sólidas: vistos, empréstimos, tribunais, exércitos.",
+   "example": "Dois territórios separam-se de países maiores. O primeiro tem governo eficaz, impostos e paz, mas ninguém o reconhece: não pode pedir um empréstimo internacional nem emitir passaportes aceites. O segundo é reconhecido por 140 países, mas o governo só manda na capital. Qual é mais Estado? Depende de precisares de um hospital ou de um embaixador.",
+   "application": "Pega no caso de um território disputado de que já tenhas ouvido falar e preenche os quatro critérios. Depois escreve quem o reconhece e porquê. Procura um argumento sério de cada lado, na forma que os próprios aceitariam. Se só consegues escrever um, ainda não percebeste a disputa.",
+   "extra": "O Vaticano tem menos de mil habitantes e quase todos os países o tratam como Estado. A antiga Ordem de Malta não tem território e mantém relações diplomáticas com mais de cem.",
+   "sources": [
+    {
+     "title": "Montevideo Convention",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Montevideo_Convention"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que defende a teoria declarativa?",
+     "options": [
+      "Que só há Estado com um lugar nas Nações Unidas",
+      "Que qualquer região se pode declarar país sem condições",
+      "Que um Estado existe se cumprir os critérios, mesmo sem reconhecimento",
+      "Que o reconhecimento cria o Estado"
+     ],
+     "answer": 2,
+     "explanation": "É a posição escrita na Convenção de Montevideu. A teoria constitutiva põe o peso no reconhecimento."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se diz que a soberania é também uma relação?",
+     "answer": "Porque muitos dos seus efeitos, como tratados, passaportes, empréstimos ou lugar em organizações, só funcionam se outros Estados os aceitarem. Controlar o território não chega para os obter.",
+     "explanation": "Pensa no que perde um território eficaz que ninguém reconhece."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 30 de abril: porque não basta limpar a eletricidade?",
+     "answer": "Porque só cerca de um quarto da energia final é eletricidade. O resto são sobretudo combustíveis queimados diretamente, que é preciso eletrificar ou substituir.",
+     "explanation": "A energia volta amanhã, vista do mar."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 26 de abril: o que é estimar por classe de referência?",
+     "answer": "Partir dos resultados reais de casos parecidos e só depois ajustar ao caso concreto.",
+     "explanation": "Vais voltar a usá-la este mês, para prever acontecimentos políticos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Quatro critérios de Montevideu",
+     "back": "População permanente, território definido, governo, capacidade de se relacionar com outros Estados."
+    },
+    {
+     "id": "f2",
+     "front": "Declarativa ou constitutiva?",
+     "back": "Na primeira, o Estado existe pelos factos. Na segunda, pelo reconhecimento."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-03",
+   "date": "2027-05-03",
+   "day": 123,
+   "title": "As portas estreitas do comércio",
+   "theme": "Geopolítica",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que é um ponto de estrangulamento",
+    "Prever quem sofre quando um fecha"
+   ],
+   "concept": "Grande parte do comércio mundial passa por meia dúzia de sítios que se atravessam numa manhã. Quem os pode fechar tem um poder desproporcionado.",
+   "explanation": "Olha para um globo e procura o caminho do petróleo do Golfo Pérsico para a Ásia. Por mar, há uma única saída: o **estreito de Ormuz**, com poucas dezenas de quilómetros, entre o Irão e Omã. Antes de 2026, passavam ali cerca de 20 milhões de barris por dia, perto de um quinto do que o mundo consumia.\n\nDurante décadas, o seu fecho foi um exercício teórico. A 28 de fevereiro de 2026, os Estados Unidos e Israel atacaram o Irão, e o Irão declarou o estreito fechado à navegação que considerava hostil. O tráfego caiu para uma pequena fração do normal, e o petróleo ultrapassou os 120 dólares em abril. No fim de dezembro de 2026, quando esta aula foi escrita, passavam ali muito menos navios do que antes e os ataques eram frequentes, embora parte das exportações já tivesse voltado, por ali ou por desvios. Vê nas notícias como está hoje: a lição vale nos dois casos.\n\nUm **ponto de estrangulamento** tem três características. Muito tráfego, poucas alternativas e vulnerabilidade. Ormuz, Malaca, Suez, Bab el-Mandeb, os estreitos turcos, o Panamá. Quase nunca é preciso bloqueá-los com navios. Basta que o **seguro** fique caro ou que as tripulações recusem ir. O medo fecha uma porta antes das minas.\n\nQuem sofre? Não só quem compra por ali. O petróleo tem um preço mundial: se falta na Ásia, a Ásia compra noutro lado, e sobe para todos. Sofrem primeiro os pobres, que não conseguem pagar mais do que os ricos. Pelo Golfo passam também gás e adubos, e daí a comida.\n\nE quem vende? O fecho também corta o rendimento de quem fecha. É uma arma que fere os dois lados, o que explica que se ameace muito mais do que se usa.\n\nAs defesas chamam-se **reservas, desvios e diversidade**: petróleo armazenado, oleodutos que evitam o estreito, vários fornecedores. Custam dinheiro todos os anos em que nada acontece.",
+   "example": "Um país importa 100 barris: 60 pelo estreito e 40 por outras rotas. O estreito fecha e o preço sobe 50%. Parece que só perde os 60. Mas os outros 40 também custam agora 50% mais, porque outros países os querem. Um vizinho que não importa nada pelo estreito descobre na bomba de gasolina que também depende dele.",
+   "application": "Procura o ponto de estrangulamento do teu trabalho ou da tua casa: uma pessoa que sabe tudo, um fornecedor, uma estrada, uma palavra-passe. Pergunta quanto tempo aguentarias sem ele. Escolhe uma das três defesas, uma reserva, um desvio ou uma segunda opção, e trata dela esta semana.",
+   "extra": "Em março de 2021, bastou um navio de contentores encalhado, o Ever Given, para fechar o canal de Suez durante seis dias.",
+   "sources": [
+    {
+     "title": "Hormuz shapes oil prices as the U.S. seeks talks with Iran",
+     "author": "Colleen Cabili, Quartz",
+     "year": 2026,
+     "url": "https://qz.com/things-to-know-about-the-strait-of-hormuz"
+    },
+    {
+     "title": "Strait of Hormuz FAQ",
+     "author": "hormuz.now",
+     "year": 2026,
+     "url": "https://hormuz.now/faq"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque sobe o preço do petróleo também para países que não o compram pelo estreito?",
+     "options": [
+      "Porque o mercado é mundial e os compradores afetados disputam o resto da oferta",
+      "Porque são obrigados por lei a partilhar",
+      "Porque todo o petróleo vem do Golfo",
+      "Porque os navios passam a ser mais lentos em todo o lado"
+     ],
+     "answer": 0,
+     "explanation": "Uma falta num sítio transforma-se em procura noutro. O preço transmite o choque."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se ameaça fechar um estreito muito mais vezes do que se fecha?",
+     "answer": "Porque o fecho também prejudica quem o faz: corta as suas exportações, afasta clientes e aliados e pode provocar uma resposta militar. A ameaça dá influência com menos custos.",
+     "explanation": "Em 2026, a ameaça foi cumprida no meio de uma guerra, quando esses custos já pesavam de outra forma."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Ponto de estrangulamento",
+     "back": "Passagem com muito tráfego, poucas alternativas e fácil de perturbar."
+    },
+    {
+     "id": "f2",
+     "front": "Três defesas contra um bloqueio",
+     "back": "Reservas, desvios e diversidade de fornecedores."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-04",
+   "date": "2027-05-04",
+   "day": 124,
+   "title": "Dois prisioneiros e uma corrida às armas",
+   "theme": "Geopolítica",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o dilema do prisioneiro",
+    "Ligar a repetição do jogo à cooperação"
+   ],
+   "concept": "Dois lados podem escolher bem, cada um por si, e acabar ambos pior. Não é estupidez. É a forma do jogo.",
+   "explanation": "Dois países, A e B, têm de escolher: armar-se ou poupar. Se ambos pouparem, ficam bem. Se só um se armar, esse fica em vantagem e o outro em perigo. Se ambos se armarem, gastam uma fortuna e ficam tão seguros como antes.\n\nPõe-te no lugar de A. Se B poupar, compensa-te armar. Se B se armar, também te compensa, para não ficares exposto. Faça B o que fizer, **armar é a melhor resposta**. B pensa o mesmo. E acabam os dois no resultado que nenhum queria.\n\nÉ o **dilema do prisioneiro**, com dois presos que podem calar-se ou denunciar. A teoria dos jogos trata-o como os físicos tratam uma queda sem ar: uma simplificação que mostra uma força real.\n\nNas relações entre países, chama-se muitas vezes **dilema de segurança**. O que faço para me proteger assusta-te. O que fazes por estares assustado confirma o meu receio. Ninguém precisa de ser mau.\n\nHá saída? Em 1980, Robert Axelrod convidou especialistas a enviar programas para jogar este dilema muitas vezes seguidas. Ganhou o mais simples, **olho por olho**: começa por cooperar e, depois, faz o que o outro fez na jogada anterior. Não era ingénuo nem rancoroso.\n\nA lição é que a **sombra do futuro** muda o jogo. Se vamos encontrar-nos amanhã, trair hoje sai caro. Por isso os acordos que duram têm prazos longos, passos pequenos e inspeções. \"Confia, mas verifica\" é teoria dos jogos.\n\nDois avisos. No mundo real, os sinais falham: se um radar se engana, olho por olho pode prender os dois numa vingança sem fim. Perdoar de vez em quando ajuda. E nem todos os conflitos têm esta forma. Alguns são por uma coisa que só um pode ter, e há quem ataque porque quer, e não por medo.",
+   "example": "Dá pontos: ambos poupam, 3 para cada; ambos se armam, 1 para cada; quem se arma sozinho, 5, e o outro 0. Numa só vez, armar rende sempre mais. Em dez rondas contra olho por olho, armar sempre dá 5 + 9 × 1 = 14. Cooperar sempre dá 10 × 3 = 30. O futuro vale mais do que a esperteza.",
+   "application": "Repara numa pequena corrida ao armamento tua: emails com cada vez mais gente em cópia, reuniões para nos protegermos de reuniões. Propõe um passo pequeno, visível e que se possa verificar. Faz tu o primeiro. Se o outro responder, continua. Se não, não insistas sozinho.",
+   "extra": "O dilema também explica cartéis que se desfazem, atletas que se dopam e uma plateia que se levanta para ver melhor. No fim, estão todos de pé e ninguém vê mais.",
+   "sources": [
+    {
+     "title": "The Evolution of Cooperation",
+     "author": "Robert Axelrod",
+     "url": "https://ee.stanford.edu/~hellman/Breakthrough/book/pdfs/axelrod.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Num dilema do prisioneiro jogado uma só vez, porque acabam ambos pior?",
+     "options": [
+      "Porque um deles calcula mal",
+      "Porque não sabem que o outro existe",
+      "Porque o acaso decide",
+      "Porque a melhor escolha individual é não cooperar, faça o outro o que fizer"
+     ],
+     "answer": 3,
+     "explanation": "Cada um raciocina bem dentro das regras. É a estrutura do jogo que leva ao mau resultado comum."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "O que é a sombra do futuro e como favorece acordos?",
+     "answer": "É o peso dos encontros que ainda vão acontecer. Quando os lados sabem que se vão voltar a encontrar, trair hoje traz custos amanhã, e compensa cooperar, sobretudo se se puder verificar o que o outro faz.",
+     "explanation": "É a razão dos passos pequenos e das inspeções."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Dilema de segurança",
+     "back": "O que um lado faz para se proteger assusta o outro, que responde, e ambos ficam menos seguros."
+    },
+    {
+     "id": "f2",
+     "front": "Olho por olho",
+     "back": "Começar por cooperar e depois repetir a jogada anterior do outro."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-05",
+   "date": "2027-05-05",
+   "day": 125,
+   "title": "1648: o tratado que não inventou os países",
+   "theme": "Geopolítica",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Reconhecer um mito útil sobre a origem dos Estados",
+    "Explicar o que mudou mesmo na ordem europeia"
+   ],
+   "concept": "Diz-se que o mundo dos Estados soberanos nasceu em Vestefália em 1648. Os tratados não dizem isso. Nasceu devagar, e com muitas exceções.",
+   "explanation": "Entre 1618 e 1648, a Europa Central viveu uma das suas piores guerras. Fome, doença e exércitos mataram milhões; algumas regiões da atual Alemanha perderam metade dos habitantes. Terminou com tratados assinados em Münster e Osnabrück, na Vestefália.\n\nMuitos manuais contam o resto assim: ali se inventou o sistema moderno. Cada Estado manda dentro das suas fronteiras, e ninguém se mete. Chama-se **ordem vestefaliana**, e ouvi-la-ás em debates sobre intervenções militares.\n\nO problema é ler os tratados. O historiador do direito Randall Lesaffer resume: **não falam de soberania** como princípio, nem de equilíbrio de poderes. Eram acordos de paz entre o Império, a França e a Suécia, e uma nova arrumação interna do Sacro Império, com príncipes, bispos e cidades. As cláusulas depois lidas como soberania confirmavam direitos antigos dentro de uma hierarquia, quase o contrário. E o Império durou mais século e meio.\n\nDe onde vem então o mito? Em boa parte, dos séculos XIX e XX, que procuravam uma data de nascimento para o mundo que já tinham. Os mitos de origem são assim: arrumam.\n\nO que mudou, mudou aos poucos. Reis que cobravam impostos e sustentavam exércitos permanentes. Mapas mais exatos. Diplomatas residentes. Em Utrecht, em 1713, já se fala em equilíbrio de poder. E a proibição de usar a força contra outro Estado só foi escrita para todos na **Carta das Nações Unidas, em 1945**, quando grande parte do mundo ainda era colónia. Para a Índia ou para Angola, a soberania não veio de Vestefália. Foi reclamada contra quem a invocava.\n\nPorque importa? Porque, se a ordem atual tivesse nascido num dia, pareceria natural. Foi construída, já mudou várias vezes e há de mudar outra vez.",
+   "example": "Pergunta a dez pessoas quando nasceu a sua cidade, e quase todas dirão uma data: a do foral. Mas já lá vivia gente, com mercado e igreja, séculos antes. O foral não criou a cidade. Deu-lhe uma data para festejar. Vestefália é o foral da ordem internacional.",
+   "application": "Pega numa história de origem que contas, a da tua empresa, família ou profissão, e procura o que ela arruma. O que já existia antes? O que só mudou depois? Quem escolheu aquela data, e quando? Não é preciso deitá-la fora. Basta saber que é um resumo.",
+   "extra": "Em Münster, a Espanha reconheceu também a independência dos Países Baixos, depois de oitenta anos de guerra. As negociações duraram anos, com os lados em duas cidades diferentes para evitar disputas de precedência.",
+   "sources": [
+    {
+     "title": "The (non)Westphalian peace",
+     "author": "Randall Lesaffer, OUPblog",
+     "year": 2014,
+     "url": "https://blog.oup.com/2014/10/non-westphalian-peace/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que dizem os tratados de 1648 sobre a soberania dos Estados?",
+     "options": [
+      "Definem-na como direito universal",
+      "Não a apresentam como princípio da ordem internacional",
+      "Proíbem qualquer guerra entre países",
+      "Dão-na a todas as colónias"
+     ],
+     "answer": 1,
+     "explanation": "Tratavam de fazer a paz e de reorganizar o Império. A leitura como origem do sistema de Estados veio muito depois."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se criam mitos com uma data de nascimento para coisas que surgiram devagar?",
+     "answer": "Porque uma data é fácil de ensinar, de lembrar e de usar como argumento. Faz parecer natural ou decidido algo que resultou de muitas mudanças, conflitos e exceções.",
+     "explanation": "Compara com o ano de 476, que viste em março."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Mito de Vestefália",
+     "back": "A ideia de que a soberania moderna nasceu nos tratados de 1648. Os textos não o dizem."
+    },
+    {
+     "id": "f2",
+     "front": "Proibição do uso da força, por escrito e para todos",
+     "back": "Carta das Nações Unidas, 1945."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-06",
+   "date": "2027-05-06",
+   "day": 126,
+   "title": "Eles são assim, nós fomos obrigados",
+   "theme": "Geopolítica",
+   "category": "psicologia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Aplicar o erro fundamental de atribuição a países",
+    "Avaliar um caso com provas contraditórias"
+   ],
+   "concept": "Explicamos o que fazemos pelas circunstâncias, e o que os outros fazem pelo carácter. Entre potências nucleares, é um erro perigoso.",
+   "explanation": "Alguém corta-te o caminho na estrada: é um bruto. Tu cortas o caminho a alguém: vinhas atrasado para o hospital. A psicologia chama-lhe **erro de atribuição**. Vês as tuas razões por dentro e as dos outros só por fora.\n\nO politólogo Robert Jervis mostrou, nos anos 1970, quantas crises internacionais têm este erro. Um governo sabe que as suas armas são defensivas. Espera que o outro também o saiba. Quando o outro se assusta, conclui que está a fingir.\n\nUm caso famoso aconteceu em novembro de 1983. A NATO fez um exercício, o **Able Archer 83**, que simulava passar a usar armas nucleares. Era um treino. Mas os dirigentes soviéticos tinham montado uma enorme operação, a RYaN, para detetar sinais de um ataque de surpresa. Pedia-se aos espiões que contassem janelas acesas em ministérios. Se procuras preparativos de guerra, um exercício parece-se muito com eles.\n\nQuão perto se esteve? Um relatório americano de 1990 concluiu que os soviéticos puseram forças em alerta e que o risco foi sério. Mas a discussão continua. O historiador Simon Miles argumenta que o alerta na Alemanha de Leste e na Polónia começou e acabou **antes** do exercício, e outros veem no medo uma parte de propaganda. A versão \"o mundo quase acabou\" é mais vendável do que segura.\n\nEm qualquer das versões, há algo que ficou. Reagan escreveu mais tarde que se surpreendera ao perceber que muitos no topo soviético tinham mesmo medo de um ataque americano. A partir daí, houve mais esforço para falar.\n\nO remédio não é supor que o outro é bom. É fazer a pergunta que falta: **como veria eu isto se estivesse no lugar dele, com a informação dele?** E dar-lhe sinais que um desconfiado possa verificar.",
+   "example": "Um país instala mísseis e diz que são só para se defender. Pode ser verdade. Agora o vizinho instala outros iguais e diz o mesmo. Se achas o primeiro sincero e o segundo suspeito, procura que informação extra tens. Se a única diferença é a bandeira, apanhaste o erro em flagrante.",
+   "application": "Recorda um conflito recente em que pensaste \"ele é assim\". Escreve três circunstâncias que podiam explicar o mesmo comportamento numa pessoa decente. Não precisas de acreditar em todas. Escolhe a que podes verificar com uma pergunta simples, e faz a pergunta em vez de a supor.",
+   "extra": "Uma linha direta entre Washington e Moscovo foi criada em 1963. Ao contrário do que mostram os filmes, não era um telefone vermelho. Era um teletipo, porque as palavras escritas se traduzem melhor e dão tempo para pensar.",
+   "sources": [
+    {
+     "title": "Crying Wolf? Project RYaN, US Intelligence, and the 1983 'War Scare'",
+     "author": "Madeline Michels, Wilson Center",
+     "year": 2020,
+     "url": "https://www.wilsoncenter.org/blog-post/crying-wolf-project-ryan-us-intelligence-and-1983-war-scare"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Em que consiste o erro de atribuição entre países?",
+     "options": [
+      "Em atribuir uma arma ao país errado",
+      "Em confiar demasiado nos aliados",
+      "Em explicar as nossas ações pelas circunstâncias e as dos outros pelo carácter ou pela má intenção",
+      "Em não ter espiões suficientes"
+     ],
+     "answer": 2,
+     "explanation": "Vemos as nossas razões por dentro. As dos outros chegam-nos só como comportamento."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque convém ter cuidado com a frase \"em 1983 o mundo esteve à beira da guerra\"?",
+     "answer": "Porque as provas são discutidas. Há um relatório que considera o risco sério, mas alguns historiadores mostram que certos alertas foram anteriores ao exercício ou que o medo foi usado como propaganda.",
+     "explanation": "Uma boa lição não precisa da versão mais dramática."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Erro de atribuição",
+     "back": "Nós agimos por causa das circunstâncias, eles agem por causa do que são."
+    },
+    {
+     "id": "f2",
+     "front": "Able Archer 83",
+     "back": "Exercício da NATO em novembro de 1983. O grau de alarme soviético ainda se discute."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-07",
+   "date": "2027-05-07",
+   "day": 127,
+   "title": "A nuvem está no fundo do mar",
+   "theme": "Geopolítica",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como passam os dados entre continentes",
+    "Avaliar a vulnerabilidade dos cabos submarinos"
+   ],
+   "concept": "Quase todos os dados entre continentes viajam por cabos da grossura de uma mangueira, pousados no fundo do oceano. Os satélites levam uma parte muito pequena.",
+   "explanation": "Uma videochamada com alguém noutro continente parece passar pelo céu. Passa pelo fundo do mar. Cerca de **99%** do tráfego internacional da internet segue por cabos submarinos. Há mais de 500, feitos ou planeados.\n\nLá dentro, há fibras de vidro finas como um cabelo. A luz de um laser pisca milhares de milhões de vezes por segundo, e cada fibra leva muitas cores ao mesmo tempo, cada uma com os seus dados. De dezenas em dezenas de quilómetros, um amplificador reforça a luz, alimentado por uma corrente que vem de terra. No mar profundo, o cabo é pouco mais grosso do que uma mangueira de jardim. Perto da costa, leva armadura de aço.\n\nPorque não satélites? Porque levam muito menos dados e custam mais por cada um. São ótimos para um navio, uma aldeia isolada ou uma emergência. Não substituem um oceano de fibra.\n\nE quem os corta? Em 2025 foram registadas mais de 170 reparações no mundo, mais de três por semana. A causa principal é banal: **redes de pesca e âncoras**. Também sismos e deslizamentos. Quando isto acontece, o tráfego muda de caminho e quase nunca dás por nada. Um país com muitos cabos aguenta. Uma ilha com um só fica às escuras.\n\nNos últimos anos, vários cortes no Báltico e junto a Taiwan levantaram suspeitas de sabotagem. É um caso típico de **zona cinzenta**: um navio arrasta a âncora durante quilómetros. Acidente ou ordem? Provar a intenção é muito difícil, e em alto mar poucos têm autoridade para mandar parar. Cuidado com as duas certezas, a de que foi tudo sabotagem e a de que foi tudo azar.\n\nHá ainda um poder silencioso: quem fabrica, instala e repara, e por que países passam os cabos. São poucas empresas e poucas dezenas de navios.",
+   "example": "Um país tem três cabos com 40% de ocupação cada. Corta-se um: os outros dois sobem para 60%, e ninguém nota. Corta-se o segundo: o último precisaria de 120%, e tudo fica lento. Três cabos que chegam à mesma praia contam quase como um. Redundância é ter caminhos diferentes, e não só cópias.",
+   "application": "Procura na internet um mapa de cabos submarinos e segue os que ligam o teu país ao mundo. Depois faz a mesma pergunta à tua casa: se a ligação principal falhar, tens outra que não passe pelo mesmo sítio? Dados do telemóvel contam, desde que não dependam da mesma antena sem energia.",
+   "extra": "O primeiro cabo telegráfico através do Atlântico, em 1858, funcionou poucas semanas. A mensagem da rainha Vitória, com menos de cem palavras, demorou muitas horas a passar.",
+   "sources": [
+    {
+     "title": "Submarine cable resilience",
+     "author": "União Internacional das Telecomunicações",
+     "url": "https://www.itu.int/en/mediacentre/backgrounders/pages/submarine-cable-resilience.aspx"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual é a causa mais comum de danos em cabos submarinos?",
+     "options": [
+      "Atividade humana acidental, como pesca e âncoras",
+      "Sabotagem militar",
+      "Mordidelas de tubarão",
+      "Falhas dos satélites"
+     ],
+     "answer": 0,
+     "explanation": "Há casos suspeitos de sabotagem, e são difíceis de provar. A maioria das avarias tem causas banais."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não basta ter vários cabos se todos chegam ao mesmo sítio?",
+     "answer": "Porque uma única causa, um sismo, uma âncora ou uma falha na estação, pode cortá-los todos. A redundância só protege se os caminhos forem independentes.",
+     "explanation": "A mesma ideia vale para diversificar investimentos: viste-a em janeiro."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Dados entre continentes",
+     "back": "Cerca de 99% passam por cabos submarinos de fibra ótica."
+    },
+    {
+     "id": "f2",
+     "front": "Zona cinzenta",
+     "back": "Ação hostil mantida abaixo do limiar da guerra e difícil de atribuir."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-08",
+   "date": "2027-05-08",
+   "day": 128,
+   "title": "A mesma notícia em três países",
+   "theme": "Geopolítica",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Comparar versões de um acontecimento",
+    "Detetar o enquadramento sem cair no cinismo"
+   ],
+   "concept": "Quase nenhum jornal mente em cada frase. Escolhe o que põe primeiro, o que chama às coisas e o que deixa de fora.",
+   "explanation": "Um barco de pesca é abordado por uma patrulha em águas disputadas. Três títulos no dia seguinte: \"Guarda costeira trava invasão\". \"Pescadores atacados em águas nacionais\". \"Incidente aumenta tensão na região\". Os três podem estar corretos em cada palavra, e contam três mundos.\n\nIsto chama-se **enquadramento**. Não é o mesmo que mentir, e muitas vezes não é de propósito, embora também haja quem o faça por cálculo. Um jornalista escreve para quem o lê, com as fontes que tem à mão e o vocabulário da sua casa.\n\nHá quatro sítios onde procurar.\n\n**Os verbos e os nomes.** \"Recuperou\" ou \"ocupou\"? \"Militantes\", \"rebeldes\" ou \"terroristas\"? Repara também na voz passiva: \"morreram doze pessoas\" esconde quem disparou.\n\n**O início da história.** Um lado começa a contar ontem, no ataque. O outro começa há vinte anos, na expulsão. Escolher o princípio é escolher quem reage a quem.\n\n**Quem fala.** Conta as fontes citadas de cada lado, e se são pessoas com nome ou \"responsáveis\".\n\n**O que falta.** Lê a versão contrária só para descobrir que facto verificável aparece nela e não na tua.\n\nA seguir vem o passo que muita gente salta. Se todas as versões têm um ângulo, então vale tudo? Não. Há factos que se verificam: quantos barcos, a que horas, em que coordenadas. Um texto pode ter ponto de vista e ser rigoroso. Outro pode fingir neutralidade e estar errado. Quem conclui que \"todos mentem\" não ficou mais crítico. **Ficou mais fácil de enganar**, porque deixou de distinguir.\n\nUma regra útil: dá mais confiança a quem publica as suas correções, mostra as provas e às vezes desagrada ao seu próprio governo.",
+   "example": "Quatro factos: o barco estava a 12,3 milhas da ilha; levava 6 pessoas; a patrulha disparou para o ar; a ilha é reclamada por dois países. A versão A diz só os três primeiros. A versão B diz só os três últimos. Nenhuma mente. Só quem junta as duas percebe que a discussão é sobre de quem é a ilha.",
+   "application": "Escolhe uma notícia internacional e lê-a em três meios de países diferentes, com a tradução automática se for preciso. Faz uma tabela: verbo principal, onde começa a história, fontes citadas, facto que só aparece ali. Demora quinze minutos. Escreve no fim uma versão de três frases que os três aceitariam como verdadeira.",
+   "extra": "As agências de notícias, como a Reuters ou a AFP, vendem a jornais de muitos países e por isso escrevem de forma mais seca. São um bom ponto de partida antes de leres opiniões.",
+   "sources": [],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque pode uma notícia ser enganadora sem conter nenhuma frase falsa?",
+     "options": [
+      "Porque os títulos são sempre falsos",
+      "Porque os jornais estrangeiros não são fiáveis",
+      "Porque os factos não existem",
+      "Porque a escolha do início, das palavras e das omissões orienta a conclusão"
+     ],
+     "answer": 3,
+     "explanation": "É o enquadramento. Verificam-se os factos e também o que ficou de fora."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é que a conclusão \"todos mentem\" deixa uma pessoa mais vulnerável?",
+     "answer": "Porque deixa de distinguir fontes melhores e piores e de verificar o que é verificável. Passa a escolher pela simpatia, e quem quer enganar só precisa de lhe agradar.",
+     "explanation": "O contrário da credulidade não é o cinismo. É a verificação."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Quatro pistas de enquadramento",
+     "back": "Verbos e nomes, início da história, quem fala, o que falta."
+    },
+    {
+     "id": "f2",
+     "front": "Sinais de uma fonte mais fiável",
+     "back": "Corrige-se, mostra provas e às vezes desagrada aos seus."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-09",
+   "date": "2027-05-09",
+   "day": 129,
+   "title": "Pode uma guerra ser justa?",
+   "theme": "Geopolítica",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir a justiça de fazer a guerra da justiça na guerra",
+    "Expor a crítica à igualdade dos soldados"
+   ],
+   "concept": "Há duas perguntas diferentes: se é justo começar esta guerra, e se está a ser combatida de forma justa. Uma causa boa não autoriza todos os meios.",
+   "explanation": "Há três respostas possíveis à pergunta do título. O **pacifista** diz nunca. O **cético** diz que a pergunta não faz sentido: na guerra não há moral. A terceira resposta é a mais usada e a mais difícil: às vezes, com condições. Chama-se teoria da **guerra justa**.\n\nDivide o problema em dois. Primeiro, o direito de **fazer** a guerra. Exige-se uma causa justa, como resistir a uma agressão; uma autoridade legítima; intenção reta; hipótese razoável de êxito; proporção entre o bem esperado e o mal causado; e que seja o último recurso. São muitas condições, e é esse o objetivo.\n\nDepois, a conduta **na** guerra. Distinguir combatentes de civis. Não causar danos a civis desproporcionados face ao objetivo militar. Usar a força necessária e não mais. Isto aplica-se **aos dois lados**, incluindo ao que tem razão.\n\nAs duas partes são independentes? Michael Walzer, num livro de 1977 que marcou o debate, disse que sim. Um soldado que respeite as regras não é um criminoso, mesmo ao serviço de uma causa injusta. A decisão não foi dele. Soldados dos dois lados são moralmente iguais.\n\nOutros filósofos, como Jeff McMahan, discordam. Se alguém te ataca injustamente e te defendes, não ficam iguais. Porque ficariam no campo de batalha? O argumento é forte e tem um preço: se conta a responsabilidade, muitos civis que ajudam a guerra também a teriam. E a proteção dos civis começaria a ruir.\n\nTalvez por isso muitos separem o que é mais verdadeiro do que é mais **prudente escrever na lei**. Uma lei tem de funcionar entre inimigos que se julgam ambos com razão.\n\nE são quase sempre dois. Por isso esta teoria não serve para abençoar guerras. Serve para fazer perguntas incómodas a quem as propõe, sobretudo quando são do nosso lado.",
+   "example": "O país X é invadido e defende-se: causa justa. Para acabar depressa, bombardeia uma cidade sem alvos militares. A causa continua justa, e o bombardeamento é um crime. O país Y, o invasor, trata bem os prisioneiros. A invasão continua injusta, e o tratamento é correto. Quatro juízos, e não um.",
+   "application": "Revisão da semana: escolhe uma guerra atual ou passada e responde em separado às duas perguntas, para cada lado. Procura um caso em que tenhas de criticar o lado de que gostas mais e outro em que tenhas de reconhecer algo ao outro. Se não encontrares nenhum, desconfia da tua análise.",
+   "extra": "As Convenções de Genebra de 1949 foram aceites por todos os Estados do mundo. São violadas muitas vezes. Mesmo assim, é com elas que se acusa, se julga e se treinam soldados, e isso não é pouco.",
+   "sources": [
+    {
+     "title": "War",
+     "author": "Seth Lazar, Stanford Encyclopedia of Philosophy",
+     "year": 2016,
+     "url": "https://plato.stanford.edu/entries/war/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Um país defende-se de uma invasão e ataca civis de propósito. O que diz a teoria da guerra justa?",
+     "options": [
+      "Que tudo é permitido a quem foi invadido",
+      "Que a causa é justa, mas a conduta é injusta",
+      "Que a causa deixa de existir",
+      "Que não se pode julgar durante a guerra"
+     ],
+     "answer": 1,
+     "explanation": "São dois juízos separados. Ter razão ao entrar na guerra não autoriza todos os meios."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que problema surge se se julgar cada pessoa pela responsabilidade na guerra, e não por ser ou não combatente?",
+     "answer": "Muitos civis contribuem para o esforço de guerra e tornar-se-iam alvos possíveis, enquanto alguns soldados quase não têm culpa. A regra que protege civis ficaria enfraquecida.",
+     "explanation": "É o dilema posto por quem critica e por quem defende Walzer."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 4: porque pode a repetição tornar possível a cooperação?",
+     "answer": "Porque trair hoje tem custos em encontros futuros, e cada lado pode responder ao que o outro fez.",
+     "explanation": "As convenções também vivem da expectativa de reciprocidade."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 6: o que é o erro de atribuição?",
+     "answer": "Explicar as nossas ações pelas circunstâncias e as dos outros pelo carácter.",
+     "explanation": "Reaparece quando cada lado julga a sua causa evidente."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Duas perguntas sobre uma guerra",
+     "back": "É justo fazê-la? Está a ser feita de forma justa?"
+    },
+    {
+     "id": "f2",
+     "front": "Walzer contra McMahan",
+     "back": "O primeiro defende a igualdade moral dos combatentes. O segundo nega-a a quem luta por uma causa injusta."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-10",
+   "date": "2027-05-10",
+   "day": 130,
+   "title": "Sanções: a arma que toda a gente usa",
+   "theme": "Geopolítica",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Avaliar a eficácia das sanções com dados discutidos",
+    "Separar os vários objetivos de uma sanção"
+   ],
+   "concept": "As sanções falham mais vezes do que resultam. Mas a pergunta \"funcionam?\" só tem resposta depois de outra: para quê?",
+   "explanation": "Um governo faz algo inaceitável. Declarar guerra é terrível. Protestar é pouco. Sobra o meio: cortar comércio, congelar contas, proibir viagens. As **sanções** são a ferramenta preferida de quem quer fazer alguma coisa sem mandar soldados.\n\nResultam? O estudo mais citado, de Hufbauer, Schott e Elliott, contou 115 casos entre 1914 e 1990 e considerou 40 bem-sucedidos, cerca de **um em três**. O politólogo Robert Pape foi rever esses 40. Em 18, o resultado viera da força militar. Noutros, o alvo não cedera, ou tratava-se só de comércio. Sobraram **cinco**. Os mesmos casos, e um resultado que vai de 34% a menos de 5%. A diferença está toda na palavra \"êxito\".\n\nO que ajuda a resultar? Pedir pouco e com clareza. Haver muito comércio entre os dois: castigar quem não depende de ti é inútil. Ter aliados que não abram uma porta ao lado. E prometer que as sanções **acabam** se o outro mudar. Um castigo eterno não dá razões para ceder.\n\nO que falha? O alvo adapta-se: novos fornecedores, contrabando, produção própria. E os dirigentes, a quem se queria atingir, têm meios para se proteger, enquanto a população paga. Às vezes, o cerco une o povo ao governo que devia enfraquecer.\n\nEntão, porque se usam tanto? Porque podem ter outros fins. **Tirar meios**: impedir que compre peças para mísseis, mesmo que não mude de ideias. **Avisar terceiros**: fazer isto sai caro. **Mostrar em casa** que se agiu. Uma sanção pode falhar no primeiro objetivo e cumprir o segundo.\n\nHá ainda um efeito que não se mede: as que nunca chegaram a existir, porque a ameaça bastou. Quem conta apenas as aplicadas conta os casos mais teimosos.",
+   "example": "O país A compra 40% das exportações de B e ameaça parar se B não libertar um jornalista. Pedido pequeno, dependência grande: é provável que resulte. O país C compra 1% das exportações de D e exige que o governo caia. Pedido enorme, dependência mínima. A mesma palavra, sanção, e duas apostas muito diferentes.",
+   "application": "Da próxima vez que leres \"novas sanções\", escreve quatro respostas: o que se pede exatamente, quanto depende o alvo de quem o castiga, quem pode furar o bloqueio, o que acontece se ceder. Usa a mesma grelha para uma penalização num contrato ou uma regra em casa. Um castigo sem saída não convence ninguém.",
+   "extra": "A ideia é antiga. Em 432 a. C., Atenas proibiu os mercadores de Mégara de entrar nos seus portos. A guerra do Peloponeso começou pouco depois, e ainda se discute quanto pesou esse decreto.",
+   "sources": [
+    {
+     "title": "The Sanctions Dud, sobre 'Why Economic Sanctions Do Not Work' de Robert Pape",
+     "author": "Wilson Quarterly",
+     "url": "https://www.wilsonquarterly.com/quarterly/undefined/sanctions-dud"
+    },
+    {
+     "title": "Failure and success of economic sanctions",
+     "author": "Peter van Bergeijk, VoxEU",
+     "url": "https://www.cepr.org/voxeu/columns/failure-and-success-economic-sanctions"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque chegam dois estudos dos mesmos casos a 34% e a menos de 5% de êxito?",
+     "options": [
+      "Porque usam moedas diferentes",
+      "Porque um deles inventou dados",
+      "Porque definem de forma diferente o que conta como êxito das sanções",
+      "Porque estudaram séculos diferentes"
+     ],
+     "answer": 2,
+     "explanation": "Pape exclui os casos em que a força, e não a economia, explica o resultado. A definição decide o número."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Dá um objetivo que uma sanção pode cumprir mesmo que o governo visado não mude de política.",
+     "answer": "Dificultar-lhe o acesso a dinheiro, tecnologia ou armas, dissuadir outros de fazer o mesmo ou afirmar uma norma. São fins diferentes de o fazer ceder.",
+     "explanation": "Antes de julgar a eficácia, pergunta pelo objetivo."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Sanções: quando resultam mais?",
+     "back": "Pedido pequeno e claro, grande dependência, aliados unidos e promessa de fim."
+    },
+    {
+     "id": "f2",
+     "front": "Taxa de êxito das sanções",
+     "back": "Cerca de um terço numa contagem clássica, menos de 5% na revisão de Pape."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-11",
+   "date": "2027-05-11",
+   "day": 131,
+   "title": "A pirâmide que vira coluna",
+   "theme": "Geopolítica",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Ler o futuro demográfico de um país",
+    "Explicar a inércia da população"
+   ],
+   "concept": "A demografia é o mais previsível dos futuros: quem terá 30 anos em 2050 já nasceu. Mas prever quantos filhos terá é outra história.",
+   "explanation": "Quantos trabalhadores de 25 anos terá um país daqui a vinte anos? Conta as crianças de 5. Tirando as migrações, a resposta já está nas escolas. Poucas coisas em geopolítica são tão certas.\n\nEm 2024 éramos 8,2 mil milhões. As Nações Unidas projetam um máximo de cerca de **10,3 mil milhões** nos anos 2080 e depois uma ligeira descida. A causa é uma queda geral: em média, 3,3 filhos por mulher em 1990 e 2,3 em 2024. Para manter uma população sem migração, são precisos cerca de **2,1**. Mais de metade dos países já está abaixo.\n\nSe já nascem poucos, porque continua a crescer? Pela **inércia**. Os muitos jovens de hoje vão ter filhos, ainda que poucos cada um. É como um navio: desligas o motor e ele segue. Também funciona ao contrário. Num país envelhecido, mesmo que os nascimentos subam amanhã, haverá poucos trabalhadores durante vinte anos.\n\nO mundo separa-se em dois ritmos. No Japão, metade da população tem mais de 49 anos. No Níger, metade tem menos de 16. A China já começou a encolher e poderá perder mais de metade dos habitantes até ao fim do século. Grande parte do crescimento virá de África.\n\nQue consequências? Mais gente não é logo mais poder. Conta o que sabem, se há trabalho, se são saudáveis. Muitos jovens podem ser um **dividendo**, se houver escolas e empregos, como na Coreia do Sul, ou uma fonte de frustração, se não houver.\n\nAgora a humildade. As projeções a vinte anos costumam acertar bastante. A oitenta, dependem de quantos filhos quererão pessoas que ainda não nasceram. Nos anos 1960, previam-se fomes por excesso de gente. Hoje, há quem preveja o colapso por falta dela. Desconfia de quem tem a certeza de qualquer dos dois.",
+   "example": "Uma cidade tem 1000 casais jovens, e cada um tem 1,5 filhos: 1500 crianças para substituir 2000 pais. A geração seguinte dá 750 casais e 1125 crianças. A cidade perde um quarto em cada geração. Mas, enquanto os avós são poucos, a população total continua a crescer. A descida já começou e ainda não se vê.",
+   "application": "Procura a pirâmide etária do teu país e a de outro muito diferente. Encontra a tua faixa e sobe-a trinta anos. Quem vai estar a trabalhar, quem vai precisar de cuidados, que negócios crescem? Escolhe uma decisão tua de longo prazo, como a formação ou a reforma, e vê se conta com isso.",
+   "extra": "O número 2,1, e não 2, deve-se a que algumas crianças não chegam à idade adulta e a que nascem um pouco mais rapazes do que raparigas.",
+   "sources": [
+    {
+     "title": "World Population Prospects 2024: Key Messages",
+     "author": "Nações Unidas",
+     "year": 2024,
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque continua uma população a crescer quando já nascem menos de 2,1 filhos por mulher?",
+     "options": [
+      "Porque há muitos jovens que ainda vão ter filhos e poucos idosos a morrer",
+      "Porque as estatísticas estão erradas",
+      "Porque as pessoas mudam de país várias vezes",
+      "Porque 2,1 é apenas uma média europeia"
+     ],
+     "answer": 0,
+     "explanation": "É a inércia demográfica. O efeito aparece só quando as gerações maiores envelhecem."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque são as projeções a vinte anos mais fiáveis do que as projeções a oitenta?",
+     "answer": "Porque a vinte anos a maior parte das pessoas em causa já nasceu. A oitenta, o resultado depende das escolhas de gerações que ainda não existem.",
+     "explanation": "O que já nasceu conta-se. O que há de nascer supõe-se."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Nível de substituição",
+     "back": "Cerca de 2,1 filhos por mulher, sem contar com migrações."
+    },
+    {
+     "id": "f2",
+     "front": "Pico da população mundial",
+     "back": "Segundo a ONU em 2024, cerca de 10,3 mil milhões nos anos 2080."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-12",
+   "date": "2027-05-12",
+   "day": 132,
+   "title": "As fronteiras que cortaram famílias",
+   "theme": "Geopolítica",
+   "category": "historia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Descrever a partilha de África com rigor",
+    "Usar um estudo para testar o efeito das fronteiras"
+   ],
+   "concept": "Muitas fronteiras africanas foram traçadas na Europa, por quem nunca lá tinha ido. Um estudo mediu o que aconteceu aos povos que ficaram dos dois lados.",
+   "explanation": "Em novembro de 1884, diplomatas de catorze potências sentaram-se em Berlim, à volta de uma mesa com um grande mapa de África. Nenhum africano foi convidado.\n\nCostuma dizer-se que ali desenharam as fronteiras com uma régua. Não foi bem assim. A **Conferência de Berlim** tratou do comércio nos rios Congo e Níger e das regras para reclamar territórios. As linhas vieram depois, em dezenas de acordos entre duas potências, até cerca de 1914. Portugal queria uma faixa de Angola a Moçambique, o mapa cor-de-rosa, e recuou em 1890 perante um ultimato britânico. Muitas linhas seguem rios ou meridianos, que se veem bem num gabinete.\n\nQue mal faz uma linha? Os economistas Stelios Michalopoulos e Elias Papaioannou tiveram uma ideia. Pegaram num mapa dos povos africanos antes da colonização e puseram-lhe em cima as fronteiras atuais. Cerca de **28% dos grupos** ficaram divididos por dois ou mais países. Depois compararam-nos com vizinhos que tinham ficado inteiros e que eram, no resto, parecidos.\n\nNas terras divididas havia cerca de **57% mais** episódios de violência política entre 1997 e 2013. Também mais incursões de exércitos vizinhos, mais discriminação e menos serviços públicos. Uma família com primos do outro lado da linha é refúgio para rebeldes e suspeita para dois governos.\n\nIsto explica todos os problemas do continente? Não, e os autores não o dizem. Há países com povos divididos e em paz, e governantes responsáveis pelo que fizeram depois. É um **empurrão**, e não um destino.\n\nPorque não se mudaram as fronteiras com a independência? Em 1964, a Organização da Unidade Africana decidiu mantê-las. Eram más, mas redesenhá-las podia trazer cem guerras. Entre uma injustiça estável e uma justiça em disputa, escolheram a primeira.",
+   "example": "Os Somalis ficaram repartidos por cinco territórios: um britânico, um italiano, um francês, a Etiópia e o Quénia. Na independência, dois juntaram-se na Somália, cuja bandeira tem uma estrela de cinco pontas. Nos anos 1970, a Somália invadiu parte da Etiópia para reunir outro. Perdeu a guerra, e muitos refugiados fugiram para um país já frágil.",
+   "application": "Procura uma linha traçada por quem não vivia lá: um horário feito na sede, uma divisão de tarefas, um círculo de entregas. Pergunta a quem fica em cima dela o que a linha corta. Muitas vezes não é preciso mudá-la toda. Basta deixar uma passagem.",
+   "extra": "As fronteiras retas não são exclusivas de África. O paralelo 49 separa os Estados Unidos do Canadá durante quase dois mil quilómetros, sem grande drama. O que pesa é quem ficou dividido e com que Estados.",
+   "sources": [
+    {
+     "title": "Are colonial-era borders holding Africa back?, sobre Michalopoulos e Papaioannou",
+     "author": "Tim Hyde, American Economic Association",
+     "year": 2016,
+     "url": "https://www.aeaweb.org/research/are-colonial-era-borders-holding-africa-back"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Como estimaram os investigadores o efeito das fronteiras?",
+     "options": [
+      "Perguntando a cada governo",
+      "Lendo as atas de Berlim",
+      "Comparando África com a Europa",
+      "Comparando povos divididos por fronteiras com povos parecidos que ficaram inteiros"
+     ],
+     "answer": 3,
+     "explanation": "A comparação só é útil se os grupos forem semelhantes no resto. Foi isso que verificaram."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que argumento levou os novos países africanos a manter fronteiras que consideravam injustas?",
+     "answer": "O receio de que mudá-las abrisse disputas em toda a parte e muitas guerras, porque quase todos os países tinham povos divididos. Preferiram a estabilidade a uma correção muito arriscada.",
+     "explanation": "É uma escolha entre males, e continua a ser discutida."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Conferência de Berlim, 1884–85",
+     "back": "Fixou regras para a partilha de África. A maior parte das fronteiras foi traçada depois."
+    },
+    {
+     "id": "f2",
+     "front": "Povos divididos",
+     "back": "Cerca de 28% dos grupos africanos estudados, com 57% mais violência política nas suas terras."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-13",
+   "date": "2027-05-13",
+   "day": 133,
+   "title": "O homem que não disparou",
+   "theme": "Geopolítica",
+   "category": "psicologia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Reconstruir o episódio do submarino B-59",
+    "Explicar o papel de quem trava uma decisão em grupo"
+   ],
+   "concept": "Em 1962, uma ordem dada num submarino sobreaquecido podia ter começado uma guerra nuclear. Alguém pediu calma. O resto da história é menos certo.",
+   "explanation": "Outubro de 1962. Os Estados Unidos descobrem mísseis nucleares soviéticos em Cuba e cercam a ilha por mar. São treze dias em que dois dirigentes, Kennedy e Khrushchov, procuram uma saída. Foi a crise mais bem documentada da Guerra Fria. E, durante quarenta anos, faltou nela uma peça.\n\nQuatro submarinos soviéticos navegavam na zona, cada um com um **torpedo nuclear**. Os americanos não o sabiam. A 27 de outubro, perseguiam um deles, o B-59, lançando pequenas cargas para o forçar a subir. Lá dentro, há muito sem contacto com Moscovo, com calor extremo e ar viciado, ninguém sabia se a guerra já tinha começado.\n\nO submarino emergiu, rodeado de navios e aviões que disparavam tiros de aviso. Segundo vários tripulantes, o comandante, Savitsky, convencido de que estavam a ser atacados, mandou mergulhar e **preparar o torpedo**. Na torre estava ainda Vasili Arkhipov, chefe do estado-maior da flotilha. Percebeu que os americanos faziam sinais, e não um ataque. Acalmou o comandante. O torpedo não saiu.\n\nJá leste, talvez, que eram precisos três votos e que Arkhipov votou contra. Essa versão vem sobretudo de um relato tardio, e as testemunhas não coincidem. O próprio Arkhipov, em 1997, contou o incidente sem falar do seu papel nem do torpedo nuclear. O essencial é sólido: houve uma ordem perigosa e alguém ajudou a travá-la.\n\nO que tinha ele? Talvez não mais coragem. Tinha, pelo menos, **outro lugar**: menos sozinho com a responsabilidade, e a olhar para fora. Num grupo sob tensão, quem decide estreita o olhar. O papel de quem pergunta \"há outra explicação?\" não pode depender da sorte. Tem de ser atribuído.\n\nE Kennedy e Khrushchov? Recuaram os dois, com um acordo em parte secreto. O público ouviu falar de vitória.",
+   "example": "Numa sala de operações, um alarme sugere uma fuga grave. O chefe manda parar a fábrica inteira. A colega ao lado, a quem se deu o papel de duvidar, pergunta: \"que mais explicaria este alarme?\" Um sensor substituído de manhã. Verificam em dois minutos. Às vezes, a resposta será \"nada mais\", e param com mais confiança.",
+   "application": "Na próxima decisão importante em grupo, dá a uma pessoa a tarefa explícita de procurar outra explicação, e roda o papel. Se decidires sozinho, escreve a tua conclusão e, por baixo, o que verias se ela estivesse errada. Faz isto sobretudo quando estás cansado, com calor ou com pressa.",
+   "extra": "O acordo secreto incluía retirar mísseis americanos da Turquia. Durante anos, muitos aprenderam com Cuba que basta ser firme. Faltava-lhes a parte em que se cedeu.",
+   "sources": [
+    {
+     "title": "The Underwater Cuban Missile Crisis at 60",
+     "author": "Svetlana Savranskaya, National Security Archive",
+     "year": 2022,
+     "url": "https://nsarchive.gwu.edu/node/4005"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que é sólido na história do B-59, apesar das versões diferentes?",
+     "options": [
+      "Que houve uma votação formal de três oficiais",
+      "Que foi dada uma ordem perigosa e que Arkhipov ajudou a acalmar o comandante",
+      "Que os americanos sabiam do torpedo nuclear",
+      "Que Moscovo deu ordem para disparar"
+     ],
+     "answer": 1,
+     "explanation": "Os pormenores, como a votação, são contestados. O incidente e a sua gravidade são confirmados por várias testemunhas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque convém atribuir a alguém o papel de procurar outra explicação?",
+     "answer": "Porque quem decide sob pressão tende a fixar-se na primeira interpretação, e os outros hesitam em contrariar. Uma tarefa atribuída torna a dúvida legítima e não depende da coragem de ninguém.",
+     "explanation": "Dá também mais confiança quando a primeira interpretação resiste."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "B-59, 27 de outubro de 1962",
+     "back": "Submarino soviético com torpedo nuclear, cercado pela marinha americana, que não o disparou."
+    },
+    {
+     "id": "f2",
+     "front": "Defesa contra a visão estreita em grupo",
+     "back": "Dar a alguém, à vez, a tarefa de procurar outra explicação."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-14",
+   "date": "2027-05-14",
+   "day": 134,
+   "title": "A máquina mais difícil do mundo",
+   "theme": "Geopolítica",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar porque os chips avançados vêm de tão poucos sítios",
+    "Reconhecer uma dependência nos dois sentidos"
+   ],
+   "concept": "Os chips mais avançados dependem de uma empresa nos Países Baixos e de fábricas numa ilha. Quase ninguém planeou isto. Aconteceu por ser tão difícil.",
+   "explanation": "O teu telemóvel tem um chip com milhares de milhões de interruptores. As linhas mais finas são muito menores do que um vírus. Como se desenha algo assim? Com luz, como numa fotografia: projeta-se um padrão numa pastilha de silício. Só que a luz visível é grossa demais, como querer escrever um postal com um rolo de pintura.\n\nA solução chama-se **luz ultravioleta extrema**, com cerca de 13 nanómetros. Não há lâmpada que a dê. Dentro de uma máquina, gotas de estanho fundido caem 50 mil vezes por segundo, e um laser atinge cada uma até a transformar num gás a brilhar. Essa luz é absorvida por tudo, até pelo ar e pelo vidro. Por isso trabalha no vácuo, com espelhos quase perfeitos.\n\nUma máquina destas pesa 150 toneladas e custa perto de 250 milhões de dólares. No fim de 2026, só uma empresa no mundo as vendia, a **ASML**, nos Países Baixos, com laser e espelhos alemães e peças de muitos países.\n\nDepois é preciso saber usá-las. A taiwanesa **TSMC** fabrica cerca de 90% dos chips mais avançados. Não os desenha: fabrica o que outros desenham. Começou com essa ideia em 1987, e cada geração ensinou-lhe a seguinte. É a curva de aprendizagem que viste em janeiro, com o prémio quase todo para o primeiro.\n\nAgora o mapa. Essa ilha é reclamada pela China, que também compra chips. Os Estados Unidos desenham muitos e, com o governo dos Países Baixos, impedem a venda das melhores máquinas à China. Uns chamam-lhe segurança, outros travar um rival. Todos querem fábricas em casa, com subsídios enormes.\n\nHá quem diga que os chips protegem Taiwan, porque ninguém quer perdê-los. Pode ser. Também pode torná-la mais cobiçada. O certo é que uma fábrica dessas **não se conquista**: sem as peças, os produtos e os engenheiros, para em pouco tempo.",
+   "example": "Um país decide fazer tudo sozinho. Precisa da máquina, dos espelhos, dos químicos com pureza de 99,999%, dos programas de desenho e de gente com vinte anos de prática. Supõe que tem 90% de hipótese em cada uma de vinte especialidades. Acertar em todas: 0,9 elevado a 20, cerca de 12%. A dificuldade não está em nenhuma peça. Está em precisar de todas.",
+   "application": "Escolhe um objeto que uses no trabalho e tenta listar dez coisas necessárias para o fazer, com o país provável de cada uma. Marca as que só têm um fornecedor. O exercício mostra duas coisas: a força de cooperar e o risco de não saber de quem dependes.",
+   "extra": "Os chips mais avançados são a parte visível. Carros, máquinas de lavar e armas usam sobretudo chips antigos e baratos. Foi a falta desses que parou fábricas de automóveis em 2021.",
+   "sources": [
+    {
+     "title": "Explainer: The $250 million ASML 'printer' behind Nvidia's chips",
+     "author": "Reuters",
+     "year": 2026,
+     "url": "https://finance.yahoo.com/news/explainer-250-million-asml-printer-050227041.html"
+    },
+    {
+     "title": "Why do almost all chips come from Taiwan?",
+     "author": "MarketScreener",
+     "year": 2026,
+     "url": "https://uk.marketscreener.com/news/why-do-almost-all-chips-come-from-taiwan-ce7f5dd9dc8cf32d"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque não basta conquistar uma fábrica avançada de chips para passar a produzi-los?",
+     "options": [
+      "Porque os chips só funcionam em Taiwan",
+      "Porque depende de máquinas, produtos, programas e engenheiros de muitos países",
+      "Porque a lei internacional o impede",
+      "Porque a fábrica muda de sítio todos os anos"
+     ],
+     "answer": 1,
+     "explanation": "O valor está numa rede de fornecedores e de conhecimento, e não só no edifício."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se usa luz ultravioleta extrema em vez de luz visível?",
+     "answer": "Porque a luz visível tem um comprimento de onda demasiado grande para desenhar linhas tão finas. Com cerca de 13 nanómetros, o padrão pode ser muito mais pequeno.",
+     "explanation": "O preço é ter de trabalhar no vácuo e com espelhos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "ASML",
+     "back": "Empresa dos Países Baixos, a única que vendia máquinas de ultravioleta extremo no fim de 2026."
+    },
+    {
+     "id": "f2",
+     "front": "TSMC",
+     "back": "Empresa de Taiwan que fabrica cerca de 90% dos chips mais avançados, desenhados por outros."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-15",
+   "date": "2027-05-15",
+   "day": 135,
+   "title": "Negociar por trás das posições",
+   "theme": "Geopolítica",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir posições de interesses",
+    "Preparar uma alternativa antes de negociar"
+   ],
+   "concept": "Quando duas exigências não encaixam, pergunta para que servem. Muitas vezes os motivos são compatíveis, embora os pedidos não o sejam.",
+   "explanation": "Setembro de 1978. O Egito quer de volta todo o Sinai, ocupado por Israel em 1967. Israel quer ficar com uma parte. Desenham-se linhas em mapas, e nenhuma serve. Se a discussão for \"quantos quilómetros\", um ganha o que o outro perde.\n\nPergunta agora **para quê**. O Egito queria soberania: era a sua terra, desde os faraós. Israel queria segurança: não acordar com tanques na fronteira. Vistos assim, já não são o mesmo pedido. A solução devolveu o Sinai inteiro ao Egito e deixou grandes zonas **sem forças militares**. A bandeira para um, a distância para o outro. O tratado, assinado em 1979, resiste até hoje, apesar de tudo o que ficou por resolver, a começar pelos palestinianos.\n\nO exemplo ficou famoso num livro de Roger Fisher e William Ury, de 1981. A distinção é simples: a **posição** é o que se pede, e o **interesse** é a razão. Para uma posição há uma resposta, sim ou não. Para um interesse há muitas.\n\nTrês ferramentas para usar amanhã.\n\n**Pergunta porquê, e porque não.** Sem tom de acusação. \"O que seria um problema para ti nesta proposta?\"\n\n**Prepara a tua alternativa.** Se não houver acordo, o que fazes? É o teu verdadeiro limite, e o que te dá calma. Quem não tem alternativa aceita tudo ou finge que não. Pensa também na do outro.\n\n**Junta assuntos.** Com um só tema em cima da mesa, resta dividir. Com prazo, preço, garantia e horário, cada um cede no que lhe custa menos.\n\nO método tem limites. Há interesses que são mesmo opostos, e há quem negoceie de má-fé, só para ganhar tempo. Nesses casos, uma boa alternativa vale mais do que uma boa pergunta. E o acordo de Camp David também precisou de dinheiro e pressão de fora.",
+   "example": "Duas equipas querem a mesma sala às dez. Posição contra posição, alguém perde. Porquê as dez? A primeira precisa do projetor. A segunda precisa de silêncio para uma chamada. O projetor é portátil, e há um gabinete vazio. Ninguém cedeu. Se se tivesse dividido a meio, cada uma teria trinta minutos inúteis.",
+   "application": "Antes da tua próxima negociação, escreve numa folha: a minha posição, os meus três interesses por ordem, os prováveis do outro, a minha alternativa se não houver acordo. Leva duas propostas que sirvam o teu primeiro interesse de maneiras diferentes, e pergunta qual lhe convém mais.",
+   "extra": "Em Camp David, os dois dirigentes davam-se tão mal que o presidente americano, Jimmy Carter, passou grande parte dos treze dias a ir de um ao outro com versões de um só texto.",
+   "sources": [
+    {
+     "title": "Principled Negotiation at Camp David, resumo de Fisher e Ury",
+     "author": "Beyond Intractability",
+     "url": "https://www.beyondintractability.org/artsum/fisher-principled"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "No caso do Sinai, qual era o interesse principal de Israel, por trás da posição de ficar com território?",
+     "options": [
+      "Petróleo a qualquer preço",
+      "Prestígio religioso",
+      "Segurança, evitando tropas egípcias junto à fronteira",
+      "Cobrar portagens no Suez"
+     ],
+     "answer": 2,
+     "explanation": "Esse interesse podia ser servido com zonas desmilitarizadas, sem tirar soberania ao Egito."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque te dá força preparar uma alternativa antes de negociar?",
+     "answer": "Porque ficas a saber a partir de que ponto é melhor não haver acordo. Isso evita aceitar um mau resultado por medo e permite recusar com calma e sem fingir.",
+     "explanation": "Melhorar a alternativa é muitas vezes mais útil do que ensaiar argumentos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Posição e interesse",
+     "back": "A posição é o que se pede. O interesse é a razão, e pode ser servido de várias maneiras."
+    },
+    {
+     "id": "f2",
+     "front": "Alternativa ao acordo",
+     "back": "O melhor que podes fazer se a negociação falhar. É o teu limite verdadeiro."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-16",
+   "date": "2027-05-16",
+   "day": 136,
+   "title": "Quem manda quando ninguém manda?",
+   "theme": "Geopolítica",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Comparar três teorias das relações internacionais",
+    "Usar cada uma como lente, e não como equipa"
+   ],
+   "concept": "Entre países não há polícia. Realistas, liberais e construtivistas concordam nisso, e discordam sobre o que se segue.",
+   "explanation": "Em 416 a. C., uma frota de Atenas chegou à pequena ilha de Melos. Rendam-se ou são destruídos. Os habitantes falaram de justiça. Os enviados atenienses, segundo Tucídides, responderam que a justiça só se discute entre iguais em força; no resto, os fortes fazem o que podem e os fracos sofrem o que devem. Melos resistiu. Os homens foram mortos.\n\nÉ a cena preferida do **realismo**. Não havendo autoridade acima dos Estados, cada um conta consigo. Kenneth Waltz chamou a isto **anarquia**: não quer dizer caos, quer dizer ausência de governo. Quem não se protege, desaparece. As boas intenções não contam, porque ninguém pode ter a certeza delas.\n\nO **liberalismo** aceita o ponto de partida e olha para outras coisas. Hoje há comércio, tribunais, tratados, organizações. Tornam a cooperação mais lucrativa e a traição mais visível. Quase todos os países respeitam quase todas as regras quase sempre: os aviões aterram, o correio chega. Só reparas quando falha.\n\nO **construtivismo** faz outra pergunta. Quinhentas armas nucleares britânicas assustam menos os Estados Unidos do que cinco norte-coreanas. Porquê, se armas são armas? Porque a amizade e a ameaça são **construídas** por história e identidade. Alexander Wendt resumiu: a anarquia é aquilo que os Estados fazem dela. França e Alemanha foram inimigas \"naturais\" durante um século.\n\nQuem tem razão? Depende da pergunta. O realismo prevê bem corridas às armas e mal a União Europeia. O liberalismo explica bem o comércio e ficou surpreendido com certas guerras. O construtivismo explica as mudanças, mas raramente diz quando virão.\n\nTrata-as como lentes. E desconfia de quem as usa como desculpa. Dizer que os fortes fazem o que podem **descreve** o que acontece muitas vezes. Não diz que esteja certo. Atenas, aliás, perdeu a guerra.",
+   "example": "Um país vizinho duplica o orçamento militar. O realista: aumenta o teu e procura aliados. O liberal: exige transparência, liga-o a acordos que lhe custe perder. O construtivista: pergunta como o vizinho se vê a si próprio e o que mudou nessa história. Uma boa ministra ouve os três antes de decidir.",
+   "application": "Revisão da semana: escolhe a notícia internacional que mais te intrigou e escreve uma frase por cada lente. Repara em qual te sai mais depressa. É provável que seja a tua lente por defeito. Durante a próxima semana, tenta começar por outra.",
+   "extra": "O diálogo de Melos é uma reconstrução. Tucídides era ateniense, estava no exílio e não assistiu. Pô-lo na sua história, pouco antes do desastre de Atenas na Sicília, pode ter sido já um comentário.",
+   "sources": [
+    {
+     "title": "Political Realism in International Relations",
+     "author": "W. Julian Korab-Karpowicz, Stanford Encyclopedia of Philosophy",
+     "year": 2017,
+     "url": "https://plato.stanford.edu/archives/fall2023/entries/realism-intl-relations/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que significa anarquia na teoria das relações internacionais?",
+     "options": [
+      "Desordem e violência permanentes",
+      "Ausência de uma autoridade acima dos Estados",
+      "Falta de leis dentro dos países",
+      "Um movimento político contra os governos"
+     ],
+     "answer": 1,
+     "explanation": "As três teorias partem deste facto. Divergem no que ele obriga ou permite."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não se deve usar a frase dos atenienses como justificação moral?",
+     "answer": "Porque descreve como os fortes costumam agir, e não como devem agir. Passar de \"acontece\" para \"está certo\" exige um argumento que a frase não dá.",
+     "explanation": "Compreender não é desculpar, como no dia 1."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 10: porque deve uma sanção ter uma saída clara?",
+     "answer": "Porque, se o alvo souber que o castigo acaba quando mudar, tem uma razão para ceder. Um castigo sem fim não dá nenhuma.",
+     "explanation": "A ameaça e a promessa funcionam em conjunto."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 12: o que concluiu o estudo sobre povos divididos por fronteiras em África?",
+     "answer": "Que as suas terras tiveram bastante mais violência política, cerca de 57% mais, do que as de povos parecidos que não foram divididos.",
+     "explanation": "É um empurrão estatístico, e não um destino."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Três lentes",
+     "back": "Realismo: poder e segurança. Liberalismo: instituições e interesses comuns. Construtivismo: identidades e normas."
+    },
+    {
+     "id": "f2",
+     "front": "Anarquia internacional",
+     "back": "Não haver governo acima dos Estados. Não quer dizer caos."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-17",
+   "date": "2027-05-17",
+   "day": 137,
+   "title": "Porque usa o mundo o dinheiro de um só país",
+   "theme": "Geopolítica",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o que faz uma moeda de reserva",
+    "Avaliar anúncios do fim do dólar"
+   ],
+   "concept": "O dólar domina porque todos o usam, e todos o usam porque domina. É um privilégio, um fardo e uma arma.",
+   "explanation": "Uma empresa brasileira compra máquinas à Coreia. Em que moeda paga? Muito provavelmente, em dólares, embora nenhuma seja americana. É como o inglês numa reunião entre um finlandês e um turco: não é a língua de nenhum, é a que ambos têm.\n\nA isto chama-se **efeito de rede**. Quanto mais gente usa uma moeda, mais útil se torna. Mas não basta. Quem guarda poupanças de um país quer um sítio **grande**, onde possa comprar e vender milhares de milhões num dia, **aberto**, de onde possa sair, e com regras previsíveis. Poucos o oferecem.\n\nOs bancos centrais guardam reservas para crises. No terceiro trimestre de 2026, cerca de **56%** das reservas mundiais em divisas estavam em dólares e 21% em euros. A moeda chinesa tem uma fatia muito menor, em parte porque a China controla as saídas de dinheiro.\n\nQue ganham os Estados Unidos? Pedem emprestado mais barato, porque todos querem os seus títulos. Um ministro francês chamou-lhe, nos anos 1960, **privilégio exorbitante**. E ganham poder: quase todos os pagamentos em dólares passam, no fim, por bancos sob a lei americana. Quem é excluído fica fora de boa parte do comércio.\n\nTambém pagam. A procura encarece o dólar e dificulta a vida a quem exporta. E quando os Estados Unidos sobem os juros por razões próprias, aperta-se o crédito em países que não votaram em nada.\n\nVai acabar? A fatia desceu: passava dos 70% por volta de 2000. Cada vez que o dólar é usado como arma, outros procuram alternativas, incluindo ouro. Mas anuncia-se a sua queda há cinquenta anos. A libra demorou décadas a ceder o lugar, com duas guerras pelo meio. O mais provável é uma **erosão lenta**, com mais moedas, e não uma troca de um dia para o outro.",
+   "example": "Um país deve 100 milhões de dólares e recebe impostos na sua moeda, a 10 por dólar: deve mil milhões. Os juros americanos sobem, o dólar fortalece e passa a valer 13. A dívida é agora de 1300 milhões. Não pediu mais nada. Pagará com menos escolas uma decisão tomada em Washington.",
+   "application": "Quando leres \"o fim do dólar\", faz três perguntas. Que uso está em causa: reservas, comércio ou dívidas? Que valor tinha há dez anos? E qual é a alternativa, com um mercado grande e aberto? Aplica o mesmo a qualquer anúncio de fim de um líder: uma queda lenta não se vê num só dia.",
+   "extra": "As percentagens de reservas também mudam sem ninguém vender nada. Se o euro sobe face ao dólar, a parte guardada em euros passa a valer mais dólares, e a fatia do dólar encolhe no papel.",
+   "sources": [
+    {
+     "title": "Currency Composition of Official Foreign Exchange Reserves, 2026Q3",
+     "author": "Fundo Monetário Internacional",
+     "year": 2026,
+     "url": "https://data.imf.org/en/news/imf%20data%20brief%20december%2021"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque usam empresas de dois países não americanos o dólar entre si?",
+     "options": [
+      "Porque a lei internacional o exige",
+      "Porque é a única moeda que não perde valor",
+      "Porque quase todos o aceitam e há um mercado enorme para o trocar",
+      "Porque os Estados Unidos pagam a diferença"
+     ],
+     "answer": 2,
+     "explanation": "É um efeito de rede, apoiado num mercado grande e aberto."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque pode o uso do dólar como arma enfraquecê-lo a longo prazo?",
+     "answer": "Porque dá a outros países uma razão para procurar outras moedas, ouro ou sistemas de pagamento próprios, de modo a ficarem menos expostos. O poder vem de todos o usarem.",
+     "explanation": "Até agora, a mudança tem sido lenta."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Dólar nas reservas mundiais",
+     "back": "Cerca de 56% no terceiro trimestre de 2026, contra mais de 70% por volta de 2000."
+    },
+    {
+     "id": "f2",
+     "front": "Privilégio exorbitante",
+     "back": "Vantagem de quem emite a moeda que todos querem guardar, sobretudo crédito mais barato."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-18",
+   "date": "2027-05-18",
+   "day": 138,
+   "title": "A guerra da água que quase nunca acontece",
+   "theme": "Geopolítica",
+   "category": "ciencia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Distinguir tensão por água de guerra por água",
+    "Explicar porque um rio força à cooperação"
+   ],
+   "concept": "Diz-se há décadas que as próximas guerras serão pela água. Os registos mostram muita tensão, muitos acordos e quase nenhuma guerra entre países.",
+   "explanation": "O Egito é um deserto com um rio no meio. Quase toda a sua água vem do Nilo, e a maior parte desse caudal nasce nas terras altas da Etiópia. Em setembro de 2025, a Etiópia inaugurou no Nilo Azul a maior barragem hidroelétrica de África, com 5150 megawatts. Para uns, é a luz que falta a dezenas de milhões de pessoas. Para outros, uma mão estranha na torneira. As conversas duram desde 2011 e, até ao fim de 2026, não deram um acordo vinculativo sobre anos de seca.\n\nVai haver guerra? Investigadores da Universidade do Oregon, com Aaron Wolf, juntaram os registos de meio século de contactos entre países por causa da água. Encontraram **1228 episódios de cooperação e 507 de conflito**, a maior parte só de palavras. Violência, 37 vezes, a maioria entre Israel e os vizinhos. No mesmo período, assinaram-se 157 tratados.\n\nPorquê? Porque um rio tem uma geografia teimosa. Quem está a montante não pode mudar o rio de sítio, e quem está a jusante não o pode conquistar todo. Invadir por água custa mais do que ir buscá-la de outra forma: um quilo de trigo leva mais de mil litros, e por isso **importar comida é importar água**. E os dois vão ser vizinhos para sempre. É a sombra do futuro do dia 4.\n\nTrês cautelas. O passado não garante o futuro: há mais gente, mais barragens e um clima diferente. A ausência de guerra **não é justiça**: por vezes o mais forte impõe, e o mais fraco cala. E a violência existe, mas noutra escala, entre aldeias, pastores e agricultores, dentro dos países, onde poucos a contam.\n\nOs melhores acordos não dividem litros, que mudam todos os anos. Dividem **regras**: o que se faz num ano seco, quem mede, a quem se pergunta.",
+   "example": "Um tratado dá 50 unidades a cada país, porque o rio costuma ter 100. Num ano seco vêm 60. Quem está a montante tira as suas 50 e passam 10. Cumpriu-se o texto e rebentou a crise. Se o acordo dissesse \"metade do que vier, medido em conjunto\", ficariam 30 e 30. Dói aos dois, e ambos sabem porquê.",
+   "application": "Procura um acordo teu que divide quantidades fixas de algo que varia: horas de ajuda, lucros, tempo de férias. Pergunta o que acontece num ano mau. Reescreve-o com uma regra para a escassez e com alguém, aceite por todos, a medir. Faz isso num ano bom, quando ninguém está com sede.",
+   "extra": "O tratado do Indo, de 1960, entre a Índia e o Paquistão, sobreviveu a várias guerras. Em 2025, depois de um atentado em Caxemira, a Índia declarou suspensa a sua participação, o que o Paquistão considera ilegal. Os acordos resistentes também têm limites.",
+   "sources": [
+    {
+     "title": "Water Can Be a Pathway to Peace, Not War",
+     "author": "Aaron Wolf, Annika Kramer, Alexander Carius e Geoffrey Dabelko, Wilson Center",
+     "year": 2006,
+     "url": "https://chinafellowship.wilsoncenter.org/sites/default/files/media/documents/publication/NavigatingPeaceIssue1.pdf"
+    },
+    {
+     "title": "Ethiopia's Renaissance mega-dam fuels energy hopes and regional anxiety",
+     "author": "Elodie Toto, Mongabay",
+     "year": 2026,
+     "url": "https://news.mongabay.com/2026/02/ethiopias-renaissance-mega-dam-fuels-energy-hopes-and-regional-anxiety/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que mostram os registos sobre água partilhada entre países na segunda metade do século XX?",
+     "options": [
+      "Mais cooperação do que conflito, e muito pouca violência entre países",
+      "Uma guerra por ano, em média",
+      "Nenhuma tensão",
+      "Que os tratados nunca são assinados"
+     ],
+     "answer": 0,
+     "explanation": "Houve 1228 episódios de cooperação e 507 de conflito, a maioria só verbais. Isso não garante que continue assim."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é melhor um acordo que divida regras do que um que divida quantidades fixas?",
+     "answer": "Porque o caudal muda todos os anos. Quantidades fixas falham precisamente nos anos secos, quando o acordo mais falta faz. Regras de partilha e de medição adaptam-se ao que houver.",
+     "explanation": "Vale para qualquer recurso que varia."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Água entre países",
+     "back": "Muita tensão e muitos tratados. Guerras declaradas por água, quase nenhuma."
+    },
+    {
+     "id": "f2",
+     "front": "Água virtual",
+     "back": "A água gasta a produzir um bem. Importar cereais é importar água."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-19",
+   "date": "2027-05-19",
+   "day": 139,
+   "title": "Pôr em comum o que servia para a guerra",
+   "theme": "Geopolítica",
+   "category": "historia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a ideia da Declaração Schuman",
+    "Discutir o que se pode concluir da paz europeia"
+   ],
+   "concept": "Em 1950, a França propôs à Alemanha pôr em comum o carvão e o aço. Não era sobretudo por dinheiro. Era para que uma guerra deixasse de ser possível.",
+   "explanation": "Há dez dias foi o Dia da Europa. O que se festeja é uma declaração lida em Paris, a 9 de maio de 1950, numa sala com jornalistas e sem microfones que gravassem. Teve de ser repetida mais tarde para haver registo.\n\nO contexto era sombrio. Em setenta anos, a França e a Alemanha tinham combatido três vezes. A Alemanha Ocidental começava a recuperar, e os franceses temiam-na. Castigá-la, como em 1919, tinha corrido mal. Deixá-la à solta assustava.\n\nA ideia veio de Jean Monnet, que nunca fora eleito para nada, e foi lida pelo ministro Robert **Schuman**, nascido e criado no Luxemburgo, filho de um loreno, de uma região que mudara de país. Em vez de discutir quem ficava com o carvão e o aço, matéria dos canhões, punham-se **ambos sob uma Alta Autoridade comum**, aberta a outros. Assim, dizia o texto, uma guerra entre os dois tornar-se-ia \"não só impensável mas materialmente impossível\".\n\nRepara no método. Não se pediu às pessoas que se amassem. A Europa, diz a declaração, far-se-á por **realizações concretas** que criem uma \"solidariedade de facto\". Primeiro o interesse, depois o hábito, e a confiança só no fim. Seis países assinaram em 1951. Foi o começo do que é hoje a União Europeia.\n\nFoi isso que trouxe a paz? É tentador dizer que sim. Mas houve outras causas ao mesmo tempo: as tropas americanas, o medo da União Soviética, o dinheiro do Plano Marshall, o cansaço de duas guerras, as armas nucleares, a democracia. Ninguém pode repetir a história sem uma delas. O mais justo é dizer que ajudou a **tornar estável** uma paz que nasceu de várias coisas.\n\nE o preço? Decidir em comum é lento, distante e às vezes frustrante. Quem critica isso tem razões. Quem as ouve deve lembrar-se da alternativa anterior.",
+   "example": "Dois irmãos zangados herdam uma oficina. Um advogado divide-a a meio: um fica com as máquinas, o outro com as chaves. Outro propõe contas abertas e as duas assinaturas para cada compra grande. Não se tornam amigos. Mas nenhum pode arruinar o outro às escondidas, e ao fim de dez anos já almoçam juntos.",
+   "application": "Pensa numa relação desconfiada, entre dois departamentos ou dois vizinhos, e procura uma coisa pequena e útil que possam gerir em conjunto, com informação aberta aos dois. Um calendário, uma ferramenta, uma lista. Não comeces pelo tema mais difícil. Começa pelo que dá resultado em duas semanas.",
+   "extra": "Portugal aderiu em 1986, no mesmo dia que Espanha. O Reino Unido, convidado em 1950, ficou de fora, entrou em 1973 e saiu em 2020.",
+   "sources": [
+    {
+     "title": "Declaração Schuman, maio de 1950",
+     "author": "União Europeia",
+     "year": 1950,
+     "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_pt"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque se escolheram o carvão e o aço?",
+     "options": [
+      "Porque eram as únicas mercadorias da Europa",
+      "Porque não tinham valor económico",
+      "Porque eram a base da produção de armas, e pô-los em comum dificultava preparar uma guerra",
+      "Porque a Alemanha já não os produzia"
+     ],
+     "answer": 2,
+     "explanation": "Quem partilha a gestão do aço vê o que o outro está a fazer com ele."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é arriscado dizer que a integração europeia, sozinha, trouxe a paz?",
+     "answer": "Porque no mesmo período atuaram outras causas, como a presença americana, a ameaça soviética, as armas nucleares e a democratização. Não há uma Europa igual, sem integração, com que comparar.",
+     "explanation": "Pode ter sido importante sem ter sido a única."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Declaração Schuman",
+     "back": "9 de maio de 1950. Propõe gerir em comum o carvão e o aço franceses e alemães."
+    },
+    {
+     "id": "f2",
+     "front": "Solidariedade de facto",
+     "back": "Confiança criada por realizações concretas e interesses comuns, e não por declarações."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-20",
+   "date": "2027-05-20",
+   "day": 140,
+   "title": "A bandeira e as sondagens",
+   "theme": "Geopolítica",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o efeito de união em torno da bandeira",
+    "Reconhecer explicações rivais"
+   ],
+   "concept": "Uma crise externa costuma fazer subir a popularidade de quem governa, mesmo que nada tenha resolvido. E costuma durar pouco.",
+   "explanation": "A 10 de setembro de 2001, 51% dos americanos aprovavam o trabalho de George W. Bush. Duas semanas depois, eram 90%. O presidente era o mesmo. O que mudou foi o mundo à volta.\n\nEm 1970, John Mueller deu nome ao fenómeno: **união em torno da bandeira**. Acontece com factos internacionais, repentinos e dramáticos, que envolvem diretamente o chefe do governo. Kennedy subiu de 61 para 76% com a crise de Cuba. Zelensky, segundo sondagens, passou de cerca de 30 para 90% em 2022. Putin também subiu nesse ano, embora num regime que persegue opositores uma sondagem meça igualmente o medo de responder.\n\nPorque acontece? Há duas explicações. A primeira é **psicológica**: sob ameaça, deixamos de ver um político e passamos a ver o símbolo do grupo. A segunda é **política**: nesses dias, a oposição cala-se. Sem críticas para citar, as notícias parecem um consenso, e quem as ouve conclui que está tudo de acordo. As duas parecem verdadeiras: a primeira explica melhor porque começa, a segunda porque acaba.\n\nE acaba quase sempre. Ao fim de uns meses, os números voltam ao que eram. O pai de Bush tinha 89% depois da Guerra do Golfo, em 1991, e perdeu as eleições no ano seguinte, com a economia em baixo.\n\nEntão os governos provocam crises para subir nas sondagens? É a teoria da **guerra de diversão**, e faz bons filmes. As provas são fracas e contraditórias. Uma guerra é um modo caro e incerto de ganhar umas semanas de popularidade. Convém considerar a hipótese e não partir dela.\n\nO lado mais útil está em ti. Nos dias em que todos concordam e perguntar parece uma traição, tomam-se decisões que ficam por muitos anos. A lealdade ao grupo e o silêncio **não são a mesma coisa**.",
+   "example": "Uma empresa sofre um ataque informático. Durante um mês, ninguém critica a direção: \"agora temos de estar unidos\". Nesse mês, aprova-se um contrato de cinco anos sem comparar preços. Quando a união passa, o contrato fica. Teria bastado uma frase na ata: \"decisão provisória, a rever em 90 dias\".",
+   "application": "Na próxima emergência, no trabalho ou no país, separa duas listas: o que tem de ser decidido hoje e o que só parece urgente. Para a segunda, pede uma data de revisão. E faz pelo menos uma pergunta incómoda, com respeito. Se fores tu a mandar, agradece-a em voz alta.",
+   "extra": "O efeito nem sempre aparece. Depende de a oposição apoiar, de haver um culpado externo claro e de quão dividido está já o país.",
+   "sources": [
+    {
+     "title": "Rally 'round the flag effect",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rally_%27round_the_flag_effect"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que costuma acontecer à popularidade de um governante depois de uma crise externa repentina?",
+     "options": [
+      "Desce logo e não recupera",
+      "Não se altera",
+      "Sobe para sempre",
+      "Sobe depressa e, passados alguns meses, tende a regressar ao valor anterior"
+     ],
+     "answer": 3,
+     "explanation": "O pico não mede a qualidade das decisões. O caso de Bush pai, em 1991 e 1992, mostra como desaparece."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque ajuda o silêncio da oposição a explicar o efeito?",
+     "answer": "Porque as notícias relatam menos críticas e dão a impressão de que há consenso. Quem se guia pelas posições dos políticos em que confia não ouve razões para discordar. Quando as críticas voltam, o apoio desce.",
+     "explanation": "Completa a explicação psicológica, e não a substitui."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "União em torno da bandeira",
+     "back": "Subida rápida e passageira do apoio a quem governa durante uma crise externa."
+    },
+    {
+     "id": "f2",
+     "front": "Guerra de diversão",
+     "back": "Ideia de que se provocam conflitos para distrair de problemas internos. As provas são fracas."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-21",
+   "date": "2027-05-21",
+   "day": 141,
+   "title": "O sinal mais fraco de que o mundo depende",
+   "theme": "Geopolítica",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar como funciona o GPS",
+    "Distinguir bloqueio de falsificação de sinal"
+   ],
+   "concept": "O GPS é um conjunto de relógios no céu. O sinal chega tão fraco que um aparelho pequeno o pode calar, ou imitar.",
+   "explanation": "O teu telemóvel não pergunta aos satélites onde estás. Só escuta. Cada satélite repete sem parar: \"sou este, estou aqui, são tantas horas\". O aparelho compara a hora a que a mensagem saiu com aquela a que chegou e, como a luz tem velocidade conhecida, calcula a distância. Com quatro satélites, resolve as três coordenadas e acerta o próprio relógio.\n\nUm erro de um milionésimo de segundo dá 300 metros. Por isso há **relógios atómicos** a bordo. E é por isso que o sistema serve também para outra coisa: dar a **hora exata** a redes elétricas, bancos e telecomunicações. Muitos utilizadores nem sabem que dependem dele.\n\nO problema é a distância. Os satélites estão a 20 mil quilómetros, e o sinal chega ao chão mais fraco do que o ruído de fundo. Um emissor mais perto, no mesmo tom, abafa-o. É o **bloqueio**: o recetor fica perdido, e sabe-o. Pior é a **falsificação**: sinais falsos com aspeto de verdadeiros. O recetor continua confiante e está enganado. O avião acha que está noutro sítio.\n\nNasceu como sistema militar americano. A Rússia tem outro, a China outro, e a Europa o Galileo, de gestão civil. Ninguém quer depender de um interruptor alheio.\n\nNos últimos anos, as interferências multiplicaram-se junto a zonas de guerra: Báltico, mar Negro, Médio Oriente. Em 2024 contaram-se mais de 430 mil na aviação. Muitas servem para desviar drones, e os aviões e navios civis passam a ser **danos colaterais**.\n\nCaem aviões por isso? Os aviões têm outros meios: sensores de movimento, rádios em terra, controladores e pilotos treinados. É um risco acrescido, e não um desastre certo. A resposta é a de sempre: não depender de uma só fonte, e reparar quando duas discordam.",
+   "example": "Segues o telemóvel numa serra com nevoeiro. O bloqueio é o ecrã dizer \"sem sinal\": paras e tiras o mapa. A falsificação é o ponto azul continuar a andar, trezentos metros ao lado do caminho. A primeira falha protege-te. Na segunda, só te salva reparares que o rio devia estar à esquerda.",
+   "application": "Faz hoje um percurso conhecido sem navegação e nota três referências que não conhecias. Antes da próxima viagem longa, descarrega o mapa para uso sem rede e guarda por escrito a morada e um telefone. E treina o hábito principal: de vez em quando, compara o ecrã com o mundo.",
+   "extra": "A relatividade é necessária aqui. Os relógios em órbita andam cerca de 38 milionésimos de segundo por dia mais depressa do que os do chão. Sem correção, o erro cresceria uns 10 quilómetros por dia.",
+   "sources": [
+    {
+     "title": "Aviation, satellite systems, jamming and spoofing",
+     "author": "RTÉ Brainstorm",
+     "year": 2026,
+     "url": "https://rte.ie/brainstorm/2026/0413/1567940-aviation-satellite-systems-jamming-spoofing-interference-disruption/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque é a falsificação do sinal mais perigosa do que o bloqueio?",
+     "options": [
+      "Porque o recetor continua a mostrar uma posição, errada, sem dar sinal de falha",
+      "Porque destrói o satélite",
+      "Porque gasta mais bateria",
+      "Porque só afeta telemóveis"
+     ],
+     "answer": 0,
+     "explanation": "Uma falha visível leva-te a procurar outra fonte. Uma resposta falsa e segura, não."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque precisa um recetor de quatro satélites, e não de três?",
+     "answer": "Porque, além das três coordenadas do espaço, tem de determinar o erro do seu próprio relógio, que não é atómico. São quatro incógnitas.",
+     "explanation": "O problema da posição é, no fundo, um problema de tempo."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Bloqueio e falsificação",
+     "back": "O bloqueio cala o sinal. A falsificação imita-o e engana sem aviso."
+    },
+    {
+     "id": "f2",
+     "front": "Como sabe o GPS onde estás?",
+     "back": "Mede o tempo que os sinais de pelo menos quatro satélites demoram a chegar."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-22",
+   "date": "2027-05-22",
+   "day": 142,
+   "title": "Prever o mundo sem ser adivinho",
+   "theme": "Geopolítica",
+   "category": "pratica",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Transformar uma opinião numa previsão verificável",
+    "Usar uma taxa de base e atualizá-la"
+   ],
+   "concept": "Prever acontecimentos políticos treina-se. Quem acerta mais não tem informação secreta. Faz perguntas precisas, começa pela frequência e corrige-se.",
+   "explanation": "\"A situação pode agravar-se.\" Esta frase nunca falha, e por isso não serve para nada. Quem fala assim não pode aprender, porque nunca descobre que errou.\n\nEntre 2011 e 2015, os serviços de informações americanos financiaram um torneio invulgar: milhares de voluntários a prever centenas de acontecimentos mundiais, com pontuação. O grupo de Philip Tetlock e Barbara Mellers ganhou. Os melhores 2%, os **superprevisores**, eram gente comum e curiosa, e cerca de 70% deles mantiveram o nível no ano seguinte. Não foi só sorte.\n\nO que faziam? Quatro coisas que podes copiar.\n\n**Perguntas com data e juiz.** Em vez de \"haverá paz?\", \"será assinado um cessar-fogo por ambos os governos até 31 de dezembro?\"\n\n**Começar por fora.** De quantas crises parecidas, quantas acabaram assim? É a **taxa de base**, a classe de referência de abril. Segundo a análise dos dados, foi a parte da formação mais ligada ao sucesso.\n\n**Ajustar por dentro.** O que tem este caso de diferente? Aqui, contém-te: tudo parece especial visto de perto.\n\n**Atualizar pouco e muitas vezes.** Uma notícia raramente justifica passar de 20 para 80%. Mas dez notícias podem fazê-lo, passo a passo.\n\nA formação foi curta, cerca de uma hora, e melhorou os resultados em 6 a 11%. Trabalhar em equipa ajudou ainda mais, desde que as pessoas discordassem com educação.\n\nOs limites são sérios. As perguntas do torneio tinham prazos de meses. A cinco anos ou mais, ninguém mostrou ser muito melhor do que uma regra simples. E os acontecimentos que mudam tudo são os que têm poucos casos parecidos.\n\nO ganho principal não é acertar mais. É ficares a saber **quanto** podes confiar em ti.",
+   "example": "Pergunta: o governo do país Z cai até dezembro? Por fora: nos últimos 30 anos, em média, caiu em 1 de cada 5 anos. Começas em 20%. Por dentro: perdeu ontem um parceiro de coligação. Sobes para 35, não para 90. Em junho, o orçamento é aprovado: desces para 25. Em dezembro, vês o resultado e anotas.",
+   "application": "Escreve hoje três previsões internacionais que se decidam até ao fim do ano, com data, critério claro e percentagem. Junta a taxa de base que usaste. Marca no calendário uma revisão mensal, de cinco minutos. Podes usar a folha de confiança que começaste em fevereiro.",
+   "extra": "Dizer 70% e não acontecer não é um erro. Se em dez previsões de 70% acertares sete, estás bem calibrado. Se acertares todas, foste tímido.",
+   "sources": [
+    {
+     "title": "Evidence on good forecasting practices from the Good Judgment Project",
+     "author": "Daniel Kokotajlo, AI Impacts",
+     "year": 2019,
+     "url": "https://aiimpacts.org/?p=1260"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Qual destas é uma previsão verificável?",
+     "options": [
+      "A tensão vai continuar a aumentar",
+      "É possível que haja mudanças importantes",
+      "Os dois governos assinam um cessar-fogo até 30 de setembro: 30%",
+      "O conflito terá consequências graves"
+     ],
+     "answer": 2,
+     "explanation": "Tem acontecimento, data e probabilidade. As outras nunca poderão ser dadas como erradas."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se deve começar pela taxa de base e só depois olhar para o caso concreto?",
+     "answer": "Porque os pormenores do caso são vívidos e levam a exagerar. A frequência em casos parecidos dá um ponto de partida realista, que depois se ajusta com moderação.",
+     "explanation": "É o mesmo método usado para estimar obras e prazos."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Taxa de base",
+     "back": "Com que frequência algo aconteceu em casos parecidos. É o ponto de partida de uma previsão."
+    },
+    {
+     "id": "f2",
+     "front": "Boa previsão política",
+     "back": "Pergunta com data e critério, começo por fora, ajuste por dentro, pequenas atualizações."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-23",
+   "date": "2027-05-23",
+   "day": 143,
+   "title": "O dever de não ficar a ver",
+   "theme": "Geopolítica",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Expor o dilema entre soberania e proteção",
+    "Comparar os erros de agir e de não agir"
+   ],
+   "concept": "No Ruanda, o mundo não interveio, e morreram centenas de milhares. Na Líbia, interveio, e o país desfez-se. Nenhum dos casos resolve o outro.",
+   "explanation": "Em abril de 1994 começou no Ruanda o assassinato organizado da minoria tutsi e de quem se opunha. Estavam lá capacetes azuis, com ordens para não intervir. Em vez de os reforçar, o Conselho de Segurança reduziu-os a algumas centenas. Em cerca de cem dias, morreram mais de 800 mil pessoas, segundo as estimativas mais citadas; outras são mais baixas. Dirigentes de vários países pediram depois desculpa.\n\nDessa vergonha nasceu uma ideia, aceite pelos governos nas Nações Unidas em 2005: a **responsabilidade de proteger**. A soberania não é só um direito. É também um dever de proteger quem lá vive. Se um Estado falha claramente perante um genocídio ou crimes parecidos, o dever passa para os outros. Primeiro, com meios pacíficos. Em último caso, pela força, com autorização do Conselho de Segurança.\n\nEm 2011, na Líbia, foi usada. O Conselho autorizou proteger civis em Bengasi. A operação acabou por ajudar a derrubar Kadhafi, e depois não havia plano. Seguiram-se anos de guerra. Rússia e China, que se tinham abstido, sentiram-se enganadas. Na Síria, pouco depois, os vetos repetiram-se.\n\nO argumento **contra** intervir é sério. Os fortes escolhem onde têm interesses. As bombas também matam inocentes. Poucas democracias nasceram de fora. E quem abre a exceção abre-a para todos: também quem invade por ambição dirá que vai proteger alguém.\n\nO argumento **a favor** também. Uma regra que manda assistir a um genocídio não pode ser a última palavra. Não agir é igualmente uma escolha, com vítimas que não aparecem em nenhuma conta.\n\nRepara numa assimetria. Se intervéns, vês os mortos que causaste e nunca os que evitaste. Se não intervéns, é o contrário. Um juízo honesto tem de perguntar pelos **dois mundos**, incluindo o que não aconteceu.",
+   "example": "Vês da janela uma briga em que um homem está a ser espancado. Descer pode salvá-lo, ou acabar com dois feridos. Fechar a cortina deixa-te limpo. Entre os dois há mais opções: gritar, chamar a polícia, acender as luzes, descer com vizinhos. Muitos debates sobre intervir falham por só mostrarem as duas pontas.",
+   "application": "Revisão da semana: pensa numa situação em que não agiste. Escreve o que podia ter corrido pior se agisses, e o que correu mal por não agires. Procura a opção intermédia que não viste. Serve para o futuro: as opções do meio são mais fáceis de encontrar com calma do que no momento.",
+   "extra": "No fim de 1978, o Vietname invadiu o Camboja e, em janeiro de 1979, pôs fim ao regime dos Khmers Vermelhos, que matara mais de um milhão de pessoas. Fê-lo sobretudo por razões próprias e foi condenado por muitos países. Uma ação pode salvar vidas sem ter uma intenção pura.",
+   "sources": [
+    {
+     "title": "The Rise and Fall of the Responsibility to Protect",
+     "author": "Council on Foreign Relations, CFR Education",
+     "year": 2023,
+     "url": "https://www.cfr.org/education/learn/timelines/rise-and-fall-responsibility-protect"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que muda a responsabilidade de proteger na ideia de soberania?",
+     "options": [
+      "Elimina as fronteiras",
+      "Entende-a também como um dever para com a população, e não só como um direito",
+      "Autoriza qualquer país a invadir outro",
+      "Dá a soberania às Nações Unidas"
+     ],
+     "answer": 1,
+     "explanation": "Em caso de falha grave, outros devem agir, primeiro por meios pacíficos e, para usar a força, com autorização do Conselho de Segurança."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque é difícil comparar honestamente intervir com não intervir?",
+     "answer": "Porque só vemos as consequências do que aconteceu. Os mortos evitados por uma intervenção, ou os que teria causado, são invisíveis e têm de ser estimados, com muita incerteza.",
+     "explanation": "Cada lado do debate tende a contar só as vítimas que lhe dão razão."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 17: porque é o dólar tão usado fora dos Estados Unidos?",
+     "answer": "Porque quase todos o aceitam e existe um mercado grande e aberto para o guardar e trocar. Cada utilizador torna-o mais útil para os outros.",
+     "explanation": "A mesma rede dá poder a quem a controla."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 20: porque convém rever decisões tomadas durante uma crise?",
+     "answer": "Porque nesses momentos há menos crítica e mais união em torno de quem decide. Medidas permanentes podem passar sem exame.",
+     "explanation": "Pede uma data de revisão."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Responsabilidade de proteger",
+     "back": "Aceite na ONU em 2005: o Estado tem o dever de proteger a sua população e, se falhar gravemente, os outros devem agir."
+    },
+    {
+     "id": "f2",
+     "front": "Ruanda e Líbia",
+     "back": "Um mostra o custo de não agir. A outra, o de agir sem plano para o depois."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-24",
+   "date": "2027-05-24",
+   "day": 144,
+   "title": "Raras não são, e no entanto",
+   "theme": "Geopolítica",
+   "category": "economia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar onde está o poder numa cadeia mineral",
+    "Avaliar o custo de reduzir uma dependência"
+   ],
+   "concept": "As terras raras existem em muitos países. O que é raro é a indústria suja, difícil e barata que as separa. Quem ficou com ela ficou com o poder.",
+   "explanation": "Num auscultador, num carro elétrico, numa turbina e num míssil há ímanes pequenos e muito fortes. Levam neodímio e outros elementos das **terras raras**, um grupo de dezassete metais com nomes de livro de magia. Não são raros na crosta: alguns são mais comuns do que o chumbo. Estão é muito dispersos e quase sempre misturados, com químicas tão parecidas que separá-los exige centenas de etapas, ácidos e resíduos por vezes radioativos.\n\nNos anos 1980, os Estados Unidos lideravam. A China investiu, aceitou os custos ambientais e vendeu mais barato. As outras minas fecharam. Ninguém foi obrigado: cada comprador **poupou uns cêntimos**. Em 2024, segundo a Agência Internacional de Energia, a China extraía 60% das terras raras para ímanes, refinava 91% e fabricava 94% dos ímanes.\n\nRepara na escada. A mina conta menos do que a fábrica. Ter minério e mandá-lo refinar a outro país não resolve nada.\n\nEm 2010, durante uma disputa por ilhas, as entregas ao Japão foram interrompidas, e os preços dispararam. A China negou ter imposto um embargo. O Japão respondeu com paciência: reservas, reciclagem, ímanes com menos metal raro, investimento numa mina australiana. Reduziu muito a dependência. **Não a eliminou**, mais de dez anos depois.\n\nEm 2025, em plena guerra comercial, a China passou a exigir licenças, e fábricas de automóveis na Europa e na América chegaram a parar. Parte das medidas foi suspensa até janeiro de 2027. As licenças de abril de 2025, para sete elementos, continuavam em vigor no fim de 2026. Vê como está hoje.\n\nÉ uma arma de uso difícil. Cada vez que se mostra, os outros têm mais razões para construir alternativas. Mas estas levam anos, e se o preço voltar a descer, ninguém as paga. A segurança é um **seguro**: parece dinheiro perdido até ao dia em que não é.",
+   "example": "Um íman custa 2 euros na China e 3 noutro sítio. Um carro leva cerca de 50. Comprar fora custa mais 50 euros num carro de 30 mil: menos de 0,2%. Parece óbvio pagar. Mas cada marca olha para a do lado, que não paga. Sem uma regra comum ou um apoio, todas escolhem o mais barato, e todas param no mesmo dia.",
+   "application": "Escolhe algo de que dependas e calcula duas coisas: quanto custaria por ano ter uma segunda opção e quanto te custaria ficar um mês sem a primeira. Multiplica a segunda por uma probabilidade que te pareça honesta. Compara. Às vezes o seguro vale a pena, e às vezes não. O erro é nunca ter feito a conta.",
+   "extra": "O nome vem do século XVIII. \"Terras\" chamava-se aos óxidos, e o primeiro mineral foi encontrado em Ytterby, uma aldeia sueca que deu nome a quatro elementos: ítrio, itérbio, térbio e érbio.",
+   "sources": [
+    {
+     "title": "Rare Earth Elements: Executive summary",
+     "author": "Agência Internacional de Energia",
+     "year": 2026,
+     "url": "https://www.iea.org/reports/rare-earth-elements/executive-summary"
+    },
+    {
+     "title": "Japan's rare earth minerals dependency",
+     "author": "Fórum Económico Mundial",
+     "year": 2023,
+     "url": "https://www.weforum.org/stories/2023/10/japan-rare-earth-minerals/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Onde está sobretudo o poder da China nas terras raras?",
+     "options": [
+      "Em ser o único país com minério",
+      "Em ter patentes sobre os elementos",
+      "Em consumir mais ímanes do que os outros",
+      "Na refinação e no fabrico de ímanes, mais do que nas minas"
+     ],
+     "answer": 3,
+     "explanation": "Extrai cerca de 60%, mas refina 91% e fabrica 94% dos ímanes. Minas noutros países não chegam sem as etapas seguintes."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque não resolve o mercado sozinho este tipo de dependência?",
+     "answer": "Porque cada empresa poupa ao comprar o mais barato e o risco é partilhado por todas. Quem pagar mais por segurança perde clientes para quem não paga, embora todas ganhassem se houvesse alternativas.",
+     "explanation": "É uma externalidade, como as de janeiro."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Terras raras",
+     "back": "Dezassete metais pouco concentrados e difíceis de separar, essenciais para ímanes fortes."
+    },
+    {
+     "id": "f2",
+     "front": "Parte da China nos ímanes de terras raras",
+     "back": "Cerca de 94% em 2024, e 91% da refinação."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-25",
+   "date": "2027-05-25",
+   "day": 145,
+   "title": "Doze mil bombas e nenhuma usada",
+   "theme": "Geopolítica",
+   "category": "ciencia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Explicar a lógica da dissuasão nuclear",
+    "Avaliar o que o silêncio desde 1945 prova"
+   ],
+   "concept": "Desde 1945, nenhuma arma nuclear foi usada em guerra. Pode ser porque a dissuasão funciona, porque há um tabu ou porque tivemos sorte.",
+   "explanation": "Uma bomba de fissão junta depressa urânio ou plutónio suficiente para que a reação em cadeia de abril deixe de estar controlada. Uma termonuclear usa essa explosão para fundir hidrogénio, e pode ser centenas de vezes mais forte do que a de Hiroxima. A física já não é segredo. O difícil é obter o material.\n\nEm janeiro de 2026, segundo o instituto sueco SIPRI, havia cerca de **12 200 ogivas** em nove países, a grande maioria russas e americanas. Nos anos 1980 eram umas 70 mil. Mais de duas mil estavam prontas a partir em pouco tempo. Em fevereiro de 2026 expirou o último tratado que limitava as das duas maiores potências.\n\nA lógica chama-se **dissuasão**. Se eu puder responder mesmo depois de atacado, atacar-me é suicídio. Por isso se escondem mísseis em submarinos: não servem para ganhar, servem para que ninguém comece. Daqui sai um paradoxo desconfortável. Uma defesa perfeita assusta, porque tira ao outro a resposta. E uma ameaça só resulta se parecer credível, embora cumpri-la seja uma loucura.\n\nFuncionou? Os Estados Unidos e a União Soviética nunca se combateram em guerra aberta. Mas só temos **uma** história para estudar. Outros veem um **tabu**: usá-las tornou-se impensável, até quando havia vantagem militar. E há quem fale de sorte. No dia 13 viste um submarino. Em 1983, um oficial soviético, Stanislav Petrov, viu no ecrã cinco mísseis americanos e julgou que era falso alarme. Era.\n\nSe alguém atravessar uma estrada de olhos fechados oitenta vezes e chegar vivo, concluis que é seguro?\n\nQuem defende as armas pergunta o que as substituiria. Quem as recusa lembra que um risco pequeno, repetido todos os anos, acaba por acontecer. Podes não ter a resposta. Convém saberes que ambos falam a sério.",
+   "example": "Supõe um risco de 1% por ano. Parece pouco. Em 80 anos, a hipótese de nunca acontecer é 0,99 elevado a 80, cerca de 45%. Ou seja, termos chegado aqui não surpreende, mesmo com um risco enorme. Com 0,1% por ano, seria 92%. Os oitenta anos de silêncio não chegam para distinguir as duas hipóteses.",
+   "application": "Procura na tua vida um risco pequeno que repetes: o telemóvel ao volante, um atalho no trabalho. Estima a hipótese por vez e calcula para mil vezes: 1 menos (1 menos p) elevado a 1000. O \"nunca me aconteceu nada\" é um argumento fraco. Escolhe um e elimina-o esta semana.",
+   "extra": "A África do Sul construiu seis bombas e desmantelou-as por volta de 1990. A Ucrânia, a Bielorrússia e o Cazaquistão entregaram à Rússia as armas soviéticas que tinham no seu território.",
+   "sources": [
+    {
+     "title": "SIPRI Yearbook 2026, comunicado de imprensa",
+     "author": "Stockholm International Peace Research Institute",
+     "year": 2026,
+     "url": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque não prova o silêncio nuclear desde 1945 que o risco é muito baixo?",
+     "options": [
+      "Porque os registos são secretos",
+      "Porque um risco anual considerável é também compatível com oitenta anos sem uso",
+      "Porque as bombas nunca funcionaram",
+      "Porque houve muitas guerras nucleares escondidas"
+     ],
+     "answer": 1,
+     "explanation": "Com 1% por ano, haveria ainda cerca de 45% de hipóteses de nada ter acontecido. Uma só história diz pouco."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se escondem mísseis nucleares em submarinos?",
+     "answer": "Para que sobrevivam a um primeiro ataque e possam responder. Se o adversário souber que não consegue evitar a resposta, deixa de lhe compensar atacar primeiro.",
+     "explanation": "É a capacidade de segundo ataque, a base da dissuasão."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Dissuasão nuclear",
+     "back": "Evitar um ataque pela certeza de que haverá resposta, mesmo depois de atacado."
+    },
+    {
+     "id": "f2",
+     "front": "Ogivas no mundo, janeiro de 2026",
+     "back": "Cerca de 12 200, em nove países, segundo o SIPRI."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-26",
+   "date": "2027-05-26",
+   "day": 146,
+   "title": "O muro que caiu por causa de um papel mal lido",
+   "theme": "Geopolítica",
+   "category": "historia",
+   "difficulty": 1,
+   "minutes": 10,
+   "objectives": [
+    "Reconstruir a noite de 9 de novembro de 1989",
+    "Distinguir o acidente das causas profundas"
+   ],
+   "concept": "O muro de Berlim abriu-se numa noite por um engano numa conferência de imprensa. Mas um engano só derruba um muro que já não se aguentava.",
+   "explanation": "Berlim Leste, 9 de novembro de 1989, perto das sete da tarde. Uma conferência de imprensa aborrecida está a acabar. Günter Schabowski, dirigente do partido único, tira do bolso um papel que lhe deram à pressa. São novas regras para viajar. Os cidadãos podem pedir para sair, sem justificar. Um jornalista pergunta: a partir de quando? Schabowski não estivera na reunião. Folheia, hesita e responde: \"Que eu saiba... **imediatamente, sem demora**.\"\n\nEstava errado. As regras deviam entrar em vigor no dia seguinte, com pedidos, carimbos e filas. Mas as agências já escreviam que a fronteira estava aberta. Às oito, a televisão ocidental, que muitos viam no Leste, repetia-o.\n\nAs pessoas foram ver. Na passagem de Bornholmer Strasse eram centenas, depois milhares. Os guardas não tinham ordens. Telefonavam, e ninguém decidia. Por volta das onze e meia, o oficial de serviço, Harald Jäger, com medo de que a multidão fosse esmagada ou de que alguém disparasse, mandou **levantar a barreira**. Pouco depois da meia-noite, estavam todas abertas. Ninguém disparou.\n\nFoi então um acaso? A noite, sim. Agora a parte lenta. A economia afundava-se. Em maio, a Hungria começara a desmontar a sua vedação, e milhares fugiam por lá. Gorbatchov deixara claro que os tanques soviéticos não viriam. Em Leipzig, dezenas de milhares manifestavam-se todas as segundas-feiras, com velas, sabendo o que acontecera em Pequim em junho.\n\nCompara com um copo cheio até à borda. A última gota explica **quando** transborda. O resto explica **porquê**. Os livros gostam da gota, que tem cara e hora. Convém lembrar quem encheu o copo.\n\nE ninguém o previu. Em janeiro desse ano, o chefe do regime garantira que o muro duraria ainda cinquenta ou cem anos.",
+   "example": "Uma empresa cai depois de um email enviado por engano a todos os clientes. A história conta-se assim: \"foi o email\". Mas uma empresa saudável sobrevive a um email. Aquela tinha clientes zangados há dois anos, um produto antigo e três diretores que já não se falavam. Muda o email, e talvez caísse em março.",
+   "application": "Pega num acontecimento que mudou a tua vida e divide uma folha em duas: a gota, o que decidiu o dia, e o copo, o que o tornava provável. Faz o mesmo com um problema de agora. Que copo se está a encher, ainda sem gota? É aí que podes fazer alguma coisa.",
+   "extra": "Harald Jäger tinha ordens para deixar sair os mais barulhentos e carimbar-lhes o passaporte de modo a não poderem regressar. Alguns só queriam espreitar e voltar para casa, onde tinham filhos a dormir.",
+   "sources": [
+    {
+     "title": "Der 9. November 1989",
+     "author": "Nicholas Brautlecht, Bundeszentrale für politische Bildung",
+     "year": 2018,
+     "url": "https://www.bpb.de/themen/deutsche-einheit/deutsche-teilung-deutsche-einheit/43731/der-9-november-1989/"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que papel teve o erro de Schabowski na queda do muro?",
+     "options": [
+      "Decidiu o momento e a forma, sobre um regime já muito enfraquecido",
+      "Foi a única causa",
+      "Não teve qualquer efeito",
+      "Foi um plano secreto do governo"
+     ],
+     "answer": 0,
+     "explanation": "Sem a crise económica, as fugas, os protestos e a mudança soviética, um engano teria sido corrigido no dia seguinte."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque tendemos a dar demasiada importância à gota e pouca ao copo?",
+     "answer": "Porque a gota é um acontecimento único, com data, pessoas e drama, fácil de contar. As causas lentas são dispersas, sem rosto e exigem mais trabalho para as ver.",
+     "explanation": "Compara com a queda de Roma e com 1648."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "9 de novembro de 1989",
+     "back": "Um porta-voz anuncia por engano viagens livres \"imediatamente\", e a multidão faz abrir o muro."
+    },
+    {
+     "id": "f2",
+     "front": "A gota e o copo",
+     "back": "A gota explica quando acontece. O copo explica porque podia acontecer."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-27",
+   "date": "2027-05-27",
+   "day": 147,
+   "title": "Um rosto pesa mais do que um milhão",
+   "theme": "Geopolítica",
+   "category": "psicologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Explicar o entorpecimento perante grandes números",
+    "Avaliar um estudo famoso que não se confirmou"
+   ],
+   "concept": "Sentimos muito por uma pessoa e pouco por cem mil. A ideia tem apoio, mas a experiência mais famosa falhou quando a repetiram.",
+   "explanation": "Em setembro de 2015, a fotografia de Alan Kurdi, um menino sírio afogado numa praia turca, deu a volta ao mundo. A guerra durava há quatro anos e já tinha matado centenas de milhares de pessoas. Os números não tinham mudado nessa semana. Os donativos, sim, dispararam. E semanas depois voltaram a descer.\n\nOs psicólogos falam da **vítima identificável**. Num estudo de 2007, estudantes receberam cinco dólares e um pedido de ajuda contra a fome. Uns leram sobre uma menina chamada Rokia e deram, em média, cerca de 2,40 dólares. Outros leram estatísticas de milhões: pouco mais de um dólar. O surpreendente veio depois. Juntar os números à história de Rokia **baixou** o donativo.\n\nFoi citado milhares de vezes. Agora, o resto. Uma equipa repetiu mais tarde a experiência com muito mais gente e **não encontrou** a diferença. Análises de muitos estudos sugerem que o efeito existe, mas é pequeno e depende das condições, por exemplo quando há uma só pessoa, com fotografia, numa situação de pobreza.\n\nO que resta de pé? Uma dificuldade que podes testar em ti. A diferença entre zero e uma morte parece enorme. Entre 87 mil e 88 mil, não sentes nada, e são mil pessoas. O sentimento não sabe multiplicar.\n\nPorque importa em geopolítica? Porque decide que guerras aparecem na televisão. No fim de 2025 havia 41,6 milhões de refugiados e 68,6 milhões de deslocados dentro do seu país. O Sudão tinha o maior número destes últimos, e muito pouca atenção.\n\nA compaixão é um bom **alarme** e um mau **mapa**. Diz-te que algo importa. Não te diz onde fazes mais diferença. Para isso precisas dos números, mesmo que não te comovam.",
+   "example": "Duas campanhas pedem 50 euros. A primeira mostra um menino e gasta 45 em 50 na operação de uma criança. A segunda mostra um gráfico: redes contra mosquitos a 5 euros, dez famílias protegidas. A primeira emociona, a segunda rende mais. Não precisas de sentir o mesmo pelas duas. Precisas de não decidir só pelo que sentes.",
+   "application": "Quando um número grande te deixar indiferente, converte-o. Cem mil pessoas são quantos estádios, quantas vezes a tua terra? Se deres dinheiro ou tempo, decide uma vez por ano, com calma e com contas, a quem dás a maior parte. Deixa uma pequena fatia livre para as histórias que te apanharem.",
+   "extra": "A frase \"uma morte é uma tragédia, um milhão é uma estatística\" é atribuída a Estaline. Não há prova de que a tenha dito. É ela própria uma boa história a ganhar aos factos.",
+   "sources": [
+    {
+     "title": "Sympathy and callousness",
+     "author": "Deborah Small, George Loewenstein e Paul Slovic",
+     "year": 2007,
+     "url": "https://www.andrew.cmu.edu/user/gl20/GeorgeLoewenstein/Papers_files/pdf/SympathyCallousness.pdf"
+    },
+    {
+     "title": "Replication Atlas: Sympathy and callousness",
+     "author": "FORRT",
+     "url": "https://forrt.org/flora-replication-atlas/doi/10.1016/j.obhdp.2006.01.005/"
+    },
+    {
+     "title": "Global Trends 2025, comunicado de imprensa",
+     "author": "ACNUR",
+     "year": 2026,
+     "url": "https://www.unhcr.org/sites/default/files/2026-06/gt-pr-2026-embargoed.pdf"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que se pode dizer com rigor sobre o efeito da vítima identificável?",
+     "options": [
+      "Está provado e é sempre muito forte",
+      "É uma invenção sem qualquer estudo",
+      "Aplica-se apenas a crianças sírias",
+      "Foi encontrado em vários estudos, mas o mais famoso não se confirmou, e o efeito parece pequeno e variável"
+     ],
+     "answer": 3,
+     "explanation": "Uma repetição falhada não apaga todos os estudos, mas obriga a baixar a confiança e a procurar as condições em que aparece."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se diz que a compaixão é um bom alarme e um mau mapa?",
+     "answer": "Porque nos avisa de que algo merece atenção, mas reage a casos próximos e visíveis, e não ao tamanho do problema nem ao que a ajuda consegue. Para escolher onde agir são precisos dados.",
+     "explanation": "As duas coisas completam-se."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Vítima identificável",
+     "back": "Tendência para ajudar mais uma pessoa concreta do que muitas anónimas. Efeito discutido e provavelmente pequeno."
+    },
+    {
+     "id": "f2",
+     "front": "Refugiados e deslocados, fim de 2025",
+     "back": "41,6 milhões de refugiados e 68,6 milhões de deslocados internos."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-28",
+   "date": "2027-05-28",
+   "day": 148,
+   "title": "A arma que não sabe parar na fronteira",
+   "theme": "Geopolítica",
+   "category": "tecnologia",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Reconstruir o ataque NotPetya",
+    "Explicar porque é difícil atribuir e responder"
+   ],
+   "concept": "Em 2017, um programa lançado contra a Ucrânia parou navios, hospitais e fábricas em todo o mundo. Uma arma informática não tem alcance: tem ligações.",
+   "explanation": "A 27 de junho de 2017, um funcionário da Maersk, uma das maiores empresas de transporte marítimo do mundo, viu os ecrãs do escritório ficarem negros, um a um, como dominós. Em portos de vários continentes, os camiões deixaram de poder entrar, porque ninguém sabia o que estava em cada contentor.\n\nParecia sequestro de dados: paga e devolvemos. Era a fingir. Os ficheiros não podiam ser recuperados. O programa, a que chamaram **NotPetya**, servia para destruir. Tinha entrado por uma atualização de um programa de contabilidade usado na Ucrânia. Quem lá tivesse uma filial tinha uma porta aberta, e dali saltava pelas redes internas, com uma ferramenta de ataque que fora roubada aos serviços secretos americanos.\n\nOs prejuízos foram estimados em cerca de 10 mil milhões de dólares, um valor aproximado. Só três das vítimas nomeadas pela justiça americana perderam perto de mil milhões. Em 2020, os Estados Unidos **acusaram seis oficiais** dos serviços militares russos. A Rússia nega.\n\nÉ por aqui que esta arma é diferente. **Atribuir** é lento: há pistas falsas, e quem sabe não quer dizer como sabe. **Conter** é difícil, porque o programa não vê fronteiras. **Guardar em segredo** uma falha para a usar deixa toda a gente exposta, incluindo os teus. E a **resposta** não é óbvia: bombardeia-se por causa de um computador?\n\nPor isso, a maior parte dos ataques vive na zona cinzenta do dia 7: espionagem, roubo, sabotagem abaixo do limiar da guerra. A \"guerra informática total\" anunciada nos anos 1990 ainda não apareceu sozinha. Aparece ao lado das bombas.\n\nPara ti, a lição é modesta. Quase ninguém foi escolhido. Foram apanhados por terem a porta aberta e os sistemas todos ligados.",
+   "example": "A Maersk tinha cópias de segurança, mas quase todas ligadas à mesma rede, e perdeu-as juntas. Faltava uma peça essencial, a lista mestra de utilizadores. Encontraram uma cópia intacta num escritório no Gana, que estivera desligado por uma falha de energia. Um corte de luz salvou-lhes semanas de trabalho.",
+   "application": "Faz hoje três coisas. Atualiza o telemóvel e o computador. Ativa a verificação em dois passos no email, que abre todas as outras contas. E copia os ficheiros que não podes perder para um disco que, depois, **desligas**. Uma cópia sempre ligada desaparece com o original.",
+   "extra": "Antes disto, o Stuxnet, descoberto em 2010, estragou centrifugadoras nucleares iranianas enquanto mostrava aos operadores valores normais. É atribuído aos Estados Unidos e a Israel, que nunca o confirmaram oficialmente.",
+   "sources": [
+    {
+     "title": "Six Russian GRU Officers Charged in Connection with Worldwide Deployment of Destructive Malware",
+     "author": "Departamento de Justiça dos Estados Unidos",
+     "year": 2020,
+     "url": "https://www.justice.gov/opa/pr/six-russian-gru-officers-charged-connection-worldwide-deployment-destructive-malware-and"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Porque atingiu o NotPetya empresas sem relação com o conflito?",
+     "options": [
+      "Porque se recusaram a pagar",
+      "Porque se espalhou por redes ligadas a escritórios na Ucrânia",
+      "Porque eram todas empresas militares",
+      "Porque foram escolhidas uma a uma"
+     ],
+     "answer": 1,
+     "explanation": "Uma filial com o programa infetado bastava. O alcance dependia das ligações, e não da intenção."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque deve uma cópia de segurança ficar desligada da rede?",
+     "answer": "Porque um programa destrutivo atinge tudo o que consegue alcançar, incluindo as cópias ligadas. Uma cópia desligada fica fora do seu alcance.",
+     "explanation": "O corte de luz no Gana fez isso por acaso."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "NotPetya, 2017",
+     "back": "Programa destrutivo disfarçado de sequestro de dados. Alvo inicial: Ucrânia. Prejuízo estimado: cerca de 10 mil milhões de dólares."
+    },
+    {
+     "id": "f2",
+     "front": "Problema da atribuição",
+     "back": "Dificuldade de provar quem fez um ataque informático, o que complica a resposta."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-29",
+   "date": "2027-05-29",
+   "day": 149,
+   "title": "Ler um tratado: o que diz mesmo o artigo 5.º",
+   "theme": "Geopolítica",
+   "category": "pratica",
+   "difficulty": 2,
+   "minutes": 10,
+   "objectives": [
+    "Ler um texto jurídico pelas palavras que obrigam",
+    "Corrigir uma ideia comum sobre a NATO"
+   ],
+   "concept": "\"Um por todos e todos por um\" não é o que está escrito. Ler o texto original demora dois minutos e mudas de opinião com fundamento.",
+   "explanation": "\"Se um país da NATO for atacado, os outros entram automaticamente em guerra.\" Já o ouviste muitas vezes. Vamos ver.\n\nO tratado, de 1949, tem catorze artigos curtos. O **artigo 5.º** diz que um ataque armado contra um ou mais, na Europa ou na América do Norte, será considerado um ataque contra todos. Depois vem a parte que se esquece: cada um ajudará tomando a **ação que considerar necessária**, incluindo o uso da força armada.\n\nVês? Há obrigação de ajudar. A forma fica à escolha de cada um. Pode ser um exército, pode ser menos. Os americanos quiseram assim, porque só o Congresso pode declarar guerra. O artigo 11.º diz ainda que tudo se cumpre de acordo com a Constituição de cada país.\n\nEntão vale pouco? Também não. A força do artigo não está só na frase. Está nas tropas de vários países juntas nas fronteiras, nos planos, nos exercícios e na reputação de quem não cumprisse. Um tratado é um **texto mais o que se faz para o tornar credível**.\n\nAté ao fim de 2026, foi invocado uma só vez, a seguir ao 11 de setembro de 2001, pelos aliados, em defesa dos Estados Unidos.\n\nPara ler qualquer tratado, contrato ou regulamento, procura cinco coisas. O **verbo**: \"deve\", \"pode\", \"procurará\". A **condição**: quando se aplica. O **território e o prazo**. **Quem decide** se a condição se cumpriu. E a **saída**: como se abandona. Na NATO, com um ano de aviso.\n\nRepara também no que falta. O tratado não diz o que fazer se dois membros se atacarem um ao outro, nem define ataque armado. Um ataque informático conta? Os aliados disseram que pode contar, caso a caso. As lacunas raramente são esquecimentos. Muitas são o preço de toda a gente ter assinado.",
+   "example": "Seguro do carro: \"a companhia **poderá** disponibilizar viatura de substituição\". Lês \"tenho carro\". Está escrito \"talvez\". Noutra cláusula: \"**deverá** comunicar o sinistro em 8 dias\". Isso, sim, obriga, e obriga-te a ti. Duas palavras, e sabes quem fica com o risco.",
+   "application": "Pega num contrato teu, do telefone, do seguro ou da casa, e passa dez minutos com as cinco perguntas. Sublinha cada \"deve\" e cada \"pode\". Escreve numa frase o que acontece se falhares, e noutra o que acontece se falhar o outro. Se for importante e não perceberes, pergunta antes de assinar.",
+   "extra": "O artigo 6.º diz onde se aplica o 5.º. Como só cobre certas zonas, um ataque a ilhas de membros no Pacífico ou no Atlântico Sul fica de fora. Foi por isso que não se aplicou às Malvinas, em 1982.",
+   "sources": [
+    {
+     "title": "Tratado do Atlântico Norte, 4 de abril de 1949",
+     "author": "NATO",
+     "year": 1949,
+     "url": "https://www.nato.int/cps/en/natohq/official_texts_17120.htm"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que obriga o artigo 5.º a fazer se um membro for atacado?",
+     "options": [
+      "A declarar guerra no mesmo dia",
+      "A pagar uma indemnização",
+      "A ajudar, com a ação que cada país considerar necessária, que pode incluir a força",
+      "Apenas a reunir em Bruxelas"
+     ],
+     "answer": 2,
+     "explanation": "A ajuda é obrigatória. A forma é decidida por cada um."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Porque se diz que a força de um tratado não está só no texto?",
+     "answer": "Porque depende do que o torna credível: tropas no terreno, planos, exercícios, interesses comuns e a reputação de quem o assinou. O mesmo texto sem isso valeria pouco.",
+     "explanation": "É a mesma lógica da dissuasão do dia 25."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Artigo 5.º da NATO",
+     "back": "Um ataque a um é considerado um ataque a todos. Cada país ajuda com a ação que considerar necessária."
+    },
+    {
+     "id": "f2",
+     "front": "Cinco perguntas a um contrato",
+     "back": "Verbo, condição, âmbito e prazo, quem decide, como se sai."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-30",
+   "date": "2027-05-30",
+   "day": 150,
+   "title": "As democracias não lutam entre si?",
+   "theme": "Geopolítica",
+   "category": "filosofia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Avaliar a tese da paz democrática",
+    "Distinguir correlação, definição e causa"
+   ],
+   "concept": "As guerras entre democracias são raríssimas. É uma das regularidades mais fortes da ciência política, e nem assim é simples dizer porquê.",
+   "explanation": "Em 1795, Immanuel Kant escreveu um pequeno ensaio, \"Para a Paz Perpétua\". Se quem decide a guerra for quem a paga, com impostos e filhos, pensará duas vezes. Os reis, pelo contrário, declaram-na como quem combina uma caçada.\n\nDois séculos depois, houve quem contasse. O politólogo James Lee Ray não encontrou **nenhuma guerra** entre dois países claramente democráticos de 1816 a 1992. Pelo acaso, esperaria umas dez. Chama-se **paz democrática**. Já ouviste a versão política: espalhem a democracia e terão paz.\n\nAgora aperta-a.\n\n**A definição.** O que é uma democracia? No século XIX, quase nenhum país deixava votar as mulheres. Se um caso incómodo aparece, é tentador dizer que \"não era bem uma democracia\". Uma regra que expulsa as exceções nunca perde.\n\n**O número.** Durante muito tempo houve poucas democracias, longe umas das outras. Não haver guerra entre elas pode dizer pouco.\n\n**A causa.** Depois de 1945, muitas eram aliadas contra a União Soviética. E eram ricas e faziam comércio. Pode também ser ao contrário: é nos sítios em paz que a democracia cresce.\n\n**O alcance.** As democracias não são pacíficas em geral. Fazem guerras a quem não o é, e já ajudaram, em segredo, a derrubar governos eleitos.\n\nFeitas as contas, a maioria dos investigadores aceita que o **padrão** existe e discute a **explicação**. É uma posição confortável em ciência: sabemos que, ainda não sabemos porquê.\n\nE a política? Mesmo que a paz entre democracias seja real, não se segue que seja boa ideia impô-las com um exército. Países **a meio** de se tornarem democracias podem ser mais instáveis do que antes. Uma verdade sobre o destino não é um mapa do caminho.",
+   "example": "Alguém afirma: \"nenhum bom restaurante desta rua fechou\". Apontas um que fechou. \"Esse não era bom.\" Como sabes? \"Fechou.\" A frase tornou-se verdadeira por definição e deixou de dizer alguma coisa. Para a testar, escolhes antes quais são os bons e depois esperas. É o que se pede a quem classifica democracias.",
+   "application": "Revisão da semana: escolhe uma convicção tua do tipo \"X nunca faz Y\". Escreve primeiro o que contaria como exceção, e só depois procura uma. Se a encontrares, não a expulses: conta-a. Vê se a tua regra sobrevive como \"quase nunca\". Costuma ser mais verdadeira e mais útil.",
+   "extra": "Kant não falava de democracia, que lhe parecia perigosa, mas de repúblicas com leis e representantes. E juntava mais duas condições: uma federação de Estados e hospitalidade para com os estrangeiros.",
+   "sources": [
+    {
+     "title": "Democratic peace theory",
+     "author": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Liberal_peace"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "Que parte da paz democrática é mais aceite pelos investigadores?",
+     "options": [
+      "Que quase não houve guerras entre democracias",
+      "Que as democracias nunca fazem guerras",
+      "Que impor a democracia pela força traz paz",
+      "Que a causa está completamente explicada"
+     ],
+     "answer": 0,
+     "explanation": "O padrão entre pares de democracias é forte. A explicação e o uso político são muito discutidos."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Que problema há em retirar da lista cada caso que contraria a regra?",
+     "answer": "A regra passa a ser verdadeira por definição e deixa de poder ser testada. É preciso definir antes o que conta como democracia e como guerra, e aceitar as exceções que aparecerem.",
+     "explanation": "O mesmo vale para as tuas convicções."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 25: porque não prova a ausência de uso de armas nucleares que o risco é mínimo?",
+     "answer": "Porque oitenta anos sem uso são também compatíveis com um risco anual considerável. Temos uma só história.",
+     "explanation": "Também aqui, poucos casos permitem poucas conclusões."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 29: a que obriga o artigo 5.º?",
+     "answer": "A ajudar o país atacado, com a ação que cada membro considerar necessária, que pode incluir a força.",
+     "explanation": "Não há entrada automática em guerra."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Paz democrática",
+     "back": "Quase não houve guerras entre democracias. A causa é discutida, e as democracias fazem guerra a outros."
+    },
+    {
+     "id": "f2",
+     "front": "Teste de uma regra",
+     "back": "Definir antes o que seria uma exceção."
+    }
+   ]
+  },
+  {
+   "id": "l31-2027-05-31",
+   "date": "2027-05-31",
+   "day": 151,
+   "title": "O comércio traz a paz?",
+   "theme": "Geopolítica",
+   "category": "economia",
+   "difficulty": 3,
+   "minutes": 10,
+   "objectives": [
+    "Avaliar se a dependência económica evita guerras",
+    "Ligar as ideias do mês"
+   ],
+   "concept": "Países que comerciam têm mais a perder com uma guerra. Também têm mais por onde ser apertados. As duas coisas são verdadeiras.",
+   "explanation": "Pouco antes da Primeira Guerra Mundial, o jornalista Norman Angell publicou um livro que vendeu perto de dois milhões de exemplares. Dizia que a conquista já não compensava. Num mundo de bancos e comércio, quem arruína o vizinho arruína-se a si. Em 1914, a Europa mais ligada de sempre foi para a guerra.\n\nCostuma ser contado como a previsão mais ridícula da história. É injusto. Angell não disse que a guerra era **impossível**. Disse que era uma **má conta**. E tinha razão: todos perderam. O erro, que também cometeu às vezes, é achar que ninguém faz o que sai caro.\n\nA ideia de que o comércio acalma tem apoio. Muitos estudos ligam mais trocas a menos conflitos, embora se discuta o que causa o quê. Mas funciona quando cada lado espera que as trocas **continuem**. Se um acha que vai ser cortado, a dependência passa a ser uma razão para agir antes.\n\nHá outro lado. Em 2019, Henry Farrell e Abraham Newman descreveram a **interdependência como arma**. As redes mundiais não são planas: têm centros. O dólar, os cabos, as máquinas da ASML, as refinarias de terras raras. Quem controla um centro pode **espreitar** ou **cortar**. Foi isso que encontraste o mês inteiro, com nomes diferentes.\n\nQue fazem os países? Procuram depender menos, o que custa dinheiro e reduz também o que os prendia à paz. Cortar tudo seria caro e perigoso. Não cortar nada, ingénuo. Resta perguntar, caso a caso: esta dependência é **mútua**? Tem alternativa? Quanto tempo aguento?\n\nÉ um bom fecho para maio. A geografia dá as cartas, a economia as apostas, a psicologia os erros, a história a memória. E ninguém joga sozinho. Volta à folha que escreveste no dia 1.",
+   "example": "Dois vizinhos: um tem o poço, o outro o gerador. Enquanto trocam água por luz, nenhum quer zangas. Um dia, o do gerador compra um painel solar e o do poço continua a precisar de luz. A relação não acabou, mas mudou de forma. Não importa só quanto dependem. Importa **quem depende mais**.",
+   "application": "Revisão do mês: pega na crise que escolheste no dia 1 e volta às cinco perguntas. Acrescenta uma sexta: de que depende cada lado, e quem controla esse ponto? Marca o que mudaste de opinião e porquê. Se não mudaste nada num mês inteiro, vale a pena perguntar se estiveste a aprender ou a confirmar.",
+   "extra": "Angell recebeu o Nobel da Paz de 1933. Mais tarde defendeu alianças militares contra os agressores: se a guerra é má conta, é preciso que alguém o torne evidente a quem não sabe contar.",
+   "sources": [
+    {
+     "title": "The end of the 'Great Illusion': Norman Angell and the founding of NATO",
+     "author": "NATO Review",
+     "year": 2019,
+     "url": "https://www.nato.int/docu/review/articles/2019/01/14/the-end-of-the-great-illusion-norman-angell-and-the-founding-of-nato/index.html"
+    },
+    {
+     "title": "Introducing a New Paper on 'Weaponized Interdependence'",
+     "author": "Lawfare",
+     "url": "https://www.lawfaremedia.org/article/introducing-new-paper-weaponized-interdependence"
+    }
+   ],
+   "skills": [],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "prompt": "O que defendeu Norman Angell?",
+     "options": [
+      "Que a guerra se tornara impossível",
+      "Que o comércio causa guerras",
+      "Que a guerra entre economias ligadas não compensa, nem a quem a vence",
+      "Que os países deviam deixar de comerciar"
+     ],
+     "answer": 2,
+     "explanation": "1914 mostrou que se fazem guerras que não compensam. Não mostrou que compensassem."
+    },
+    {
+     "id": "q2",
+     "type": "open",
+     "prompt": "Explica como a mesma dependência pode favorecer a paz e servir de arma.",
+     "answer": "Favorece a paz quando ambos perderiam com uma rutura e contam que as trocas continuem. Serve de arma quando um depende mais do que o outro, ou quando um controla um ponto por onde tudo passa e o pode cortar.",
+     "explanation": "A pergunta-chave é se a dependência é mútua."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 24: onde está o poder nas terras raras?",
+     "answer": "Sobretudo na refinação e no fabrico de ímanes, concentrados na China, mais do que na posse de minério.",
+     "explanation": "É um dos centros de rede de que fala a aula."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 3: que três defesas há contra um ponto de estrangulamento?",
+     "answer": "Reservas, desvios e diversidade de fornecedores.",
+     "explanation": "Todas custam dinheiro quando nada acontece."
+    }
+   ],
+   "flashcards": [
+    {
+     "id": "f1",
+     "front": "Interdependência como arma",
+     "back": "Quem controla o centro de uma rede mundial pode vigiar ou cortar os outros."
+    },
+    {
+     "id": "f2",
+     "front": "O comércio evita guerras?",
+     "back": "Pode ajudar, se a dependência for mútua e se espera que continue. Não as torna impossíveis."
+    }
+   ]
+  }
+ ]
+}
