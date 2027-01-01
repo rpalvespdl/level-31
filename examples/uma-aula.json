@@ -28,15 +28,15 @@
         {
           "id": "q1",
           "type": "choice",
-          "prompt": "Já gastaste 300 euros a reparar um carro que vale 1000. Falta uma reparação de 400 para funcionar. O que interessa para decidir?",
+          "prompt": "Já gastaste 300 euros a reparar um carro que, a funcionar, vale 1000. Falta uma reparação de 400. O que interessa para decidir?",
           "options": [
-            "Os 700 euros totais comparados com os 1000",
-            "Os 400 euros que faltam, comparados com o valor do carro a funcionar e com as alternativas",
-            "Recuperar os 300 já gastos",
-            "O preço original do carro"
+            "Os 700 euros totais, comparados com os 1000 que o carro vale",
+            "Os 400 que faltam, comparados com o que ganhas se os gastares",
+            "Os 300 já gastos, porque parar agora seria desperdiçá-los",
+            "O preço original do carro, porque mostra o que ele vale"
           ],
           "answer": 1,
-          "explanation": "Os 300 estão gastos em qualquer cenário. Só os 400 dependem da decisão."
+          "explanation": "Os 300 estão gastos em qualquer cenário. Só os 400 dependem da decisão. Compara-os com os 1000 do carro a funcionar e com a alternativa de o vender como está."
         },
         {
           "id": "q2",

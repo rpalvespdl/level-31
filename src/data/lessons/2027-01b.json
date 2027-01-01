@@ -19,12 +19,24 @@
    "explanation": "Fabricar uma cadeira tem dois tipos de custo. O **custo fixo** paga-se uma vez, faças uma cadeira ou mil: o projeto, as máquinas, o espaço. O **custo marginal** é o de fazer mais uma: madeira, parafusos, trabalho. Por mais cadeiras que vendas, cada uma continua a precisar de madeira. O custo médio desce, mas há um chão que não atravessa.\n\nNo software, o chão quase desaparece. Escrever a primeira versão pode custar uma fortuna. Entregar a cópia seguinte custa frações de cêntimo. Por isso o custo por utilizador desce quase até zero, e quem tem dez vezes mais clientes consegue cobrar menos ou investir mais. É uma economia de escala levada ao extremo.\n\nHá um segundo mecanismo, muitas vezes confundido com o primeiro. Um telefone sozinho não serve para nada. Com dois, há uma ligação possível. Com dez, há 45. Com cem, 4950. O produto ficou melhor sem ninguém lhe mexer, só porque chegaram mais pessoas. É um **efeito de rede**.\n\nA diferença é importante. As economias de escala baixam o custo de quem vende. Os efeitos de rede aumentam o valor para quem usa. Uma fábrica de cimento tem as primeiras e não tem os segundos. Uma aplicação de mensagens tem ambos, e por isso é tão difícil sair dela: o que te prende são os teus contactos, e não o programa.\n\nO outro lado da moeda é o arranque. Uma rede vazia não vale nada, e ninguém quer ser o primeiro. Muitos produtos morrem antes de chegar à **massa crítica**, o ponto em que já há gente suficiente para atrair a seguinte.\n\nE a rede não cresce em valor para sempre. Contar ligações possíveis exagera, porque a maioria nunca será usada. A partir de certo tamanho, mais pessoas podem trazer ruído em vez de utilidade.",
    "example": "Uma aplicação custa 100 000 euros a desenvolver e 10 cêntimos por cliente a manter. Com 1000 clientes, cada um custa 100,10 euros. Com um milhão, custa 20 cêntimos. Um objeto físico com o mesmo custo inicial e 20 euros de material nunca desce abaixo dos 20 euros, venda-se quanto se vender.",
    "application": "Escolhe um serviço digital que pagas ou que gostavas de criar e responde a duas perguntas. Quanto custa servir mais um cliente? O cliente número mil fica mais bem servido por existirem os outros 999? Se a segunda resposta for não, não há efeito de rede, por mais que a apresentação o prometa.",
-   "extra": "O engenheiro Robert Metcalfe popularizou a ideia de que o valor de uma rede cresce com o quadrado do número de utilizadores. É uma boa intuição, mas os números por trás dela nunca foram sólidos.",
+   "extra": "O engenheiro Robert Metcalfe popularizou a ideia de que o valor de uma rede cresce com o quadrado do número de utilizadores. É uma boa intuição, mas a fórmula está em discussão. Em 2006, três investigadores defenderam que o valor cresce bem mais devagar. Em 2023, um estudo com dados do Facebook e da Tencent concluiu que cresce ainda mais depressa.",
    "sources": [
     {
      "title": "Network effect",
      "author": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Network_effect"
+    },
+    {
+     "title": "Metcalfe's Law is Wrong",
+     "author": "Bob Briscoe, Andrew Odlyzko e Benjamin Tilly, IEEE Spectrum",
+     "year": 2006,
+     "url": "https://spectrum.ieee.org/computing/networks/metcalfes-law-is-wrong"
+    },
+    {
+     "title": "Facebook and Tencent Data Fit a Cube Law Better than Metcalfe's Law",
+     "author": "X. Z. Zhang e Z. W. Xu",
+     "year": 2023,
+     "url": "https://link.springer.com/article/10.1007/s11390-022-2845-7"
     }
    ],
    "skills": [],
@@ -34,13 +46,13 @@
      "type": "choice",
      "prompt": "Qual destes casos é um efeito de rede, e não uma economia de escala?",
      "options": [
-      "Uma padaria compra farinha mais barata porque compra mais",
-      "Uma editora reparte o custo de um livro por mais exemplares",
-      "Uma plataforma de jogos online tem partidas mais depressa porque há mais jogadores",
-      "Uma fábrica paga a mesma renda e produz o dobro"
+      "Uma padaria compra farinha mais barata porque encomenda mais sacos",
+      "Uma editora reparte o custo de escrever um livro por mais exemplares",
+      "Um jogo online arranja partidas mais depressa por ter mais jogadores",
+      "Uma fábrica paga a mesma renda e produz o dobro das peças"
      ],
      "answer": 2,
-     "explanation": "Só na plataforma o produto fica melhor para cada utilizador por haver mais utilizadores. Nos outros casos, o que muda é o custo de quem produz."
+     "explanation": "Só no jogo o produto fica melhor para cada utilizador por haver mais utilizadores. Nos outros casos, o que muda é o custo de quem produz."
     },
     {
      "id": "q2",
@@ -424,7 +436,7 @@
     "Reconhecer quando um preço substitui uma obrigação"
    ],
    "concept": "Um incentivo não acrescenta só uma recompensa ou um custo. Também diz às pessoas que tipo de situação é aquela.",
-   "explanation": "Em Haifa, em Israel, alguns pais chegavam atrasados para buscar os filhos ao infantário, e uma educadora tinha de ficar à espera. Dois economistas, Uri Gneezy e Aldo Rustichini, fizeram uma experiência em 1998. Acompanharam dez infantários durante cerca de vinte semanas. Em seis, sorteados, passou a haver uma multa pequena por cada atraso de dez minutos ou mais. Nos outros quatro nada mudou.\n\nA teoria mais simples diz que, se algo fica mais caro, se faz menos. Aconteceu o contrário. Nos infantários com multa, os atrasos aumentaram até quase ao dobro. Nos outros ficaram na mesma. E, quando a multa foi retirada, os atrasos não voltaram ao nível inicial.\n\nOs autores discutem várias explicações, sem conseguirem escolher uma. A mais famosa está no título do artigo: uma multa é um preço. Antes, chegar tarde era abusar da boa vontade de alguém. Havia um custo que não estava escrito em lado nenhum, feito de vergonha e de respeito. Com a multa, o atraso passou a parecer um serviço com tabela. Quem paga não deve nada a ninguém. E, quando a tabela desapareceu, a ideia de que era um serviço ficou. Outra hipótese é mais simples: a multa pequena mostrou aos pais que nada de pior lhes aconteceria.\n\nIsto não prova que os incentivos falham. Uma multa muito alta teria provavelmente reduzido os atrasos, e na maior parte dos mercados os preços fazem bem o seu trabalho. O que mostra é que as pessoas já têm razões antes de lhes pagarmos ou as castigarmos. Um incentivo pequeno pode **expulsar** essas razões sem ser forte o suficiente para as substituir.\n\nÉ também um só estudo, num só sítio. A lição a guardar não é que as multas aumentam os atrasos. É uma pergunta a fazer antes de criar uma regra: o que é que leva as pessoas a portar-se bem agora, e será que a minha regra o vai estragar?",
+   "explanation": "Em Haifa, em Israel, alguns pais chegavam atrasados para buscar os filhos ao infantário, e uma educadora tinha de ficar à espera. Dois economistas, Uri Gneezy e Aldo Rustichini, fizeram uma experiência em 1998. Acompanharam dez infantários durante cerca de vinte semanas. Em seis, sorteados, passou a haver uma multa pequena por cada atraso de mais de dez minutos. Nos outros quatro nada mudou.\n\nA teoria mais simples diz que, se algo fica mais caro, se faz menos. Aconteceu o contrário. Nos infantários com multa, os atrasos aumentaram até quase ao dobro. Nos outros ficaram na mesma. E, quando a multa foi retirada, os atrasos não voltaram ao nível inicial.\n\nOs autores discutem várias explicações, sem conseguirem escolher uma. A mais famosa está no título do artigo: uma multa é um preço. Antes, chegar tarde era abusar da boa vontade de alguém. Havia um custo que não estava escrito em lado nenhum, feito de vergonha e de respeito. Com a multa, o atraso passou a parecer um serviço com tabela. Quem paga não deve nada a ninguém. E, quando a tabela desapareceu, a ideia de que era um serviço ficou. Outra hipótese é mais simples: a multa pequena mostrou aos pais que nada de pior lhes aconteceria.\n\nIsto não prova que os incentivos falham. Uma multa muito alta teria provavelmente reduzido os atrasos, e na maior parte dos mercados os preços fazem bem o seu trabalho. O que mostra é que as pessoas já têm razões antes de lhes pagarmos ou as castigarmos. Um incentivo pequeno pode **expulsar** essas razões sem ser forte o suficiente para as substituir.\n\nÉ também um só estudo, num só sítio. A lição a guardar não é que as multas aumentam os atrasos. É uma pergunta a fazer antes de criar uma regra: o que é que leva as pessoas a portar-se bem agora, e será que a minha regra o vai estragar?",
    "example": "Pedes a um amigo que te ajude a mudar de casa e ele aceita. Se lhe ofereceres 5 euros pela tarde, é provável que se sinta pior do que se não oferecesses nada. O pagamento transformou um favor num trabalho mal pago. Um jantar no fim não tem esse efeito, porque continua a pertencer à linguagem dos favores.",
    "application": "Procura à tua volta uma regra com penalização pequena: no trabalho, em casa ou num grupo. As pessoas tratam-na como uma obrigação ou como uma tarifa? Se for uma tarifa, há duas saídas: subir o preço até doer ou voltar a apelar à razão original. Ficar a meio costuma ser o pior dos dois mundos.",
    "extra": "No dia 14 viste que uma medida premiada se afasta do objetivo. Aqui o problema é outro: a medida continua certa, os atrasos eram bem contados, mas a regra mudou o que as pessoas sentiam que deviam umas às outras.",
@@ -441,12 +453,12 @@
     {
      "id": "q1",
      "type": "choice",
-     "prompt": "Que resultado do estudo apoia melhor a ideia de que a multa mudou o significado do atraso?",
+     "prompt": "Nos infantários de Haifa, a multa fez os atrasos aumentarem. Que resultado apoia melhor a ideia de que ela mudou o significado do atraso?",
      "options": [
       "Os atrasos mantiveram-se altos mesmo depois de a multa acabar",
-      "Os infantários foram sorteados",
-      "A multa era pequena",
-      "Nos infantários sem multa nada mudou"
+      "Os infantários que receberam a multa foram escolhidos à sorte",
+      "A multa era pequena e só contava a partir de dez minutos",
+      "Nos infantários sem multa, os atrasos ficaram na mesma"
      ],
      "answer": 0,
      "explanation": "Se fosse só uma questão de custo, retirar a multa devia repor o comportamento inicial. O resultado é compatível com a mudança de significado, embora não a prove: os pais também podem ter aprendido que não havia castigo pior. O grupo sem multa mostra que a multa teve um efeito, mas não diz porquê."
@@ -567,10 +579,10 @@
      "type": "choice",
      "prompt": "Uma pessoa tem ações de quinze empresas, todas de construção e do mesmo país. Que risco reduziu a sério?",
      "options": [
-      "O risco de uma crise na construção",
+      "O risco de uma crise no setor da construção",
       "O risco de uma dessas empresas ser mal gerida",
-      "O risco de subida dos juros",
-      "O risco de recessão no país"
+      "O risco de uma subida forte dos juros",
+      "O risco de uma recessão nesse país"
      ],
      "answer": 1,
      "explanation": "Ter quinze empresas dilui o azar de uma. Os outros três riscos atingem todas ao mesmo tempo."
@@ -728,9 +740,9 @@
      "type": "choice",
      "prompt": "A inflação sobe porque o gás importado ficou muito mais caro. O que consegue fazer uma subida de juros?",
      "options": [
-      "Aumentar a oferta de gás",
-      "Baixar logo o preço do gás",
-      "Nada, porque o choque veio de fora",
+      "Aumentar a oferta de gás nos meses seguintes",
+      "Baixar logo o preço a que o gás é importado",
+      "Nada, porque o choque veio de fora do país",
       "Limitar a passagem do choque aos restantes preços"
      ],
      "answer": 3,
@@ -793,7 +805,7 @@
       "Dar a toda a cadeia acesso às vendas reais ao consumidor",
       "Aumentar o armazém de todos os participantes",
       "Fazer promoções maiores nas semanas fracas",
-      "Juntar encomendas pequenas numa só, trimestral"
+      "Juntar encomendas pequenas numa só, de três em três meses"
      ],
      "answer": 0,
      "explanation": "Cada elo reage às encomendas do vizinho porque não vê a procura real. As promoções e os grandes lotes criam ainda mais oscilação, e armazéns maiores amplificam a regra de reposição."
@@ -852,10 +864,10 @@
      "type": "choice",
      "prompt": "A Ana faz 6 relatórios ou 3 apresentações por dia. O Bruno faz 2 relatórios ou 2 apresentações. Quem tem vantagem comparativa nas apresentações?",
      "options": [
-      "A Ana, porque faz mais por dia",
-      "Nenhum, porque a Ana é melhor nas duas",
+      "A Ana, porque faz mais apresentações do que ele por dia",
+      "Nenhum dos dois, porque a Ana é melhor nas duas tarefas",
       "O Bruno, porque cada apresentação lhe custa menos relatórios",
-      "Os dois, porque depende do prazo"
+      "Os dois, porque tudo depende do prazo de cada trabalho"
      ],
      "answer": 2,
      "explanation": "Uma apresentação custa à Ana 2 relatórios e ao Bruno apenas 1. A Ana tem vantagem absoluta em ambas, mas comparativa só nos relatórios."
@@ -924,12 +936,12 @@
     {
      "id": "q1",
      "type": "choice",
-     "prompt": "O que torna o resultado da experiência tão surpreendente?",
+     "prompt": "Vernon Smith pôs pessoas a negociar um ativo fictício e formaram-se bolhas. O que torna esse resultado tão surpreendente?",
      "options": [
-      "Os participantes perderam dinheiro verdadeiro",
+      "Os participantes negociavam com dinheiro verdadeiro, não a fingir",
       "Todos podiam calcular o valor do ativo e o preço afastou-se na mesma",
-      "O preço caiu no fim",
-      "Os dividendos eram sorteados"
+      "O preço caiu a pique no fim, quando já faltavam poucas rondas",
+      "Os dividendos de cada ronda eram sorteados e não eram fixos"
      ],
      "answer": 1,
      "explanation": "As bolhas costumam ser explicadas por falta de informação. Aqui a informação era pública. Uma das explicações é que faltava confiança em que os outros a usassem."
@@ -1058,7 +1070,7 @@
     {
      "id": "q1",
      "type": "choice",
-     "prompt": "Usa os escalões inventados do exemplo: 10% até 10 000, 20% até 20 000 e 30% acima. Quanto paga quem ganha 30 000 euros?",
+     "prompt": "Num país com escalões de 10% até 10 000 euros, 20% daí até 20 000 e 30% acima, quanto imposto paga quem ganha 30 000 euros?",
      "options": [
       "9000 euros",
       "4500 euros",
@@ -1122,10 +1134,10 @@
      "type": "choice",
      "prompt": "Porque é que um governo autoritário pode não conseguir reformar um país, mesmo quando a reforma beneficiaria quase todos?",
      "options": [
-      "Porque as reformas são sempre caras",
-      "Porque o povo prefere que nada mude",
+      "Porque as reformas custam sempre mais do que aquilo que rendem",
+      "Porque o povo prefere que nada mude, mesmo quando ganharia",
       "Porque a promessa não é credível e quem manda teme perder o poder",
-      "Porque a geografia limita o crescimento"
+      "Porque a geografia limita o crescimento, com ou sem reforma"
      ],
      "answer": 2,
      "explanation": "É o problema de compromisso: nada obriga quem tem o poder a cumprir depois. Do outro lado, a elite também não confia em que será compensada se o largar."

@@ -8,7 +8,7 @@ Atualizado a 2026-12-30.
 
 ## Problemas conhecidos
 
-- As fontes de livros e artigos das aulas de 1 a 14 são obras conhecidas, citadas de memória e sem consulta do texto original. As de 15 a 31 têm endereço.
+- Nas aulas de 1 a 14, os livros de Menger (1871), Graeber, Levinson, Ostrom e Fergusson e o artigo de Vann são citados sem endereço nem consulta do texto original. As outras fontes de janeiro têm endereço.
 - A app não envia notificações; o lembrete é um evento de calendário.
 
 ## Próximo passo

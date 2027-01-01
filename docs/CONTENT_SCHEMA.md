@@ -32,7 +32,9 @@ JSON que qualquer agente pode gerar. O validador é `parseContent` em `src/core/
 { "id": "q2", "type": "open", "prompt": "…", "answer": "Resposta-modelo", "explanation": "…" }
 ```
 
-`answer` numa `choice` é o índice da opção certa, a começar em 0. De 2 a 6 opções diferentes. Ids únicos dentro da aula.
+`answer` numa `choice` é o índice da opção certa, a começar em 0. De 2 a 6 opções diferentes, de tamanho parecido: se a certa for quase sempre a mais longa, adivinha-se sem saber a matéria. Ids únicos dentro da aula.
+
+A avaliação mensal mostra a pergunta sem o título da aula, por isso o enunciado tem de se perceber sozinho ("a multa nos infantários de Haifa" e não "o estudo").
 
 ## Avaliação mensal
 
