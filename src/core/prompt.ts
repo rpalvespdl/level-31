@@ -2,7 +2,7 @@ import { CATEGORIES, MONTHS, blockOfDay, perspectiveOf, themeOf } from './config
 import { addDays, dayOfYear, formatDay, monthOf, type Day } from './time.ts'
 import { TREES } from '../data/skills.ts'
 
-/** O prompt que o Rui cola no ChatGPT. Inclui datas, temas e perspetivas já calculados. */
+/** O prompt que o utilizador cola no ChatGPT. Inclui datas, temas e perspetivas já calculados. */
 export function buildPrompt(from: Day, count: number, previous: string[] = [], about = ''): string {
   const days = Array.from({ length: count }, (_, i) => addDays(from, i))
   const plan = days.map(d => `- ${d} (dia ${dayOfYear(d)}, ${formatDay(d, { weekday: 'long' })}): tema "${themeOf(d)}", category "${perspectiveOf(d)}"`).join('\n')

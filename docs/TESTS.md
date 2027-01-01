@@ -1,12 +1,12 @@
 # Resultados dos testes
 
-Última execução local: 2026-12-30, Node 22, Google Chrome. Cada push repete tudo no GitHub Actions.
+Última execução local: 2027-01-01, Node 22, Google Chrome. Cada push repete tudo no GitHub Actions.
 
 | Conjunto | Resultado |
 |---|---|
 | Tipos (`tsc`) | sem erros |
-| Unitários (`npm test`) | 91 de 91 |
-| No browser (`npm run e2e`), a 360×800 e 390×844 | 30 de 30 (15 cenários em cada tamanho) |
+| Unitários (`npm test`) | 94 de 94 |
+| No browser (`npm run e2e`), a 360×800 e 390×844 | 32 de 32 (16 cenários em cada tamanho) |
 
 ## O que está coberto
 

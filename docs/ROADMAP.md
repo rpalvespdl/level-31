@@ -12,7 +12,7 @@
 ## A seguir, por ordem
 
 1. Observar a primeira semana de uso real e corrigir atritos.
-2. Aulas de fevereiro e meses seguintes em `src/data/lessons/2027-MM.json`.
-3. Se o conjunto de aulas passar de cerca de 1 MB, carregar cada mês só quando for preciso.
+2. Aulas de dezembro em `src/data/lessons/2027-MM.json`.
+3. Carregar cada mês de aulas à parte. Com 11 meses, o código tem 1,7 MB (605 KB comprimido); medido com o processador 6 vezes mais lento, a app volta a abrir em cerca de 0,5 s, por isso não é urgente.
 4. Avaliar sincronização opcional entre dispositivos.
 5. Época de 2028: ver "Nova época" em `HANDOVER.md`.

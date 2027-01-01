@@ -31,7 +31,7 @@ export function Quests({ arg }: { arg: string }) {
     {tab === 'mes' && <>
       <Stepper label={MONTHS[month - 1].name} sub={MONTHS[month - 1].theme} prev={month > 1 ? () => setMonth(month - 1) : undefined} next={month < 12 ? () => setMonth(month + 1) : undefined} />
       <div class="cards">
-        <a class="card" href={`#/assessment/${key}`}><small>Avaliação</small><h2>O que ficou de {MONTHS[month - 1].name.toLowerCase()}</h2><p>{STATUS(st, key)}</p><p class="card-foot">{st.state === 'passed' ? <><Icon name="check" size={18} />Passaste com {Math.round(st.best! * 100)}%</> : <span>{st.best !== undefined ? `Melhor resultado: ${Math.round(st.best * 100)}%` : `${ASSESSMENT.questions} perguntas`}</span>}<span>{XP.assessment} XP</span></p></a>
+        <a class="card" href={`#/assessment/${key}`}><small>Avaliação</small><h2>O que ficou de {MONTHS[month - 1].name.toLowerCase()}</h2><p>{STATUS(st, key)}</p><p class="card-foot">{passedOnce(st) ? <><Icon name="check" size={18} />Passaste com {Math.round(st.best! * 100)}%</> : <span>{st.best !== undefined ? `Melhor resultado: ${Math.round(st.best * 100)}%` : `${ASSESSMENT.questions} perguntas`}</span>}<span>{XP.assessment} XP</span></p></a>
         <a class="card" href={`#/challenge/${month}`}><small>Desafio prático</small><h2>{CHALLENGES[month - 1].title}</h2><p>{CHALLENGES[month - 1].brief}</p>{p.challenges[key] && <p class="card-foot"><Icon name="check" size={18} />Concluído</p>}</a>
         <a class="card" href={`#/reflect/${key}`}><small>Reflexão</small><h2>Olhar para trás</h2><p>Cinco perguntas para fechar o mês. Ficam no teu Journal.</p>{p.notes.some(n => n.kind === 'reflexao' && n.month === key) && <p class="card-foot"><Icon name="check" size={18} />Escrita</p>}</a>
       </div></>}
@@ -41,10 +41,12 @@ export function Quests({ arg }: { arg: string }) {
     <div class="list"><Row href="roadmap" icon="route" title="Roteiro do ano" sub="Temas, competências e especialização, mês a mês" /></div>
   </main>
 }
+const passedOnce = (s: P.AssessmentStatus) => (s.best ?? 0) >= ASSESSMENT.pass
 const STATUS = (s: P.AssessmentStatus, key: string) => ({
   closed: `Abre a ${formatDay(`${key}-${ASSESSMENT.opensOnDay}`, { day: 'numeric', month: 'long' })}, com perguntas das aulas que concluíste.`,
   few: `Precisa de pelo menos ${ASSESSMENT.min} perguntas de aulas concluídas neste mês. Tens ${s.pool}.`,
-  open: 'Está aberta. Precisas de 60% para passar.', wait: 'Já tentaste hoje. Revê as falhas e volta amanhã.', passed: 'As perguntas continuam nas revisões.',
+  open: passedOnce(s) ? 'Já passaste. Podes repetir para chegar aos 80%, que dominam os fundamentos do tema. O XP conta uma só vez.' : 'Está aberta. Precisas de 60% para passar e de 80% para dominar os fundamentos do tema.',
+  wait: passedOnce(s) ? 'Passaste. Podes repetir amanhã para chegar aos 80%.' : 'Já tentaste hoje. Revê as falhas e volta amanhã.', passed: 'As perguntas continuam nas revisões.',
 })[s.state]
 
 export function Stepper({ label, sub, prev, next }: { label: string; sub: string; prev?: () => void; next?: () => void }) {
@@ -88,7 +90,7 @@ export function Assessment({ id }: { id: string }) {
   const name = MONTHS[+id.slice(5) - 1]?.name
   if (!name) return <main><Top title="Avaliação" /></main>
   if (over) { const r = p.assessments[id].at(-1)!
-    return <main class="focus finished"><h1>{Math.round(r.score / r.total * 100)}%</h1><p>{r.passed ? `Passaste. ${r.score / r.total >= ASSESSMENT.strong ? 'Com este resultado, dominas os fundamentos do tema.' : 'Com 80% dominas os fundamentos do tema.'}` : 'Ainda não chega aos 60%. As perguntas que falhaste vão para as revisões e podes tentar outra vez amanhã.'}</p>
+    return <main class="focus finished"><h1>{Math.round(r.score / r.total * 100)}%</h1><p>{r.passed ? `Passaste. ${r.score / r.total >= ASSESSMENT.strong ? 'Com este resultado, dominas os fundamentos do tema.' : 'Com 80% dominas os fundamentos do tema, e podes repetir amanhã.'}` : 'Ainda não chega aos 60%. As perguntas que falhaste vão para as revisões e podes tentar outra vez amanhã.'}</p>
       <div class="dock"><button class="btn quiet" onClick={() => location.replace(`#/reflect/${id}`)}>Escrever a reflexão do mês</button><button class="btn" onClick={() => location.replace('#/quests/mes')}>Voltar às quests</button></div></main> }
   if (!on || !half) return <main><Top title={`Avaliação de ${name.toLowerCase()}`} to="quests/mes" /><p class="concept">{STATUS(st, id)}</p>
     <p>As perguntas vêm das aulas que concluíste e dão prioridade ao que mais falhaste. As de escolha múltipla são corrigidas pela app.</p>
@@ -96,7 +98,7 @@ export function Assessment({ id }: { id: string }) {
     <div class="dock"><button class="btn" disabled={st.state !== 'open'} onClick={() => { if (!half) draft.set({ ids: P.pickAssessment(p, c, id).map(x => x.id), ans: [] }); enter(true) }}>{half && ans.length ? `Continuar na pergunta ${ans.length + 1} de ${set.length}` : 'Começar'}</button></div></main>
   const cur = set[ans.length]
   return <main class="focus"><header class="top"><button class="round" aria-label="Sair da avaliação" onClick={() => enter(false)}><Icon name="close" /></button><h1>{ans.length + 1} de {set.length}</h1></header>
-    <Ask key={cur.id} id={`avaliacao-${cur.id}`} q={cur.q} last={ans.length === set.length - 1 ? 'Ver resultado' : undefined} onDone={async a => { const all = [...ans, { ...a, id: cur.id }], ids = draft.v.ids; if (all.length < set.length) { draft.set({ ids, ans: all }); return scrollTo(0, 0) } if (await progress((x, t) => P.submitAssessment(x, c, id, all, t))) { end(true); draft.clear(); scrollTo(0, 0) } }} /></main>
+    <Ask key={cur.id} id={`avaliacao-${cur.id}`} q={cur.q} shuffle last={ans.length === set.length - 1 ? 'Ver resultado' : undefined} onDone={async a => { const all = [...ans, { ...a, id: cur.id }], ids = draft.v.ids; if (all.length < set.length) { draft.set({ ids, ans: all }); return scrollTo(0, 0) } if (await progress((x, t) => P.submitAssessment(x, c, id, all, t))) { end(true); draft.clear(); scrollTo(0, 0) } }} /></main>
 }
 
 export function Challenge({ id }: { id: string }) {

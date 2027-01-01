@@ -6,6 +6,7 @@ import { seasonLessons } from '../core/analytics.ts'
 import { dayOfYear, diffDays, formatDay, monthOf } from '../core/time.ts'
 import type { DayMode, Lesson } from '../core/types.ts'
 import { missionsOfWeek } from '../data/missions.ts'
+import { NODES } from '../data/skills.ts'
 import { PROLOGUE } from '../data/starter.ts'
 import { checkUpdate, go, isDemo, progress, useApp } from '../app.ts'
 import { Icon } from './icons.tsx'
@@ -18,19 +19,23 @@ export const MODES: Record<DayMode, { name: string; short: string; hint: string;
   descanso: { name: 'Descanso', short: 'Descanso', hint: 'Nada pedido. A sequência fica protegida.', minutes: 0 },
 }
 const TIMES = [5, 10, 25, 45]
+/** Minutos por revisão, em média. */
+const REVIEW_MIN = .8
 
 export function Today() {
   const { p, c, today } = useApp()
   const [mode, showMode] = useState(false)
   const m = P.modeOf(p, today), phase = phaseOf(today), info = P.levelInfo(P.totalXp(p))
   const lesson = phase === 'before' ? PROLOGUE : P.lessonOn(c, today)
-  const done = lesson && !!p.completions[lesson.id], due = P.reviewsToday(p, today, c)
+  const done = lesson && !!p.completions[lesson.id], queue = P.reviewsToday(p, today, c)
   const [time, setTime] = useState<number | null>(null)
   const minutes = time ?? MODES[m].minutes
+  // Só um tempo escolhido limita as revisões; sem escolha, vale o limite do dia.
+  const due = time === null ? queue : queue.slice(0, Math.floor(time / REVIEW_MIN))
   const week = weekOf(phase === 'before' ? SEASON_START : today), missions = phase === 'after' ? [] : missionsOfWeek(week)
   const next = nextAchievement(p, today), missed = P.missedLessons(p, c, today)
   const open = missions.filter(x => !p.practices[x.key]?.doneAt).sort((a, b) => P.practiceMinutes(p, a.key) - P.practiceMinutes(p, b.key))[0]
-  const practice = phase === 'during' && minutes >= 25 ? open : undefined, reviewMin = Math.max(1, Math.round(due.length * .8))
+  const practice = phase === 'during' && minutes >= 25 ? open : undefined, reviewMin = Math.max(1, Math.round(due.length * REVIEW_MIN))
 
   return (
     <main class="today">
@@ -56,7 +61,7 @@ export function Today() {
       {phase === 'during' && <section class="plan">
         <div class="plan-head"><h2>Quanto tempo tens?</h2><div class="times" role="group" aria-label="Tempo disponível">{TIMES.map(t => <button key={t} aria-pressed={t === minutes} onClick={() => setTime(t)}>{t}<span> min</span></button>)}</div></div>
         <div class="list">
-          {due.length > 0 && <Row href="review" icon="repeat" title={plural(due.length, 'revisão', 'revisões')} sub={`Cerca de ${reviewMin} min`} />}
+          {due.length > 0 && <Row href={time === null ? 'review' : `review/${due.length}`} icon="repeat" title={plural(due.length, 'revisão', 'revisões')} sub={`Cerca de ${reviewMin} min`} />}
           {practice && <Row href={`mission/${practice.key}`} icon="quests" title={practice.title} sub={`Prática da semana, ${minutes >= 45 ? 30 : 15} min ou mais`} />}
           {!due.length && !practice && <p class="note">{done ? 'Está feito. Se quiseres mais, escolhe um tempo maior.' : minutes < 10 ? 'Começa a aula e pára quando precisares. O teu lugar fica guardado.' : 'Hoje basta a aula.'}</p>}
         </div>
@@ -64,7 +69,7 @@ export function Today() {
 
       {phase !== 'after' && <section><h2>{phase === 'before' ? 'Primeira semana' : 'Em curso esta semana'}</h2><div class="list">
         {missions.map(x => { const min = P.practiceMinutes(p, x.key), d = !!p.practices[x.key]?.doneAt
-          return <Row key={x.key} href={`mission/${x.key}`} icon={d ? 'check' : x.tier === 'T2' ? 'skills' : 'bolt'} title={x.tier === 'T2' ? blockOfWeek(week).name : MONTHS[monthOf(phase === 'before' ? SEASON_START : today) - 1].spec} sub={d ? `${x.title}. Concluída` : `${x.title}. ${min} de ${P.practiceRule(x.key).target} min`}><Bar value={d ? 1 : min / P.practiceRule(x.key).target} label="Tempo praticado" /></Row> })}
+          return <Row key={x.key} href={`mission/${x.key}`} icon={d ? 'check' : x.tier === 'T2' ? 'skills' : 'bolt'} title={x.tier === 'T2' ? blockOfWeek(week).name : NODES[x.skill].name} sub={d ? `${x.title}. Concluída` : `${x.title}. ${min} de ${P.practiceRule(x.key).target} min`}><Bar value={d ? 1 : min / P.practiceRule(x.key).target} label="Tempo praticado" /></Row> })}
       </div></section>}
 
       <section><h2>A seguir</h2><div class="list">

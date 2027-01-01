@@ -1,7 +1,13 @@
 # Alterações
 
-## Por publicar
+## 1.2.0, 2027-01-01
 
+- **Avaliação mensal:** quem passa com menos de 80% pode repetir, uma vez por dia, até dominar o tema. O XP conta uma só vez.
+- **Revisões:** o tempo que escolhes no Today limita quantas aparecem; sair a meio já não perde o tempo; as opções mudam de ordem.
+- **Aulas:** mostram a dificuldade e o que vais conseguir.
+- **Estatísticas:** o plano só conta o dia de hoje depois de fazeres a aula.
+- **Today:** a missão de especialização mostra a competência certa nas semanas que atravessam dois meses.
+- **Aulas de março a novembro.**
 - **Aulas de janeiro, revisão de 1 de janeiro:** a aula do dia 1 compara países reais; correções nas aulas de 2, 3, 8, 9, 15 e 21; opções de resposta com tamanhos parecidos; enunciados que se percebem sozinhos na avaliação mensal; revisão de dias anteriores no domingo, dia 10; endereços nas fontes dos dias 1 a 14.
 
 ## 1.1.1, 2026-12-30

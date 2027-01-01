@@ -21,6 +21,7 @@ export function LessonScreen({ id }: { id: string }) {
   if (!l) return <main><Top title="Aula" /><Empty title="Esta aula já não existe"><p>Pode ter sido substituída por uma importação.</p><a class="btn" href="#/calendar">Abrir o calendário</a></Empty></main>
   return <Reader l={l} key={l.id} />
 }
+const LEVELS = { 1: 'Introdução', 2: 'Intermédio', 3: 'Avançado' }
 function Reader({ l }: { l: Lesson }) {
   const { p, today } = useApp()
   const draft = useMemo(() => load(l.id), []), done = p.completions[l.id], can = P.canComplete(p, l, today)
@@ -62,9 +63,10 @@ function Reader({ l }: { l: Lesson }) {
       <header class="top"><button class="round" aria-label="Voltar" onClick={() => history.length > 1 ? history.back() : go('today')}><Icon name="back" /></button><h1 class="top-soft">{l.date < SEASON_START ? 'Prólogo' : `Dia ${diffDays(SEASON_START, l.date) + 1}, ${formatDay(l.date, { day: 'numeric', month: 'long' })}`}</h1>
         <button class={`round ${fav ? 'fav' : ''}`} aria-pressed={fav} aria-label="Favorita" onClick={() => progress(x => P.toggleFavorite(x, l.id))}><Icon name="star" fill={fav} /></button></header>
       <article>
-        <p class="quest-meta"><Cat id={l.category} /><span><Icon name="clock" size={17} />{l.minutes} min</span></p>
+        <p class="quest-meta"><Cat id={l.category} /><span><Icon name="clock" size={17} />{l.minutes} min</span><span>{LEVELS[l.difficulty]}</span></p>
         <h1 class="lesson-title">{l.title}</h1>
         {l.concept && <p class="concept">{l.concept}</p>}
+        {l.objectives.length > 0 && <details><summary>O que vais conseguir</summary><ul>{l.objectives.map((o, i) => <li key={i}>{o}</li>)}</ul></details>}
         <div class="prose"><Prose text={l.explanation} />
           {l.example && <><h2>Um exemplo</h2><Prose text={l.example} /></>}
           {l.application && <><h2>No mundo real</h2><Prose text={l.application} /></>}
@@ -107,20 +109,19 @@ function Finished({ l, answers }: { l: Lesson; answers: P.Answer[] }) {
   )
 }
 
-export function Review() {
+export function Review({ limit }: { limit?: number }) {
   const { p, c, today } = useApp()
-  const pick = () => P.reviewsToday(p, today, c).map(x => x.id)
+  const pick = () => P.reviewsToday(p, today, c).slice(0, limit).map(x => x.id)
   const [ids, setIds] = useState(pick), [i, setI] = useState(0), [ok, setOk] = useState(0), secs = useTimer(), prev = useRef(0), busy = useRef(false)
   const card = ids[i], f = card ? P.findPrompt(c, card) : undefined
   const more = P.dueCards(p, today, c).slice(0, 5).map(x => x.id)
   const answer = async (a: P.Answer) => {
     if (busy.current || !f) return
     busy.current = true
-    const last = i === ids.length - 1, spent = (secs.current - prev.current) / 60
-    // Regista o tempo no fim de cada bloco, na mesma gravação da última resposta.
-    if (await progress((x, t) => { const y = P.reviewCard(x, card, f.lesson, a, t); return last ? P.endReviewSession(y, spent, ids.length, t) : y })) {
+    const at = secs.current
+    if (await progress((x, t) => P.addReviewTime(P.reviewCard(x, card, f.lesson, a, t), (at - prev.current) / 60, 1, t))) {
       if (P.effectiveGrade(a.grade, a.correct) >= 2) setOk(ok + 1)
-      if (last) prev.current = secs.current
+      prev.current = at
       setI(i + 1); scrollTo(0, 0)
     }
     busy.current = false
@@ -129,5 +130,5 @@ export function Review() {
   if (!f) return <main class="focus finished"><h1>{ok} de {ids.length}</h1><p>{ok === ids.length ? 'Tudo recordado. Estas perguntas voltam cada vez mais tarde.' : 'As que falharam voltam dentro de dois dias. É assim que ficam.'}</p>
     <div class="dock">{more.length > 0 && <button class="btn quiet" onClick={() => { setIds(more); setI(0); setOk(0) }}>Rever mais {more.length}</button>}<button class="btn" onClick={() => location.replace('#/today')}>Voltar ao Today</button></div></main>
   const q = f.question ?? { id: f.flash!.id, type: 'open' as const, prompt: f.flash!.front, answer: f.flash!.back }
-  return <main class="focus"><Top title={`Revisão ${i + 1} de ${ids.length}`} /><p class="note">De <a href={`#/lesson/${f.lesson.id}`}>{f.lesson.title}</a></p><Ask key={card} id={card} q={q} onDone={answer} /></main>
+  return <main class="focus"><Top title={`Revisão ${i + 1} de ${ids.length}`} /><p class="note">De <a href={`#/lesson/${f.lesson.id}`}>{f.lesson.title}</a></p><Ask key={card} id={card} q={q} shuffle onDone={answer} /></main>
 }

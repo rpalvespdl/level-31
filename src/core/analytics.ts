@@ -14,6 +14,8 @@ export function plannedXp(day: Day): number {
   if (d >= SEASON_END) xp += XP.major + XP.annual
   return xp
 }
+/** Plano para comparar: o de ontem até a aula de hoje estar feita, para ninguém começar o dia em atraso. */
+export const planSoFar = (p: Progress, today: Day) => plannedXp(today <= SEASON_END && !Object.values(p.completions).some(x => x.date === today) ? addDays(today, -1) : today)
 export function xpSeries(p: Progress, today: Day): { day: Day; real: number; plan: number }[] {
   const byDay = new Map<Day, number>()
   for (const t of p.ledger) byDay.set(t.day, (byDay.get(t.day) ?? 0) + t.xp)

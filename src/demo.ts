@@ -28,7 +28,7 @@ export function demoData(): Data {
       p = P.completeLesson(p, l, l.questions.map(q => { const ok = rnd() > bad; return { q: q.id, grade: (ok ? 2 + +(rnd() > .7) : 0) as Grade, correct: q.type === 'choice' ? ok : null } }), 7 + rnd() * 9, at(d))
       const due = P.reviewsToday(p, d, c).slice(0, 8)
       for (const x of due) p = P.reviewCard(p, x.id, c.lessons[x.lessonId], { q: '', grade: (rnd() > bad ? 2 : 0) as Grade, correct: null }, at(d))
-      p = P.endReviewSession(p, due.length * .8, due.length, at(d))
+      p = P.addReviewTime(p, due.length * .8, due.length, at(d))
     }
     const w = Math.min(52, Math.floor((dayOfYear(d) - 1) / 7) + 1)
     if (weekday(d) === 3 && !away) for (const m of missionsOfWeek(w)) if (rnd() < .78) { p = P.logPractice(p, m.key, 80 + rnd() * 60, TEXT, at(d)); if (d < '2027-05-08') p = P.finishPractice(p, m.key, at(d)) }

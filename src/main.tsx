@@ -30,7 +30,7 @@ const FOCUS = new Set(['lesson', 'review', 'assessment'])
 function Screen({ name, arg }: { name: string; arg: string }): ComponentChildren {
   switch (name) {
     case 'lesson': return <LessonScreen id={arg} />
-    case 'review': return <Review />
+    case 'review': return <Review limit={+arg || undefined} />
     case 'skills': return <Skills />
     case 'tree': return <Tree arg={arg} key={arg} />
     case 'quests': return <Quests arg={arg} />

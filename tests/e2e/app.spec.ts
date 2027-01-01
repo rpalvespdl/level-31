@@ -139,3 +139,17 @@ test('uma edição abandonada pode ser descartada e a seguinte parte do que est�
   await edit.click(); await expect(text).toHaveValue('Versão dois'); await expect(page.getByRole('button', { name: 'Descartar alterações' })).toHaveCount(0)
   await page.goto('./#/content'); await page.getByLabel('Texto da aula').fill('Colado'); await page.reload(); await expect(page.getByLabel('Texto da aula')).toHaveValue('Colado'); await page.getByRole('button', { name: 'Limpar' }).click(); await expect(page.getByLabel('Texto da aula')).toHaveValue('')
 })
+test('o tempo escolhido limita as revisões, e sair a meio guarda o tempo', async ({ page }) => {
+  await open(page, '2027-01-01T12:00:00Z')
+  for (let d = 1; d <= 7; d++) {
+    await page.clock.setSystemTime(new Date(`2027-01-0${d}T12:00:00Z`)); await page.goto(`./#/lesson/l31-2027-01-0${d}`); await page.reload(); await page.getByRole('button', { name: /Responder a/ }).click(); await answer(page, false)
+    await page.waitForTimeout(150); while (await page.locator('.celebrate').count()) await page.locator('.celebrate .btn').click() }
+  await page.clock.setSystemTime(new Date('2027-01-09T12:00:00Z')); await page.goto('./#/today'); await page.reload()
+  const row = page.locator('.plan .row', { hasText: 'revis' }); const all = parseInt(await row.locator('b').innerText()); expect(all).toBeGreaterThan(6)
+  await page.getByRole('button', { name: '5 min', exact: true }).click(); await expect(row).toContainText('6 revisões'); await row.click(); await expect(page.locator('.top h1')).toHaveText('Revisão 1 de 6')
+  const q = page.locator('.options').or(page.getByRole('button', { name: 'Comparar com a resposta' })); await q.first().waitFor(); await page.clock.runFor(4000)
+  if (await page.locator('.options').count()) { await page.locator('.options button').first().click(); await page.locator('.feedback button').last().click() } else { await q.first().click(); await page.getByRole('button', { name: 'Sabia', exact: true }).click() }
+  await expect(page.locator('.top h1')).toHaveText('Revisão 2 de 6')
+  const sessions = await page.evaluate(() => new Promise<{ count: number; minutes: number }[]>(ok => { const r = indexedDB.open('level31'); r.onsuccess = () => { const g = r.result.transaction('kv').objectStore('kv').get('progress'); g.onsuccess = () => { r.result.close(); ok(g.result.reviewSessions) } } }))
+  expect(sessions.at(-1)!.count).toBe(1); expect(sessions.at(-1)!.minutes).toBeGreaterThan(0)
+})

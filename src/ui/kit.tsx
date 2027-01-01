@@ -52,9 +52,19 @@ export function Prose({ text }: { text: string }) {
 const GRADES: [Grade, string][] = [[0, 'Não sabia'], [1, 'Sabia parcialmente'], [2, 'Sabia'], [3, 'Consigo explicar']]
 
 /** Uma pergunta: tentar primeiro, ver a resposta depois, e só então avaliar a confiança. */
-export function Ask({ q, id, onDone, last }: { q: Question; id: string; onDone: (a: Answer) => void; last?: string }) {
+/** Se a explicação fala em "a terceira", mudar a ordem tornava-a errada. */
+const ORDERED = /primeir[ao]|segund[ao]|terceir[ao]|quart[ao]|últim[ao]|anterior|acima|todas as|nenhuma d/i
+function order(q: Question, shuffle?: boolean): number[] {
+  const o = q.options!.map((_, i) => i)
+  if (!shuffle || ORDERED.test([q.explanation, ...q.options!].join(' '))) return o
+  for (let i = o.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [o[i], o[j]] = [o[j], o[i]] }
+  return o
+}
+/** `shuffle`: nas revisões, para não se decorar a posição da resposta. */
+export function Ask({ q, id, shuffle, onDone, last }: { q: Question; id: string; shuffle?: boolean; onDone: (a: Answer) => void; last?: string }) {
   const [picked, pick] = useState<number | null>(null), [open, reveal] = useState(false), draft = useDraft(`resposta-${id}`, '')
   const done = (a: Answer) => { draft.clear(); onDone(a) }
+  const [seq] = useState(() => q.type === 'choice' ? order(q, shuffle) : [])
   const answered = useRef<HTMLDivElement>(null)
   useEffect(() => { if (picked !== null || open) answered.current?.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }) }, [picked, open])
   const right = q.type === 'choice' && picked === q.answer, shown = q.type === 'choice' ? picked !== null : open
@@ -62,7 +72,7 @@ export function Ask({ q, id, onDone, last }: { q: Question; id: string; onDone: 
     <div class="ask">
       <h2 class="ask-q">{q.prompt}</h2>
       {q.type === 'choice'
-        ? <div class="options">{q.options!.map((o, i) => <button key={i} disabled={picked !== null} class={picked === null ? '' : i === q.answer ? 'right' : i === picked ? 'wrong' : 'dim'} onClick={() => pick(i)}><span>{o}</span>{picked !== null && (i === q.answer ? <Icon name="check" size={20} /> : i === picked && <Icon name="close" size={20} />)}</button>)}</div>
+        ? <div class="options">{seq.map(i => <button key={i} disabled={picked !== null} class={picked === null ? '' : i === q.answer ? 'right' : i === picked ? 'wrong' : 'dim'} onClick={() => pick(i)}><span>{q.options![i]}</span>{picked !== null && (i === q.answer ? <Icon name="check" size={20} /> : i === picked && <Icon name="close" size={20} />)}</button>)}</div>
         : <><label class="field"><span>A tua resposta, escrita ou em voz alta</span><textarea rows={4} value={draft.v} readOnly={open} onInput={e => draft.set(e.currentTarget.value)} /></label>{!open && <button class="btn" onClick={() => reveal(true)}>Comparar com a resposta</button>}</>}
       {shown && <div class="feedback" ref={answered} aria-live="polite">
         {q.type === 'choice' ? <b>{right ? 'Certo.' : 'Ainda não. Esta volta em breve.'}</b> : <><b>Resposta-modelo</b><p>{q.answer}</p></>}

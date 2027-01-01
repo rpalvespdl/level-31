@@ -103,8 +103,13 @@ export function reviewCard(p: Progress, id: string, lesson: Lesson, a: Answer, n
   if (!c || c.due > day) return p // rever antes do tempo não altera o intervalo
   return edit(p, d => gradeCard(d, id, lesson, a, day, 'review'))
 }
-export function endReviewSession(p: Progress, minutes: number, count: number, now: Date): Progress {
-  return count ? edit(p, d => { d.reviewSessions.push({ day: dayOf(now), minutes: clampMin(minutes), count }) }) : p
+/** Soma ao registo do dia. Chamada a cada resposta, para que sair a meio não perca o tempo. */
+export function addReviewTime(p: Progress, minutes: number, count: number, now: Date): Progress {
+  const day = dayOf(now)
+  return count ? edit(p, d => {
+    const s = d.reviewSessions.at(-1)
+    if (s?.day === day) { s.minutes += minutes; s.count += count } else d.reviewSessions.push({ day, minutes, count })
+  }) : p
 }
 /** A que espera há mais tempo vem primeiro: assim nenhuma fica esquecida, mesmo quando o limite do dia não chega. */
 export function dueCards(p: Progress, today: Day, content?: Content): Card[] {
@@ -179,7 +184,8 @@ export type AssessmentStatus = { state: 'closed' | 'few' | 'open' | 'wait' | 'pa
 export function assessmentStatus(p: Progress, c: Content, month: string, today: Day): AssessmentStatus {
   const tries = p.assessments[month] ?? [], pool = assessmentPool(p, c, month).length
   const best = tries.length ? Math.max(...tries.map(t => t.score / t.total)) : undefined
-  if (tries.some(t => t.passed)) return { state: 'passed', pool, best }
+  // Passar dá o XP; dominar o tema pede mais. Por isso pode repetir-se até lá, sem XP extra.
+  if (best !== undefined && best >= ASSESSMENT.strong) return { state: 'passed', pool, best }
   const opens = `${month}-${ASSESSMENT.opensOnDay}`
   if (today < opens) return { state: 'closed', pool, best }
   if (pool < ASSESSMENT.min) return { state: 'few', pool, best }

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import * as P from '../../src/core/progress.ts'
 import { ACHIEVEMENTS, achievementProgress, nextAchievement, unlockAchievements } from '../../src/core/achievements.ts'
-import { plannedXp, strengths, minutes, xpSeries } from '../../src/core/analytics.ts'
+import { plannedXp, planSoFar, strengths, minutes, xpSeries } from '../../src/core/analytics.ts'
 import { INTERVALS, RANKS, RETAINED_BOX } from '../../src/core/config.ts'
 import { MISSIONS, MAJORS } from '../../src/data/missions.ts'
 import { NODES, TREES } from '../../src/data/skills.ts'
@@ -70,6 +70,12 @@ describe('práticas, avaliações e desafios', () => {
     expect(P.assessmentStatus(r, c, '2027-01', '2027-01-25').state).toBe('wait')
     r = P.submitAssessment(r, c, '2027-01', ans(2), at('2027-01-26')); expect(P.totalXp(r)).toBe(130)
     r = P.submitAssessment(r, c, '2027-01', ans(2), at('2027-01-27')); expect(P.totalXp(r)).toBe(130)
+  })
+  it('passar com menos de 80% deixa repetir até dominar, sem XP extra', () => {
+    const { p, c } = month(), pick = P.pickAssessment(p, c, '2027-01'), ans = (bad: number) => pick.map((x, i) => ({ id: x.id, q: x.q.id, grade: (i < bad ? 0 : 2) as 0, correct: null }))
+    let r = P.submitAssessment(p, c, '2027-01', ans(3), at('2027-01-25')); expect(P.totalXp(r)).toBe(130); expect(P.assessmentStatus(r, c, '2027-01', '2027-01-25').state).toBe('wait')
+    expect(P.assessmentStatus(r, c, '2027-01', '2027-01-26').state).toBe('open'); expect(P.skillMap(r)['gk.m1'].state).toBe('completed')
+    r = P.submitAssessment(r, c, '2027-01', ans(0), at('2027-01-26')); expect(P.totalXp(r)).toBe(130); expect(P.skillMap(r)['gk.m1'].state).toBe('mastered'); expect(P.assessmentStatus(r, c, '2027-01', '2027-01-27').state).toBe('passed')
   })
   it('os grandes desafios exigem todos os critérios e uma descrição', () => {
     let p = P.saveMajor(start(), 'negotiator', [true, true, true, false], LONG); expect(P.canFinishMajor(p, 'negotiator', '2027-04-30')).toBe(false)
@@ -208,6 +214,11 @@ describe('análise e diário', () => {
     expect(strengths(finish(start(), lesson('2027-01-01')))).toEqual({ strong: [], weak: [] })
     expect(strengths(P.patch(start(), d => { d.attempts = Array(6).fill({ card: 'x', day: '2027-01-01', grade: 0, correct: false, source: 'review', category: 'ciencia' }) })).weak).toEqual(['ciencia'])
   })
+  it('o tempo de revisão soma-se resposta a resposta, um registo por dia', () => {
+    let p = start(); for (let i = 0; i < 5; i++) p = P.addReviewTime(p, .5, 1, at('2027-01-08')); p = P.addReviewTime(p, 1, 1, at('2027-01-09'))
+    expect(p.reviewSessions).toEqual([{ day: '2027-01-08', minutes: 2.5, count: 5 }, { day: '2027-01-09', minutes: 1, count: 1 }])
+  })
+  it('ninguém começa o dia em atraso', () => { const p = finish(start(), lesson('2027-01-01')); expect(planSoFar(p, '2027-01-02')).toBe(10); expect(planSoFar(finish(p, lesson('2027-01-02')), '2027-01-02')).toBe(20) })
   it('soma só tempo medido e compara com o plano', () => {
     const p = doDays(start(), '2027-01-01', 3); expect(minutes(p).total).toBe(30); expect(xpSeries(p, '2027-01-07').at(-1)).toEqual({ day: '2027-01-07', real: 30, plan: 130 }); expect(xpSeries(p, '2026-12-31')).toEqual([])
   })
