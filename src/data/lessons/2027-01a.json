@@ -16,7 +16,7 @@
     "Distinguir trabalhar mais de produzir mais"
    ],
    "concept": "A riqueza de uma sociedade depende sobretudo de quanto consegue produzir em cada hora de trabalho, e não de quantas horas trabalha.",
-   "explanation": "Imagina uma ilha onde dez pessoas pescam à mão. Cada uma apanha dois peixes por dia. A ilha tem vinte peixes, e nenhum decreto, moeda ou discurso muda isso. Se todos trabalharem o dobro das horas, talvez cheguem aos quarenta, mas esbarram depressa num limite: o dia tem 24 horas e o corpo cansa-se.\n\nAgora alguém faz uma rede. Demora uma semana, e durante essa semana come menos. Depois, passa a apanhar vinte peixes por dia sozinho. Nada mudou no mar nem no esforço. Mudou a quantidade produzida por hora. É a isto que chamamos produtividade.\n\nA rede mostra três ingredientes. Primeiro, conhecimento: alguém percebeu como fazê-la. Segundo, capital: a rede é um objeto que ajuda a produzir outros. Terceiro, poupança: foi preciso abdicar de peixe hoje para ter a rede amanhã. Juntar mais redes ajuda, mas cada rede extra acrescenta menos do que a anterior, porque deixa de haver quem as use. É por isso que, a longo prazo, o motor que não se esgota são as ideias: uma receita melhor pode ser usada por todos ao mesmo tempo sem se gastar.\n\nHá um quarto ingrediente, menos visível: as regras. Se quem faz a rede souber que lha vão tirar, não a faz. Confiança, contratos e educação decidem se as boas ideias chegam a ser usadas.",
+   "explanation": "Imagina uma ilha onde dez pessoas pescam à mão. Cada uma apanha dois peixes por dia. A ilha tem vinte peixes, e nenhum decreto, moeda ou discurso muda isso. Se todos trabalharem o dobro das horas, talvez cheguem aos quarenta, mas esbarram depressa num limite: o dia tem 24 horas e o corpo cansa-se.\n\nAgora alguém faz uma rede. Demora uma semana, e durante essa semana come menos. Depois, passa a apanhar vinte peixes por dia sozinho. Nada mudou no mar nem no esforço. Mudou a quantidade produzida por hora. É a isto que chamamos produtividade.\n\nEntre países acontece o mesmo. Numa comparação do Our World in Data, com dados até 2017, um trabalhador no Camboja fazia cerca de 2500 horas por ano e um na Suíça menos de 1600. Mesmo assim, o rendimento médio na Suíça era mais de 15 vezes superior. A diferença não estava no esforço. Estava no que cada hora produzia: cerca de 2 dólares num caso e perto de 70 no outro.\n\nVolta à rede. Ela mostra três ingredientes. Primeiro, conhecimento: alguém percebeu como fazê-la. Segundo, capital: a rede é um objeto que ajuda a produzir outros. Terceiro, poupança: foi preciso abdicar de peixe hoje para ter a rede amanhã. Juntar mais redes ajuda, mas cada rede extra acrescenta menos do que a anterior, porque deixa de haver quem as use. É por isso que, a longo prazo, o motor que não se esgota são as ideias: uma receita melhor pode ser usada por todos ao mesmo tempo sem se gastar.\n\nHá um quarto ingrediente, menos visível: as regras. Se quem faz a rede souber que lha vão tirar, não a faz. Confiança, contratos e educação decidem se as boas ideias chegam a ser usadas.",
    "example": "Uma oficina com duas pessoas monta 10 bicicletas por dia. Compram uma bancada de montagem e reorganizam as ferramentas, e passam a 16 com o mesmo horário. A produtividade subiu 60%. Esse ganho pode transformar-se em salários mais altos, preços mais baixos, lucro ou menos horas. Quem fica com ele é uma questão de negociação, não de engenharia.",
    "application": "Olha para a tua semana. Que tarefa repetes sempre da mesma maneira? Meia hora a criar uma ferramenta, um modelo ou um script é a tua rede. A pergunta certa não é \"tenho tempo?\", mas \"quantas vezes vou usar isto?\".",
    "extra": "O modelo de Robert Solow, de 1956, formalizou esta ideia: acumular capital faz crescer durante algum tempo, mas o crescimento sustentado exige progresso técnico.",
@@ -24,7 +24,14 @@
     {
      "title": "A Contribution to the Theory of Economic Growth",
      "author": "Robert M. Solow",
-     "year": 1956
+     "year": 1956,
+     "url": "https://econpapers.repec.org/RePEc:oup:qjecon:v:70:y:1956:i:1:p:65-94."
+    },
+    {
+     "title": "Do workers in richer countries work longer hours?",
+     "author": "Charlie Giattino e Esteban Ortiz-Ospina, Our World in Data",
+     "year": 2020,
+     "url": "https://ourworldindata.org/rich-poor-working-hours"
     }
    ],
    "skills": [],
@@ -96,7 +103,7 @@
      "id": "q2",
      "type": "open",
      "prompt": "Explica porque é que começar mais cedo pode compensar mais do que investir uma quantia maior mais tarde.",
-     "answer": "Porque o tempo determina o número de duplicações, e a última duplicação acrescenta tanto como todas as anteriores juntas. Mais dinheiro tarde tem menos duplicações.",
+     "answer": "Porque o tempo determina o número de duplicações, e cada duplicação acrescenta tanto como tudo o que havia até aí. Mais dinheiro tarde tem menos duplicações.",
      "explanation": "A palavra-chave é duplicações, não disciplina."
     }
    ],
@@ -122,7 +129,7 @@
     "Explicar porque preço e importância são coisas diferentes"
    ],
    "concept": "O preço reflete o valor da próxima unidade, não a importância do bem inteiro.",
-   "explanation": "Sem água morres em poucos dias. Sem diamantes vives perfeitamente. Ainda assim, a água é quase gratuita e os diamantes são caros. Durante séculos isto pareceu uma contradição, e Adam Smith usou o exemplo em 1776 para separar dois sentidos da palavra valor: o valor de uso e o valor de troca.\n\nA saída apareceu quando os economistas do século XIX repararam que ninguém escolhe entre toda a água e todos os diamantes do mundo. Escolhemos sempre entre mais um pouco disto ou daquilo. O que conta é a utilidade da unidade seguinte, chamada utilidade marginal.\n\nPensa nos teus copos de água de hoje. O primeiro, com sede, vale muito. O quinto já é indiferente. O centésimo é um incómodo. Como a água é abundante, a última unidade que usamos serve para algo pouco importante, como lavar o carro, e é essa última unidade que define quanto estamos dispostos a pagar por mais um litro. Os diamantes são escassos, por isso até a unidade seguinte continua a ser muito desejada.\n\nMuda a escassez e o preço muda com ela. No deserto, trocarias o diamante pelo copo. O diamante não se tornou menos bonito. O que mudou foi a tua unidade seguinte.\n\nHá aqui uma lição filosófica. O preço é uma informação sobre escassez e desejo na margem. Não é uma medida de dignidade nem de importância. Que uma profissão seja mal paga não prova que seja pouco útil: prova que, naquele mercado, a pessoa seguinte é fácil de encontrar ou que quem beneficia não consegue pagar.",
+   "explanation": "Sem água morres em poucos dias. Sem diamantes vives perfeitamente. Ainda assim, a água é quase gratuita e os diamantes são caros. Durante séculos isto pareceu uma contradição, e Adam Smith usou o exemplo em 1776 para separar dois sentidos da palavra valor: o valor de uso e o valor de troca.\n\nA saída apareceu quando os economistas do século XIX repararam que ninguém escolhe entre toda a água e todos os diamantes do mundo. Escolhemos sempre entre mais um pouco disto ou daquilo. O que conta é a utilidade da unidade seguinte, chamada utilidade marginal.\n\nPensa nos teus copos de água de hoje. O primeiro, com sede, vale muito. O quinto já é indiferente. O centésimo é um incómodo. Como a água é abundante, a última unidade que usamos serve para algo pouco importante, como lavar o carro, e é essa última unidade que define quanto estamos dispostos a pagar por mais um litro. Os diamantes são escassos, por isso até a unidade seguinte continua a ser muito desejada.\n\nMuda a escassez e o preço muda com ela. No deserto, trocarias o diamante pelo copo. O diamante não se tornou menos bonito. O que mudou foi a tua unidade seguinte.\n\nHá aqui uma lição filosófica. O preço é uma informação sobre escassez e desejo na margem. Não é uma medida de dignidade nem de importância. Que uma profissão seja mal paga não prova que seja pouco útil. Pode querer dizer que há muita gente disponível para a fazer, que quem beneficia não consegue pagar ou que o salário é decidido por uma tabela e não pelo mercado.",
    "example": "Uma empresa tem três servidores e só precisa de dois. O terceiro tem valor marginal quase nulo, embora cada servidor seja essencial em teoria. No dia em que um avaria, o terceiro passa a valer o negócio inteiro.",
    "application": "Quando avaliares uma compra, não perguntes se a categoria é importante. Pergunta o que a próxima unidade acrescenta ao que já tens: o segundo monitor, a terceira ferramenta, a quinta subscrição.",
    "extra": "Jevons, Menger e Walras chegaram a esta ideia de forma independente, na década de 1870. A viragem ficou conhecida como revolução marginalista.",
@@ -130,7 +137,8 @@
     {
      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
      "author": "Adam Smith",
-     "year": 1776
+     "year": 1776,
+     "url": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=7"
     },
     {
      "title": "Grundsätze der Volkswirtschaftslehre",
@@ -145,8 +153,8 @@
      "type": "choice",
      "prompt": "Porque é que a água da torneira é barata, apesar de ser indispensável?",
      "options": [
-      "Porque as pessoas não percebem a sua importância",
-      "Porque o seu valor de uso é baixo",
+      "Porque as pessoas não percebem como ela é importante para a vida",
+      "Porque o seu valor de uso é baixo, comparado com o dos diamantes",
       "Porque não dá trabalho a tratar e distribuir",
       "Porque é abundante e a unidade seguinte serve para usos pouco valiosos"
      ],
@@ -195,15 +203,15 @@
     {
      "id": "q1",
      "type": "choice",
-     "prompt": "Já gastaste 300 euros a reparar um carro que vale 1000. Falta uma reparação de 400 para funcionar. O que interessa para decidir?",
+     "prompt": "Já gastaste 300 euros a reparar um carro que, a funcionar, vale 1000. Falta uma reparação de 400. O que interessa para decidir?",
      "options": [
-      "Os 700 euros totais comparados com os 1000",
-      "Os 400 euros que faltam, comparados com o valor do carro a funcionar e com as alternativas",
-      "Recuperar os 300 já gastos",
-      "O preço original do carro"
+      "Os 700 euros totais, comparados com os 1000 que o carro vale",
+      "Os 400 que faltam, comparados com o que ganhas se os gastares",
+      "Os 300 já gastos, porque parar agora seria desperdiçá-los",
+      "O preço original do carro, porque mostra o que ele vale"
      ],
      "answer": 1,
-     "explanation": "Os 300 estão gastos em qualquer cenário. Só os 400 dependem da decisão."
+     "explanation": "Os 300 estão gastos em qualquer cenário. Só os 400 dependem da decisão. Compara-os com os 1000 do carro a funcionar e com a alternativa de o vender como está."
     },
     {
      "id": "q2",
@@ -243,7 +251,8 @@
     {
      "title": "Minimum Wages and Employment: A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania",
      "author": "David Card e Alan B. Krueger",
-     "year": 1994
+     "year": 1994,
+     "url": "https://ideas.repec.org/a/aea/aecrev/v84y1994i4p772-93.html"
     }
    ],
    "skills": [],
@@ -253,10 +262,10 @@
      "type": "choice",
      "prompt": "Uma empresa dá formação aos vendedores que se oferecem como voluntários, e no fim eles vendem mais do que os outros. Qual é o principal problema de concluir que a formação funcionou?",
      "options": [
-      "A amostra é sempre pequena de mais",
-      "As vendas não se conseguem medir",
+      "A amostra é sempre pequena de mais para concluir algo",
+      "As vendas não se conseguem medir com rigor suficiente",
       "Os voluntários podiam já ser mais motivados e vender mais",
-      "Falta saber quanto custou a formação"
+      "Falta saber quanto custou a formação a cada vendedor"
      ],
      "answer": 2,
      "explanation": "Os grupos já podiam ser diferentes antes. É um problema de seleção: os outros vendedores não são um bom contrafactual."
@@ -298,8 +307,9 @@
    "sources": [
     {
      "title": "On the Origin of Money",
-     "author": "Karl Menger",
-     "year": 1892
+     "author": "Carl Menger",
+     "year": 1892,
+     "url": "https://historyofeconomicthought.mcmaster.ca/menger/money.txt"
     },
     {
      "title": "Debt: The First 5000 Years",
@@ -309,7 +319,8 @@
     {
      "title": "The Economic Organisation of a P.O.W. Camp",
      "author": "R. A. Radford",
-     "year": 1945
+     "year": 1945,
+     "url": "https://doi.org/10.2307/2550133"
     }
    ],
    "skills": [],
@@ -359,13 +370,14 @@
    "concept": "Avaliamos resultados a partir de um ponto de referência, e uma perda pesa mais do que um ganho do mesmo tamanho.",
    "explanation": "Proponho-te uma moeda ao ar. Se sair cara, ganhas 100 euros. Se sair coroa, perdes 100. A maioria das pessoas recusa, embora a aposta seja justa. Muitas só começam a aceitar quando o ganho se aproxima do dobro da perda.\n\nEm 1979, Daniel Kahneman e Amos Tversky propuseram um modelo para isto, a teoria da perspetiva. Tem duas ideias centrais. A primeira: não avaliamos a riqueza total, avaliamos mudanças em relação a um ponto de referência, que costuma ser o que temos agora ou aquilo que esperávamos ter. A segunda: a curva é mais inclinada do lado das perdas.\n\nDaqui saem comportamentos curiosos. Um desconto de 5 euros sabe bem, mas uma sobretaxa de 5 euros irrita mais, ainda que o preço final seja o mesmo. Investidores vendem depressa o que subiu e agarram-se ao que desceu, porque vender com prejuízo torna a perda real. E, quando já estão a perder, muitas pessoas aceitam riscos que nunca aceitariam a ganhar, só para voltar ao zero.\n\nNão é estupidez. Para quem vive no limite, perder a comida de um dia pode ser fatal, enquanto ganhar o dobro não compensa. O problema aparece quando aplicamos o mesmo instinto a decisões pequenas e repetidas, onde o que interessa é o resultado médio.\n\nA intensidade do efeito varia com o contexto e com a pessoa, e a investigação recente discute os seus limites. Trata-o como uma tendência forte, não como uma lei física.",
    "example": "Uma ação que compraste a 50 euros está a 30. Pergunta-te: se eu tivesse hoje 30 euros em dinheiro, comprava esta ação? Se a resposta for não, estás a mantê-la por causa dos 50, que são apenas um ponto de referência.",
-   "application": "Em decisões pequenas e repetidas, decide por política e não caso a caso: \"aceito sempre apostas favoráveis abaixo de 50 euros\". Uma sequência de decisões dilui a dor de cada perda isolada.",
+   "application": "Em decisões pequenas e repetidas, decide por política e não caso a caso: \"não compro garantias alargadas para aparelhos baratos\". Uma sequência de decisões dilui a dor de cada perda isolada.",
    "extra": "Em negociação, a mesma proposta apresentada como perda evitada ou como ganho obtido produz reações diferentes. Usá-lo com honestidade significa que as duas descrições são verdadeiras.",
    "sources": [
     {
      "title": "Prospect Theory: An Analysis of Decision under Risk",
      "author": "Daniel Kahneman e Amos Tversky",
-     "year": 1979
+     "year": 1979,
+     "url": "https://www.econometricsociety.org/publications/econometrica/1979/03/01/prospect-theory-analysis-decision-under-risk"
     }
    ],
    "skills": [
@@ -418,12 +430,17 @@
    "explanation": "Antes dos anos 1950, carregar um navio era um trabalho de dias. Sacos, barris e caixas de tamanhos diferentes entravam um a um, às costas de estivadores. O navio podia passar tanto tempo parado no porto como no mar. A travessia não era o problema. O problema era a passagem entre camião e navio.\n\nEm 1956, o empresário de camionagem Malcom McLean fez sair de Newark o Ideal-X, um petroleiro adaptado com 58 contentores no convés. A caixa em si era banal. A inovação foi tratar o transporte como um sistema: a mesma caixa, fechada, passa do camião para o navio e do navio para o comboio sem ninguém tocar no que está lá dentro.\n\nMas uma caixa só serve se couber em todo o lado. Durante anos houve medidas incompatíveis, e foi preciso negociar dimensões e encaixes comuns. A norma foi tão importante como o objeto. Com ela, um guindaste em Roterdão pode levantar uma caixa carregada em Singapura.\n\nOs efeitos espalharam-se muito além do mar. Portos antigos no centro das cidades fecharam, e abriram outros, com terreno para gruas e parques. Muitos estivadores perderam o trabalho. As fábricas puderam ficar longe dos clientes e dividir a produção por países.\n\nO padrão repete-se na tecnologia. Um protocolo de internet, uma tomada elétrica ou um formato de ficheiro fazem o mesmo: baixam o custo de ligar peças feitas por desconhecidos.",
    "example": "As contas da época que costumam ser citadas apontam para quase 6 dólares por tonelada a carregar carga solta e menos de 16 cêntimos a carregar o Ideal-X. O navio não ficou mais rápido. O que desapareceu foi o manuseamento.",
    "application": "Num processo teu, não comeces por acelerar a parte mais visível. Mede onde o trabalho fica parado à espera de passar de uma pessoa, ferramenta ou formato para outro. É aí que costuma estar o ganho.",
-   "extra": "Em software, a palavra contentor foi escolhida de propósito: um pacote normalizado que corre da mesma forma em qualquer máquina.",
+   "extra": "Em software, a palavra contentor foi escolhida de propósito: um pacote normalizado que corre da mesma forma em máquinas diferentes.",
    "sources": [
     {
      "title": "The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger",
      "author": "Marc Levinson",
      "year": 2006
+    },
+    {
+     "title": "First Containership, Ideal-X, 1956",
+     "author": "The Geography of Transport Systems",
+     "url": "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/"
     }
    ],
    "skills": [
@@ -435,9 +452,9 @@
      "type": "choice",
      "prompt": "Qual foi o principal ganho trazido pelo contentor?",
      "options": [
-      "Navios mais rápidos no mar",
-      "Mercadorias mais leves",
-      "Rotas marítimas mais curtas",
+      "Navios mais rápidos, que encurtaram o tempo no mar",
+      "Mercadorias mais leves, graças a embalagens novas",
+      "Rotas marítimas mais curtas entre os grandes portos",
       "Menos tempo e trabalho nas passagens entre transportes"
      ],
      "answer": 3,
@@ -473,11 +490,17 @@
     "Comparar salários e poupanças em anos diferentes"
    ],
    "concept": "O que interessa é o que o dinheiro compra. Valor real é valor nominal corrigido da inflação.",
-   "explanation": "O teu salário sobe de 1500 para 1560 euros. São mais 4%. Parece bom. Mas se, no mesmo ano, os preços subiram 5%, o cabaz que custava 1500 euros custa agora 1575. Recebes mais notas e compras menos coisas.\n\nO número escrito no recibo é o valor nominal. O poder de compra é o valor real. A conta aproximada é simples: variação real ≈ variação nominal menos inflação. Aqui, 4 menos 5 dá cerca de −1%. A conta exata divide em vez de subtrair: 1,04 ÷ 1,05 = 0,990, ou seja, −0,95%. Para taxas baixas a aproximação chega. Para taxas altas, engana.\n\nO mesmo raciocínio aplica-se às poupanças. Um depósito a 2% com inflação a 3% perde poder de compra, embora o saldo suba todos os meses. E aplica-se às dívidas, mas ao contrário: com um empréstimo de taxa fixa, a inflação reduz o peso real da prestação, desde que o teu salário acompanhe os preços.\n\nPorque nos enganamos tanto? Porque o número nominal está à vista e o real tem de ser calculado. Os economistas chamam-lhe ilusão monetária. As pessoas aceitam mal um corte de 1% com preços estáveis, mas toleram melhor um aumento de 2% com inflação de 4%, que é pior.\n\nUma última cautela: a inflação oficial é a de um cabaz médio. Se gastas muito em renda e combustível, a tua pode ser diferente.",
+   "explanation": "O teu salário sobe de 1500 para 1560 euros. São mais 4%. Parece bom. Mas se, no mesmo ano, os preços subiram 5%, o cabaz que custava 1500 euros custa agora 1575. Recebes mais notas e compras menos coisas.\n\nO número escrito no recibo é o valor nominal. O poder de compra é o valor real. A conta aproximada é simples: variação real ≈ variação nominal menos inflação, que é a subida média dos preços. Aqui, 4 menos 5 dá cerca de −1%. A conta exata divide em vez de subtrair: 1,04 ÷ 1,05 = 0,990, ou seja, −0,95%. Para taxas baixas a aproximação chega. Para taxas altas, engana.\n\nO mesmo raciocínio aplica-se às poupanças. Um depósito a 2% com inflação a 3% perde poder de compra, embora o saldo suba todos os meses. E aplica-se às dívidas, mas ao contrário: com um empréstimo de taxa fixa, a inflação reduz o peso real da prestação, desde que o teu salário acompanhe os preços.\n\nPorque nos enganamos tanto? Porque o número nominal está à vista e o real tem de ser calculado. Os economistas chamam-lhe ilusão monetária. As pessoas aceitam mal um corte de 1% com preços estáveis, mas toleram melhor um aumento de 2% com inflação de 4%, que é pior.\n\nUma última cautela: a inflação oficial é a de um cabaz médio. Se gastas muito em renda e combustível, a tua pode ser diferente.",
    "example": "Em 2010 guardaste 10 000 euros numa gaveta. Supõe que os preços subiram 25% desde então. O dinheiro compra hoje o que 8000 euros compravam em 2010: 10 000 ÷ 1,25. Não foste roubado de uma vez. Foste perdendo devagar.",
-   "application": "Pega no teu salário de há três anos e no de hoje. Procura a inflação acumulada nesse período no INE e divide. É um argumento muito mais sólido para pedir um aumento do que \"sinto que está tudo mais caro\".",
-   "extra": "O INE tem uma calculadora de atualização de valores baseada no índice de preços no consumidor.",
-   "sources": [],
+   "application": "Pega no teu salário de há três anos e atualiza-o para hoje com a calculadora do INE, chamada \"Atualização de valores com base no IPC\". Compara o resultado com o que recebes agora. Se recebes menos do que isso, perdeste poder de compra, mesmo com mais euros na conta. É um argumento muito mais sólido para pedir um aumento do que \"sinto que está tudo mais caro\".",
+   "extra": "A calculadora do INE usa o índice de preços no consumidor, que segue todos os meses o preço de um cabaz com o que as famílias costumam comprar.",
+   "sources": [
+    {
+     "title": "Atualização de valores com base no IPC",
+     "author": "Instituto Nacional de Estatística",
+     "url": "https://www.ine.pt/ine/ipc/ipc_home.jsp"
+    }
+   ],
    "skills": [
     "com.negociacao"
    ],
@@ -546,12 +569,12 @@
     {
      "id": "q1",
      "type": "choice",
-     "prompt": "Qual destas é a condição que cria a tragédia?",
+     "prompt": "Qual destas é a condição que cria a tragédia dos comuns?",
      "options": [
-      "O recurso é pequeno",
-      "Os utilizadores são egoístas por natureza",
+      "O recurso é pequeno e demora muito a recuperar",
+      "Os utilizadores são egoístas por natureza e não mudam",
       "Cada utilizador fica com o ganho, mas partilha o custo",
-      "O recurso pertence ao Estado"
+      "O recurso pertence ao Estado e não tem dono privado"
      ],
      "answer": 2,
      "explanation": "É a estrutura dos incentivos. Pessoas razoáveis chegam ao mesmo resultado se o ganho for individual e o custo for de todos."
@@ -562,6 +585,20 @@
      "prompt": "O que acrescentou Ostrom à conclusão de Hardin?",
      "answer": "Mostrou com casos reais que as comunidades podem gerir recursos comuns com regras próprias, vigilância e sanções graduais, sem ser obrigatório privatizar ou centralizar.",
      "explanation": "Bónus se distinguires acesso livre de recurso comum com regras."
+    },
+    {
+     "id": "q3",
+     "type": "open",
+     "prompt": "Revisão do dia 5: um relatório diz que, desde que a empresa abriu um ginásio, há menos faltas ao trabalho. Que pergunta falta fazer?",
+     "answer": "Em comparação com quê? As faltas podiam ter descido na mesma, por causa da época do ano ou de outra mudança. Era preciso olhar para um grupo parecido sem ginásio.",
+     "explanation": "A palavra que procuras é contrafactual: o que teria acontecido sem o ginásio."
+    },
+    {
+     "id": "q4",
+     "type": "open",
+     "prompt": "Revisão do dia 7: dar desconto a quem paga a pronto cai melhor do que cobrar uma sobretaxa a quem paga com cartão, mesmo que os preços finais sejam iguais. Porquê?",
+     "answer": "Porque o ponto de referência muda. O desconto é sentido como ganho e a sobretaxa como perda, e uma perda pesa mais do que um ganho do mesmo tamanho.",
+     "explanation": "Procura as duas peças: ponto de referência e aversão à perda."
     }
    ],
    "flashcards": [
@@ -594,7 +631,8 @@
     {
      "title": "Principles of Economics",
      "author": "Alfred Marshall",
-     "year": 1890
+     "year": 1890,
+     "url": "https://www.econlib.org/library/Marshall/marP.html"
     }
    ],
    "skills": [],
@@ -650,12 +688,14 @@
     {
      "title": "The Economics of Welfare",
      "author": "Arthur C. Pigou",
-     "year": 1920
+     "year": 1920,
+     "url": "https://www.econlib.org/library/NPDBooks/Pigou/pgEW.html?chapter_num=24"
     },
     {
      "title": "The Problem of Social Cost",
      "author": "Ronald H. Coase",
-     "year": 1960
+     "year": 1960,
+     "url": "https://www.law.uchicago.edu/lawecon/coaseinmemoriam/problemofsocialcost"
     }
    ],
    "skills": [],
@@ -712,6 +752,11 @@
      "title": "When Money Dies",
      "author": "Adam Fergusson",
      "year": 1975
+    },
+    {
+     "title": "Hyperinflation (em alemão)",
+     "author": "Bundestag, 100 anos da República de Weimar",
+     "url": "https://www.bundestag.de/parlament/geschichte/100-jahre-weimar/hyperinflation-970722"
     }
    ],
    "skills": [],
@@ -719,12 +764,12 @@
     {
      "id": "q1",
      "type": "choice",
-     "prompt": "Porque é que gastar o dinheiro mais depressa agravava a hiperinflação?",
+     "prompt": "Na Alemanha de 1923, porque é que gastar o dinheiro mais depressa agravava a hiperinflação?",
      "options": [
-      "Porque a mesma quantidade de moeda fazia mais compras sobre menos bens",
-      "Porque aumentava os impostos",
-      "Porque reduzia a quantidade de notas",
-      "Porque valorizava o marco face ao dólar"
+      "Porque a mesma moeda fazia mais compras sobre menos bens",
+      "Porque aumentava os impostos que o Estado cobrava em cada venda",
+      "Porque reduzia a quantidade de notas disponível para salários",
+      "Porque valorizava o marco e tornava as exportações mais caras"
      ],
      "answer": 0,
      "explanation": "Maior velocidade com a mesma produção empurra os preços para cima, tal como haveria mais dinheiro em circulação."
@@ -770,9 +815,15 @@
      "year": 2003
     },
     {
+     "title": "How Hanoi's Infectious Rats and Impish Locals Bamboozled the French in 1902",
+     "author": "Saigoneer, entrevista a Michael G. Vann",
+     "url": "https://saigoneer.com/hanoi-heritage/23265-author-michael-vann-on-hanoi-s-infamous-colonial-rat-hunt"
+    },
+    {
      "title": "'Improving ratings': audit in the British University system",
      "author": "Marilyn Strathern",
-     "year": 1997
+     "year": 1997,
+     "url": "https://www.cambridge.org/core/journals/european-review/article/improving-ratings-audit-in-the-british-university-system/FC2EE640C0C44E3DB87C29FB666E9AAB"
     }
    ],
    "skills": [
@@ -784,10 +835,10 @@
      "type": "choice",
      "prompt": "Uma escola é premiada pela percentagem de alunos aprovados. Qual é o sinal mais claro de lei de Goodhart?",
      "options": [
-      "A aprovação e as provas externas sobem juntas",
-      "A aprovação desce no primeiro ano",
+      "A aprovação sobe e os resultados em provas externas também sobem",
+      "A aprovação desce no primeiro ano e recupera no ano seguinte",
       "A aprovação sobe e os resultados em provas externas ficam iguais",
-      "Os alunos dizem gostar mais da escola"
+      "Os alunos dizem gostar mais da escola do que antes do prémio"
      ],
      "answer": 2,
      "explanation": "A medida premiada subiu, mas uma medida independente do mesmo objetivo não. A sombra moveu-se sem o objeto."

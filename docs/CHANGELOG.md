@@ -1,5 +1,9 @@
 # Alterações
 
+## Por publicar
+
+- **Aulas de janeiro, revisão de 1 de janeiro:** a aula do dia 1 compara países reais; correções nas aulas de 2, 3, 8, 9, 15 e 21; opções de resposta com tamanhos parecidos; enunciados que se percebem sozinhos na avaliação mensal; revisão de dias anteriores no domingo, dia 10; endereços nas fontes dos dias 1 a 14.
+
 ## 1.1.1, 2026-12-30
 
 - Uma nota reaberta a meio da edição pode voltar à versão guardada, e o texto colado para importar sobrevive a fechar a app.
